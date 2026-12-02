@@ -29,14 +29,7 @@
 <p class="footnote">© 2026 Français avec Vlada · Bonjour Club</p>
 </main><div class="toast" id="toast"></div>
 <script>
-const collections=[{
-id:"apparence-physique",title:"L’apparence physique",level:"A2",desc:"Опис зовнішності та фізичних характеристик.",tone:"blue",symbol:"✳",words:[
-["barbu","бородатий"],["chauve","лисий"],["dégarni","лисіючий, із залисинами"],["les cheveux gris","сиве волосся"],["les cheveux bruns","каштанове волосся"],["les cheveux longs","довге волосся"],["les cheveux courts","коротке волосся"],["la frange","чубчик"],["la fossette","ямочка на щоці"],["le menton","підборіддя"],["le sourire","усмішка"],["la barbe","борода"],
-["âgé(e)","похилого віку"],["vieux / vieille","старий / стара"],["jeune","молодий / молода"],["corpulent(e)","огрядний / огрядна"],["costaud(e)","міцний / міцна"],["rond(e)","пухкенький / пухкенька"],["être de grande taille","бути високого зросту"],["être de petite taille","бути невисокого зросту"],["faire du 44","носити 44-й розмір"],["fort(e)","повний / повна"],["mesurer 1,60 m","мати зріст 1,60 м"],["musclé(e)","м'язистий / м'язиста"],["sec / sèche","худорлявий / худорлява"],
-["avoir bonne mine","добре виглядати"],["avoir mauvaise mine","погано виглядати"],["avoir un corps imparfait","мати недосконале тіло"],["avoir un corps parfait","мати ідеальне тіло"],["les canons de beauté","канони краси"],["les critères de beauté","критерії краси"],["être bien dans sa peau","почуватися комфортно у своєму тілі"],["se sentir bien dans sa peau","почуватися впевнено у собі"],["rendre beau / belle","робити красивим / красивою"],
-["avoir la tête de l’emploi","мати зовнішність, що відповідає ролі"],["être le sosie de","бути двійником когось"],["ressembler à","бути схожим на"],
-["le créateur / la créatrice","дизайнер / дизайнерка"],["défiler","дефілювати"],["le mannequin","модель"],["porter des vêtements","носити одяг"],["poser","позувати"],["lent(e)","повільний / повільна"],["vendre","продавати"],["plaisanter","жартувати"]
-]}];
+let collections=[];
 let current=null,cardIndex=0,flipped=false,known=new Set(),exerciseIndex=0,testIndex=0,testCorrect=0,exerciseAnswered=false,testAnswered=false;
 function renderCollections(){const grid=document.getElementById('collectionGrid');grid.innerHTML='';collections.forEach((c,i)=>{const div=document.createElement('article');div.className='collection';div.innerHTML='<div class="art '+c.tone+'"><span class="num">0'+(i+1)+'</span><span class="symbol">'+c.symbol+'</span></div><div class="body"><div class="level">'+c.level+' · VOCABULAIRE</div><h3>'+esc(c.title)+'</h3><div class="meta">'+c.words.length+' слів · FR → UK</div><div class="foot"><span class="tag">Колекція</span><button class="primary">Відкрити →</button></div></div>';div.querySelector('button').onclick=()=>openCollection(c.id);grid.appendChild(div)});document.getElementById('collectionCount').textContent=collections.length+' колекція'}
 function esc(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
@@ -54,6 +47,17 @@ function renderTest(){testAnswered=false;document.getElementById('testFeedback')
 function nextTest(){testIndex++;if(testIndex>=10){document.getElementById('testQuestion').textContent='Тест завершено!';document.getElementById('testAnswers').innerHTML='';document.getElementById('testFeedback').textContent='';document.getElementById('testScore').textContent='';document.getElementById('testResult').textContent='Твій результат: '+testCorrect+' / 10 ('+Math.round(testCorrect/10*100)+'%)';document.getElementById('testNext').style.display='none';document.getElementById('restartTest').style.display='inline-block';return}renderTest()}
 function restartTest(){testIndex=0;testCorrect=0;renderTest()}
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2300)}
-renderCollections();
+async function loadCollections(){
+ try{
+  const response=await fetch('./data/collections/apparence-physique.json');
+  if(!response.ok)throw new Error('Не вдалося завантажити колекцію');
+  const data=await response.json();
+  collections=[{id:data.id,title:data.title,level:data.level,desc:data.description,tone:'blue',symbol:'✳',words:data.cards.map(card=>[card.front,card.back])}];
+  renderCollections();
+ }catch(error){
+  document.getElementById('collectionGrid').textContent='Не вдалося завантажити навчальні матеріали. Спробуй оновити сторінку.';
+ }
+}
+loadCollections();
 </script>
 </body></html>
