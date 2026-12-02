@@ -1,0 +1,472 @@
+{
+  "id": "apparence-physique",
+  "title": "L’apparence physique",
+  "level": "A2",
+  "description": "Опис зовнішності та фізичних характеристик.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "barbu",
+      "back": "бородатий"
+    },
+    {
+      "id": "word-02",
+      "front": "chauve",
+      "back": "лисий"
+    },
+    {
+      "id": "word-03",
+      "front": "dégarni",
+      "back": "лисіючий, із залисинами"
+    },
+    {
+      "id": "word-04",
+      "front": "les cheveux gris",
+      "back": "сиве волосся"
+    },
+    {
+      "id": "word-05",
+      "front": "les cheveux bruns",
+      "back": "каштанове волосся"
+    },
+    {
+      "id": "word-06",
+      "front": "les cheveux longs",
+      "back": "довге волосся"
+    },
+    {
+      "id": "word-07",
+      "front": "les cheveux courts",
+      "back": "коротке волосся"
+    },
+    {
+      "id": "word-08",
+      "front": "la frange",
+      "back": "чубчик"
+    },
+    {
+      "id": "word-09",
+      "front": "la fossette",
+      "back": "ямочка на щоці"
+    },
+    {
+      "id": "word-10",
+      "front": "le menton",
+      "back": "підборіддя"
+    },
+    {
+      "id": "word-11",
+      "front": "le sourire",
+      "back": "усмішка"
+    },
+    {
+      "id": "word-12",
+      "front": "la barbe",
+      "back": "борода"
+    },
+    {
+      "id": "word-13",
+      "front": "âgé(e)",
+      "back": "похилого віку"
+    },
+    {
+      "id": "word-14",
+      "front": "vieux / vieille",
+      "back": "старий / стара"
+    },
+    {
+      "id": "word-15",
+      "front": "jeune",
+      "back": "молодий / молода"
+    },
+    {
+      "id": "word-16",
+      "front": "corpulent(e)",
+      "back": "огрядний / огрядна"
+    },
+    {
+      "id": "word-17",
+      "front": "costaud(e)",
+      "back": "міцний / міцна"
+    },
+    {
+      "id": "word-18",
+      "front": "rond(e)",
+      "back": "пухкенький / пухкенька"
+    },
+    {
+      "id": "word-19",
+      "front": "être de grande taille",
+      "back": "бути високого зросту"
+    },
+    {
+      "id": "word-20",
+      "front": "être de petite taille",
+      "back": "бути невисокого зросту"
+    },
+    {
+      "id": "word-21",
+      "front": "faire du 44",
+      "back": "носити 44-й розмір"
+    },
+    {
+      "id": "word-22",
+      "front": "fort(e)",
+      "back": "повний / повна"
+    },
+    {
+      "id": "word-23",
+      "front": "mesurer 1,60 m",
+      "back": "мати зріст 1,60 м"
+    },
+    {
+      "id": "word-24",
+      "front": "musclé(e)",
+      "back": "м'язистий / м'язиста"
+    },
+    {
+      "id": "word-25",
+      "front": "sec / sèche",
+      "back": "худорлявий / худорлява"
+    },
+    {
+      "id": "word-26",
+      "front": "avoir bonne mine",
+      "back": "добре виглядати"
+    },
+    {
+      "id": "word-27",
+      "front": "avoir mauvaise mine",
+      "back": "погано виглядати"
+    },
+    {
+      "id": "word-28",
+      "front": "avoir un corps imparfait",
+      "back": "мати недосконале тіло"
+    },
+    {
+      "id": "word-29",
+      "front": "avoir un corps parfait",
+      "back": "мати ідеальне тіло"
+    },
+    {
+      "id": "word-30",
+      "front": "les canons de beauté",
+      "back": "канони краси"
+    },
+    {
+      "id": "word-31",
+      "front": "les critères de beauté",
+      "back": "критерії краси"
+    },
+    {
+      "id": "word-32",
+      "front": "être bien dans sa peau",
+      "back": "почуватися комфортно у своєму тілі"
+    },
+    {
+      "id": "word-33",
+      "front": "se sentir bien dans sa peau",
+      "back": "почуватися впевнено у собі"
+    },
+    {
+      "id": "word-34",
+      "front": "rendre beau / belle",
+      "back": "робити красивим / красивою"
+    },
+    {
+      "id": "word-35",
+      "front": "avoir la tête de l’emploi",
+      "back": "мати зовнішність, що відповідає ролі"
+    },
+    {
+      "id": "word-36",
+      "front": "être le sosie de",
+      "back": "бути двійником когось"
+    },
+    {
+      "id": "word-37",
+      "front": "ressembler à",
+      "back": "бути схожим на"
+    },
+    {
+      "id": "word-38",
+      "front": "le créateur / la créatrice",
+      "back": "дизайнер / дизайнерка"
+    },
+    {
+      "id": "word-39",
+      "front": "défiler",
+      "back": "дефілювати"
+    },
+    {
+      "id": "word-40",
+      "front": "le mannequin",
+      "back": "модель"
+    },
+    {
+      "id": "word-41",
+      "front": "porter des vêtements",
+      "back": "носити одяг"
+    },
+    {
+      "id": "word-42",
+      "front": "poser",
+      "back": "позувати"
+    },
+    {
+      "id": "word-43",
+      "front": "lent(e)",
+      "back": "повільний / повільна"
+    },
+    {
+      "id": "word-44",
+      "front": "vendre",
+      "back": "продавати"
+    },
+    {
+      "id": "word-45",
+      "front": "plaisanter",
+      "back": "жартувати"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-01",
+      "type": "multiple-choice",
+      "prompt": "Що означає «barbu»?",
+      "options": [
+        "бородатий",
+        "лисий",
+        "лисіючий, із залисинами",
+        "сиве волосся"
+      ],
+      "answer": "бородатий",
+      "explanation": "«barbu» означає «бородатий»."
+    },
+    {
+      "id": "ex-02",
+      "type": "multiple-choice",
+      "prompt": "Що означає «les cheveux longs»?",
+      "options": [
+        "довге волосся",
+        "лисіючий, із залисинами",
+        "сиве волосся",
+        "каштанове волосся"
+      ],
+      "answer": "довге волосся",
+      "explanation": "«les cheveux longs» означає «довге волосся»."
+    },
+    {
+      "id": "ex-03",
+      "type": "multiple-choice",
+      "prompt": "Що означає «le sourire»?",
+      "options": [
+        "усмішка",
+        "каштанове волосся",
+        "довге волосся",
+        "коротке волосся"
+      ],
+      "answer": "усмішка",
+      "explanation": "«le sourire» означає «усмішка»."
+    },
+    {
+      "id": "ex-04",
+      "type": "multiple-choice",
+      "prompt": "Що означає «corpulent(e)»?",
+      "options": [
+        "огрядний / огрядна",
+        "коротке волосся",
+        "чубчик",
+        "ямочка на щоці"
+      ],
+      "answer": "огрядний / огрядна",
+      "explanation": "«corpulent(e)» означає «огрядний / огрядна»."
+    },
+    {
+      "id": "ex-05",
+      "type": "multiple-choice",
+      "prompt": "Що означає «faire du 44»?",
+      "options": [
+        "носити 44-й розмір",
+        "ямочка на щоці",
+        "підборіддя",
+        "усмішка"
+      ],
+      "answer": "носити 44-й розмір",
+      "explanation": "«faire du 44» означає «носити 44-й розмір»."
+    },
+    {
+      "id": "ex-06",
+      "type": "multiple-choice",
+      "prompt": "Що означає «avoir bonne mine»?",
+      "options": [
+        "добре виглядати",
+        "усмішка",
+        "борода",
+        "похилого віку"
+      ],
+      "answer": "добре виглядати",
+      "explanation": "«avoir bonne mine» означає «добре виглядати»."
+    },
+    {
+      "id": "ex-07",
+      "type": "multiple-choice",
+      "prompt": "Що означає «les critères de beauté»?",
+      "options": [
+        "критерії краси",
+        "похилого віку",
+        "старий / стара",
+        "молодий / молода"
+      ],
+      "answer": "критерії краси",
+      "explanation": "«les critères de beauté» означає «критерії краси»."
+    },
+    {
+      "id": "ex-08",
+      "type": "multiple-choice",
+      "prompt": "Що означає «être le sosie de»?",
+      "options": [
+        "бути двійником когось",
+        "молодий / молода",
+        "огрядний / огрядна",
+        "міцний / міцна"
+      ],
+      "answer": "бути двійником когось",
+      "explanation": "«être le sosie de» означає «бути двійником когось»."
+    }
+  ],
+  "finalTest": [
+    {
+      "id": "test-01",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «dégarni».",
+      "options": [
+        "лисіючий, із залисинами",
+        "бородатий",
+        "лисий",
+        "сиве волосся"
+      ],
+      "answer": "лисіючий, із залисинами",
+      "explanation": "«dégarni» означає «лисіючий, із залисинами»."
+    },
+    {
+      "id": "test-02",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «les cheveux courts».",
+      "options": [
+        "коротке волосся",
+        "лисіючий, із залисинами",
+        "сиве волосся",
+        "каштанове волосся"
+      ],
+      "answer": "коротке волосся",
+      "explanation": "«les cheveux courts» означає «коротке волосся»."
+    },
+    {
+      "id": "test-03",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «le sourire».",
+      "options": [
+        "усмішка",
+        "каштанове волосся",
+        "довге волосся",
+        "коротке волосся"
+      ],
+      "answer": "усмішка",
+      "explanation": "«le sourire» означає «усмішка»."
+    },
+    {
+      "id": "test-04",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «jeune».",
+      "options": [
+        "молодий / молода",
+        "коротке волосся",
+        "чубчик",
+        "ямочка на щоці"
+      ],
+      "answer": "молодий / молода",
+      "explanation": "«jeune» означає «молодий / молода»."
+    },
+    {
+      "id": "test-05",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «être de grande taille».",
+      "options": [
+        "бути високого зросту",
+        "ямочка на щоці",
+        "підборіддя",
+        "усмішка"
+      ],
+      "answer": "бути високого зросту",
+      "explanation": "«être de grande taille» означає «бути високого зросту»."
+    },
+    {
+      "id": "test-06",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «mesurer 1,60 m».",
+      "options": [
+        "мати зріст 1,60 м",
+        "усмішка",
+        "борода",
+        "похилого віку"
+      ],
+      "answer": "мати зріст 1,60 м",
+      "explanation": "«mesurer 1,60 m» означає «мати зріст 1,60 м»."
+    },
+    {
+      "id": "test-07",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «avoir mauvaise mine».",
+      "options": [
+        "погано виглядати",
+        "похилого віку",
+        "старий / стара",
+        "молодий / молода"
+      ],
+      "answer": "погано виглядати",
+      "explanation": "«avoir mauvaise mine» означає «погано виглядати»."
+    },
+    {
+      "id": "test-08",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «les critères de beauté».",
+      "options": [
+        "критерії краси",
+        "молодий / молода",
+        "огрядний / огрядна",
+        "міцний / міцна"
+      ],
+      "answer": "критерії краси",
+      "explanation": "«les critères de beauté» означає «критерії краси»."
+    },
+    {
+      "id": "test-09",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «avoir la tête de l’emploi».",
+      "options": [
+        "мати зовнішність, що відповідає ролі",
+        "міцний / міцна",
+        "пухкенький / пухкенька",
+        "бути високого зросту"
+      ],
+      "answer": "мати зовнішність, що відповідає ролі",
+      "explanation": "«avoir la tête de l’emploi» означає «мати зовнішність, що відповідає ролі»."
+    },
+    {
+      "id": "test-10",
+      "type": "multiple-choice",
+      "prompt": "Обери правильний переклад: «défiler».",
+      "options": [
+        "дефілювати",
+        "бути високого зросту",
+        "бути невисокого зросту",
+        "носити 44-й розмір"
+      ],
+      "answer": "дефілювати",
+      "explanation": "«défiler» означає «дефілювати»."
+    }
+  ]
+}
