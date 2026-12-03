@@ -78,18 +78,19 @@ function renderTest(){
  testAnswered=false;document.getElementById('testFeedback').textContent='';document.getElementById('testResult').textContent='';document.getElementById('testReview').style.display='none';document.getElementById('testNext').style.display='none';document.getElementById('restartTest').style.display='none';
  const total=testPlan.length,step=testPlan[testIndex];document.getElementById('testScore').textContent='Завдання '+(testIndex+1)+' з '+total+' · Балів: '+testCorrect;
  const box=document.getElementById('testAnswers');box.innerHTML='';
- if(step.type==='choice'){
+ if(step.type==='choice'){box.style.display='grid';
   const q=questionFor(Math.floor(Math.random()*current.words.length));step.question=q;
   document.getElementById('testQuestion').textContent='Choisis la bonne traduction : «'+q.front+'»';
   q.options.forEach(o=>{const b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>{if(testAnswered)return;testAnswered=true;if(o===q.correct)testCorrect++;else testMistakes.push({question:'Traduction : '+q.front,chosen:o,correct:q.correct});b.classList.add(o===q.correct?'correct':'wrong');document.getElementById('testFeedback').textContent=o===q.correct?'Правильно!':'Правильна відповідь: '+q.correct;updateTestScore();document.getElementById('testNext').style.display='inline-block'};box.appendChild(b)});
  }else{
+  box.style.display='block';
   const isDef=step.type==='definitions',pool=shuffleItems(current.words.filter(w=>!isDef||w[5])).slice(0,4);step.items=pool;step.pairs={};step.selected=null;
   document.getElementById('testQuestion').textContent=isDef?'Associe chaque mot à sa définition.':'Relie chaque expression à sa traduction.';
   const grid=document.createElement('div');grid.className='matching-grid';grid.innerHTML='<div class="matching-column" id="finalLeft"></div><div class="matching-column" id="finalRight"></div>';box.appendChild(grid);
   const left=grid.querySelector('#finalLeft'),right=grid.querySelector('#finalRight'),shuffled=shuffleItems(pool);
   pool.forEach((item,i)=>{const btn=document.createElement('button');btn.className='matching-option';btn.textContent=item[0];btn.dataset.index=String(i);btn.onclick=()=>selectFinalLeft(i);left.appendChild(btn)});
   shuffled.forEach(item=>{const idx=pool.indexOf(item),btn=document.createElement('button');btn.className='matching-option';btn.textContent=isDef?item[5]:item[1];btn.dataset.index=String(idx);btn.onclick=()=>selectFinalRight(idx);right.appendChild(btn)});
-  const check=document.createElement('button');check.className='primary';check.id='finalCheck';check.textContent='Vérifier';check.onclick=checkFinalMatching;box.appendChild(check);
+  const check=document.createElement('button');check.className='primary';check.id='finalCheck';check.textContent='Vérifier';check.style.display='block';check.style.width='auto';check.style.minWidth='140px';check.style.margin='14px auto 0';check.style.padding='12px 28px';check.onclick=checkFinalMatching;box.appendChild(check);
   function selectFinalLeft(i){if(testAnswered)return;step.selected=i;left.querySelectorAll('button').forEach(b=>b.classList.toggle('selected',Number(b.dataset.index)===i))}
   function selectFinalRight(i){if(testAnswered||step.selected===null)return;if(Object.entries(step.pairs).some(([k,v])=>Number(k)!==step.selected&&v===i)){document.getElementById('testFeedback').textContent='Cette réponse est déjà utilisée.';return}step.pairs[step.selected]=i;step.selected=null;left.querySelectorAll('button').forEach(b=>b.classList.remove('selected'));const colors=['pair-0','pair-1','pair-2','pair-3'];left.querySelectorAll('button').forEach(b=>b.classList.remove(...colors));right.querySelectorAll('button').forEach(b=>b.classList.remove(...colors));Object.entries(step.pairs).forEach(([l,r],n)=>{left.querySelector('[data-index="'+l+'"]').classList.add(colors[n]);right.querySelector('[data-index="'+r+'"]').classList.add(colors[n])})}
  }
