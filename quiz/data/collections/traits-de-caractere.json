@@ -1,0 +1,240 @@
+{
+  "id": "traits-de-caractere",
+  "title": "Les traits de caractère",
+  "level": "A2",
+  "description": "Позитивні й негативні риси характеру та вирази для опису особистості.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "chaleureux / chaleureuse",
+      "back": "привітний, сердечний, душевний",
+      "example": "Ma collègue est très chaleureuse et accueillante.",
+      "exampleTranslation": "Моя колега дуже привітна та гостинна."
+    },
+    {
+      "id": "word-02",
+      "front": "curieux / curieuse",
+      "back": "допитливий / допитлива",
+      "example": "Mon frère est curieux et aime découvrir de nouvelles choses.",
+      "exampleTranslation": "Мій брат допитливий і любить відкривати для себе нове."
+    },
+    {
+      "id": "word-03",
+      "front": "discret / discrète",
+      "back": "стриманий, тактовний, непомітний",
+      "example": "Elle est très discrète et ne parle jamais des secrets des autres.",
+      "exampleTranslation": "Вона дуже стримана й ніколи не розповідає чужих секретів."
+    },
+    {
+      "id": "word-04",
+      "front": "doux / douce",
+      "back": "лагідний, ніжний, м'який",
+      "example": "Ma grand-mère est une femme douce et gentille.",
+      "exampleTranslation": "Моя бабуся лагідна та добра жінка."
+    },
+    {
+      "id": "word-05",
+      "front": "extraverti(e)",
+      "back": "екстравертний, товариський",
+      "example": "Il est extraverti et adore rencontrer de nouvelles personnes.",
+      "exampleTranslation": "Він екстраверт і обожнює знайомитися з новими людьми."
+    },
+    {
+      "id": "word-06",
+      "front": "fidèle",
+      "back": "вірний, відданий",
+      "example": "C'est une amie fidèle sur qui je peux toujours compter.",
+      "exampleTranslation": "Це вірна подруга, на яку я завжди можу покластися."
+    },
+    {
+      "id": "word-07",
+      "front": "honnête",
+      "back": "чесний",
+      "example": "Je préfère travailler avec des personnes honnêtes.",
+      "exampleTranslation": "Я надаю перевагу роботі з чесними людьми."
+    },
+    {
+      "id": "word-08",
+      "front": "indépendant(e)",
+      "back": "незалежний / незалежна, самостійний / самостійна",
+      "example": "Elle est indépendante et prend ses propres décisions.",
+      "exampleTranslation": "Вона незалежна та приймає власні рішення."
+    },
+    {
+      "id": "word-09",
+      "front": "optimiste",
+      "back": "оптимістичний",
+      "example": "Même dans les situations difficiles, il reste optimiste.",
+      "exampleTranslation": "Навіть у складних ситуаціях він залишається оптимістом."
+    },
+    {
+      "id": "word-10",
+      "front": "ordonné(e)",
+      "back": "організований, охайний, упорядкований",
+      "example": "Ma sœur est très ordonnée : sa chambre est toujours propre.",
+      "exampleTranslation": "Моя сестра дуже охайна: її кімната завжди чиста."
+    },
+    {
+      "id": "word-11",
+      "front": "prudent(e)",
+      "back": "обережний, розсудливий",
+      "example": "Il est prudent et réfléchit avant de prendre une décision.",
+      "exampleTranslation": "Він обережний і думає перед тим, як прийняти рішення."
+    },
+    {
+      "id": "word-12",
+      "front": "réfléchi(e)",
+      "back": "вдумливий, розсудливий",
+      "example": "C'est une personne réfléchie qui ne prend jamais de décisions impulsives.",
+      "exampleTranslation": "Це вдумлива людина, яка ніколи не приймає імпульсивних рішень."
+    },
+    {
+      "id": "word-13",
+      "front": "spontané(e)",
+      "back": "спонтанний, невимушений",
+      "example": "Elle est spontanée et propose souvent des activités amusantes.",
+      "exampleTranslation": "Вона спонтанна й часто пропонує цікаві заняття."
+    },
+    {
+      "id": "word-14",
+      "front": "travailleur / travailleuse",
+      "back": "працьовитий / працьовита",
+      "example": "Mon père est très travailleur et aime son métier.",
+      "exampleTranslation": "Мій батько дуже працьовитий і любить свою роботу."
+    },
+    {
+      "id": "word-15",
+      "front": "autoritaire",
+      "back": "владний, авторитарний",
+      "example": "Mon ancien patron était très autoritaire et ne demandait jamais notre avis.",
+      "exampleTranslation": "Мій колишній керівник був дуже владним і ніколи не питав нашої думки."
+    },
+    {
+      "id": "word-16",
+      "front": "bruyant(e)",
+      "back": "галасливий / галаслива, шумний / шумна",
+      "example": "Les enfants sont très bruyants aujourd'hui.",
+      "exampleTranslation": "Діти сьогодні дуже галасливі."
+    },
+    {
+      "id": "word-17",
+      "front": "cruel(le)",
+      "back": "жорстокий / жорстока",
+      "example": "Je n'aime pas les personnes cruelles avec les animaux.",
+      "exampleTranslation": "Я не люблю людей, які жорстоко поводяться з тваринами."
+    },
+    {
+      "id": "word-18",
+      "front": "envieux / envieuse",
+      "back": "заздрісний / заздрісна",
+      "example": "Il est envieux de la réussite de ses collègues.",
+      "exampleTranslation": "Він заздрить успіху своїх колег."
+    },
+    {
+      "id": "word-19",
+      "front": "inquiet / inquiète",
+      "back": "стурбований, тривожний",
+      "example": "Elle est toujours inquiète pour sa famille.",
+      "exampleTranslation": "Вона завжди хвилюється за свою родину."
+    },
+    {
+      "id": "word-20",
+      "front": "maniaque (de l'ordre, de la propreté)",
+      "back": "схиблений на порядку / чистоті, надмірно педантичний",
+      "example": "Ma mère est maniaque de la propreté : elle nettoie tout plusieurs fois par jour.",
+      "exampleTranslation": "Моя мама схиблена на чистоті: вона прибирає все по кілька разів на день."
+    },
+    {
+      "id": "word-21",
+      "front": "menteur / menteuse",
+      "back": "брехливий / брехлива, брехун / брехуха",
+      "example": "Je ne peux pas faire confiance à une personne menteuse.",
+      "exampleTranslation": "Я не можу довіряти брехливій людині."
+    },
+    {
+      "id": "word-22",
+      "front": "paresseux / paresseuse",
+      "back": "лінивий / лінива",
+      "example": "Mon colocataire est paresseux et ne fait jamais le ménage.",
+      "exampleTranslation": "Мій сусід по квартирі лінивий і ніколи не прибирає."
+    },
+    {
+      "id": "word-23",
+      "front": "pessimiste",
+      "back": "песимістичний",
+      "example": "Il est pessimiste et pense toujours au pire.",
+      "exampleTranslation": "Він песиміст і завжди думає про найгірше."
+    },
+    {
+      "id": "word-24",
+      "front": "peureux / peureuse",
+      "back": "боязкий / боязка, лякливий / ляклива",
+      "example": "Mon petit frère est peureux : il a peur de dormir seul.",
+      "exampleTranslation": "Мій молодший брат боязкий: він боїться спати сам."
+    },
+    {
+      "id": "word-25",
+      "front": "prétentieux / prétentieuse",
+      "back": "пихатий / пихата, зарозумілий / зарозуміла",
+      "example": "Il est tellement prétentieux qu'il parle toujours de ses réussites.",
+      "exampleTranslation": "Він настільки пихатий, що постійно говорить про свої досягнення."
+    },
+    {
+      "id": "word-26",
+      "front": "sans gêne",
+      "back": "безсоромний, безцеремонний",
+      "example": "Il entre chez les autres sans prévenir : il est vraiment sans gêne !",
+      "exampleTranslation": "Він заходить до інших без попередження: він справді безцеремонний!"
+    },
+    {
+      "id": "word-27",
+      "front": "stupide",
+      "back": "дурний, нерозумний",
+      "example": "C'était une décision stupide.",
+      "exampleTranslation": "Це було нерозумне рішення."
+    },
+    {
+      "id": "word-28",
+      "front": "superficiel(le)",
+      "back": "поверхневий / поверхнева",
+      "example": "Elle est superficielle et s'intéresse uniquement à l'apparence physique.",
+      "exampleTranslation": "Вона поверхнева й цікавиться лише зовнішністю."
+    },
+    {
+      "id": "word-29",
+      "front": "têtu(e)",
+      "back": "впертий / вперта",
+      "example": "Mon frère est très têtu et ne change jamais d'avis.",
+      "exampleTranslation": "Мій брат дуже впертий і ніколи не змінює своєї думки."
+    },
+    {
+      "id": "word-30",
+      "front": "avoir des yeux de lynx",
+      "back": "мати дуже гострий зір, орлине око",
+      "example": "Ma mère a des yeux de lynx : elle remarque tous les petits détails.",
+      "exampleTranslation": "У моєї мами орлине око: вона помічає всі дрібні деталі."
+    },
+    {
+      "id": "word-31",
+      "front": "avoir une mémoire d'éléphant",
+      "back": "мати чудову пам'ять",
+      "example": "Mon grand-père a une mémoire d'éléphant : il se souvient de tout.",
+      "exampleTranslation": "У мого дідуся феноменальна пам'ять: він усе пам'ятає."
+    },
+    {
+      "id": "word-32",
+      "front": "être têtu(e) comme une mule / un âne",
+      "back": "бути впертим як осел",
+      "example": "Tu es têtu comme une mule : tu ne veux jamais écouter les autres !",
+      "exampleTranslation": "Ти впертий як осел: ніколи не хочеш слухати інших!"
+    },
+    {
+      "id": "word-33",
+      "front": "avoir une tête de cochon",
+      "back": "бути дуже впертим, мати свинячу впертість",
+      "example": "Mon frère a une tête de cochon : il refuse toujours de reconnaître ses erreurs.",
+      "exampleTranslation": "Мій брат страшенно впертий: він завжди відмовляється визнавати свої помилки."
+    }
+  ]
+}
