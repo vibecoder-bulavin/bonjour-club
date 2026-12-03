@@ -52,10 +52,13 @@ function restartTest(){testIndex=0;testCorrect=0;renderTest()}
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2300)}
 async function loadCollections(){
  try{
-  const response=await fetch('./data/collections/apparence-physique.json');
-  if(!response.ok)throw new Error('Не вдалося завантажити колекцію');
-  const data=await response.json();
-  collections=[{id:data.id,title:data.title,level:data.level,desc:data.description,tone:'blue',symbol:'✳',words:data.cards.map(card=>[card.front,card.back])}];
+  const ids=['apparence-physique','comment-se-faire-des-amis'];
+  const files=await Promise.all(ids.map(async id=>{
+   const response=await fetch('./data/collections/'+id+'.json');
+   if(!response.ok)throw new Error('Не вдалося завантажити колекцію: '+id);
+   return response.json();
+  }));
+  collections=files.map((data,i)=>({id:data.id,title:data.title,level:data.level,desc:data.description,tone:i%2?'blush':'blue',symbol:i%2?'✦':'✳',words:data.cards.map(card=>[card.front,card.back])}));
   renderCollections();
   const params=new URLSearchParams(window.location.search);
   const requestedId=params.get('collection');
