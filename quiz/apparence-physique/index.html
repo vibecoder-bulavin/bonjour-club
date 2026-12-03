@@ -74,12 +74,12 @@ function checkMatching(){if(Object.keys(matchingPairs).length!==matchingItems.le
 function shuffleItems(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function buildFinalTest(){const hasDefinitions=current.words.some(w=>w[5]);const types=[...Array(4).fill('choice'),...Array(4).fill('association'),...(hasDefinitions?Array(4).fill('definitions'):[])];return shuffleItems(types).map(type=>({type}))}
 function renderTest(){
- if(!testPlan.length)testPlan=buildFinalTest();
+ if(!testPlan.length)testPlan=buildFinalTest();if(testIndex>=testPlan.length){finishTest();return}
  testAnswered=false;document.getElementById('testFeedback').textContent='';document.getElementById('testResult').textContent='';document.getElementById('testReview').style.display='none';document.getElementById('testNext').style.display='none';document.getElementById('restartTest').style.display='none';
  const total=testPlan.length,step=testPlan[testIndex];document.getElementById('testScore').textContent='Завдання '+(testIndex+1)+' з '+total+' · Балів: '+testCorrect;
  const box=document.getElementById('testAnswers');box.innerHTML='';
  if(step.type==='choice'){
-  const q=questionFor(shuffleItems(current.words.map((w,i)=>i))[testIndex%current.words.length]);step.question=q;
+  const q=questionFor(Math.floor(Math.random()*current.words.length));step.question=q;
   document.getElementById('testQuestion').textContent='Choisis la bonne traduction : «'+q.front+'»';
   q.options.forEach(o=>{const b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>{if(testAnswered)return;testAnswered=true;if(o===q.correct)testCorrect++;else testMistakes.push({question:'Traduction : '+q.front,chosen:o,correct:q.correct});b.classList.add(o===q.correct?'correct':'wrong');document.getElementById('testFeedback').textContent=o===q.correct?'Правильно!':'Правильна відповідь: '+q.correct;updateTestScore();document.getElementById('testNext').style.display='inline-block'};box.appendChild(b)});
  }else{
