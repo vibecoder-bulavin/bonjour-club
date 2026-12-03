@@ -20,11 +20,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/quiz/:collection/",
-      "destination": "/quiz/index.html"
-    }
   ]
 }
