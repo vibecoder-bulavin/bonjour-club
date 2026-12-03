@@ -15,7 +15,7 @@
 </style>
 </head>
 <body>
-<header class="top"><a class="brand" href="./"><span class="mark">B</span><span>Bonjour Club</span></a><a class="back" href="/">← Français avec Vlada</a></header>
+<header class="top"><a class="brand" href="/quiz/"><span class="mark">B</span><span>Bonjour Club</span></a><a class="back" href="/">← Français avec Vlada</a></header>
 <main>
 <section class="hero"><div class="eyebrow">FRANÇAIS AVEC VLADA · ESPACE D’APPRENTISSAGE</div><h1>Вчи слова. Практикуйся. Говори.</h1><p>Обирай колекцію, переглядай картки, закріплюй лексику у вправах і перевіряй себе у фінальному тесті.</p></section>
 <section id="homeView" class="home-view active"><div class="section-head"><div><h2>Твої колекції</h2><p>Обери тему, з якої хочеш почати</p></div><span class="count" id="collectionCount"></span></div><div class="grid" id="collectionGrid"></div></section>
@@ -33,8 +33,8 @@ let collections=[];
 let current=null,cardIndex=0,flipped=false,known=new Set(),exerciseIndex=0,testIndex=0,testCorrect=0,exerciseAnswered=false,testAnswered=false;
 function renderCollections(){const grid=document.getElementById('collectionGrid');grid.innerHTML='';collections.forEach((c,i)=>{const div=document.createElement('article');div.className='collection';div.innerHTML='<div class="art '+c.tone+'"><span class="num">0'+(i+1)+'</span><span class="symbol">'+c.symbol+'</span></div><div class="body"><div class="level">'+c.level+' · VOCABULAIRE</div><h3>'+esc(c.title)+'</h3><div class="meta">'+c.words.length+' слів · FR → UK</div><div class="foot"><span class="tag">Колекція</span><button class="primary">Відкрити →</button></div></div>';div.querySelector('button').onclick=()=>openCollection(c.id);grid.appendChild(div)});document.getElementById('collectionCount').textContent=collections.length+' колекція'}
 function esc(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function updateCollectionUrl(tab='cards'){const url=new URL(window.location.href);if(current)url.searchParams.set('collection',current.id);if(tab&&tab!=='cards')url.searchParams.set('tab',tab);else url.searchParams.delete('tab');history.replaceState({},'',url)}
-function showHome(){current=null;const url=new URL(window.location.href);url.searchParams.delete('collection');url.searchParams.delete('tab');history.replaceState({},'',url);document.getElementById('homeView').classList.add('active');document.getElementById('collectionView').classList.remove('active')}
+function updateCollectionUrl(tab='cards'){const url=new URL(window.location.href);url.pathname=current?'/quiz/'+current.id+'/':'/quiz/';url.searchParams.delete('collection');if(tab&&tab!=='cards')url.searchParams.set('tab',tab);else url.searchParams.delete('tab');history.replaceState({},'',url)}
+function showHome(){current=null;const url=new URL(window.location.href);url.pathname='/quiz/';url.searchParams.delete('collection');url.searchParams.delete('tab');history.replaceState({},'',url);document.getElementById('homeView').classList.add('active');document.getElementById('collectionView').classList.remove('active')}
 function openCollection(id,initialTab='cards'){current=collections.find(c=>c.id===id);if(!current){showHome();return}cardIndex=0;flipped=false;known=new Set();exerciseIndex=0;testIndex=0;testCorrect=0;document.getElementById('detailTitle').textContent=current.title;document.getElementById('detailDesc').textContent=current.desc+' · '+current.level;document.getElementById('homeView').classList.remove('active');document.getElementById('collectionView').classList.add('active');switchTab(initialTab);updateCollectionUrl(initialTab);if(initialTab==='cards')renderCard()}
 async function copyCollectionLink(){if(!current)return;updateCollectionUrl(document.querySelector('.tab.active')?.dataset.tab||'cards');try{await navigator.clipboard.writeText(window.location.href);toast('Посилання на тему скопійовано!')}catch(error){toast('Не вдалося скопіювати. Скопіюй посилання з адресного рядка.')}}
 function switchTab(tab){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));['cards','exercises','test'].forEach(t=>document.getElementById(t+'Panel').style.display=t===tab?'block':'none');if(current)updateCollectionUrl(tab);if(tab==='cards')renderCard();if(tab==='exercises')renderExercise();if(tab==='test')renderTest()}
@@ -54,14 +54,16 @@ async function loadCollections(){
  try{
   const ids=['apparence-physique','comment-se-faire-des-amis'];
   const files=await Promise.all(ids.map(async id=>{
-   const response=await fetch('./data/collections/'+id+'.json');
+   const response=await fetch('/quiz/data/collections/'+id+'.json');
    if(!response.ok)throw new Error('Не вдалося завантажити колекцію: '+id);
    return response.json();
   }));
   collections=files.map((data,i)=>({id:data.id,title:data.title,level:data.level,desc:data.description,tone:i%2?'blush':'blue',symbol:i%2?'✦':'✳',words:data.cards.map(card=>[card.front,card.back])}));
   renderCollections();
   const params=new URLSearchParams(window.location.search);
-  const requestedId=params.get('collection');
+  const pathParts=window.location.pathname.split('/').filter(Boolean);
+  const pathId=pathParts[0]==='quiz'&&pathParts.length>1?pathParts[1]:null;
+  const requestedId=pathId||params.get('collection');
   const requestedTab=params.get('tab');
   if(requestedId&&collections.some(collection=>collection.id===requestedId))openCollection(requestedId,['cards','exercises','test'].includes(requestedTab)?requestedTab:'cards');
  }catch(error){
