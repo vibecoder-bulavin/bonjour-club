@@ -1,0 +1,261 @@
+{
+  "id": "famileo-journal-familial",
+  "title": "Famileo, un journal familial",
+  "level": "B1",
+  "description": "Лексика про сімейний журнал, спілкування між поколіннями та поштові й цифрові звички.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "une gazette",
+      "back": "газета, невелике періодичне видання",
+      "example": "Mon grand-père aime lire une petite gazette chaque matin.",
+      "exampleTranslation": "Мій дідусь любить читати невелику газету щоранку."
+    },
+    {
+      "id": "word-02",
+      "front": "une boîte mail",
+      "back": "електронна поштова скринька",
+      "example": "Je consulte ma boîte mail plusieurs fois par jour.",
+      "exampleTranslation": "Я перевіряю свою електронну пошту кілька разів на день."
+    },
+    {
+      "id": "word-03",
+      "front": "un téléphone portable",
+      "back": "мобільний телефон",
+      "example": "Ma grand-mère utilise son téléphone portable pour appeler ses enfants.",
+      "exampleTranslation": "Моя бабуся використовує мобільний телефон, щоб телефонувати своїм дітям."
+    },
+    {
+      "id": "word-04",
+      "front": "une carte postale",
+      "back": "поштова листівка",
+      "example": "J'ai envoyé une carte postale à mes parents pendant mes vacances.",
+      "exampleTranslation": "Я надіслала батькам листівку під час відпустки."
+    },
+    {
+      "id": "word-05",
+      "front": "les générations",
+      "back": "покоління",
+      "example": "Il est important de garder le contact entre les générations.",
+      "exampleTranslation": "Важливо підтримувати зв'язок між поколіннями."
+    },
+    {
+      "id": "word-06",
+      "front": "les habitudes",
+      "back": "звички",
+      "example": "Les habitudes changent avec le temps.",
+      "exampleTranslation": "Звички змінюються з часом."
+    },
+    {
+      "id": "word-07",
+      "front": "les anciens",
+      "back": "люди похилого віку",
+      "example": "Il faut respecter les anciens et écouter leurs histoires.",
+      "exampleTranslation": "Потрібно поважати людей старшого покоління та слухати їхні історії."
+    },
+    {
+      "id": "word-08",
+      "front": "un destinataire",
+      "back": "адресат, отримувач",
+      "example": "N'oubliez pas d'écrire le nom du destinataire sur l'enveloppe.",
+      "exampleTranslation": "Не забудьте написати ім'я отримувача на конверті."
+    },
+    {
+      "id": "word-09",
+      "front": "une fréquence d'envoi",
+      "back": "частота надсилання",
+      "example": "La fréquence d'envoi des journaux est mensuelle.",
+      "exampleTranslation": "Частота надсилання журналів становить один раз на місяць."
+    },
+    {
+      "id": "word-10",
+      "front": "le budget",
+      "back": "бюджет",
+      "example": "Nous devons respecter le budget prévu pour ce projet.",
+      "exampleTranslation": "Ми повинні дотримуватися бюджету, передбаченого для цього проєкту."
+    },
+    {
+      "id": "word-11",
+      "front": "une cagnotte",
+      "back": "спільна скарбничка для збору грошей",
+      "example": "Nous avons créé une cagnotte pour offrir un cadeau à notre grand-mère.",
+      "exampleTranslation": "Ми створили спільну скарбничку, щоб подарувати щось нашій бабусі."
+    },
+    {
+      "id": "word-12",
+      "front": "le courrier",
+      "back": "пошта, кореспонденція",
+      "example": "Je préfère recevoir du courrier traditionnel plutôt que des messages électroniques.",
+      "exampleTranslation": "Я надаю перевагу звичайній пошті, а не електронним повідомленням."
+    },
+    {
+      "id": "word-13",
+      "front": "une maison de retraite",
+      "back": "будинок для людей похилого віку",
+      "example": "Mon grand-père habite dans une maison de retraite.",
+      "exampleTranslation": "Мій дідусь живе в будинку для людей похилого віку."
+    },
+    {
+      "id": "word-14",
+      "front": "avoir envie de faire quelque chose",
+      "back": "мати бажання щось зробити",
+      "example": "J'ai envie de rendre visite à mes grands-parents.",
+      "exampleTranslation": "Я хочу відвідати своїх бабусю й дідуся."
+    },
+    {
+      "id": "word-15",
+      "front": "rechigner à faire quelque chose",
+      "back": "неохоче погоджуватися щось робити",
+      "example": "Mon frère rechigne à aider mes parents à la maison.",
+      "exampleTranslation": "Мій брат неохоче погоджується допомагати батькам по дому."
+    },
+    {
+      "id": "word-16",
+      "front": "s'adresser à quelqu'un",
+      "back": "звертатися до когось",
+      "example": "Vous pouvez vous adresser à notre responsable pour obtenir des informations.",
+      "exampleTranslation": "Ви можете звернутися до нашого відповідального працівника, щоб отримати інформацію."
+    },
+    {
+      "id": "word-17",
+      "front": "réconcilier les générations",
+      "back": "об'єднувати покоління, примиряти покоління",
+      "example": "Ce projet permet de réconcilier les générations.",
+      "exampleTranslation": "Цей проєкт допомагає об'єднати різні покоління."
+    },
+    {
+      "id": "word-18",
+      "front": "permettre de faire quelque chose",
+      "back": "дозволяти / давати можливість щось зробити",
+      "example": "Cette application permet de communiquer avec toute la famille.",
+      "exampleTranslation": "Цей застосунок дозволяє спілкуватися з усією родиною."
+    },
+    {
+      "id": "word-19",
+      "front": "disposer de quelque chose",
+      "back": "мати щось у своєму розпорядженні",
+      "example": "Nous disposons de plusieurs photos de famille.",
+      "exampleTranslation": "У нашому розпорядженні є кілька сімейних фотографій."
+    },
+    {
+      "id": "word-20",
+      "front": "se rendre sur un site",
+      "back": "зайти на сайт",
+      "example": "Je me rends sur ce site pour consulter les nouvelles.",
+      "exampleTranslation": "Я заходжу на цей сайт, щоб переглянути новини."
+    },
+    {
+      "id": "word-21",
+      "front": "ajouter une photo",
+      "back": "додати фотографію",
+      "example": "Tu peux ajouter une photo de tes enfants au journal.",
+      "exampleTranslation": "Ти можеш додати фотографію своїх дітей до журналу."
+    },
+    {
+      "id": "word-22",
+      "front": "remplir un journal",
+      "back": "наповнювати журнал",
+      "example": "Chaque semaine, nous remplissons le journal avec des photos et des souvenirs.",
+      "exampleTranslation": "Щотижня ми наповнюємо журнал фотографіями та спогадами."
+    },
+    {
+      "id": "word-23",
+      "front": "être destiné(e) à quelqu'un",
+      "back": "бути призначеним для когось",
+      "example": "Ce journal est destiné aux grands-parents.",
+      "exampleTranslation": "Цей журнал призначений для бабусь і дідусів."
+    },
+    {
+      "id": "word-24",
+      "front": "souffler les bougies",
+      "back": "задувати свічки",
+      "example": "Toute la famille chante pendant que ma grand-mère souffle les bougies.",
+      "exampleTranslation": "Уся родина співає, поки моя бабуся задуває свічки."
+    },
+    {
+      "id": "word-25",
+      "front": "s'adapter à quelque chose",
+      "back": "пристосовуватися до чогось",
+      "example": "Les personnes âgées doivent parfois s'adapter aux nouvelles technologies.",
+      "exampleTranslation": "Людям похилого віку іноді доводиться пристосовуватися до нових технологій."
+    },
+    {
+      "id": "word-26",
+      "front": "opter pour quelque chose",
+      "back": "обирати щось",
+      "example": "Nous avons décidé d'opter pour un cadeau original.",
+      "exampleTranslation": "Ми вирішили обрати оригінальний подарунок."
+    },
+    {
+      "id": "word-27",
+      "front": "participer au paiement",
+      "back": "брати участь в оплаті",
+      "example": "Tous les membres de la famille vont participer au paiement du cadeau.",
+      "exampleTranslation": "Усі члени сім'ї візьмуть участь в оплаті подарунка."
+    },
+    {
+      "id": "word-28",
+      "front": "envoyer par courrier",
+      "back": "надсилати поштою",
+      "example": "Je préfère envoyer cette lettre par courrier.",
+      "exampleTranslation": "Я надаю перевагу тому, щоб надіслати цей лист поштою."
+    },
+    {
+      "id": "word-29",
+      "front": "en quelques manipulations",
+      "back": "за кілька простих дій",
+      "example": "Vous pouvez créer un journal familial en quelques manipulations.",
+      "exampleTranslation": "Ви можете створити сімейний журнал за кілька простих дій."
+    },
+    {
+      "id": "word-30",
+      "front": "tout au long du mois",
+      "back": "протягом усього місяця",
+      "example": "Nous ajoutons des photos tout au long du mois.",
+      "exampleTranslation": "Ми додаємо фотографії протягом усього місяця."
+    },
+    {
+      "id": "word-31",
+      "front": "chacun pourra...",
+      "back": "кожен зможе...",
+      "example": "Chacun pourra partager ses souvenirs avec la famille.",
+      "exampleTranslation": "Кожен зможе поділитися своїми спогадами з родиною."
+    },
+    {
+      "id": "word-32",
+      "front": "si on le souhaite",
+      "back": "якщо є таке бажання",
+      "example": "On peut ajouter des vidéos si on le souhaite.",
+      "exampleTranslation": "За бажанням можна додавати відео."
+    },
+    {
+      "id": "word-33",
+      "front": "en effet",
+      "back": "справді, дійсно",
+      "example": "En effet, cette application est très facile à utiliser.",
+      "exampleTranslation": "Справді, цей застосунок дуже простий у використанні."
+    },
+    {
+      "id": "word-34",
+      "front": "ainsi",
+      "back": "таким чином",
+      "example": "Ainsi, toute la famille reste en contact.",
+      "exampleTranslation": "Таким чином, уся родина залишається на зв'язку."
+    },
+    {
+      "id": "word-35",
+      "front": "exactement comme...",
+      "back": "точно так само, як...",
+      "example": "Ce journal est exactement comme un album de famille.",
+      "exampleTranslation": "Цей журнал точно такий самий, як сімейний альбом."
+    },
+    {
+      "id": "word-36",
+      "front": "il suffit de + infinitif",
+      "back": "достатньо лише щось зробити",
+      "example": "Il suffit de choisir les photos et d'écrire quelques phrases.",
+      "exampleTranslation": "Достатньо лише вибрати фотографії та написати кілька речень."
+    }
+  ]
+}
