@@ -11,7 +11,8 @@
       "back": "Знаходити друзів",
       "example": "Quand on arrive dans une nouvelle ville, il faut parfois du temps pour se faire des amis.",
       "exampleTranslation": "Коли переїжджаєш до нового міста, іноді потрібен час, щоб знайти друзів.",
-      "explanation": "Вираз se faire des amis означає заводити друзів, створювати дружні зв’язки."
+      "explanation": "Вираз se faire des amis означає заводити друзів, створювати дружні зв’язки.",
+      "definition": "Une personne qui crée des liens d’amitié avec d’autres personnes."
     },
     {
       "id": "rencontrer-des-gens",
@@ -19,7 +20,8 @@
       "back": "Знайомитися з людьми",
       "example": "Grâce aux activités sportives, on peut rencontrer des gens qui ont les mêmes intérêts.",
       "exampleTranslation": "Завдяки спортивним заняттям можна знайомитися з людьми, які мають такі самі інтереси.",
-      "explanation": "Rencontrer des gens означає знайомитися з людьми, часто вперше."
+      "explanation": "Rencontrer des gens означає знайомитися з людьми, часто вперше.",
+      "definition": "Faire la connaissance de personnes que l’on ne connaît pas encore."
     },
     {
       "id": "bande-de-potes",
@@ -27,7 +29,8 @@
       "back": "Компанія друзів",
       "example": "Le vendredi soir, je retrouve souvent ma bande de potes dans un petit café.",
       "exampleTranslation": "У п’ятницю ввечері я часто зустрічаюся зі своєю компанією друзів у невеликому кафе.",
-      "explanation": "Une bande de potes — розмовний вираз на позначення компанії друзів."
+      "explanation": "Une bande de potes — розмовний вираз на позначення компанії друзів.",
+      "definition": "Un groupe d’amis qui passent souvent du temps ensemble."
     },
     {
       "id": "voisin",
@@ -35,7 +38,8 @@
       "back": "Сусід / сусідка",
       "example": "Ma voisine m’a proposé de prendre un café avec elle.",
       "exampleTranslation": "Моя сусідка запропонувала мені випити з нею кави.",
-      "explanation": "Voisin / voisine — людина, яка живе поруч із вами."
+      "explanation": "Voisin / voisine — людина, яка живе поруч із вами.",
+      "definition": "Une personne qui habite près de chez soi."
     },
     {
       "id": "entourage",
@@ -43,7 +47,8 @@
       "back": "Оточення",
       "example": "Mon entourage m’a beaucoup aidé quand j’ai déménagé.",
       "exampleTranslation": "Моє оточення дуже допомогло мені, коли я переїхав / переїхала.",
-      "explanation": "Un entourage — люди, які оточують людину: друзі, родина, знайомі."
+      "explanation": "Un entourage — люди, які оточують людину: друзі, родина, знайомі.",
+      "definition": "Les personnes avec lesquelles on est en relation et qui nous entourent."
     },
     {
       "id": "mettre-en-contact",
@@ -51,7 +56,8 @@
       "back": "Познайомити когось із кимось",
       "example": "Ma collègue m’a mis en contact avec une amie qui cherchait un professeur de français.",
       "exampleTranslation": "Моя колега познайомила мене зі своєю подругою, яка шукала викладача французької.",
-      "explanation": "Mettre quelqu’un en contact avec quelqu’un означає встановити між двома людьми контакт."
+      "explanation": "Mettre quelqu’un en contact avec quelqu’un означає встановити між двома людьми контакт.",
+      "definition": "Présenter deux personnes pour qu’elles puissent communiquer."
     },
     {
       "id": "meilleur-ami",
@@ -59,7 +65,8 @@
       "back": "Найкращий друг / найкраща подруга",
       "example": "Même si nous habitons loin l’un de l’autre, mon meilleur ami et moi nous parlons chaque semaine.",
       "exampleTranslation": "Хоча ми живемо далеко один від одного, ми з найкращим другом розмовляємо щотижня.",
-      "explanation": "Meilleur ami / meilleure amie — найближчий друг або подруга."
+      "explanation": "Meilleur ami / meilleure amie — найближчий друг або подруга.",
+      "definition": "Une personne avec qui l’on a une relation d’amitié très proche."
     },
     {
       "id": "briser-la-glace",
@@ -67,7 +74,8 @@
       "back": "Розтопити лід, започаткувати розмову",
       "example": "Pour briser la glace pendant la réunion, elle a posé une question amusante.",
       "exampleTranslation": "Щоб розрядити атмосферу під час зустрічі, вона поставила кумедне запитання.",
-      "explanation": "Briser la glace — подолати ніяковість на початку спілкування."
+      "explanation": "Briser la glace — подолати ніяковість на початку спілкування.",
+      "definition": "Commencer une conversation pour rendre une situation moins gênante."
     },
     {
       "id": "se-parler",
@@ -75,7 +83,8 @@
       "back": "Спілкуватися одне з одним",
       "example": "Nous nous sommes rencontrés au travail et, depuis, nous nous parlons souvent.",
       "exampleTranslation": "Ми познайомилися на роботі й відтоді часто спілкуємося.",
-      "explanation": "Se parler — спілкуватися одне з одним; займенник узгоджується з підметом."
+      "explanation": "Se parler — спілкуватися одне з одним; займенник узгоджується з підметом.",
+      "definition": "Échanger des paroles ou discuter l’un avec l’autre."
     },
     {
       "id": "rejoindre-club",
@@ -83,7 +92,8 @@
       "back": "Приєднатися до клубу",
       "example": "J’ai décidé de rejoindre un club de randonnée pour rencontrer de nouvelles personnes.",
       "exampleTranslation": "Я вирішив / вирішила приєднатися до туристичного клубу, щоб познайомитися з новими людьми.",
-      "explanation": "Rejoindre un club означає стати учасником клубу."
+      "explanation": "Rejoindre un club означає стати учасником клубу.",
+      "definition": "Devenir membre d’un groupe organisé autour d’un intérêt commun."
     },
     {
       "id": "association",
@@ -91,7 +101,8 @@
       "back": "Організація, об'єднання",
       "example": "Cette association organise des événements pour les habitants du quartier.",
       "exampleTranslation": "Ця організація проводить заходи для мешканців району.",
-      "explanation": "Une association — об’єднання людей, створене навколо спільної мети."
+      "explanation": "Une association — об’єднання людей, створене навколо спільної мети.",
+      "definition": "Un groupe de personnes qui se réunissent autour d’un projet ou d’un objectif commun."
     },
     {
       "id": "sinscrire-activite",
@@ -99,7 +110,8 @@
       "back": "Записатися на заняття",
       "example": "Elle veut s’inscrire à une activité artistique après le travail.",
       "exampleTranslation": "Вона хоче записатися на творче заняття після роботи.",
-      "explanation": "S’inscrire à quelque chose означає записатися або зареєструватися на щось."
+      "explanation": "S’inscrire à quelque chose означає записатися або зареєструватися на щось.",
+      "definition": "Faire une démarche officielle pour participer à un cours ou à un loisir."
     },
     {
       "id": "activite-reguliere",
@@ -107,7 +119,8 @@
       "back": "Регулярне заняття",
       "example": "Faire du yoga est devenu une activité régulière dans ma semaine.",
       "exampleTranslation": "Заняття йогою стало регулярною частиною мого тижня.",
-      "explanation": "Une activité régulière — заняття, яким займаються систематично."
+      "explanation": "Une activité régulière — заняття, яким займаються систематично.",
+      "definition": "Un loisir ou un cours que l’on pratique de manière habituelle."
     },
     {
       "id": "partager-passions",
@@ -115,7 +128,8 @@
       "back": "Розділяти свої захоплення",
       "example": "C’est plus facile de créer des liens quand on peut partager ses passions.",
       "exampleTranslation": "Легше налагоджувати стосунки, коли можна ділитися своїми захопленнями.",
-      "explanation": "Partager ses passions — розповідати про свої захоплення та займатися ними разом."
+      "explanation": "Partager ses passions — розповідати про свої захоплення та займатися ними разом.",
+      "definition": "Faire découvrir aux autres les choses que l’on aime et qui nous intéressent."
     },
     {
       "id": "benevolat",
@@ -123,7 +137,8 @@
       "back": "Займатися волонтерством",
       "example": "Elle fait du bénévolat dans un refuge pour animaux chaque samedi.",
       "exampleTranslation": "Щосуботи вона займається волонтерством у притулку для тварин.",
-      "explanation": "Faire du bénévolat — допомагати добровільно, без оплати."
+      "explanation": "Faire du bénévolat — допомагати добровільно, без оплати.",
+      "definition": "Donner de son temps gratuitement pour aider les autres."
     },
     {
       "id": "promener-chien",
@@ -131,7 +146,8 @@
       "back": "Вигулювати собаку",
       "example": "Je promène le chien de mes voisins quand ils sont en vacances.",
       "exampleTranslation": "Я вигулюю собаку сусідів, коли вони у відпустці.",
-      "explanation": "Promener un chien — виводити собаку на прогулянку."
+      "explanation": "Promener un chien — виводити собаку на прогулянку.",
+      "definition": "Sortir avec un chien pour lui permettre de marcher et de faire ses besoins."
     },
     {
       "id": "emprunter",
@@ -139,7 +155,8 @@
       "back": "Позичити щось",
       "example": "Je peux t’emprunter ton vélo pour aller au supermarché ?",
       "exampleTranslation": "Можна позичити твій велосипед, щоб поїхати до супермаркету?",
-      "explanation": "Emprunter означає взяти щось у когось на певний час; prêter — дати комусь."
+      "explanation": "Emprunter означає взяти щось у когось на певний час; prêter — дати комусь.",
+      "definition": "Prendre temporairement un objet appartenant à quelqu’un et le lui rendre ensuite."
     },
     {
       "id": "sortie-sympa",
@@ -147,7 +164,8 @@
       "back": "Приємна прогулянка / похід кудись",
       "example": "On pourrait organiser une sortie sympa au bord de la mer ce week-end.",
       "exampleTranslation": "Ми могли б організувати приємну прогулянку біля моря цими вихідними.",
-      "explanation": "Une sortie sympa — приємний спільний вихід кудись або дозвілля поза домом."
+      "explanation": "Une sortie sympa — приємний спільний вихід кудись або дозвілля поза домом.",
+      "definition": "Un moment agréable passé à l’extérieur de chez soi ou avec d’autres personnes."
     },
     {
       "id": "inviter-diner",
@@ -155,7 +173,8 @@
       "back": "Запросити когось на вечерю",
       "example": "J’aimerais inviter mes nouveaux voisins à dîner pour mieux les connaître.",
       "exampleTranslation": "Я хотів би / хотіла б запросити нових сусідів на вечерю, щоб краще їх пізнати.",
-      "explanation": "Inviter quelqu’un à dîner — запросити когось поїсти разом увечері."
+      "explanation": "Inviter quelqu’un à dîner — запросити когось поїсти разом увечері.",
+      "definition": "Proposer à quelqu’un de venir partager le repas du soir."
     },
     {
       "id": "changer-vie",
@@ -163,7 +182,8 @@
       "back": "Змінити життя",
       "example": "Après plusieurs années à Paris, elle a décidé de changer de vie et de partir à la campagne.",
       "exampleTranslation": "Після кількох років у Парижі вона вирішила змінити життя й переїхати за місто.",
-      "explanation": "Changer de vie означає суттєво змінити спосіб життя або життєві обставини."
+      "explanation": "Changer de vie означає суттєво змінити спосіб життя або життєві обставини.",
+      "definition": "Modifier profondément sa manière de vivre ou sa situation."
     },
     {
       "id": "demenager",
@@ -171,7 +191,8 @@
       "back": "Переїхати",
       "example": "Nous allons déménager près de nos amis au mois de juin.",
       "exampleTranslation": "У червні ми переїдемо ближче до наших друзів.",
-      "explanation": "Déménager — змінити місце проживання, переїхати."
+      "explanation": "Déménager — змінити місце проживання, переїхати.",
+      "definition": "Changer de logement pour habiter dans un autre endroit."
     },
     {
       "id": "au-debut",
@@ -179,7 +200,8 @@
       "back": "Спочатку",
       "example": "Au début, je ne connaissais personne dans cette ville.",
       "exampleTranslation": "Спочатку я нікого не знав / не знала в цьому місті.",
-      "explanation": "Au début вказує на початковий етап ситуації."
+      "explanation": "Au début вказує на початковий етап ситуації.",
+      "definition": "Au commencement d’une situation ou d’une période."
     },
     {
       "id": "finalement",
@@ -187,7 +209,8 @@
       "back": "Зрештою",
       "example": "Je pensais rester chez moi, mais finalement j’ai accepté leur invitation.",
       "exampleTranslation": "Я думав / думала залишитися вдома, але зрештою прийняв / прийняла їхнє запрошення.",
-      "explanation": "Finalement вводить результат або рішення, яке зрештою було прийняте."
+      "explanation": "Finalement вводить результат або рішення, яке зрештою було прийняте.",
+      "definition": "À la fin, après réflexion ou après plusieurs événements."
     },
     {
       "id": "grace-a",
@@ -195,7 +218,8 @@
       "back": "Завдяки",
       "example": "Grâce à ma voisine, j’ai découvert un club de lecture près de chez moi.",
       "exampleTranslation": "Завдяки сусідці я дізнався / дізналася про книжковий клуб неподалік від дому.",
-      "explanation": "Grâce à виражає позитивну причину: завдяки комусь або чомусь."
+      "explanation": "Grâce à виражає позитивну причину: завдяки комусь або чомусь.",
+      "definition": "Grâce à quelqu’un ou à quelque chose, avec un résultat positif."
     },
     {
       "id": "de-plus-en-plus",
@@ -203,7 +227,8 @@
       "back": "Все більше й більше",
       "example": "Depuis que j’ai rejoint l’association, je rencontre de plus en plus de personnes.",
       "exampleTranslation": "Відтоді як я приєднався / приєдналася до організації, я знайомлюся з дедалі більшою кількістю людей.",
-      "explanation": "De plus en plus означає поступове збільшення кількості або інтенсивності."
+      "explanation": "De plus en plus означає поступове збільшення кількості або інтенсивності.",
+      "definition": "Dans une quantité ou une mesure qui augmente progressivement."
     },
     {
       "id": "pres-de-chez-soi",
@@ -211,7 +236,8 @@
       "back": "Недалеко від дому",
       "example": "Il y a plusieurs activités intéressantes près de chez soi, même dans une petite ville.",
       "exampleTranslation": "Навіть у маленькому місті неподалік від дому є кілька цікавих занять.",
-      "explanation": "Près de chez soi означає поблизу місця, де людина живе."
+      "explanation": "Près de chez soi означає поблизу місця, де людина живе.",
+      "definition": "À proximité de l’endroit où l’on habite."
     },
     {
       "id": "avoir-lieu",
@@ -219,7 +245,8 @@
       "back": "Відбуватися",
       "example": "La prochaine rencontre de l’association aura lieu mardi soir.",
       "exampleTranslation": "Наступна зустріч організації відбудеться у вівторок увечері.",
-      "explanation": "Avoir lieu означає відбуватися; зазвичай вживається про події."
+      "explanation": "Avoir lieu означає відбуватися; зазвичай вживається про події.",
+      "definition": "Se dérouler ; être organisé à un moment et dans un lieu précis."
     },
     {
       "id": "etre-motive",
@@ -227,7 +254,8 @@
       "back": "Бути вмотивованим",
       "example": "Pour apprendre une langue, il faut être motivé et pratiquer régulièrement.",
       "exampleTranslation": "Щоб вивчити мову, потрібно бути вмотивованим і регулярно практикуватися.",
-      "explanation": "Être motivé(e) описує бажання та готовність докладати зусиль."
+      "explanation": "Être motivé(e) описує бажання та готовність докладати зусиль.",
+      "definition": "Avoir envie de faire quelque chose et être prêt à agir."
     },
     {
       "id": "accepter-proposition",
@@ -235,7 +263,8 @@
       "back": "Прийняти пропозицію",
       "example": "Elle a accepté ma proposition de faire une promenade ensemble.",
       "exampleTranslation": "Вона прийняла мою пропозицію разом прогулятися.",
-      "explanation": "Accepter une proposition — погодитися на запропоновану ідею або план."
+      "explanation": "Accepter une proposition — погодитися на запропоновану ідею або план.",
+      "definition": "Dire oui à une idée ou à une invitation proposée par quelqu’un."
     },
     {
       "id": "etre-assure",
@@ -243,7 +272,8 @@
       "back": "Бути впевненим, що щось станеться",
       "example": "Je suis assuré de trouver quelqu’un pour m’aider pendant le déménagement.",
       "exampleTranslation": "Я впевнений, що знайду когось, хто допоможе мені під час переїзду.",
-      "explanation": "Être assuré de + infinitif означає бути впевненим у тому, що щось станеться."
+      "explanation": "Être assuré de + infinitif означає бути впевненим у тому, що щось станеться.",
+      "definition": "Être certain que quelque chose va se produire."
     },
     {
       "id": "suivre-conseils",
@@ -251,7 +281,8 @@
       "back": "Дотримуватися порад",
       "example": "J’ai décidé de suivre les conseils de mon amie et de rejoindre une association.",
       "exampleTranslation": "Я вирішив / вирішила дослухатися до порад подруги й приєднатися до організації.",
-      "explanation": "Suivre des conseils означає брати до уваги поради та діяти відповідно до них."
+      "explanation": "Suivre des conseils означає брати до уваги поради та діяти відповідно до них.",
+      "definition": "Écouter les recommandations de quelqu’un et essayer de les appliquer."
     },
     {
       "id": "engagement",
@@ -259,7 +290,8 @@
       "back": "Зобов'язання",
       "example": "Participer à cette association demande un engagement régulier.",
       "exampleTranslation": "Участь у цій організації потребує регулярних зобов’язань.",
-      "explanation": "Un engagement — зобов’язання або готовність регулярно приділяти час і зусилля."
+      "explanation": "Un engagement — зобов’язання або готовність регулярно приділяти час і зусилля.",
+      "definition": "Une responsabilité ou une promesse que l’on accepte de respecter."
     },
     {
       "id": "refuge-animaux",
@@ -267,7 +299,8 @@
       "back": "Притулок для тварин",
       "example": "Mon frère passe ses week-ends dans un refuge pour animaux.",
       "exampleTranslation": "Мій брат проводить вихідні у притулку для тварин.",
-      "explanation": "Un refuge pour animaux — місце, де тимчасово утримують і доглядають тварин."
+      "explanation": "Un refuge pour animaux — місце, де тимчасово утримують і доглядають тварин.",
+      "definition": "Un endroit où des animaux sont accueillis, protégés et soignés."
     },
     {
       "id": "amis-de-nos-amis",
@@ -275,7 +308,8 @@
       "back": "Друзі наших друзів — наші друзі.",
       "example": "Quand j’ai déménagé, les amis de mes amis m’ont aidé à découvrir la ville.",
       "exampleTranslation": "Коли я переїхав / переїхала, друзі моїх друзів допомогли мені познайомитися з містом.",
-      "explanation": "Це прислів’я підкреслює, що знайомства через друзів допомагають розширити коло спілкування."
+      "explanation": "Це прислів’я підкреслює, що знайомства через друзів допомагають розширити коло спілкування.",
+      "definition": "Expression qui signifie que les relations de nos amis peuvent devenir nos propres relations."
     },
     {
       "id": "nouvelles-rencontres",
@@ -283,7 +317,8 @@
       "back": "Заводити нові знайомства",
       "example": "Participer à des événements culturels est une bonne façon de faire de nouvelles rencontres.",
       "exampleTranslation": "Участь у культурних заходах — хороший спосіб завести нові знайомства.",
-      "explanation": "Faire de nouvelles rencontres означає знайомитися з новими людьми."
+      "explanation": "Faire de nouvelles rencontres означає знайомитися з новими людьми.",
+      "definition": "Faire connaissance avec des personnes que l’on ne connaissait pas auparavant."
     },
     {
       "id": "numeros-telephone",
@@ -291,7 +326,8 @@
       "back": "Мати ще кілька номерів у телефоні.",
       "example": "Après la soirée, j’avais quelques numéros de plus dans mon téléphone.",
       "exampleTranslation": "Після вечірки в моєму телефоні з’явилося ще кілька номерів.",
-      "explanation": "Вираз означає, що після знайомства людина зберегла нові контакти."
+      "explanation": "Вираз означає, що після знайомства людина зберегла нові контакти.",
+      "definition": "Enregistrer dans son téléphone les coordonnées de quelques nouvelles personnes."
     }
   ],
   "exercises": [],
