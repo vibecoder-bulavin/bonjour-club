@@ -104,7 +104,7 @@ function restartTest(){testIndex=0;testCorrect=0;testMistakes=[];testPlan=buildF
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2300)}
 async function loadCollections(){
  try{
-  const ids=['salutations-relations','apparence-physique','comment-se-faire-des-amis'];
+  const ids=['salutations-relations','expressions-questions-utiles','apparence-physique','comment-se-faire-des-amis'];
   const files=await Promise.all(ids.map(async id=>{
    const response=await fetch('/quiz/data/collections/'+id+'.json');
    if(!response.ok)throw new Error('Не вдалося завантажити колекцію: '+id);
