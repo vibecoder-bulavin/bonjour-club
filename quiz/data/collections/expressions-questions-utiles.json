@@ -1,0 +1,205 @@
+{
+  "id": "expressions-questions-utiles",
+  "title": "Les expressions et les questions utiles",
+  "level": "A1",
+  "description": "Корисні вирази та запитання для повсякденного спілкування.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Pardon",
+      "back": "вибачте.",
+      "example": "Pardon, où est la gare ?",
+      "exampleTranslation": "Вибачте, де вокзал?"
+    },
+    {
+      "id": "word-02",
+      "front": "Excusez-moi",
+      "back": "перепрошую.",
+      "example": "Excusez-moi, je suis en retard.",
+      "exampleTranslation": "Перепрошую, я запізнююся."
+    },
+    {
+      "id": "word-03",
+      "front": "Désolé / Désolée",
+      "back": "вибач.",
+      "example": "Désolée, je suis fatiguée.",
+      "exampleTranslation": "Вибач, я втомлена."
+    },
+    {
+      "id": "word-04",
+      "front": "Je suis désolée",
+      "back": "мені дуже шкода.",
+      "example": "Je suis désolée, je ne comprends pas.",
+      "exampleTranslation": "Мені дуже шкода, я не розумію."
+    },
+    {
+      "id": "word-05",
+      "front": "Ce n'est rien",
+      "back": "нічого страшного.",
+      "example": "Merci pour ton aide ! Ce n'est rien.",
+      "exampleTranslation": "Дякую за допомогу! Нічого страшного."
+    },
+    {
+      "id": "word-06",
+      "front": "C'est pas grave",
+      "back": "нічого страшного / це неважливо.",
+      "example": "Tu es en retard ? C'est pas grave !",
+      "exampleTranslation": "Ти запізнився? Нічого страшного!"
+    },
+    {
+      "id": "word-07",
+      "front": "Bonsoir",
+      "back": "добрий вечір.",
+      "example": "Bonsoir Madame ! Comment allez-vous ?",
+      "exampleTranslation": "Добрий вечір, пані! Як ваші справи?"
+    },
+    {
+      "id": "word-08",
+      "front": "Bonne nuit",
+      "back": "добраніч.",
+      "example": "Je suis fatiguée. Bonne nuit !",
+      "exampleTranslation": "Я втомлена. Добраніч!"
+    },
+    {
+      "id": "word-09",
+      "front": "À bientôt !",
+      "back": "до скорої зустрічі!",
+      "example": "Merci et à bientôt !",
+      "exampleTranslation": "Дякую і до скорої зустрічі!"
+    },
+    {
+      "id": "word-10",
+      "front": "Pourquoi ?",
+      "back": "чому?",
+      "example": "Pourquoi tu es triste ?",
+      "exampleTranslation": "Чому ти сумний?"
+    },
+    {
+      "id": "word-11",
+      "front": "Parce que…",
+      "back": "тому що…",
+      "example": "Je suis fatiguée parce que je travaille beaucoup.",
+      "exampleTranslation": "Я втомлена, тому що багато працюю."
+    },
+    {
+      "id": "word-12",
+      "front": "Je pense",
+      "back": "я думаю.",
+      "example": "Je pense que c'est bien.",
+      "exampleTranslation": "Я думаю, що це добре."
+    },
+    {
+      "id": "word-13",
+      "front": "Je crois",
+      "back": "я вважаю.",
+      "example": "Je crois que Marie est française.",
+      "exampleTranslation": "Я вважаю, що Марі француженка."
+    },
+    {
+      "id": "word-14",
+      "front": "Qu'est-ce que tu fais ?",
+      "back": "Що ти робиш?",
+      "example": "Qu'est-ce que tu fais aujourd'hui ?",
+      "exampleTranslation": "Що ти робиш сьогодні?"
+    },
+    {
+      "id": "word-15",
+      "front": "Tu fais quoi ?",
+      "back": "Що ти робиш?",
+      "example": "Tu fais quoi ce soir ?",
+      "exampleTranslation": "Що ти робиш сьогодні ввечері?"
+    },
+    {
+      "id": "word-16",
+      "front": "Qu'est-ce que vous faites ?",
+      "back": "Що ви робите?",
+      "example": "Qu'est-ce que vous faites demain ?",
+      "exampleTranslation": "Що ви робите завтра?"
+    },
+    {
+      "id": "word-17",
+      "front": "Vous faites quoi ?",
+      "back": "Що ви робите?",
+      "example": "Vous faites quoi ce week-end ?",
+      "exampleTranslation": "Що ви робите на цих вихідних?"
+    },
+    {
+      "id": "word-18",
+      "front": "Je ne sais pas",
+      "back": "я не знаю.",
+      "example": "Je ne sais pas, désolée.",
+      "exampleTranslation": "Я не знаю, вибач."
+    },
+    {
+      "id": "word-19",
+      "front": "Ça m'est égal",
+      "back": "мені все одно.",
+      "example": "Thé ou café ? Ça m'est égal.",
+      "exampleTranslation": "Чай чи кава? Мені все одно."
+    },
+    {
+      "id": "word-20",
+      "front": "S'il vous plaît",
+      "back": "будь ласка (до вас).",
+      "example": "Un café, s'il vous plaît.",
+      "exampleTranslation": "Одну каву, будь ласка."
+    },
+    {
+      "id": "word-21",
+      "front": "S'il te plaît",
+      "back": "будь ласка (до тебе).",
+      "example": "Aide-moi, s'il te plaît.",
+      "exampleTranslation": "Допоможи мені, будь ласка."
+    },
+    {
+      "id": "word-22",
+      "front": "Merci",
+      "back": "дякую.",
+      "example": "Merci beaucoup pour le cadeau !",
+      "exampleTranslation": "Дуже дякую за подарунок!"
+    },
+    {
+      "id": "word-23",
+      "front": "D'où êtes-vous ?",
+      "back": "Звідки ви?",
+      "example": "Bonjour ! D'où êtes-vous ?",
+      "exampleTranslation": "Добрий день! Звідки ви?"
+    },
+    {
+      "id": "word-24",
+      "front": "Je suis ukrainienne",
+      "back": "я українка.",
+      "example": "Je suis ukrainienne et j'habite à Paris.",
+      "exampleTranslation": "Я українка і живу в Парижі."
+    },
+    {
+      "id": "word-25",
+      "front": "J'habite en Belgique",
+      "back": "я живу в Бельгії.",
+      "example": "J'habite en Belgique avec ma famille.",
+      "exampleTranslation": "Я живу в Бельгії зі своєю родиною."
+    },
+    {
+      "id": "word-26",
+      "front": "Qui êtes-vous ?",
+      "back": "Хто ви? (у контексті професії).",
+      "example": "Bonjour, qui êtes-vous ?",
+      "exampleTranslation": "Добрий день, хто ви?"
+    },
+    {
+      "id": "word-27",
+      "front": "Je suis…",
+      "back": "Я є… / Я…",
+      "example": "Je suis étudiante.",
+      "exampleTranslation": "Я студентка."
+    },
+    {
+      "id": "word-28",
+      "front": "J'habite en Pologne",
+      "back": "я живу в Польщі.",
+      "example": "J'habite en Pologne avec mon mari.",
+      "exampleTranslation": "Я живу в Польщі зі своїм чоловіком."
+    }
+  ]
+}
