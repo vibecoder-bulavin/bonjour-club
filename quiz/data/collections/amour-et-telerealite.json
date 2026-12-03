@@ -1,0 +1,233 @@
+{
+  "id": "amour-et-telerealite",
+  "title": "Amour et téléréalité",
+  "level": "B1",
+  "description": "Лексика про кохання, стосунки, реаліті-шоу та квебекський варіант французької.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "trouver l’âme sœur",
+      "back": "Знайти споріднену душу",
+      "example": "Elle espère trouver l’âme sœur grâce à cette émission.",
+      "exampleTranslation": "Вона сподівається знайти споріднену душу завдяки цьому шоу."
+    },
+    {
+      "id": "word-02",
+      "front": "une émission de téléréalité",
+      "back": "Реаліті-шоу",
+      "example": "Ma sœur regarde souvent des émissions de téléréalité.",
+      "exampleTranslation": "Моя сестра часто дивиться реаліті-шоу."
+    },
+    {
+      "id": "word-03",
+      "front": "se passionner pour",
+      "back": "Захоплюватися чимось",
+      "example": "Il se passionne pour les émissions de télévision.",
+      "exampleTranslation": "Він захоплюється телевізійними шоу."
+    },
+    {
+      "id": "word-04",
+      "front": "une aventure",
+      "back": "Пригода",
+      "example": "Ils veulent vivre une nouvelle aventure ensemble.",
+      "exampleTranslation": "Вони хочуть пережити нову пригоду разом."
+    },
+    {
+      "id": "word-05",
+      "front": "séduire quelqu’un",
+      "back": "Спокушати когось, зачаровувати когось",
+      "example": "Il essaie de séduire une candidate de l'émission.",
+      "exampleTranslation": "Він намагається зачарувати одну з учасниць шоу."
+    },
+    {
+      "id": "word-06",
+      "front": "s’amouracher de quelqu’un",
+      "back": "Закохатися в когось (часто раптово або легковажно)",
+      "example": "Elle s'est amourachée d'un garçon rencontré à la télévision.",
+      "exampleTranslation": "Вона закохалася в хлопця, з яким познайомилася на телебаченні."
+    },
+    {
+      "id": "word-07",
+      "front": "se trahir",
+      "back": "Зраджувати одне одного",
+      "example": "Dans cette émission, les candidats peuvent se trahir pour gagner.",
+      "exampleTranslation": "У цьому шоу учасники можуть зраджувати одне одного заради перемоги."
+    },
+    {
+      "id": "word-08",
+      "front": "en direct",
+      "back": "У прямому ефірі",
+      "example": "L'émission est diffusée en direct tous les vendredis.",
+      "exampleTranslation": "Шоу транслюється в прямому ефірі щоп'ятниці."
+    },
+    {
+      "id": "word-09",
+      "front": "une thématique",
+      "back": "Тематика",
+      "example": "Chaque épisode aborde une thématique différente.",
+      "exampleTranslation": "Кожен епізод порушує іншу тематику."
+    },
+    {
+      "id": "word-10",
+      "front": "une histoire personnelle",
+      "back": "Особиста історія",
+      "example": "Chaque candidat raconte son histoire personnelle.",
+      "exampleTranslation": "Кожен учасник розповідає свою особисту історію."
+    },
+    {
+      "id": "word-11",
+      "front": "un besoin",
+      "back": "Потреба",
+      "example": "Il a besoin d'amour et de compréhension.",
+      "exampleTranslation": "Він потребує любові та розуміння."
+    },
+    {
+      "id": "word-12",
+      "front": "vivre quelque chose par procuration",
+      "back": "Переживати щось через інших",
+      "example": "Certaines personnes aiment vivre des aventures par procuration en regardant la télévision.",
+      "exampleTranslation": "Деякі люди люблять переживати пригоди через інших, дивлячись телевізор."
+    },
+    {
+      "id": "word-13",
+      "front": "une émission scénarisée",
+      "back": "Постановочне шоу",
+      "example": "Beaucoup de téléspectateurs pensent que cette émission est scénarisée.",
+      "exampleTranslation": "Багато глядачів вважають, що це шоу постановочне."
+    },
+    {
+      "id": "word-14",
+      "front": "une passion",
+      "back": "Пристрасть",
+      "example": "La musique est sa plus grande passion.",
+      "exampleTranslation": "Музика — його найбільша пристрасть."
+    },
+    {
+      "id": "word-15",
+      "front": "un échec",
+      "back": "Невдача, провал",
+      "example": "Après plusieurs échecs amoureux, elle ne croit plus en l'amour.",
+      "exampleTranslation": "Після кількох невдач у коханні вона більше не вірить у любов."
+    },
+    {
+      "id": "word-16",
+      "front": "un sentiment",
+      "back": "Почуття",
+      "example": "L'amour est un sentiment très complexe.",
+      "exampleTranslation": "Любов — дуже складне почуття."
+    },
+    {
+      "id": "word-17",
+      "front": "prendre plaisir à faire quelque chose",
+      "back": "Отримувати задоволення від чогось",
+      "example": "Elle prend plaisir à regarder cette émission avec ses amis.",
+      "exampleTranslation": "Вона отримує задоволення від перегляду цього шоу з друзями."
+    },
+    {
+      "id": "word-18",
+      "front": "juger les candidats",
+      "back": "Оцінювати учасників",
+      "example": "Les téléspectateurs aiment juger les candidats.",
+      "exampleTranslation": "Глядачі люблять оцінювати учасників."
+    },
+    {
+      "id": "word-19",
+      "front": "se faire rassurer",
+      "back": "Шукати заспокоєння, заспокоювати себе",
+      "example": "Elle appelle sa mère pour se faire rassurer.",
+      "exampleTranslation": "Вона телефонує мамі, щоб заспокоїтися."
+    },
+    {
+      "id": "word-20",
+      "front": "se comparer à quelqu’un",
+      "back": "Порівнювати себе з кимось",
+      "example": "Il ne faut pas se comparer aux autres.",
+      "exampleTranslation": "Не потрібно порівнювати себе з іншими."
+    },
+    {
+      "id": "word-21",
+      "front": "se former devant ses yeux",
+      "back": "Формуватися на його / її очах",
+      "example": "Elle regarde une histoire d'amour se former devant ses yeux.",
+      "exampleTranslation": "Вона спостерігає, як на її очах зароджується історія кохання."
+    },
+    {
+      "id": "word-22",
+      "front": "être jaloux / jalouse",
+      "back": "Ревнувати, бути ревнивим / ревнивою",
+      "example": "Il est jaloux quand sa copine parle avec d'autres hommes.",
+      "exampleTranslation": "Він ревнує, коли його дівчина розмовляє з іншими чоловіками."
+    },
+    {
+      "id": "word-23",
+      "front": "être amoureux / amoureuse",
+      "back": "Бути закоханим / закоханою",
+      "example": "Ils sont amoureux depuis deux ans.",
+      "exampleTranslation": "Вони закохані вже два роки."
+    },
+    {
+      "id": "word-24",
+      "front": "vivre sous le même toit",
+      "back": "Жити під одним дахом",
+      "example": "Ils vivent sous le même toit depuis leur mariage.",
+      "exampleTranslation": "Вони живуть під одним дахом від самого весілля."
+    },
+    {
+      "id": "word-25",
+      "front": "se fiancer",
+      "back": "Заручитися",
+      "example": "Ils ont décidé de se fiancer après trois ans de relation.",
+      "exampleTranslation": "Вони вирішили заручитися після трьох років стосунків."
+    },
+    {
+      "id": "word-26",
+      "front": "se disputer",
+      "back": "Сваритися",
+      "example": "Les couples peuvent se disputer à cause de petites choses.",
+      "exampleTranslation": "Пари можуть сваритися через дрібниці."
+    },
+    {
+      "id": "word-27",
+      "front": "se chicaner",
+      "back": "Сваритися, сперечатися (квебекський варіант)",
+      "example": "Mes parents se chicanent parfois pour des choses insignifiantes.",
+      "exampleTranslation": "Мої батьки іноді сваряться через дрібниці."
+    },
+    {
+      "id": "word-28",
+      "front": "une tournée québécoise",
+      "back": "Квебекський тур",
+      "example": "Le chanteur commence une tournée québécoise au mois de juin.",
+      "exampleTranslation": "Співак розпочинає квебекський тур у червні."
+    },
+    {
+      "id": "word-29",
+      "front": "un voyeur / une voyeuse",
+      "back": "Людина, яка підглядає за іншими",
+      "example": "Dans cette émission, certains participants se comportent comme des voyeurs.",
+      "exampleTranslation": "У цьому шоу деякі учасники поводяться як люди, які підглядають за іншими."
+    },
+    {
+      "id": "word-30",
+      "front": "un candidat / une candidate",
+      "back": "Учасник / учасниця",
+      "example": "Chaque candidat doit répondre aux questions du jury.",
+      "exampleTranslation": "Кожен учасник повинен відповісти на запитання журі."
+    },
+    {
+      "id": "word-31",
+      "front": "une consommatrice de téléréalité",
+      "back": "Глядачка, яка регулярно дивиться реаліті-шоу",
+      "example": "Ma sœur est une grande consommatrice de téléréalité.",
+      "exampleTranslation": "Моя сестра дуже багато дивиться реаліті-шоу."
+    },
+    {
+      "id": "word-32",
+      "front": "un passage",
+      "back": "Перебування, участь",
+      "example": "Son passage dans cette émission a changé sa vie.",
+      "exampleTranslation": "Його участь у цьому шоу змінила його життя."
+    }
+  ]
+}
