@@ -1,0 +1,191 @@
+{
+  "id": "comment-se-faire-des-amis",
+  "title": "Comment se faire des ami(e)s ?",
+  "level": "B1",
+  "description": "Знайомства, дружба, спільні заняття та нові соціальні зв’язки.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "se-faire-des-amis",
+      "front": "Se faire des ami(e)s",
+      "back": "Знаходити друзів"
+    },
+    {
+      "id": "rencontrer-des-gens",
+      "front": "Rencontrer des gens",
+      "back": "Знайомитися з людьми"
+    },
+    {
+      "id": "bande-de-potes",
+      "front": "Une bande de potes",
+      "back": "Компанія друзів"
+    },
+    {
+      "id": "voisin",
+      "front": "Un(e) voisin(e)",
+      "back": "Сусід / сусідка"
+    },
+    {
+      "id": "entourage",
+      "front": "Un entourage (m.)",
+      "back": "Оточення"
+    },
+    {
+      "id": "mettre-en-contact",
+      "front": "Mettre quelqu’un en contact avec quelqu’un",
+      "back": "Познайомити когось із кимось"
+    },
+    {
+      "id": "meilleur-ami",
+      "front": "Un(e) meilleur(e) ami(e)",
+      "back": "Найкращий друг / найкраща подруга"
+    },
+    {
+      "id": "briser-la-glace",
+      "front": "Briser la glace",
+      "back": "Розтопити лід, започаткувати розмову"
+    },
+    {
+      "id": "se-parler",
+      "front": "Se parler",
+      "back": "Спілкуватися одне з одним"
+    },
+    {
+      "id": "rejoindre-club",
+      "front": "Rejoindre un club",
+      "back": "Приєднатися до клубу"
+    },
+    {
+      "id": "association",
+      "front": "Une association",
+      "back": "Організація, об'єднання"
+    },
+    {
+      "id": "sinscrire-activite",
+      "front": "S'inscrire à une activité",
+      "back": "Записатися на заняття"
+    },
+    {
+      "id": "activite-reguliere",
+      "front": "Une activité régulière",
+      "back": "Регулярне заняття"
+    },
+    {
+      "id": "partager-passions",
+      "front": "Partager ses passions",
+      "back": "Розділяти свої захоплення"
+    },
+    {
+      "id": "benevolat",
+      "front": "Faire du bénévolat",
+      "back": "Займатися волонтерством"
+    },
+    {
+      "id": "promener-chien",
+      "front": "Promener un chien",
+      "back": "Вигулювати собаку"
+    },
+    {
+      "id": "emprunter",
+      "front": "Emprunter quelque chose",
+      "back": "Позичити щось"
+    },
+    {
+      "id": "sortie-sympa",
+      "front": "Une sortie sympa",
+      "back": "Приємна прогулянка / похід кудись"
+    },
+    {
+      "id": "inviter-diner",
+      "front": "Inviter quelqu'un à dîner",
+      "back": "Запросити когось на вечерю"
+    },
+    {
+      "id": "changer-vie",
+      "front": "Changer de vie",
+      "back": "Змінити життя"
+    },
+    {
+      "id": "demenager",
+      "front": "Déménager",
+      "back": "Переїхати"
+    },
+    {
+      "id": "au-debut",
+      "front": "Au début",
+      "back": "Спочатку"
+    },
+    {
+      "id": "finalement",
+      "front": "Finalement",
+      "back": "Зрештою"
+    },
+    {
+      "id": "grace-a",
+      "front": "Grâce à",
+      "back": "Завдяки"
+    },
+    {
+      "id": "de-plus-en-plus",
+      "front": "De plus en plus",
+      "back": "Все більше й більше"
+    },
+    {
+      "id": "pres-de-chez-soi",
+      "front": "Près de chez soi",
+      "back": "Недалеко від дому"
+    },
+    {
+      "id": "avoir-lieu",
+      "front": "Avoir lieu",
+      "back": "Відбуватися"
+    },
+    {
+      "id": "etre-motive",
+      "front": "Être motivé(e)",
+      "back": "Бути вмотивованим"
+    },
+    {
+      "id": "accepter-proposition",
+      "front": "Accepter une proposition",
+      "back": "Прийняти пропозицію"
+    },
+    {
+      "id": "etre-assure",
+      "front": "Être assuré(e) de faire quelque chose",
+      "back": "Бути впевненим, що щось станеться"
+    },
+    {
+      "id": "suivre-conseils",
+      "front": "Suivre des conseils",
+      "back": "Дотримуватися порад"
+    },
+    {
+      "id": "engagement",
+      "front": "Un engagement",
+      "back": "Зобов'язання"
+    },
+    {
+      "id": "refuge-animaux",
+      "front": "Un refuge pour animaux",
+      "back": "Притулок для тварин"
+    },
+    {
+      "id": "amis-de-nos-amis",
+      "front": "Les amis de nos amis sont nos amis.",
+      "back": "Друзі наших друзів — наші друзі."
+    },
+    {
+      "id": "nouvelles-rencontres",
+      "front": "Faire de nouvelles rencontres",
+      "back": "Заводити нові знайомства"
+    },
+    {
+      "id": "numeros-telephone",
+      "front": "Avoir quelques numéros de plus dans son téléphone",
+      "back": "Мати ще кілька номерів у телефоні."
+    }
+  ],
+  "exercises": [],
+  "finalTest": []
+}
