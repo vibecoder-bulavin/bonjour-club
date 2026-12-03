@@ -9,271 +9,369 @@
       "id": "word-01",
       "front": "barbu",
       "back": "бородатий",
-      "definition": "Qui a des poils sur le menton et les joues."
+      "definition": "Qui a des poils sur le menton et les joues.",
+      "example": "Mon père est grand et barbu.",
+      "exampleTranslation": "Мій батько високий і бородатий."
     },
     {
       "id": "word-02",
       "front": "chauve",
       "back": "лисий",
-      "definition": "Qui n’a plus de cheveux sur la tête."
+      "definition": "Qui n’a plus de cheveux sur la tête.",
+      "example": "Mon professeur est chauve.",
+      "exampleTranslation": "Мій викладач лисий."
     },
     {
       "id": "word-03",
       "front": "dégarni",
       "back": "лисіючий, із залисинами",
-      "definition": "Qui commence à perdre ses cheveux."
+      "definition": "Qui commence à perdre ses cheveux.",
+      "example": "Il commence à être dégarni.",
+      "exampleTranslation": "Він починає лисіти."
     },
     {
       "id": "word-04",
       "front": "les cheveux gris",
       "back": "сиве волосся",
-      "definition": "Des cheveux qui ont une couleur entre le blanc et le gris."
+      "definition": "Des cheveux qui ont une couleur entre le blanc et le gris.",
+      "example": "Mon grand-père a les cheveux gris.",
+      "exampleTranslation": "У мого дідуся сиве волосся."
     },
     {
       "id": "word-05",
       "front": "les cheveux bruns",
       "back": "каштанове волосся",
-      "definition": "Des cheveux de couleur marron foncé."
+      "definition": "Des cheveux de couleur marron foncé.",
+      "example": "Elle a les cheveux bruns et les yeux verts.",
+      "exampleTranslation": "У неї каштанове волосся та зелені очі."
     },
     {
       "id": "word-06",
       "front": "les cheveux longs",
       "back": "довге волосся",
-      "definition": "Des cheveux qui arrivent au-dessous des épaules."
+      "definition": "Des cheveux qui arrivent au-dessous des épaules.",
+      "example": "Ma sœur a les cheveux longs.",
+      "exampleTranslation": "У моєї сестри довге волосся."
     },
     {
       "id": "word-07",
       "front": "les cheveux courts",
       "back": "коротке волосся",
-      "definition": "Des cheveux qui ne sont pas longs."
+      "definition": "Des cheveux qui ne sont pas longs.",
+      "example": "Il préfère avoir les cheveux courts.",
+      "exampleTranslation": "Він надає перевагу короткому волоссю."
     },
     {
       "id": "word-08",
       "front": "la frange",
       "back": "чубчик",
-      "definition": "Une partie des cheveux qui tombe sur le front."
+      "definition": "Une partie des cheveux qui tombe sur le front.",
+      "example": "Elle a une frange et les cheveux longs.",
+      "exampleTranslation": "У неї є чубчик і довге волосся."
     },
     {
       "id": "word-09",
       "front": "la fossette",
       "back": "ямочка на щоці",
-      "definition": "Un petit creux dans la joue quand une personne sourit."
+      "definition": "Un petit creux dans la joue quand une personne sourit.",
+      "example": "Elle a une petite fossette quand elle sourit.",
+      "exampleTranslation": "У неї з'являється маленька ямочка, коли вона усміхається."
     },
     {
       "id": "word-10",
       "front": "le menton",
       "back": "підборіддя",
-      "definition": "La partie du visage située sous la bouche."
+      "definition": "La partie du visage située sous la bouche.",
+      "example": "Il a un petit menton.",
+      "exampleTranslation": "У нього маленьке підборіддя."
     },
     {
       "id": "word-11",
       "front": "le sourire",
       "back": "усмішка",
-      "definition": "L’expression du visage quand on montre sa joie avec la bouche."
+      "definition": "L’expression du visage quand on montre sa joie avec la bouche.",
+      "example": "J'aime beaucoup son sourire.",
+      "exampleTranslation": "Мені дуже подобається її усмішка."
     },
     {
       "id": "word-12",
       "front": "la barbe",
       "back": "борода",
-      "definition": "Les poils qui poussent sur le menton et les joues."
+      "definition": "Les poils qui poussent sur le menton et les joues.",
+      "example": "Il porte une barbe depuis plusieurs années.",
+      "exampleTranslation": "Він носить бороду вже кілька років."
     },
     {
       "id": "word-13",
       "front": "âgé(e)",
       "back": "похилого віку",
-      "definition": "Qui a beaucoup d’années."
+      "definition": "Qui a beaucoup d’années.",
+      "example": "Cette femme est âgée, mais elle est très active.",
+      "exampleTranslation": "Ця жінка похилого віку, але вона дуже активна."
     },
     {
       "id": "word-14",
       "front": "vieux / vieille",
       "back": "старий / стара",
-      "definition": "Qui n’est plus jeune."
+      "definition": "Qui n’est plus jeune.",
+      "example": "Mon vieux voisin habite ici depuis trente ans.",
+      "exampleTranslation": "Мій старий сусід живе тут уже тридцять років."
     },
     {
       "id": "word-15",
       "front": "jeune",
       "back": "молодий / молода",
-      "definition": "Qui n’a pas beaucoup d’années."
+      "definition": "Qui n’a pas beaucoup d’années.",
+      "example": "Elle est encore jeune et pleine d'énergie.",
+      "exampleTranslation": "Вона ще молода та сповнена енергії."
     },
     {
       "id": "word-16",
       "front": "corpulent(e)",
       "back": "огрядний / огрядна",
-      "definition": "Qui a un corps assez gros."
+      "definition": "Qui a un corps assez gros.",
+      "example": "Cet homme est corpulent et assez grand.",
+      "exampleTranslation": "Цей чоловік огрядний і досить високий."
     },
     {
       "id": "word-17",
       "front": "costaud(e)",
       "back": "міцний / міцна",
-      "definition": "Qui a un corps fort et des muscles développés."
+      "definition": "Qui a un corps fort et des muscles développés.",
+      "example": "Mon frère est très costaud.",
+      "exampleTranslation": "Мій брат дуже кремезний."
     },
     {
       "id": "word-18",
       "front": "rond(e)",
       "back": "пухкенький / пухкенька",
-      "definition": "Qui a des formes arrondies."
+      "definition": "Qui a des formes arrondies.",
+      "example": "Ce bébé a un petit visage rond.",
+      "exampleTranslation": "У цього малюка маленьке кругленьке обличчя."
     },
     {
       "id": "word-19",
       "front": "être de grande taille",
       "back": "бути високого зросту",
-      "definition": "Avoir une taille plus grande que la moyenne."
+      "definition": "Avoir une taille plus grande que la moyenne.",
+      "example": "Mon père est de grande taille.",
+      "exampleTranslation": "Мій батько високого зросту."
     },
     {
       "id": "word-20",
       "front": "être de petite taille",
       "back": "бути невисокого зросту",
-      "definition": "Avoir une taille plus petite que la moyenne."
+      "definition": "Avoir une taille plus petite que la moyenne.",
+      "example": "Elle est de petite taille, mais elle joue très bien au basket.",
+      "exampleTranslation": "Вона невисокого зросту, але дуже добре грає в баскетбол."
     },
     {
       "id": "word-21",
       "front": "faire du 44",
       "back": "носити 44-й розмір",
-      "definition": "Porter des vêtements de cette taille, selon un système de tailles."
+      "definition": "Porter des vêtements de cette taille, selon un système de tailles.",
+      "example": "Elle fait du 44.",
+      "exampleTranslation": "Вона носить 44-й розмір одягу."
     },
     {
       "id": "word-22",
       "front": "fort(e)",
       "back": "повний / повна",
-      "definition": "Avoir un corps avec des formes assez fortes."
+      "definition": "Avoir un corps avec des formes assez fortes.",
+      "example": "Il est assez fort, mais il fait beaucoup de sport.",
+      "exampleTranslation": "Він досить крупний, але багато займається спортом."
     },
     {
       "id": "word-23",
       "front": "mesurer 1,60 m",
       "back": "мати зріст 1,60 м",
-      "definition": "Avoir une hauteur de un mètre soixante."
+      "definition": "Avoir une hauteur de un mètre soixante.",
+      "example": "Je mesure 1,60 m.",
+      "exampleTranslation": "Мій зріст 1,60 м."
     },
     {
       "id": "word-24",
       "front": "musclé(e)",
       "back": "м'язистий / м'язиста",
-      "definition": "Qui a des muscles bien visibles et développés."
+      "definition": "Qui a des muscles bien visibles et développés.",
+      "example": "Après deux ans de sport, il est devenu très musclé.",
+      "exampleTranslation": "Після двох років занять спортом він став дуже мускулистим."
     },
     {
       "id": "word-25",
       "front": "sec / sèche",
       "back": "худорлявий / худорлява",
-      "definition": "Qui a un corps mince, avec peu de graisse."
+      "definition": "Qui a un corps mince, avec peu de graisse.",
+      "example": "Il est grand et assez sec.",
+      "exampleTranslation": "Він високий і досить худорлявий."
     },
     {
       "id": "word-26",
       "front": "avoir bonne mine",
       "back": "добре виглядати",
-      "definition": "Avoir l’air en forme et avoir un visage frais."
+      "definition": "Avoir l’air en forme et avoir un visage frais.",
+      "example": "Tu as bonne mine aujourd'hui !",
+      "exampleTranslation": "Ти сьогодні добре виглядаєш!"
     },
     {
       "id": "word-27",
       "front": "avoir mauvaise mine",
       "back": "погано виглядати",
-      "definition": "Avoir l’air fatigué ou malade."
+      "definition": "Avoir l’air fatigué ou malade.",
+      "example": "Tu as mauvaise mine. Tu es fatigué(e) ?",
+      "exampleTranslation": "Ти погано виглядаєш. Ти втомився / втомилася?"
     },
     {
       "id": "word-28",
       "front": "avoir un corps imparfait",
       "back": "мати недосконале тіло",
-      "definition": "Avoir un corps qui ne correspond pas à une image idéale."
+      "definition": "Avoir un corps qui ne correspond pas à une image idéale.",
+      "example": "Tout le monde peut avoir un corps imparfait.",
+      "exampleTranslation": "Кожен може мати недосконале тіло."
     },
     {
       "id": "word-29",
       "front": "avoir un corps parfait",
       "back": "мати ідеальне тіло",
-      "definition": "Avoir un corps qui correspond à une image idéale de la beauté."
+      "definition": "Avoir un corps qui correspond à une image idéale de la beauté.",
+      "example": "Pour moi, personne n'a besoin d'avoir un corps parfait.",
+      "exampleTranslation": "На мою думку, нікому не потрібно мати ідеальне тіло."
     },
     {
       "id": "word-30",
       "front": "les canons de beauté",
       "back": "канони краси",
-      "definition": "Les modèles de beauté que la société considère comme idéaux."
+      "definition": "Les modèles de beauté que la société considère comme idéaux.",
+      "example": "Les canons de beauté changent avec le temps.",
+      "exampleTranslation": "Канони краси змінюються з часом."
     },
     {
       "id": "word-31",
       "front": "les critères de beauté",
       "back": "критерії краси",
-      "definition": "Les éléments utilisés pour dire qu’une personne est belle."
+      "definition": "Les éléments utilisés pour dire qu’une personne est belle.",
+      "example": "Les critères de beauté sont différents selon les cultures.",
+      "exampleTranslation": "Критерії краси відрізняються залежно від культури."
     },
     {
       "id": "word-32",
       "front": "être bien dans sa peau",
       "back": "почуватися комфортно у своєму тілі",
-      "definition": "Se sentir bien et à l’aise avec son corps."
+      "definition": "Se sentir bien et à l’aise avec son corps.",
+      "example": "Elle est bien dans sa peau et elle ne se compare pas aux autres.",
+      "exampleTranslation": "Вона почувається комфортно у своєму тілі й не порівнює себе з іншими."
     },
     {
       "id": "word-33",
       "front": "se sentir bien dans sa peau",
       "back": "почуватися впевнено у собі",
-      "definition": "Avoir une bonne opinion de soi et accepter son apparence."
+      "definition": "Avoir une bonne opinion de soi et accepter son apparence.",
+      "example": "Il faut apprendre à se sentir bien dans sa peau.",
+      "exampleTranslation": "Потрібно навчитися почуватися комфортно в собі."
     },
     {
       "id": "word-34",
       "front": "rendre beau / belle",
       "back": "робити красивим / красивою",
-      "definition": "Faire qu’une personne ou une chose devienne plus belle."
+      "definition": "Faire qu’une personne ou une chose devienne plus belle.",
+      "example": "Cette couleur rend ton visage plus beau.",
+      "exampleTranslation": "Цей колір робить твоє обличчя красивішим."
     },
     {
       "id": "word-35",
       "front": "avoir la tête de l’emploi",
       "back": "мати зовнішність, що відповідає ролі",
-      "definition": "Avoir l’apparence qui convient à un métier ou à un rôle."
+      "definition": "Avoir l’apparence qui convient à un métier ou à un rôle.",
+      "example": "Avec son costume, il a vraiment la tête de l'emploi.",
+      "exampleTranslation": "У своєму костюмі він справді виглядає відповідно до своєї ролі."
     },
     {
       "id": "word-36",
       "front": "être le sosie de",
       "back": "бути двійником когось",
-      "definition": "Ressembler exactement à une autre personne."
+      "definition": "Ressembler exactement à une autre personne.",
+      "example": "Tu es le sosie de ta sœur !",
+      "exampleTranslation": "Ти точна копія своєї сестри!"
     },
     {
       "id": "word-37",
       "front": "ressembler à",
       "back": "бути схожим на",
-      "definition": "Avoir une apparence proche de celle d’une autre personne."
+      "definition": "Avoir une apparence proche de celle d’une autre personne.",
+      "example": "Elle ressemble beaucoup à sa mère.",
+      "exampleTranslation": "Вона дуже схожа на свою маму."
     },
     {
       "id": "word-38",
       "front": "le créateur / la créatrice",
       "back": "дизайнер / дизайнерка",
-      "definition": "Une personne qui imagine et crée des vêtements ou des objets."
+      "definition": "Une personne qui imagine et crée des vêtements ou des objets.",
+      "example": "Ce créateur travaille pour une grande marque française.",
+      "exampleTranslation": "Цей дизайнер працює для відомого французького бренду."
     },
     {
       "id": "word-39",
       "front": "défiler",
       "back": "дефілювати",
-      "definition": "Marcher devant le public pour présenter des vêtements."
+      "definition": "Marcher devant le public pour présenter des vêtements.",
+      "example": "Les mannequins défilent sur le podium.",
+      "exampleTranslation": "Моделі дефілюють на подіумі."
     },
     {
       "id": "word-40",
       "front": "le mannequin",
       "back": "модель",
-      "definition": "Une personne qui présente des vêtements ou des produits en photo ou sur un podium."
+      "definition": "Une personne qui présente des vêtements ou des produits en photo ou sur un podium.",
+      "example": "Elle travaille comme mannequin à Paris.",
+      "exampleTranslation": "Вона працює моделлю в Парижі."
     },
     {
       "id": "word-41",
       "front": "porter des vêtements",
       "back": "носити одяг",
-      "definition": "Mettre des habits sur son corps."
+      "definition": "Mettre des habits sur son corps.",
+      "example": "J'aime porter des vêtements confortables.",
+      "exampleTranslation": "Я люблю носити зручний одяг."
     },
     {
       "id": "word-42",
       "front": "poser",
       "back": "позувати",
-      "definition": "Prendre une position devant un appareil photo."
+      "definition": "Prendre une position devant un appareil photo.",
+      "example": "Le mannequin pose devant le photographe.",
+      "exampleTranslation": "Модель позує перед фотографом."
     },
     {
       "id": "word-43",
       "front": "lent(e)",
       "back": "повільний / повільна",
-      "definition": "Qui ne va pas vite."
+      "definition": "Qui ne va pas vite.",
+      "example": "Il marche très lentement.",
+      "exampleTranslation": "Він ходить дуже повільно."
     },
     {
       "id": "word-44",
       "front": "vendre",
       "back": "продавати",
-      "definition": "Donner un produit à quelqu’un contre de l’argent."
+      "definition": "Donner un produit à quelqu’un contre de l’argent.",
+      "example": "Cette boutique vend des vêtements pour femmes.",
+      "exampleTranslation": "Цей магазин продає жіночий одяг."
     },
     {
       "id": "word-45",
       "front": "plaisanter",
       "back": "жартувати",
-      "definition": "Dire ou faire quelque chose pour faire rire les autres."
+      "definition": "Dire ou faire quelque chose pour faire rire les autres.",
+      "example": "Ne t'inquiète pas, je plaisante !",
+      "exampleTranslation": "Не хвилюйся, я жартую!"
+    },
+    {
+      "id": "word-46",
+      "front": "chauve-souris",
+      "back": "летюча миша",
+      "definition": "Un animal qui vole la nuit et qui ressemble à une petite souris avec des ailes.",
+      "example": "Une chauve-souris vole dans le ciel la nuit.",
+      "exampleTranslation": "Вночі летюча миша літає в небі."
     }
   ],
   "exercises": [
