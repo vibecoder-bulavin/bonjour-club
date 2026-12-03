@@ -1,0 +1,179 @@
+{
+  "id": "salutations-relations",
+  "title": "Les salutations et les relations",
+  "level": "A1",
+  "description": "Привітання, знайомство та повсякденне спілкування.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Comment ça va ?",
+      "back": "Як справи?"
+    },
+    {
+      "id": "word-02",
+      "front": "Ça va ?",
+      "back": "Як справи?"
+    },
+    {
+      "id": "word-03",
+      "front": "Tu vas bien ?",
+      "back": "У тебе все добре?"
+    },
+    {
+      "id": "word-04",
+      "front": "Comment vas-tu ?",
+      "back": "Як твої справи?"
+    },
+    {
+      "id": "word-05",
+      "front": "Comment allez-vous ?",
+      "back": "Як ваші справи?"
+    },
+    {
+      "id": "word-06",
+      "front": "Vous allez bien ?",
+      "back": "У вас усе добре?"
+    },
+    {
+      "id": "word-07",
+      "front": "Quoi de neuf ?",
+      "back": "Що нового?"
+    },
+    {
+      "id": "word-08",
+      "front": "Tout va bien ?",
+      "back": "Усе добре?"
+    },
+    {
+      "id": "word-09",
+      "front": "Ça va",
+      "back": "нормально."
+    },
+    {
+      "id": "word-10",
+      "front": "Ça va bien",
+      "back": "добре."
+    },
+    {
+      "id": "word-11",
+      "front": "Ça va mal",
+      "back": "погано."
+    },
+    {
+      "id": "word-12",
+      "front": "Comme ci, comme ça",
+      "back": "так собі."
+    },
+    {
+      "id": "word-13",
+      "front": "Je vais fort bien",
+      "back": "у мене все дуже добре."
+    },
+    {
+      "id": "word-14",
+      "front": "Tout va bien",
+      "back": "усе добре."
+    },
+    {
+      "id": "word-15",
+      "front": "Ça roule !",
+      "back": "усе чудово!"
+    },
+    {
+      "id": "word-16",
+      "front": "Pas mal",
+      "back": "непогано."
+    },
+    {
+      "id": "word-17",
+      "front": "Je pète le feu !",
+      "back": "я сповнений / сповнена енергії!"
+    },
+    {
+      "id": "word-18",
+      "front": "Comme un lundi",
+      "back": "так собі."
+    },
+    {
+      "id": "word-19",
+      "front": "Je suis en PLS (position latérale de sécurité)",
+      "back": "жахливо."
+    },
+    {
+      "id": "word-20",
+      "front": "Je suis au bout de ma vie",
+      "back": "мені дуже погано."
+    },
+    {
+      "id": "word-21",
+      "front": "Ça ne va pas",
+      "back": "усе погано."
+    },
+    {
+      "id": "word-22",
+      "front": "J'ai la banane",
+      "back": "я щасливий / щаслива."
+    },
+    {
+      "id": "word-23",
+      "front": "Qu'est-ce qu'il y a ?",
+      "back": "Що таке?"
+    },
+    {
+      "id": "word-24",
+      "front": "Qu'est-ce qu'il se passe ?",
+      "back": "Що трапилося?"
+    },
+    {
+      "id": "word-25",
+      "front": "Comment t'appelles-tu ?",
+      "back": "Як тебе звати?"
+    },
+    {
+      "id": "word-26",
+      "front": "Quel est votre prénom ?",
+      "back": "Як вас звати?"
+    },
+    {
+      "id": "word-27",
+      "front": "Quel est ton prénom ?",
+      "back": "Як тебе звати?"
+    },
+    {
+      "id": "word-28",
+      "front": "Je m'appelle…",
+      "back": "Мене звати…"
+    },
+    {
+      "id": "word-29",
+      "front": "Je vous présente…",
+      "back": "Дозвольте представити вам…"
+    },
+    {
+      "id": "word-30",
+      "front": "Enchanté / Enchantée",
+      "back": "радий / рада знайомству."
+    },
+    {
+      "id": "word-31",
+      "front": "Ravi / Ravie de faire votre connaissance",
+      "back": "радий / рада знайомству з вами."
+    },
+    {
+      "id": "word-32",
+      "front": "On pourrait se tutoyer ?",
+      "back": "Можливо, перейдемо на «ти»?"
+    },
+    {
+      "id": "word-33",
+      "front": "On se tutoie ?",
+      "back": "Перейдемо на «ти»?"
+    },
+    {
+      "id": "word-34",
+      "front": "On se dit tu ?",
+      "back": "Будемо звертатися одне до одного на «ти»?"
+    }
+  ]
+}
