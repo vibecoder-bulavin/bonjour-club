@@ -8,172 +8,240 @@
     {
       "id": "word-01",
       "front": "Comment ça va ?",
-      "back": "Як справи?"
+      "back": "Як справи?",
+      "example": "Comment ça va aujourd'hui ?",
+      "exampleTranslation": "Як справи сьогодні?"
     },
     {
       "id": "word-02",
       "front": "Ça va ?",
-      "back": "Як справи?"
+      "back": "Як справи?",
+      "example": "Salut, ça va ?",
+      "exampleTranslation": "Привіт, як справи?"
     },
     {
       "id": "word-03",
       "front": "Tu vas bien ?",
-      "back": "У тебе все добре?"
+      "back": "У тебе все добре?",
+      "example": "Tu vas bien aujourd'hui ?",
+      "exampleTranslation": "У тебе все добре сьогодні?"
     },
     {
       "id": "word-04",
       "front": "Comment vas-tu ?",
-      "back": "Як твої справи?"
+      "back": "Як твої справи?",
+      "example": "Bonjour, comment vas-tu ?",
+      "exampleTranslation": "Добрий день, як твої справи?"
     },
     {
       "id": "word-05",
       "front": "Comment allez-vous ?",
-      "back": "Як ваші справи?"
+      "back": "Як ваші справи?",
+      "example": "Bonjour Madame, comment allez-vous ?",
+      "exampleTranslation": "Добрий день, пані, як ваші справи?"
     },
     {
       "id": "word-06",
       "front": "Vous allez bien ?",
-      "back": "У вас усе добре?"
+      "back": "У вас усе добре?",
+      "example": "Bonjour Monsieur, vous allez bien ?",
+      "exampleTranslation": "Добрий день, пане, у вас усе добре?"
     },
     {
       "id": "word-07",
       "front": "Quoi de neuf ?",
-      "back": "Що нового?"
+      "back": "Що нового?",
+      "example": "Salut Paul ! Quoi de neuf ?",
+      "exampleTranslation": "Привіт, Поле! Що нового?"
     },
     {
       "id": "word-08",
       "front": "Tout va bien ?",
-      "back": "Усе добре?"
+      "back": "Усе добре?",
+      "example": "Tu es à la maison ? Tout va bien ?",
+      "exampleTranslation": "Ти вдома? Усе добре?"
     },
     {
       "id": "word-09",
       "front": "Ça va",
-      "back": "нормально."
+      "back": "нормально.",
+      "example": "Merci, ça va.",
+      "exampleTranslation": "Дякую, нормально."
     },
     {
       "id": "word-10",
       "front": "Ça va bien",
-      "back": "добре."
+      "back": "добре.",
+      "example": "Je suis contente, ça va bien !",
+      "exampleTranslation": "Я задоволена, у мене все добре!"
     },
     {
       "id": "word-11",
       "front": "Ça va mal",
-      "back": "погано."
+      "back": "погано.",
+      "example": "Aujourd'hui, ça va mal.",
+      "exampleTranslation": "Сьогодні справи погані."
     },
     {
       "id": "word-12",
       "front": "Comme ci, comme ça",
-      "back": "так собі."
+      "back": "так собі.",
+      "example": "Tu vas bien ? Comme ci, comme ça.",
+      "exampleTranslation": "У тебе все добре? Так собі."
     },
     {
       "id": "word-13",
       "front": "Je vais fort bien",
-      "back": "у мене все дуже добре."
+      "back": "у мене все дуже добре.",
+      "example": "Merci, je vais fort bien !",
+      "exampleTranslation": "Дякую, у мене все чудово!"
     },
     {
       "id": "word-14",
       "front": "Tout va bien",
-      "back": "усе добре."
+      "back": "усе добре.",
+      "example": "Ne t'inquiète pas, tout va bien.",
+      "exampleTranslation": "Не хвилюйся, усе добре."
     },
     {
       "id": "word-15",
       "front": "Ça roule !",
-      "back": "усе чудово!"
+      "back": "усе чудово!",
+      "example": "Comment ça va ? Ça roule !",
+      "exampleTranslation": "Як справи? Усе чудово!"
     },
     {
       "id": "word-16",
       "front": "Pas mal",
-      "back": "непогано."
+      "back": "непогано.",
+      "example": "Tu vas bien ? Pas mal, merci !",
+      "exampleTranslation": "У тебе все добре? Непогано, дякую!"
     },
     {
       "id": "word-17",
       "front": "Je pète le feu !",
-      "back": "я сповнений / сповнена енергії!"
+      "back": "я сповнений / сповнена енергії!",
+      "example": "Aujourd'hui, je pète le feu !",
+      "exampleTranslation": "Сьогодні я сповнена енергії!"
     },
     {
       "id": "word-18",
       "front": "Comme un lundi",
-      "back": "так собі."
+      "back": "так собі.",
+      "example": "Comment ça va ? Comme un lundi…",
+      "exampleTranslation": "Як справи? Як завжди, понеділок…"
     },
     {
       "id": "word-19",
       "front": "Je suis en PLS (position latérale de sécurité)",
-      "back": "жахливо."
+      "back": "жахливо.",
+      "example": "Après le travail, je suis en PLS.",
+      "exampleTranslation": "Після роботи я просто без сил."
     },
     {
       "id": "word-20",
       "front": "Je suis au bout de ma vie",
-      "back": "мені дуже погано."
+      "back": "мені дуже погано.",
+      "example": "Je suis fatiguée, je suis au bout de ma vie.",
+      "exampleTranslation": "Я втомлена, мені дуже погано."
     },
     {
       "id": "word-21",
       "front": "Ça ne va pas",
-      "back": "усе погано."
+      "back": "усе погано.",
+      "example": "Aujourd'hui, ça ne va pas.",
+      "exampleTranslation": "Сьогодні справи погані."
     },
     {
       "id": "word-22",
       "front": "J'ai la banane",
-      "back": "я щасливий / щаслива."
+      "back": "я щасливий / щаслива.",
+      "example": "Aujourd'hui, j'ai la banane !",
+      "exampleTranslation": "Сьогодні я дуже щаслива!"
     },
     {
       "id": "word-23",
       "front": "Qu'est-ce qu'il y a ?",
-      "back": "Що таке?"
+      "back": "Що таке?",
+      "example": "Tu es triste ? Qu'est-ce qu'il y a ?",
+      "exampleTranslation": "Ти сумний? Що таке?"
     },
     {
       "id": "word-24",
       "front": "Qu'est-ce qu'il se passe ?",
-      "back": "Що трапилося?"
+      "back": "Що трапилося?",
+      "example": "Tu pleures ? Qu'est-ce qu'il se passe ?",
+      "exampleTranslation": "Ти плачеш? Що трапилося?"
     },
     {
       "id": "word-25",
       "front": "Comment t'appelles-tu ?",
-      "back": "Як тебе звати?"
+      "back": "Як тебе звати?",
+      "example": "Bonjour ! Comment t'appelles-tu ?",
+      "exampleTranslation": "Привіт! Як тебе звати?"
     },
     {
       "id": "word-26",
       "front": "Quel est votre prénom ?",
-      "back": "Як вас звати?"
+      "back": "Як вас звати?",
+      "example": "Bonjour Madame, quel est votre prénom ?",
+      "exampleTranslation": "Добрий день, пані, як вас звати?"
     },
     {
       "id": "word-27",
       "front": "Quel est ton prénom ?",
-      "back": "Як тебе звати?"
+      "back": "Як тебе звати?",
+      "example": "Salut ! Quel est ton prénom ?",
+      "exampleTranslation": "Привіт! Як тебе звати?"
     },
     {
       "id": "word-28",
       "front": "Je m'appelle…",
-      "back": "Мене звати…"
+      "back": "Мене звати…",
+      "example": "Je m'appelle Marie.",
+      "exampleTranslation": "Мене звати Марі."
     },
     {
       "id": "word-29",
       "front": "Je vous présente…",
-      "back": "Дозвольте представити вам…"
+      "back": "Дозвольте представити вам…",
+      "example": "Je vous présente mon ami Paul.",
+      "exampleTranslation": "Дозвольте представити вам мого друга Поля."
     },
     {
       "id": "word-30",
       "front": "Enchanté / Enchantée",
-      "back": "радий / рада знайомству."
+      "back": "радий / рада знайомству.",
+      "example": "Bonjour, je m'appelle Anna. Enchantée !",
+      "exampleTranslation": "Добрий день, мене звати Анна. Рада знайомству!"
     },
     {
       "id": "word-31",
       "front": "Ravi / Ravie de faire votre connaissance",
-      "back": "радий / рада знайомству з вами."
+      "back": "радий / рада знайомству з вами.",
+      "example": "Bonjour Monsieur, ravie de faire votre connaissance.",
+      "exampleTranslation": "Добрий день, пане, рада знайомству з вами."
     },
     {
       "id": "word-32",
       "front": "On pourrait se tutoyer ?",
-      "back": "Можливо, перейдемо на «ти»?"
+      "back": "Можливо, перейдемо на «ти»?",
+      "example": "Nous sommes amis. On pourrait se tutoyer ?",
+      "exampleTranslation": "Ми друзі. Можливо, перейдемо на «ти»?"
     },
     {
       "id": "word-33",
       "front": "On se tutoie ?",
-      "back": "Перейдемо на «ти»?"
+      "back": "Перейдемо на «ти»?",
+      "example": "Tu peux dire « tu ». On se tutoie ?",
+      "exampleTranslation": "Можеш говорити «ти». Перейдемо на «ти»?"
     },
     {
       "id": "word-34",
       "front": "On se dit tu ?",
-      "back": "Будемо звертатися одне до одного на «ти»?"
+      "back": "Будемо звертатися одне до одного на «ти»?",
+      "example": "On est amis maintenant. On se dit tu ?",
+      "exampleTranslation": "Тепер ми друзі. Будемо звертатися одне до одного на «ти»?"
     }
   ]
 }
