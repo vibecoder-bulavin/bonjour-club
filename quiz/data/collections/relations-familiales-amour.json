@@ -1,0 +1,415 @@
+{
+  "id": "relations-familiales-amour",
+  "title": "Les relations familiales et l’amour",
+  "level": "B1",
+  "description": "Лексика про сім’ю, кохання, етапи життя та людські стосунки.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’adolescence (f.)",
+      "back": "підлітковий вік",
+      "example": "L’adolescence est une période importante de la vie.",
+      "exampleTranslation": "Підлітковий вік — важливий період життя."
+    },
+    {
+      "id": "word-02",
+      "front": "Les anciens = les aînés",
+      "back": "люди старшого віку, старше покоління",
+      "example": "Il est important de respecter les anciens.",
+      "exampleTranslation": "Важливо поважати людей старшого покоління."
+    },
+    {
+      "id": "word-03",
+      "front": "L’enfance (f.)",
+      "back": "дитинство",
+      "example": "J’ai passé mon enfance dans un petit village.",
+      "exampleTranslation": "Я провела своє дитинство в маленькому селі."
+    },
+    {
+      "id": "word-04",
+      "front": "La génération",
+      "back": "покоління",
+      "example": "Chaque génération a ses propres habitudes.",
+      "exampleTranslation": "Кожне покоління має свої звички."
+    },
+    {
+      "id": "word-05",
+      "front": "Grandir",
+      "back": "дорослішати, рости",
+      "example": "Les enfants grandissent très vite.",
+      "exampleTranslation": "Діти дуже швидко ростуть."
+    },
+    {
+      "id": "word-06",
+      "front": "La maison de retraite",
+      "back": "будинок для людей похилого віку",
+      "example": "Ma grand-mère travaille dans une maison de retraite.",
+      "exampleTranslation": "Моя бабуся працює в будинку для людей похилого віку."
+    },
+    {
+      "id": "word-07",
+      "front": "Naître",
+      "back": "народжуватися",
+      "example": "Je suis née en Ukraine.",
+      "exampleTranslation": "Я народилася в Україні."
+    },
+    {
+      "id": "word-08",
+      "front": "L’âme sœur (f.)",
+      "back": "споріднена душа",
+      "example": "Elle pense avoir trouvé son âme sœur.",
+      "exampleTranslation": "Вона думає, що знайшла свою споріднену душу."
+    },
+    {
+      "id": "word-09",
+      "front": "(Tomber) amoureux / amoureuse",
+      "back": "закохатися / бути закоханим",
+      "example": "Il est tombé amoureux de sa collègue.",
+      "exampleTranslation": "Він закохався у свою колегу."
+    },
+    {
+      "id": "word-10",
+      "front": "Être aimé(e)",
+      "back": "бути коханим / коханою",
+      "example": "Tout le monde veut être aimé.",
+      "exampleTranslation": "Кожен хоче бути коханим."
+    },
+    {
+      "id": "word-11",
+      "front": "Être romantique",
+      "back": "бути романтичним",
+      "example": "Mon mari est très romantique.",
+      "exampleTranslation": "Мій чоловік дуже романтичний."
+    },
+    {
+      "id": "word-12",
+      "front": "Être fleur bleue",
+      "back": "бути дуже сентиментальним, романтичним",
+      "example": "Elle est très fleur bleue : elle adore les histoires d’amour.",
+      "exampleTranslation": "Вона дуже сентиментальна: обожнює історії кохання."
+    },
+    {
+      "id": "word-13",
+      "front": "Les histoires de cœur",
+      "back": "любовні історії, сердечні справи",
+      "example": "Elle aime parler de ses histoires de cœur.",
+      "exampleTranslation": "Вона любить розповідати про свої любовні історії."
+    },
+    {
+      "id": "word-14",
+      "front": "S’amouracher de quelqu’un",
+      "back": "закохатися в когось (часто легковажно або раптово)",
+      "example": "Il s’est amouraché d’une actrice célèbre.",
+      "exampleTranslation": "Він закохався у відому акторку."
+    },
+    {
+      "id": "word-15",
+      "front": "(Se) séduire",
+      "back": "спокушати, приваблювати; подобатися одне одному",
+      "example": "Ils essaient de se séduire depuis leur première rencontre.",
+      "exampleTranslation": "Вони намагаються сподобатися одне одному з першої зустрічі."
+    },
+    {
+      "id": "word-16",
+      "front": "Trouver l’amour",
+      "back": "знайти кохання",
+      "example": "Elle espère trouver l’amour un jour.",
+      "exampleTranslation": "Вона сподівається одного дня знайти кохання."
+    },
+    {
+      "id": "word-17",
+      "front": "L’arrière-petit-fils",
+      "back": "правнук",
+      "example": "Mon arrière-petit-fils a trois ans.",
+      "exampleTranslation": "Моєму правнуку три роки."
+    },
+    {
+      "id": "word-18",
+      "front": "L’arrière-petite-fille",
+      "back": "правнучка",
+      "example": "Mon arrière-petite-fille habite à Paris.",
+      "exampleTranslation": "Моя правнучка живе в Парижі."
+    },
+    {
+      "id": "word-19",
+      "front": "Les arrière-petits-enfants",
+      "back": "правнуки",
+      "example": "Ils ont quatre arrière-petits-enfants.",
+      "exampleTranslation": "У них четверо правнуків."
+    },
+    {
+      "id": "word-20",
+      "front": "Le beau-père",
+      "back": "вітчим / тесть / свекор",
+      "example": "Mon beau-père habite à Lyon.",
+      "exampleTranslation": "Мій тесть / свекор живе в Ліоні."
+    },
+    {
+      "id": "word-21",
+      "front": "La belle-mère",
+      "back": "мачуха / теща / свекруха",
+      "example": "Je vais dîner chez ma belle-mère dimanche.",
+      "exampleTranslation": "У неділю я йду на вечерю до своєї тещі / свекрухи."
+    },
+    {
+      "id": "word-22",
+      "front": "La belle-famille",
+      "back": "родичі чоловіка або дружини",
+      "example": "Je m’entends très bien avec ma belle-famille.",
+      "exampleTranslation": "Я дуже добре ладнаю з родичами свого чоловіка."
+    },
+    {
+      "id": "word-23",
+      "front": "Le cousin / la cousine",
+      "back": "двоюрідний брат / двоюрідна сестра",
+      "example": "Ma cousine vient nous rendre visite ce week-end.",
+      "exampleTranslation": "Моя двоюрідна сестра приїде до нас у гості на вихідних."
+    },
+    {
+      "id": "word-24",
+      "front": "Le frère",
+      "back": "брат",
+      "example": "Mon frère est plus jeune que moi.",
+      "exampleTranslation": "Мій брат молодший за мене."
+    },
+    {
+      "id": "word-25",
+      "front": "La sœur",
+      "back": "сестра",
+      "example": "Ma sœur et moi avons beaucoup de points communs.",
+      "exampleTranslation": "Ми з сестрою маємо багато спільного."
+    },
+    {
+      "id": "word-26",
+      "front": "La fratrie",
+      "back": "усі брати й сестри в сім'ї",
+      "example": "Dans notre fratrie, nous sommes trois.",
+      "exampleTranslation": "У нашій сім'ї троє дітей."
+    },
+    {
+      "id": "word-27",
+      "front": "Le gendre",
+      "back": "зять",
+      "example": "Le gendre de mes voisins est médecin.",
+      "exampleTranslation": "Зять моїх сусідів — лікар."
+    },
+    {
+      "id": "word-28",
+      "front": "La belle-fille",
+      "back": "невістка / падчерка",
+      "example": "Ma belle-fille vient passer les vacances avec nous.",
+      "exampleTranslation": "Моя невістка приїде провести з нами канікули."
+    },
+    {
+      "id": "word-29",
+      "front": "La grand-mère = la mamie",
+      "back": "бабуся",
+      "example": "Ma mamie prépare toujours de délicieux gâteaux.",
+      "exampleTranslation": "Моя бабуся завжди готує смачні торти."
+    },
+    {
+      "id": "word-30",
+      "front": "Le grand-père = le papi",
+      "back": "дідусь",
+      "example": "Mon papi aime raconter des histoires de son enfance.",
+      "exampleTranslation": "Мій дідусь любить розповідати історії зі свого дитинства."
+    },
+    {
+      "id": "word-31",
+      "front": "Les grands-parents",
+      "back": "бабуся й дідусь",
+      "example": "Je passe souvent les vacances chez mes grands-parents.",
+      "exampleTranslation": "Я часто проводжу канікули у бабусі й дідуся."
+    },
+    {
+      "id": "word-32",
+      "front": "Le neveu",
+      "back": "племінник",
+      "example": "Mon neveu va à l’école primaire.",
+      "exampleTranslation": "Мій племінник ходить до початкової школи."
+    },
+    {
+      "id": "word-33",
+      "front": "La nièce",
+      "back": "племінниця",
+      "example": "Ma nièce adore dessiner.",
+      "exampleTranslation": "Моя племінниця обожнює малювати."
+    },
+    {
+      "id": "word-34",
+      "front": "L’oncle (m.)",
+      "back": "дядько",
+      "example": "Mon oncle habite dans une autre ville.",
+      "exampleTranslation": "Мій дядько живе в іншому місті."
+    },
+    {
+      "id": "word-35",
+      "front": "La tante",
+      "back": "тітка",
+      "example": "Ma tante m’appelle tous les dimanches.",
+      "exampleTranslation": "Моя тітка телефонує мені щонеділі."
+    },
+    {
+      "id": "word-36",
+      "front": "Le petit-fils",
+      "back": "онук",
+      "example": "Le petit-fils de Marie a cinq ans.",
+      "exampleTranslation": "Онуку Марі п'ять років."
+    },
+    {
+      "id": "word-37",
+      "front": "La petite-fille",
+      "back": "онука",
+      "example": "Sa petite-fille adore passer du temps avec lui.",
+      "exampleTranslation": "Його онука обожнює проводити час із ним."
+    },
+    {
+      "id": "word-38",
+      "front": "Les petits-enfants",
+      "back": "онуки",
+      "example": "Mes grands-parents ont trois petits-enfants.",
+      "exampleTranslation": "У моїх бабусі й дідуся троє онуків."
+    },
+    {
+      "id": "word-39",
+      "front": "Le divorce",
+      "back": "розлучення",
+      "example": "Le divorce de ses parents a été difficile pour lui.",
+      "exampleTranslation": "Розлучення його батьків було для нього складним."
+    },
+    {
+      "id": "word-40",
+      "front": "Être seul(e)",
+      "back": "бути самотнім / самотньою",
+      "example": "Elle préfère être seule le soir.",
+      "exampleTranslation": "Вона воліє бути сама ввечері."
+    },
+    {
+      "id": "word-41",
+      "front": "Être en couple",
+      "back": "бути в парі, мати стосунки",
+      "example": "Ils sont en couple depuis trois ans.",
+      "exampleTranslation": "Вони разом уже три роки."
+    },
+    {
+      "id": "word-42",
+      "front": "La famille nombreuse",
+      "back": "багатодітна сім'я",
+      "example": "Elle vient d’une famille nombreuse.",
+      "exampleTranslation": "Вона походить із багатодітної сім'ї."
+    },
+    {
+      "id": "word-43",
+      "front": "Se fiancer",
+      "back": "заручитися",
+      "example": "Ils vont se fiancer cet été.",
+      "exampleTranslation": "Вони збираються заручитися цього літа."
+    },
+    {
+      "id": "word-44",
+      "front": "Se marier",
+      "back": "одружитися, вийти заміж",
+      "example": "Ils veulent se marier l’année prochaine.",
+      "exampleTranslation": "Вони хочуть одружитися наступного року."
+    },
+    {
+      "id": "word-45",
+      "front": "La séparation",
+      "back": "розставання, розлучення",
+      "example": "Après leur séparation, ils sont restés amis.",
+      "exampleTranslation": "Після розставання вони залишилися друзями."
+    },
+    {
+      "id": "word-46",
+      "front": "Tomber enceinte",
+      "back": "завагітніти",
+      "example": "Elle est tombée enceinte à l’âge de trente ans.",
+      "exampleTranslation": "Вона завагітніла у тридцять років."
+    },
+    {
+      "id": "word-47",
+      "front": "Être enceinte",
+      "back": "бути вагітною",
+      "example": "Ma sœur est enceinte de quatre mois.",
+      "exampleTranslation": "Моя сестра на четвертому місяці вагітності."
+    },
+    {
+      "id": "word-48",
+      "front": "Attachant(e)",
+      "back": "милий, привабливий, той, до кого прив'язуєшся",
+      "example": "C’est une personne très attachante.",
+      "exampleTranslation": "Це людина, до якої дуже прив'язуєшся."
+    },
+    {
+      "id": "word-49",
+      "front": "Débattre",
+      "back": "дискутувати, обговорювати",
+      "example": "Nous aimons débattre de sujets importants.",
+      "exampleTranslation": "Ми любимо дискутувати на важливі теми."
+    },
+    {
+      "id": "word-50",
+      "front": "L’échec (m.)",
+      "back": "невдача, провал",
+      "example": "Il a connu plusieurs échecs avant de réussir.",
+      "exampleTranslation": "Він зазнав кількох невдач, перш ніж досягти успіху."
+    },
+    {
+      "id": "word-51",
+      "front": "Jaloux / jalouse",
+      "back": "ревнивий / ревнива",
+      "example": "Il est très jaloux quand sa copine parle avec d’autres hommes.",
+      "exampleTranslation": "Він дуже ревнує, коли його дівчина розмовляє з іншими чоловіками."
+    },
+    {
+      "id": "word-52",
+      "front": "Juger",
+      "back": "судити, оцінювати",
+      "example": "Il ne faut pas juger les gens sur leur apparence.",
+      "exampleTranslation": "Не варто судити людей за їхньою зовнішністю."
+    },
+    {
+      "id": "word-53",
+      "front": "La passion",
+      "back": "пристрасть",
+      "example": "La danse est sa plus grande passion.",
+      "exampleTranslation": "Танці — його найбільша пристрасть."
+    },
+    {
+      "id": "word-54",
+      "front": "Ravi(e)",
+      "back": "дуже радий / рада",
+      "example": "Je suis ravie de faire votre connaissance !",
+      "exampleTranslation": "Я дуже рада з вами познайомитися!"
+    },
+    {
+      "id": "word-55",
+      "front": "Remonter le moral",
+      "back": "підбадьорити, покращити настрій",
+      "example": "Mes amis essaient toujours de me remonter le moral.",
+      "exampleTranslation": "Мої друзі завжди намагаються мене підбадьорити."
+    },
+    {
+      "id": "word-56",
+      "front": "Se remettre",
+      "back": "оговтатися, прийти до тями, одужати",
+      "example": "Elle a besoin de temps pour se remettre de cette séparation.",
+      "exampleTranslation": "Їй потрібен час, щоб оговтатися після цього розставання."
+    },
+    {
+      "id": "word-57",
+      "front": "(Se) trahir",
+      "back": "зраджувати; зрадити одне одного",
+      "example": "Ils se sont trahis et ont perdu confiance l’un en l’autre.",
+      "exampleTranslation": "Вони зрадили одне одного й втратили довіру."
+    },
+    {
+      "id": "word-58",
+      "front": "Voyeur / voyeuse",
+      "back": "підглядач / підглядачка; людина, яка любить спостерігати за чужим особистим життям",
+      "example": "Il est considéré comme un voyeur parce qu’il observe constamment ses voisins.",
+      "exampleTranslation": "Його вважають підглядачем, бо він постійно спостерігає за сусідами."
+    }
+  ]
+}
