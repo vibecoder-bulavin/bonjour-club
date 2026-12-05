@@ -24,16 +24,258 @@
     }
   ],
   "examples": [
-    {"fr":"Il pleuvait quand je suis sortie.","uk":"Йшов дощ, коли я вийшла."},
-    {"fr":"Quand j’étais petite, je lisais beaucoup.","uk":"Коли я була маленькою, я багато читала."},
-    {"fr":"Soudain, le téléphone a sonné.","uk":"Раптом задзвонив телефон."}
+    {
+      "fr": "Il pleuvait quand je suis sortie.",
+      "uk": "Йшов дощ, коли я вийшла."
+    },
+    {
+      "fr": "Quand j’étais petite, je lisais beaucoup.",
+      "uk": "Коли я була маленькою, я багато читала."
+    },
+    {
+      "fr": "Soudain, le téléphone a sonné.",
+      "uk": "Раптом задзвонив телефон."
+    }
   ],
   "exercises": [
-    {"type":"choice","prompt":"Quand j’étais enfant, je ___ au parc tous les jours.","answer":"jouais","explanation":"Повторювана звичка в минулому: imparfait.","options":["jouais","ai joué","joue"]},
-    {"type":"complete","prompt":"Il ___ quand nous sommes arrivés. (pleuvoir)","answer":"pleuvait","explanation":"Дощ створює фонову ситуацію: imparfait."},
-    {"type":"conjugation","prompt":"Hier, elle ___ (partir).","answer":"est partie","explanation":"Partir використовує être; жіночий рід: partie."},
-    {"type":"order","prompt":"Remets dans l'ordre :","answer":"J'étudiais quand il a téléphoné","explanation":"Тривала дія у imparfait + подія у passé composé.","words":["quand","J'étudiais","il","a téléphoné"]},
-    {"type":"correct","prompt":"Corrige : Tous les étés, nous sommes allés à la mer.","answer":"Tous les étés, nous allions à la mer","explanation":"Для регулярної звички в минулому використовуємо imparfait."},
-    {"type":"translation","prompt":"Переклади: «Я читала, коли він прийшов».","answer":"Je lisais quand il est arrivé","explanation":"Lire є фоновою дією (imparfait), arrivée є завершеною подією."}
+    {
+      "type": "choice",
+      "prompt": "Quand j’étais enfant, je ___ au parc tous les jours.",
+      "answer": "jouais",
+      "explanation": "Повторювана звичка в минулому: imparfait.",
+      "options": [
+        "jouais",
+        "ai joué",
+        "joue"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Il ___ quand nous sommes arrivés. (pleuvoir)",
+      "answer": "pleuvait",
+      "explanation": "Дощ створює фонову ситуацію: imparfait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Hier, elle ___ (partir).",
+      "answer": "est partie",
+      "explanation": "Partir використовує être; жіночий рід: partie."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "J'étudiais quand il a téléphoné",
+      "explanation": "Тривала дія у imparfait + подія у passé composé.",
+      "words": [
+        "quand",
+        "J'étudiais",
+        "il",
+        "a téléphoné"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Tous les étés, nous sommes allés à la mer.",
+      "answer": "Tous les étés, nous allions à la mer",
+      "explanation": "Для регулярної звички в минулому використовуємо imparfait."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я читала, коли він прийшов».",
+      "answer": "Je lisais quand il est arrivé",
+      "explanation": "Lire є фоновою дією (imparfait), arrivée є завершеною подією."
+    },
+    {
+      "type": "choice",
+      "prompt": "Pendant que je ___, le téléphone a sonné.",
+      "answer": "dormais",
+      "explanation": "Action en cours en arrière-plan: imparfait.",
+      "options": [
+        "dormais",
+        "ai dormi",
+        "dormirai"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Soudain, elle ___ la porte.",
+      "answer": "a ouvert",
+      "explanation": "Événement ponctuel et achevé: passé composé.",
+      "options": [
+        "ouvrait",
+        "a ouvert",
+        "ouvre"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Tous les dimanches, nous ___ chez nos grands-parents.",
+      "answer": "allions",
+      "explanation": "Habitude passée: imparfait.",
+      "options": [
+        "sommes allés",
+        "allions",
+        "irons"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Il ___ beau quand nous sommes sortis. (faire)",
+      "answer": "faisait",
+      "explanation": "Description du contexte: imparfait."
+    },
+    {
+      "type": "complete",
+      "prompt": "Hier, je ___ une lettre. (recevoir)",
+      "answer": "ai reçu",
+      "explanation": "Événement achevé: passé composé."
+    },
+    {
+      "type": "complete",
+      "prompt": "Elle ___ quand je suis entré. (lire)",
+      "answer": "lisait",
+      "explanation": "Action en cours interrompue: imparfait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Quand il était petit, il ___ (avoir) peur.",
+      "answer": "avait",
+      "explanation": "Avoir à l’imparfait: il avait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Tout à coup, ils ___ (décider) de partir.",
+      "answer": "ont décidé",
+      "explanation": "Événement ponctuel: passé composé."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Nous ___ (regarder) la télé quand tu as appelé.",
+      "answer": "regardions",
+      "explanation": "Action en cours: imparfait."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je marchais quand il a commencé à pleuvoir",
+      "explanation": "Action de fond + événement qui survient.",
+      "words": [
+        "quand",
+        "marchais",
+        "à pleuvoir",
+        "Je",
+        "a commencé",
+        "il"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Il faisait froid et le vent soufflait",
+      "explanation": "Deux descriptions à l’imparfait.",
+      "words": [
+        "soufflait",
+        "Il",
+        "et",
+        "faisait froid",
+        "le vent"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Soudain, le chien a couru vers moi",
+      "explanation": "Événement soudain au passé composé.",
+      "words": [
+        "vers moi",
+        "a couru",
+        "Soudain",
+        "le chien"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Quand j'étais jeune, j'ai jouais au tennis.",
+      "answer": "Quand j'étais jeune, je jouais au tennis",
+      "explanation": "Звичка в минулому: imparfait, не passé composé."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Hier, pendant que je cuisinais, Paul arrivait.",
+      "answer": "Hier, pendant que je cuisinais, Paul est arrivé",
+      "explanation": "Подія, що перериває фонову дію, зазвичай passé composé."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Tous les jours, elle a pris le bus pour aller à l'école.",
+      "answer": "Tous les jours, elle prenait le bus pour aller à l'école",
+      "explanation": "Регулярна звичка в минулому: imparfait."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Коли я прийшла, він спав».",
+      "answer": "Quand je suis arrivée, il dormait",
+      "explanation": "Arrivée: завершена подія; dormait: дія в процесі.",
+      "acceptedAnswers": [
+        "Quand je suis arrivé, il dormait"
+      ]
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Раніше ми жили в Ліоні».",
+      "answer": "Avant, nous habitions à Lyon",
+      "explanation": "Тривалий стан/ситуація в минулому: imparfait."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Раптом почався дощ».",
+      "answer": "Soudain, il s'est mis à pleuvoir",
+      "explanation": "Подія, що почалася раптово: passé composé."
+    },
+    {
+      "type": "transform",
+      "prompt": "Постав дію у passé composé: Chaque été, nous visitions la Bretagne.",
+      "answer": "L'été dernier, nous avons visité la Bretagne",
+      "explanation": "Зміна контексту на одну завершену подорож вимагає passé composé."
+    },
+    {
+      "type": "transform",
+      "prompt": "Додай фонову дію: Le facteur a sonné. (je / prendre une douche)",
+      "answer": "Je prenais une douche quand le facteur a sonné",
+      "explanation": "Imparfait для дії в процесі; passé composé для події."
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни маркер звички на одноразову подію: D'habitude, il rentrait à 18 h.",
+      "answer": "Hier, il est rentré à 18 h",
+      "explanation": "Одноразова завершена подія: passé composé."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Il ___ (être) tard et les enfants ___ (dormir) quand quelqu'un ___ (frapper) à la porte.",
+      "answer": "était / dormaient / a frappé",
+      "explanation": "Дві фонові ситуації в imparfait, подія в passé composé.",
+      "acceptedAnswers": [
+        "était, dormaient, a frappé"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Chaque matin, elle ___ (boire) un café, mais hier elle ___ (partir) sans déjeuner.",
+      "answer": "buvait / est partie",
+      "explanation": "Звичка: imparfait; одноразова дія: passé composé.",
+      "acceptedAnswers": [
+        "buvait, est partie"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Nous ___ (marcher) dans la rue quand nous ___ (rencontrer) notre professeur.",
+      "answer": "marchions / avons rencontré",
+      "explanation": "Тривала дія + подія, що сталася під час неї.",
+      "acceptedAnswers": [
+        "marchions, avons rencontré"
+      ]
+    }
   ]
 }
