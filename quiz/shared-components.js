@@ -1,12 +1,9 @@
 class BonjourHeader extends HTMLElement {
  connectedCallback() {
-  this.innerHTML='<header class="top"><a class="brand" href="/quiz/"><span class="mark">B</span><span>Bonjour Club</span></a><a class="back" href="/">← Français avec Vlada</a></header>';
+  const g=location.pathname.startsWith('/grammar');
+  this.innerHTML='<style>.bc-top{height:72px;background:#fff;border-bottom:1px solid #e4e9f4;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1120px)/2));position:sticky;top:0;z-index:20;gap:18px}.bc-brand{display:flex;align-items:center;gap:11px;color:#061685;font:900 19px Montserrat,Arial;text-decoration:none;white-space:nowrap}.bc-mark{width:36px;height:36px;border-radius:11px;background:#061685;color:#fff;display:grid;place-items:center;font-size:23px}.bc-nav{display:flex;gap:6px}.bc-nav a{padding:9px 13px;border-radius:99px;color:#061685;text-decoration:none;font:800 12px Montserrat;border:1px solid transparent}.bc-nav a.active{background:#D0E6FD;border-color:#c3ddf8}.bc-back{border:1px solid #e4e9f4;border-radius:99px;background:white;padding:9px 15px;color:#061685;font:700 12px Montserrat;text-decoration:none;white-space:nowrap}@media(max-width:680px){.bc-top{height:auto;min-height:64px;flex-wrap:wrap;padding:10px 16px;gap:8px}.bc-brand{font-size:16px}.bc-mark{width:32px;height:32px}.bc-nav{order:3;width:100%;justify-content:center}.bc-nav a{padding:8px 18px}.bc-back{font-size:11px;padding:8px 10px}}</style><header class="bc-top"><a class="bc-brand" href="/quiz/"><span class="bc-mark">B</span><span>Bonjour Club</span></a><nav class="bc-nav" aria-label="Навігація Bonjour Club"><a href="/quiz/" class="'+(g?'':'active')+'">Vocabulaire</a><a href="/grammar/" class="'+(g?'active':'')+'">Grammaire</a></nav><a class="bc-back" href="/">← Français avec Vlada</a></header>';
  }
 }
-class BonjourFooter extends HTMLElement {
- connectedCallback() {
-  this.innerHTML='<p class="footnote">© 2026 Français avec Vlada · Bonjour Club</p>';
- }
-}
+class BonjourFooter extends HTMLElement {connectedCallback(){this.innerHTML='<p class="footnote">© 2026 Français avec Vlada · Bonjour Club</p>';}}
 if(!customElements.get('bonjour-header'))customElements.define('bonjour-header',BonjourHeader);
 if(!customElements.get('bonjour-footer'))customElements.define('bonjour-footer',BonjourFooter);
