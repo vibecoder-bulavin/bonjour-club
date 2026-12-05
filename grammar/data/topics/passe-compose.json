@@ -1,0 +1,75 @@
+{
+  "id": "passe-compose",
+  "level": "A2",
+  "title": "Le passé composé",
+  "description": "Минулий завершений час: допоміжне дієслово, participe passé та узгодження.",
+  "rules": [
+    "Passé composé описує завершену дію в минулому.",
+    "Більшість дієслів утворюють час з avoir; частина дієслів руху та зворотні дієслова використовують être.",
+    "З être participe passé узгоджується з підметом у роді й числі."
+  ],
+  "formula": "SUJET + AVOIR / ÊTRE au présent + PARTICIPE PASSÉ",
+  "examples": [
+    {
+      "fr": "J’ai regardé un film.",
+      "uk": "Я подивилася фільм."
+    },
+    {
+      "fr": "Elle est arrivée tôt.",
+      "uk": "Вона приїхала рано."
+    },
+    {
+      "fr": "Nous avons fini le travail.",
+      "uk": "Ми закінчили роботу."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Hier, nous ___ un musée.",
+      "answer": "avons visité",
+      "explanation": "Visiter утворює passé composé з avoir.",
+      "options": [
+        "avons visité",
+        "sommes visité",
+        "visitons"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Elle est ___ à huit heures. (arriver)",
+      "answer": "arrivée",
+      "explanation": "З être participe passé узгоджується з жіночим підметом."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Tu ___ tes devoirs. (finir)",
+      "answer": "as fini",
+      "explanation": "Avoir у формі tu + participe passé fini."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Nous avons mangé ensemble",
+      "explanation": "Підмет + avoir + participe passé + обставина.",
+      "words": [
+        "avons",
+        "Nous",
+        "mangé",
+        "ensemble"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Ils sont allé au cinéma.",
+      "answer": "Ils sont allés au cinéma",
+      "explanation": "З ils participe passé узгоджується в чоловічому роді множини."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вона купила книжку».",
+      "answer": "Elle a acheté un livre",
+      "explanation": "Acheter використовує avoir; participe passé: acheté."
+    }
+  ]
+}
