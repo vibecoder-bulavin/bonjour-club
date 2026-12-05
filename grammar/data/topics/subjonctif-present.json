@@ -24,16 +24,251 @@
     }
   ],
   "examples": [
-    {"fr":"Il faut que tu sois à l’heure.","uk":"Треба, щоб ти був/була вчасно."},
-    {"fr":"Je veux qu’elle vienne.","uk":"Я хочу, щоб вона прийшла."},
-    {"fr":"Nous sommes contents que vous puissiez venir.","uk":"Ми раді, що ви можете прийти."}
+    {
+      "fr": "Il faut que tu sois à l’heure.",
+      "uk": "Треба, щоб ти був/була вчасно."
+    },
+    {
+      "fr": "Je veux qu’elle vienne.",
+      "uk": "Я хочу, щоб вона прийшла."
+    },
+    {
+      "fr": "Nous sommes contents que vous puissiez venir.",
+      "uk": "Ми раді, що ви можете прийти."
+    }
   ],
   "exercises": [
-    {"type":"choice","prompt":"Il faut que tu ___ tes devoirs.","answer":"fasses","explanation":"Після il faut que вживаємо subjonctif: faire → tu fasses.","options":["fasses","fais","feras"]},
-    {"type":"complete","prompt":"Je souhaite qu’il ___ demain. (venir)","answer":"vienne","explanation":"Venir у subjonctif présent: qu’il vienne."},
-    {"type":"conjugation","prompt":"Il faut que nous ___ prêts. (être)","answer":"soyons","explanation":"Être: que nous soyons."},
-    {"type":"order","prompt":"Remets dans l'ordre :","answer":"Je veux que tu viennes","explanation":"Вираз бажання + que + підмет + subjonctif.","words":["que","viennes","Je veux","tu"]},
-    {"type":"correct","prompt":"Corrige : Il faut que vous êtes prudents.","answer":"Il faut que vous soyez prudents","explanation":"Після il faut que потрібен subjonctif: soyez."},
-    {"type":"translation","prompt":"Переклади: «Я хочу, щоб ти прийшов».","answer":"Je veux que tu viennes","explanation":"Après je veux que, on utilise le subjonctif."}
+    {
+      "type": "choice",
+      "prompt": "Il faut que tu ___ tes devoirs.",
+      "answer": "fasses",
+      "explanation": "Після il faut que вживаємо subjonctif: faire → tu fasses.",
+      "options": [
+        "fasses",
+        "fais",
+        "feras"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Je souhaite qu’il ___ demain. (venir)",
+      "answer": "vienne",
+      "explanation": "Venir у subjonctif présent: qu’il vienne."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Il faut que nous ___ prêts. (être)",
+      "answer": "soyons",
+      "explanation": "Être: que nous soyons."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je veux que tu viennes",
+      "explanation": "Вираз бажання + que + підмет + subjonctif.",
+      "words": [
+        "que",
+        "viennes",
+        "Je veux",
+        "tu"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Il faut que vous êtes prudents.",
+      "answer": "Il faut que vous soyez prudents",
+      "explanation": "Після il faut que потрібен subjonctif: soyez."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я хочу, щоб ти прийшов».",
+      "answer": "Je veux que tu viennes",
+      "explanation": "Après je veux que, on utilise le subjonctif."
+    },
+    {
+      "type": "choice",
+      "prompt": "Je doute qu'il ___ la vérité.",
+      "answer": "dise",
+      "explanation": "Douter que виражає сумнів і вимагає subjonctif.",
+      "options": [
+        "dit",
+        "dise",
+        "dira"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Il est important que vous ___ à l'heure.",
+      "answer": "soyez",
+      "explanation": "Il est important que + subjonctif.",
+      "options": [
+        "êtes",
+        "soyez",
+        "serez"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Je suis contente que tu ___ venir.",
+      "answer": "puisses",
+      "explanation": "Pouvoir у subjonctif: puisses.",
+      "options": [
+        "peux",
+        "puisses",
+        "pourras"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Il faut que nous ___ plus tôt. (partir)",
+      "answer": "partions",
+      "explanation": "Partir: que nous partions."
+    },
+    {
+      "type": "complete",
+      "prompt": "Je préfère qu'elle ___ avec nous. (venir)",
+      "answer": "vienne",
+      "explanation": "Venir: qu’elle vienne."
+    },
+    {
+      "type": "complete",
+      "prompt": "Bien qu'il ___ fatigué, il continue. (être)",
+      "answer": "soit",
+      "explanation": "Être: qu’il soit."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Il est nécessaire que tu ___ (faire) un effort.",
+      "answer": "fasses",
+      "explanation": "Faire: que tu fasses."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Je souhaite que vous ___ (avoir) plus de temps.",
+      "answer": "ayez",
+      "explanation": "Avoir: que vous ayez."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Il faut qu'ils ___ (aller) chez le médecin.",
+      "answer": "aillent",
+      "explanation": "Aller: qu’ils aillent."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je veux que tu réussisses",
+      "explanation": "Vouloir que + sujet + subjonctif.",
+      "words": [
+        "réussisses",
+        "Je veux",
+        "tu",
+        "que"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Il faut que nous prenions le train",
+      "explanation": "Il faut que + sujet + subjonctif.",
+      "words": [
+        "prenions",
+        "que",
+        "le train",
+        "Il faut",
+        "nous"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je suis ravie que vous soyez là",
+      "explanation": "Émotion + que + subjonctif.",
+      "words": [
+        "soyez",
+        "Je suis ravie",
+        "là",
+        "que",
+        "vous"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Je veux que tu viens demain.",
+      "answer": "Je veux que tu viennes demain",
+      "explanation": "Après je veux que, on emploie le subjonctif."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Il est possible qu'elle a raison.",
+      "answer": "Il est possible qu'elle ait raison",
+      "explanation": "Il est possible que + subjonctif: ait."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Bien que nous sommes en retard, continuons.",
+      "answer": "Bien que nous soyons en retard, continuons",
+      "explanation": "Bien que est suivi du subjonctif."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Важливо, щоб ви були тут».",
+      "answer": "Il est important que vous soyez ici",
+      "explanation": "Il est important que + subjonctif."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я сумніваюся, що він знає відповідь».",
+      "answer": "Je doute qu'il connaisse la réponse",
+      "explanation": "Douter que + subjonctif; connaître → connaisse."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я рада, що ти можеш прийти».",
+      "answer": "Je suis contente que tu puisses venir",
+      "explanation": "Émotion + que + subjonctif."
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни indicatif на subjonctif: Tu viens. → Je souhaite que...",
+      "answer": "Je souhaite que tu viennes",
+      "explanation": "Après souhaiter que, utiliser le subjonctif."
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни il на nous: Il faut qu'il fasse attention.",
+      "answer": "Il faut que nous fassions attention",
+      "explanation": "Faire: que nous fassions."
+    },
+    {
+      "type": "transform",
+      "prompt": "Побудуй речення з сумнівом: Elle est là. → Je doute que...",
+      "answer": "Je doute qu'elle soit là",
+      "explanation": "Douter que + subjonctif de être: soit."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Je veux que tu ___ (être) honnête et que tu ___ (dire) la vérité.",
+      "answer": "sois / dises",
+      "explanation": "Être → sois; dire → dises.",
+      "acceptedAnswers": [
+        "sois, dises"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Il est possible qu'ils ___ (avoir) raison, mais je préfère qu'ils ___ (attendre).",
+      "answer": "aient / attendent",
+      "explanation": "Avoir → aient; attendre → attendent."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Bien que nous ___ (être) fatigués, il faut que nous ___ (finir) ce travail.",
+      "answer": "soyons / finissions",
+      "explanation": "Bien que + subjonctif; il faut que + subjonctif.",
+      "acceptedAnswers": [
+        "soyons, finissions"
+      ]
+    }
   ]
 }
