@@ -37,9 +37,9 @@
     },
     {
       "type": "complete",
-      "prompt": "Elle a expliqué qu’elle ___ déjà parti. (être)",
-      "answer": "était",
-      "explanation": "Plus-que-parfait утворюється з imparfait допоміжного дієслова + participe passé."
+      "prompt": "Elle a expliqué qu’elle ___ déjà terminé le travail. (avoir)",
+      "answer": "avait",
+      "explanation": "Plus-que-parfait утворюється з avoir або être в imparfait + participe passé. Тут: elle avait terminé."
     },
     {
       "type": "conjugation",
