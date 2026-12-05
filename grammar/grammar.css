@@ -35,3 +35,15 @@
 .mode-choice:active{transform:translateY(2px);box-shadow:0 1px 0 #06168535}
 .mode-choice:focus-visible{outline:3px solid #ffab4f;outline-offset:4px}
 @media(max-width:520px){.mode-choices{grid-template-columns:1fr;max-width:390px}.mode-choice{min-height:116px;padding:12px 15px}.mode-choice strong{font-size:14px}}
+
+/* Both mode cards start neutral: neither option looks preselected */
+.mode-choice{background:#fff!important;color:var(--blue)!important;border:2px solid #d5def0!important;box-shadow:0 3px 0 #dce4f2!important;cursor:pointer!important}
+.mode-choice-primary,.mode-choice-secondary{background:#fff!important;color:var(--blue)!important}
+.mode-choice-primary .mode-choice-number,.mode-choice-secondary .mode-choice-number{background:#edf3ff!important;color:var(--blue)!important}
+.mode-choice-primary .mode-choice-action,.mode-choice-secondary .mode-choice-action{color:#697797!important}
+.mode-choice:hover,.mode-choice:focus-visible{background:var(--blue)!important;color:#fff!important;border-color:var(--blue)!important;transform:translateY(-4px)!important;box-shadow:0 7px 0 #06168530,0 13px 24px #06168524!important}
+.mode-choice:hover .mode-choice-number,.mode-choice:focus-visible .mode-choice-number{background:#fff!important;color:var(--blue)!important}
+.mode-choice:hover .mode-choice-action,.mode-choice:focus-visible .mode-choice-action{color:#dce7ff!important}
+.mode-choice:hover .mode-choice-arrow,.mode-choice:focus-visible .mode-choice-arrow{transform:translateX(5px)!important}
+.mode-choice:active{transform:translateY(1px)!important;box-shadow:0 1px 0 #06168530!important}
+#backToModes,#backToSummaryModes{cursor:pointer}
