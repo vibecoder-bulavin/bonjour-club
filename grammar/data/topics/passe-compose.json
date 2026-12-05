@@ -70,6 +70,197 @@
       "prompt": "Переклади: «Вона купила книжку».",
       "answer": "Elle a acheté un livre",
       "explanation": "Acheter використовує avoir; participe passé: acheté."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elles ___ au cinéma.",
+      "answer": "sont allées",
+      "explanation": "Aller утворює passé composé з être; жіночий множина.",
+      "options": [
+        "ont allé",
+        "sont allées",
+        "ont allées"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "J'___ un gâteau.",
+      "answer": "ai préparé",
+      "explanation": "Préparer використовує avoir.",
+      "options": [
+        "ai préparé",
+        "suis préparé",
+        "préparais"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Il ___ à huit heures.",
+      "answer": "est arrivé",
+      "explanation": "Arriver використовує être.",
+      "options": [
+        "a arrivé",
+        "est arrivé",
+        "est arrivée"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Nous avons ___ le dîner. (préparer)",
+      "answer": "préparé",
+      "explanation": "Participe passé préparer: préparé."
+    },
+    {
+      "type": "complete",
+      "prompt": "Marie est ___ tôt. (partir)",
+      "answer": "partie",
+      "explanation": "Avec être, accord féminin: partie."
+    },
+    {
+      "type": "complete",
+      "prompt": "Tu as ___ tes clés ? (voir)",
+      "answer": "vu",
+      "explanation": "Participe passé de voir: vu."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Vous ___ (prendre) le bus.",
+      "answer": "avez pris",
+      "explanation": "Prendre: participe passé pris; auxiliaire avoir."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Ils ___ (sortir) hier soir.",
+      "answer": "sont sortis",
+      "explanation": "Sortir intransitif ici prend être; accord pluriel."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Elle ___ (faire) ses devoirs.",
+      "answer": "a fait",
+      "explanation": "Faire: participe passé fait; auxiliaire avoir."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Elle a acheté du pain",
+      "explanation": "Sujet + avoir + participe passé + complément.",
+      "words": [
+        "acheté",
+        "Elle",
+        "du pain",
+        "a"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Nous sommes rentrés tard",
+      "explanation": "Sujet + être + participe passé accordé + adverbe.",
+      "words": [
+        "rentrés",
+        "Nous",
+        "tard",
+        "sommes"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "J'ai écrit une lettre",
+      "explanation": "Sujet + avoir + participe passé + complément.",
+      "words": [
+        "une lettre",
+        "écrit",
+        "J'ai"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Elle a arrivée à midi.",
+      "answer": "Elle est arrivée à midi",
+      "explanation": "Arriver prend être au passé composé."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Ils ont finis le travail.",
+      "answer": "Ils ont fini le travail",
+      "explanation": "Participe passé de finir: fini, sans -s avec avoir ici."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Nous sommes allé au marché.",
+      "answer": "Nous sommes allés au marché",
+      "explanation": "Accord avec nous masculin/mixte pluriel: allés."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я побачила цей фільм».",
+      "answer": "J'ai vu ce film",
+      "explanation": "Voir: vu; auxiliaire avoir.",
+      "acceptedAnswers": [
+        "J'ai regardé ce film"
+      ]
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вони приїхали вчора».",
+      "answer": "Ils sont arrivés hier",
+      "explanation": "Arriver + être; accord pluriel.",
+      "acceptedAnswers": [
+        "Elles sont arrivées hier"
+      ]
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вона не купила хліб».",
+      "answer": "Elle n'a pas acheté de pain",
+      "explanation": "Ne ... pas encadre l'auxiliaire; après négation, de pain."
+    },
+    {
+      "type": "transform",
+      "prompt": "Зроби заперечення: Il a compris la question.",
+      "answer": "Il n'a pas compris la question",
+      "explanation": "Ne ... pas encadre l'auxiliaire."
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни elle на ils: Elle est partie tôt.",
+      "answer": "Ils sont partis tôt",
+      "explanation": "Changer le sujet impose l'accord au masculin pluriel."
+    },
+    {
+      "type": "transform",
+      "prompt": "Постав у питання з inversion: Vous avez fini.",
+      "answer": "Avez-vous fini",
+      "explanation": "Inversion sujet-verbe avec auxiliaire."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Hier, nous ___ (visiter) Lyon puis nous ___ (rentrer) tard.",
+      "answer": "avons visité / sommes rentrés",
+      "explanation": "Visiter + avoir; rentrer ici intransitif + être.",
+      "acceptedAnswers": [
+        "avons visité, sommes rentrés"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Léa ___ (se lever) tôt et ___ (prendre) le train.",
+      "answer": "s'est levée / a pris",
+      "explanation": "Verbe pronominal + être avec accord; prendre + avoir.",
+      "acceptedAnswers": [
+        "s'est levée, a pris"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Ils n'___ pas ___ (voir) le message.",
+      "answer": "ont / vu",
+      "explanation": "Négation autour de l'auxiliaire; voir → vu.",
+      "acceptedAnswers": [
+        "ont vu"
+      ]
     }
   ]
 }
