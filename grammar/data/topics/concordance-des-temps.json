@@ -265,11 +265,11 @@
     },
     {
       "type": "cloze",
-      "prompt": "Complète : Il a reconnu qu'il ___ (faire) une erreur et qu'il ne l'___ jamais ___ (oublier).",
-      "answer": "avait fait / oublierait",
-      "explanation": "Попередня дія: plus-que-parfait; подальша перспектива в минулому: conditionnel.",
+      "prompt": "Complète : Il a reconnu qu'il ___ (faire) une erreur et qu'il ne l'___ jamais (oublier).",
+      "answer": "avait fait / avait oublié",
+      "explanation": "Les deux actions sont antérieures au moment où il l'a reconnu : plus-que-parfait.",
       "acceptedAnswers": [
-        "avait fait, oublierait"
+        "avait fait, avait oublié"
       ]
     },
     {
