@@ -1,0 +1,76 @@
+{
+  "id": "concordance-des-temps",
+  "level": "C1",
+  "title": "La concordance des temps",
+  "description": "Узгодження часів у підрядних конструкціях та непрямій мові.",
+  "rules": [
+    "Коли головне дієслово в минулому, час у підрядній частині часто зміщується відповідно до часової перспективи.",
+    "Одночасність у минулому часто передається imparfait; попередня дія часто передається plus-que-parfait.",
+    "Майбутня з погляду минулого дія може передаватися conditionnel présent."
+  ],
+  "formula": "PRÉSENT → PRÉSENT / FUTUR · PASSÉ → IMPARFAIT / PLUS-QUE-PARFAIT / CONDITIONNEL",
+  "examples": [
+    {
+      "fr": "Elle dit qu’elle est fatiguée.",
+      "uk": "Вона каже, що втомилася."
+    },
+    {
+      "fr": "Elle a dit qu’elle était fatiguée.",
+      "uk": "Вона сказала, що втомилася."
+    },
+    {
+      "fr": "Il a expliqué qu’il viendrait le lendemain.",
+      "uk": "Він пояснив, що прийде наступного дня."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Il a dit qu’il ___ malade.",
+      "answer": "était",
+      "explanation": "Головне дієслово в passé: одночасність часто передає imparfait.",
+      "options": [
+        "était",
+        "est",
+        "sera"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Elle a expliqué qu’elle ___ déjà parti. (être)",
+      "answer": "était",
+      "explanation": "Plus-que-parfait утворюється з imparfait допоміжного дієслова + participe passé."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Il a promis qu’il ___ (venir).",
+      "answer": "viendrait",
+      "explanation": "Майбутня дія з перспективи минулого: conditionnel présent."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Elle a dit qu'il avait terminé le travail",
+      "explanation": "Дія завершилася до моменту висловлювання в минулому.",
+      "words": [
+        "qu'il",
+        "Elle",
+        "avait terminé",
+        "a dit",
+        "le travail"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Il a annoncé qu’il viendra le lendemain.",
+      "answer": "Il a annoncé qu’il viendrait le lendemain",
+      "explanation": "У непрямій мові futur simple часто переходить у conditionnel présent."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вона сказала, що вже закінчила».",
+      "answer": "Elle a dit qu'elle avait déjà terminé",
+      "explanation": "Дія завершилася раніше за іншу минулу дію: plus-que-parfait."
+    }
+  ]
+}
