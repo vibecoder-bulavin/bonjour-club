@@ -30,16 +30,256 @@
     }
   ],
   "examples": [
-    {"fr":"Elle dit qu’elle est fatiguée.","uk":"Вона каже, що втомилася."},
-    {"fr":"Elle a dit qu’elle était fatiguée.","uk":"Вона сказала, що втомилася."},
-    {"fr":"Il a expliqué qu’il viendrait le lendemain.","uk":"Він пояснив, що прийде наступного дня."}
+    {
+      "fr": "Elle dit qu’elle est fatiguée.",
+      "uk": "Вона каже, що втомилася."
+    },
+    {
+      "fr": "Elle a dit qu’elle était fatiguée.",
+      "uk": "Вона сказала, що втомилася."
+    },
+    {
+      "fr": "Il a expliqué qu’il viendrait le lendemain.",
+      "uk": "Він пояснив, що прийде наступного дня."
+    }
   ],
   "exercises": [
-    {"type":"choice","prompt":"Il a dit qu’il ___ malade.","answer":"était","explanation":"Головне дієслово в passé: одночасність часто передає imparfait.","options":["était","est","sera"]},
-    {"type":"complete","prompt":"Elle a expliqué qu’elle ___ déjà terminé le travail. (avoir)","answer":"avait","explanation":"Plus-que-parfait утворюється з avoir або être в imparfait + participe passé. Тут: elle avait terminé."},
-    {"type":"conjugation","prompt":"Il a promis qu’il ___ (venir).","answer":"viendrait","explanation":"Майбутня дія з перспективи минулого: conditionnel présent."},
-    {"type":"order","prompt":"Remets dans l'ordre :","answer":"Elle a dit qu'il avait terminé le travail","explanation":"Дія завершилася до моменту висловлювання в минулому.","words":["qu'il","Elle","avait terminé","a dit","le travail"]},
-    {"type":"correct","prompt":"Corrige : Il a annoncé qu’il viendra le lendemain.","answer":"Il a annoncé qu’il viendrait le lendemain","explanation":"У непрямій мові futur simple часто переходить у conditionnel présent."},
-    {"type":"translation","prompt":"Переклади: «Вона сказала, що вже закінчила».","answer":"Elle a dit qu'elle avait déjà terminé","explanation":"Дія завершилася раніше за іншу минулу дію: plus-que-parfait."}
+    {
+      "type": "choice",
+      "prompt": "Il a dit qu’il ___ malade.",
+      "answer": "était",
+      "explanation": "Головне дієслово в passé: одночасність часто передає imparfait.",
+      "options": [
+        "était",
+        "est",
+        "sera"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Elle a expliqué qu’elle ___ déjà terminé le travail. (avoir)",
+      "answer": "avait",
+      "explanation": "Plus-que-parfait утворюється з avoir або être в imparfait + participe passé. Тут: elle avait terminé."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Il a promis qu’il ___ (venir).",
+      "answer": "viendrait",
+      "explanation": "Майбутня дія з перспективи минулого: conditionnel présent."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Elle a dit qu'il avait terminé le travail",
+      "explanation": "Дія завершилася до моменту висловлювання в минулому.",
+      "words": [
+        "qu'il",
+        "Elle",
+        "avait terminé",
+        "a dit",
+        "le travail"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Il a annoncé qu’il viendra le lendemain.",
+      "answer": "Il a annoncé qu’il viendrait le lendemain",
+      "explanation": "У непрямій мові futur simple часто переходить у conditionnel présent."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вона сказала, що вже закінчила».",
+      "answer": "Elle a dit qu'elle avait déjà terminé",
+      "explanation": "Дія завершилася раніше за іншу минулу дію: plus-que-parfait."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle a expliqué qu'elle ___ malade.",
+      "answer": "était",
+      "explanation": "Simultanéité par rapport au passé: imparfait.",
+      "options": [
+        "est",
+        "était",
+        "sera"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Il a annoncé qu'il ___ le lendemain.",
+      "answer": "viendrait",
+      "explanation": "Futur dans le passé: conditionnel présent.",
+      "options": [
+        "viendra",
+        "venait",
+        "viendrait"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Ils ont dit qu'ils ___ déjà partis.",
+      "answer": "étaient",
+      "explanation": "Action antérieure: plus-que-parfait.",
+      "options": [
+        "sont",
+        "étaient",
+        "seront"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Elle a raconté qu'elle ___ (voir) ce film la veille.",
+      "answer": "avait vu",
+      "explanation": "Action antérieure au récit: plus-que-parfait."
+    },
+    {
+      "type": "complete",
+      "prompt": "Il pensait que nous ___ (pouvoir) réussir.",
+      "answer": "pourrions",
+      "explanation": "Futur dans le passé de pouvoir: pourrions."
+    },
+    {
+      "type": "complete",
+      "prompt": "Je savais qu'elle ___ (être) occupée.",
+      "answer": "était",
+      "explanation": "État simultané au moment passé: imparfait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Ils ont promis qu'ils ___ (revenir) bientôt.",
+      "answer": "reviendraient",
+      "explanation": "Futur simple devient conditionnel présent dans ce contexte."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Elle a dit qu'elle ___ (finir) avant midi.",
+      "answer": "avait fini",
+      "explanation": "Action achevée avant un autre moment passé: plus-que-parfait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Nous pensions qu'il ___ (faire) beau.",
+      "answer": "ferait",
+      "explanation": "Projection future depuis un point passé: conditionnel."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Il a dit qu'il était malade",
+      "explanation": "Discours indirect: présent de la citation → imparfait.",
+      "words": [
+        "qu'il",
+        "Il",
+        "malade",
+        "a dit",
+        "était"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Elle a expliqué qu'elle avait oublié son sac",
+      "explanation": "Action antérieure: plus-que-parfait.",
+      "words": [
+        "son sac",
+        "avait oublié",
+        "Elle",
+        "qu'elle",
+        "a expliqué"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Ils savaient que nous viendrions",
+      "explanation": "Futur dans le passé: conditionnel présent.",
+      "words": [
+        "que",
+        "viendrions",
+        "Ils",
+        "nous",
+        "savaient"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Elle a dit qu'elle est prête.",
+      "answer": "Elle a dit qu'elle était prête",
+      "explanation": "Simultanéité dans le passé: imparfait."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Il a promis qu'il viendra le lendemain.",
+      "answer": "Il a promis qu'il viendrait le lendemain",
+      "explanation": "Futur dans le passé: conditionnel présent."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Elle a expliqué qu'elle a déjà mangé.",
+      "answer": "Elle a expliqué qu'elle avait déjà mangé",
+      "explanation": "Action antérieure au récit: plus-que-parfait."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Він сказав, що втомився».",
+      "answer": "Il a dit qu'il était fatigué",
+      "explanation": "Стан одночасний із моментом висловлювання в минулому."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вона сказала, що прийде наступного дня».",
+      "answer": "Elle a dit qu'elle viendrait le lendemain",
+      "explanation": "Майбутня дія з перспективи минулого: conditionnel."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вони пояснили, що вже закінчили».",
+      "answer": "Ils ont expliqué qu'ils avaient déjà terminé",
+      "explanation": "Завершення відбулося до моменту пояснення."
+    },
+    {
+      "type": "transform",
+      "prompt": "Перетвори на непряму мову: Il dit : « Je suis prêt. »",
+      "answer": "Il a dit qu'il était prêt",
+      "explanation": "Présent у прямій мові → imparfait після дієслова в минулому."
+    },
+    {
+      "type": "transform",
+      "prompt": "Перетвори на непряму мову: Elle dit : « J'ai perdu mes clés. »",
+      "answer": "Elle a dit qu'elle avait perdu ses clés",
+      "explanation": "Passé composé → plus-que-parfait для попередньої дії."
+    },
+    {
+      "type": "transform",
+      "prompt": "Перетвори на непряму мову: Paul dit : « Je partirai demain. »",
+      "answer": "Paul a dit qu'il partirait le lendemain",
+      "explanation": "Futur simple → conditionnel présent; demain → le lendemain."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Marie a dit qu'elle ___ (être) malade et qu'elle ___ (rester) chez elle.",
+      "answer": "était / resterait",
+      "explanation": "Стан одночасний: imparfait; майбутній план із минулого: conditionnel.",
+      "acceptedAnswers": [
+        "était, resterait"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Il a reconnu qu'il ___ (faire) une erreur et qu'il ne l'___ jamais ___ (oublier).",
+      "answer": "avait fait / oublierait",
+      "explanation": "Попередня дія: plus-que-parfait; подальша перспектива в минулому: conditionnel.",
+      "acceptedAnswers": [
+        "avait fait, oublierait"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Ils ont annoncé qu'ils ___ (terminer) le projet qu'ils ___ (commencer) la semaine précédente.",
+      "answer": "termineraient / avaient commencé",
+      "explanation": "Майбутнє щодо минулого: conditionnel; дія ще раніша: plus-que-parfait.",
+      "acceptedAnswers": [
+        "termineraient, avaient commencé"
+      ]
+    }
   ]
 }
