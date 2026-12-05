@@ -1,0 +1,78 @@
+{
+  "id": "present-etre-avoir",
+  "level": "A1",
+  "title": "Être et avoir au présent",
+  "description": "Два найважливіші неправильні дієслова французької мови: бути та мати.",
+  "rules": [
+    "Être описує особу, стан, професію або походження: Je suis étudiante.",
+    "Avoir означає «мати» та входить до сталих виразів: J’ai vingt ans, j’ai faim.",
+    "Форму дієслова узгоджуємо з особою: je, tu, il/elle/on, nous, vous, ils/elles."
+  ],
+  "formula": "ÊTRE : suis · es · est · sommes · êtes · sont | AVOIR : ai · as · a · avons · avez · ont",
+  "examples": [
+    {
+      "fr": "Je suis ukrainienne.",
+      "uk": "Я українка."
+    },
+    {
+      "fr": "Nous sommes étudiants.",
+      "uk": "Ми студенти."
+    },
+    {
+      "fr": "Tu as vingt ans.",
+      "uk": "Тобі двадцять років."
+    },
+    {
+      "fr": "Elles ont un chien.",
+      "uk": "У них є собака."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je ___ professeure.",
+      "answer": "suis",
+      "explanation": "З je дієслово être має форму suis.",
+      "options": [
+        "suis",
+        "es",
+        "est"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Tu ___ un frère.",
+      "answer": "as",
+      "explanation": "З tu дієслово avoir має форму as."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Nous ___ à Paris. (être)",
+      "answer": "sommes",
+      "explanation": "Форма être для nous: sommes."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je suis ukrainienne",
+      "explanation": "Порядок слів: підмет + дієслово + іменна частина.",
+      "words": [
+        "suis",
+        "Je",
+        "ukrainienne"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Ils est contents.",
+      "answer": "Ils sont contents",
+      "explanation": "Для ils форма être: sont."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади французькою: «У мене є сестра».",
+      "answer": "J'ai une sœur",
+      "explanation": "Avoir: j’ai. Перед іменником жіночого роду: une sœur."
+    }
+  ]
+}
