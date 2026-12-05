@@ -24,17 +24,263 @@
     }
   ],
   "examples": [
-    {"fr": "Je suis ukrainienne.", "uk": "Я українка."},
-    {"fr": "Nous sommes étudiants.", "uk": "Ми студенти."},
-    {"fr": "Tu as vingt ans.", "uk": "Тобі двадцять років."},
-    {"fr": "Elles ont un chien.", "uk": "У них є собака."}
+    {
+      "fr": "Je suis ukrainienne.",
+      "uk": "Я українка."
+    },
+    {
+      "fr": "Nous sommes étudiants.",
+      "uk": "Ми студенти."
+    },
+    {
+      "fr": "Tu as vingt ans.",
+      "uk": "Тобі двадцять років."
+    },
+    {
+      "fr": "Elles ont un chien.",
+      "uk": "У них є собака."
+    }
   ],
   "exercises": [
-    {"type":"choice","prompt":"Je ___ professeure.","answer":"suis","explanation":"З je дієслово être має форму suis.","options":["suis","es","est"]},
-    {"type":"complete","prompt":"Tu ___ un frère.","answer":"as","explanation":"З tu дієслово avoir має форму as."},
-    {"type":"conjugation","prompt":"Nous ___ à Paris. (être)","answer":"sommes","explanation":"Форма être для nous: sommes."},
-    {"type":"order","prompt":"Remets dans l'ordre :","answer":"Je suis ukrainienne","explanation":"Порядок слів: підмет + дієслово + іменна частина.","words":["suis","Je","ukrainienne"]},
-    {"type":"correct","prompt":"Corrige : Ils est contents.","answer":"Ils sont contents","explanation":"Для ils форма être: sont."},
-    {"type":"translation","prompt":"Переклади французькою: «У мене є сестра».","answer":"J'ai une sœur","explanation":"Avoir: j’ai. Перед іменником жіночого роду: une sœur."}
+    {
+      "type": "choice",
+      "prompt": "Je ___ professeure.",
+      "answer": "suis",
+      "explanation": "З je дієслово être має форму suis.",
+      "options": [
+        "suis",
+        "es",
+        "est"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Tu ___ un frère.",
+      "answer": "as",
+      "explanation": "З tu дієслово avoir має форму as."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Nous ___ à Paris. (être)",
+      "answer": "sommes",
+      "explanation": "Форма être для nous: sommes."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Je suis ukrainienne",
+      "explanation": "Порядок слів: підмет + дієслово + іменна частина.",
+      "words": [
+        "suis",
+        "Je",
+        "ukrainienne"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Ils est contents.",
+      "answer": "Ils sont contents",
+      "explanation": "Для ils форма être: sont."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади французькою: «У мене є сестра».",
+      "answer": "J'ai une sœur",
+      "explanation": "Avoir: j’ai. Перед іменником жіночого роду: une sœur."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ médecin.",
+      "answer": "est",
+      "explanation": "Être: elle est.",
+      "options": [
+        "est",
+        "a",
+        "es"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Nous ___ deux enfants.",
+      "answer": "avons",
+      "explanation": "Avoir avec nous: avons.",
+      "options": [
+        "sommes",
+        "avons",
+        "êtes"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Vous ___ très gentils.",
+      "answer": "êtes",
+      "explanation": "Être avec vous: êtes.",
+      "options": [
+        "êtes",
+        "sont",
+        "avez"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Je ___ vingt ans.",
+      "answer": "ai",
+      "explanation": "Вік у французькій мові виражається через avoir."
+    },
+    {
+      "type": "complete",
+      "prompt": "Ils ___ français.",
+      "answer": "sont",
+      "explanation": "Être для ils: sont."
+    },
+    {
+      "type": "complete",
+      "prompt": "Tu ___ faim ?",
+      "answer": "as",
+      "explanation": "Сталий вираз avoir faim."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "On ___ à la maison. (être)",
+      "answer": "est",
+      "explanation": "On вимагає форму третьої особи однини."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Vous ___ un appartement. (avoir)",
+      "answer": "avez",
+      "explanation": "Avoir з vous: avez."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Elles ___ étudiantes. (être)",
+      "answer": "sont",
+      "explanation": "Être з elles: sont."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Nous avons une voiture",
+      "explanation": "Підмет + avoir + іменник.",
+      "words": [
+        "une",
+        "voiture",
+        "Nous",
+        "avons"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Il est sympathique",
+      "explanation": "Підмет + être + прикметник.",
+      "words": [
+        "sympathique",
+        "est",
+        "Il"
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "Vous avez quel âge",
+      "explanation": "Підмет + avoir + quel âge.",
+      "words": [
+        "âge",
+        "avez",
+        "Vous",
+        "quel"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Je suis vingt ans.",
+      "answer": "J'ai vingt ans",
+      "explanation": "Вік виражається avoir, а не être."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Elles a deux chats.",
+      "answer": "Elles ont deux chats",
+      "explanation": "Avoir для elles: ont."
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Tu es un frère.",
+      "answer": "Tu as un frère",
+      "explanation": "Наявність брата: avoir."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Ми втомлені».",
+      "answer": "Nous sommes fatigués",
+      "explanation": "Être + прикметник; чоловічий рід множини.",
+      "acceptedAnswers": [
+        "Nous sommes fatiguées"
+      ]
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Вони мають будинок».",
+      "answer": "Ils ont une maison",
+      "explanation": "Avoir з ils: ont.",
+      "acceptedAnswers": [
+        "Elles ont une maison"
+      ]
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Ти голодний?»",
+      "answer": "Tu as faim",
+      "explanation": "Сталий вираз avoir faim.",
+      "acceptedAnswers": [
+        "Tu as faim ?"
+      ]
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни je на nous: Je suis professeur.",
+      "answer": "Nous sommes professeurs",
+      "explanation": "Зміни підмет і узгодь être та іменну частину."
+    },
+    {
+      "type": "transform",
+      "prompt": "Заміни elle на elles: Elle a un livre.",
+      "answer": "Elles ont un livre",
+      "explanation": "Avoir: elle a → elles ont."
+    },
+    {
+      "type": "transform",
+      "prompt": "Зроби заперечення: Il est malade.",
+      "answer": "Il n'est pas malade",
+      "explanation": "Заперечення ne ... pas оточує дієслово."
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète le mini-dialogue : — Tu ___ sœur ? — Oui, j'___ une sœur.",
+      "answer": "as / ai",
+      "explanation": "Питання про наявність: avoir. Перша особа: j’ai.",
+      "acceptedAnswers": [
+        "as, ai"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Nous ___ belges et nous ___ vingt ans.",
+      "answer": "sommes / avons",
+      "explanation": "Походження/національність: être; вік: avoir.",
+      "acceptedAnswers": [
+        "sommes, avons"
+      ]
+    },
+    {
+      "type": "cloze",
+      "prompt": "Complète : Paul ___ faim, mais ses amis n'___ pas faim.",
+      "answer": "a / ont",
+      "explanation": "Avoir faim; Paul a, ses amis ont.",
+      "acceptedAnswers": [
+        "a, ont"
+      ]
+    }
   ]
 }
