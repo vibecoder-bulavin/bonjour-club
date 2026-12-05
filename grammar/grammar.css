@@ -14,3 +14,24 @@
 .mode-choice:hover .mode-choice-arrow{transform:translateX(3px)}
 .mode-choice:focus-visible{outline:3px solid #9bbcf4;outline-offset:3px}
 @media(max-width:520px){.mode-choices{grid-template-columns:1fr;max-width:360px}.mode-choice{min-height:72px;padding:13px 16px}.mode-choice strong{font-size:13px}}
+
+/* Strong, unmistakable call-to-action affordance */
+.mode-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:620px;margin:4px auto 0}
+.mode-choice{appearance:none;position:relative;width:100%;min-width:0;min-height:142px;padding:14px 17px 16px;border:2px solid #061685;border-radius:16px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:14px;text-align:left;cursor:pointer;box-shadow:0 4px 0 #06168535;transition:transform .15s,box-shadow .15s,background .15s}
+.mode-choice-top,.mode-choice-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mode-choice-number{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:800 11px Montserrat,sans-serif}
+.mode-choice-action{font:800 9px Montserrat,sans-serif;letter-spacing:.8px}
+.mode-choice-bottom{align-items:flex-start;flex-direction:column;gap:5px;padding-right:25px}
+.mode-choice strong{font:800 15px/1.3 Montserrat,sans-serif}
+.mode-choice small{font:600 11px/1.4 Montserrat,sans-serif}
+.mode-choice-arrow{position:absolute;right:17px;bottom:19px;font:800 25px/1 Arial,sans-serif}
+.mode-choice-primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.mode-choice-primary .mode-choice-number{background:#fff;color:var(--blue)}
+.mode-choice-primary .mode-choice-action{color:#dce7ff}
+.mode-choice-secondary{background:#eaf2ff;border-color:#061685;color:var(--blue)}
+.mode-choice-secondary .mode-choice-number{background:var(--blue);color:#fff}
+.mode-choice-secondary .mode-choice-action{color:var(--blue)}
+.mode-choice:hover{transform:translateY(-3px);box-shadow:0 7px 0 #06168535,0 12px 24px #06168518}
+.mode-choice:active{transform:translateY(2px);box-shadow:0 1px 0 #06168535}
+.mode-choice:focus-visible{outline:3px solid #ffab4f;outline-offset:4px}
+@media(max-width:520px){.mode-choices{grid-template-columns:1fr;max-width:390px}.mode-choice{min-height:116px;padding:12px 15px}.mode-choice strong{font-size:14px}}
