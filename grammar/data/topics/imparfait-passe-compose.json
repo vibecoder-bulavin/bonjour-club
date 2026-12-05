@@ -1,0 +1,75 @@
+{
+  "id": "imparfait-passe-compose",
+  "level": "B1",
+  "title": "Imparfait ou passé composé ?",
+  "description": "Два минулі часи та їхні ролі в розповіді: фон, звички й події.",
+  "rules": [
+    "Imparfait описує ситуацію, стан, звичку або дію, що тривала в минулому.",
+    "Passé composé позначає завершену подію або дію, що просуває розповідь уперед.",
+    "Imparfait часто створює фон, а passé composé називає подію на цьому тлі."
+  ],
+  "formula": "FOND / HABITUDE → IMPARFAIT · ÉVÉNEMENT ACHEVÉ → PASSÉ COMPOSÉ",
+  "examples": [
+    {
+      "fr": "Il pleuvait quand je suis sortie.",
+      "uk": "Йшов дощ, коли я вийшла."
+    },
+    {
+      "fr": "Quand j’étais petite, je lisais beaucoup.",
+      "uk": "Коли я була маленькою, я багато читала."
+    },
+    {
+      "fr": "Soudain, le téléphone a sonné.",
+      "uk": "Раптом задзвонив телефон."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Quand j’étais enfant, je ___ au parc tous les jours.",
+      "answer": "jouais",
+      "explanation": "Повторювана звичка в минулому: imparfait.",
+      "options": [
+        "jouais",
+        "ai joué",
+        "joue"
+      ]
+    },
+    {
+      "type": "complete",
+      "prompt": "Il ___ quand nous sommes arrivés. (pleuvoir)",
+      "answer": "pleuvait",
+      "explanation": "Дощ створює фонову ситуацію: imparfait."
+    },
+    {
+      "type": "conjugation",
+      "prompt": "Hier, elle ___ (partir).",
+      "answer": "est partie",
+      "explanation": "Partir використовує être; жіночий рід: partie."
+    },
+    {
+      "type": "order",
+      "prompt": "Remets dans l'ordre :",
+      "answer": "J'étudiais quand il a téléphoné",
+      "explanation": "Тривала дія у imparfait + подія у passé composé.",
+      "words": [
+        "quand",
+        "J'étudiais",
+        "il",
+        "a téléphoné"
+      ]
+    },
+    {
+      "type": "correct",
+      "prompt": "Corrige : Tous les étés, nous sommes allés à la mer.",
+      "answer": "Tous les étés, nous allions à la mer",
+      "explanation": "Для регулярної звички в минулому використовуємо imparfait."
+    },
+    {
+      "type": "translation",
+      "prompt": "Переклади: «Я читала, коли він прийшов».",
+      "answer": "Je lisais quand il est arrivé",
+      "explanation": "Lire є фоновою дією (imparfait), arrivée є завершеною подією."
+    }
+  ]
+}
