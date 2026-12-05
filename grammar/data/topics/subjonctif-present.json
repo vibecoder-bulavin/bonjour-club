@@ -6,70 +6,34 @@
   "rules": [
     "Subjonctif часто вживається після il faut que, je veux que, je suis contente que, je doute que.",
     "У підрядній частині з que часто змінюється підмет: Je veux que tu viennes.",
-    "Для багатьох дієслів основа береться від ils у présent без -ent; закінчення: -e, -es, -e, -ions, -iez, -ent."
+    "Для багатьох дієслів основу беруть від ils у présent без -ent; далі додають закінчення -e, -es, -e, -ions, -iez, -ent. У частини дієслів основи неправильні."
   ],
-  "formula": "QUE + SUJET + RADICAL + -e, -es, -e, -ions, -iez, -ent",
-  "examples": [
+  "formula": "",
+  "formulaCards": [
     {
-      "fr": "Il faut que tu sois à l’heure.",
-      "uk": "Треба, щоб ти був/була вчасно."
+      "label": "SUBJONCTIF PRÉSENT",
+      "formula": "QUE + SUJET + RADICAL + TERMINAISON",
+      "note": "Типові закінчення: -e · -es · -e · -ions · -iez · -ent. Для багатьох дієслів основу утворюють від ils у présent без -ent.",
+      "example": "ils parlent → que je parle · que nous parlions"
     },
     {
-      "fr": "Je veux qu’elle vienne.",
-      "uk": "Я хочу, щоб вона прийшла."
-    },
-    {
-      "fr": "Nous sommes contents que vous puissiez venir.",
-      "uk": "Ми раді, що ви можете прийти."
+      "label": "ATTENTION AUX IRRÉGULIERS",
+      "formula": "être → sois · être → soyons",
+      "note": "Не всі дієслова утворюють subjonctif за однією схемою. Наприклад: avoir → que j’aie, aller → que j’aille, faire → que je fasse.",
+      "example": "Il faut que tu sois là."
     }
+  ],
+  "examples": [
+    {"fr":"Il faut que tu sois à l’heure.","uk":"Треба, щоб ти був/була вчасно."},
+    {"fr":"Je veux qu’elle vienne.","uk":"Я хочу, щоб вона прийшла."},
+    {"fr":"Nous sommes contents que vous puissiez venir.","uk":"Ми раді, що ви можете прийти."}
   ],
   "exercises": [
-    {
-      "type": "choice",
-      "prompt": "Il faut que tu ___ tes devoirs.",
-      "answer": "fasses",
-      "explanation": "Після il faut que вживаємо subjonctif: faire → tu fasses.",
-      "options": [
-        "fasses",
-        "fais",
-        "feras"
-      ]
-    },
-    {
-      "type": "complete",
-      "prompt": "Je souhaite qu’il ___ demain. (venir)",
-      "answer": "vienne",
-      "explanation": "Venir у subjonctif présent: qu’il vienne."
-    },
-    {
-      "type": "conjugation",
-      "prompt": "Il faut que nous ___ prêts. (être)",
-      "answer": "soyons",
-      "explanation": "Être: que nous soyons."
-    },
-    {
-      "type": "order",
-      "prompt": "Remets dans l'ordre :",
-      "answer": "Je veux que tu viennes",
-      "explanation": "Вираз бажання + que + підмет + subjonctif.",
-      "words": [
-        "que",
-        "viennes",
-        "Je veux",
-        "tu"
-      ]
-    },
-    {
-      "type": "correct",
-      "prompt": "Corrige : Il faut que vous êtes prudents.",
-      "answer": "Il faut que vous soyez prudents",
-      "explanation": "Після il faut que потрібен subjonctif: soyez."
-    },
-    {
-      "type": "translation",
-      "prompt": "Переклади: «Я хочу, щоб ти прийшов».",
-      "answer": "Je veux que tu viennes",
-      "explanation": "Après je veux que, on utilise le subjonctif."
-    }
+    {"type":"choice","prompt":"Il faut que tu ___ tes devoirs.","answer":"fasses","explanation":"Після il faut que вживаємо subjonctif: faire → tu fasses.","options":["fasses","fais","feras"]},
+    {"type":"complete","prompt":"Je souhaite qu’il ___ demain. (venir)","answer":"vienne","explanation":"Venir у subjonctif présent: qu’il vienne."},
+    {"type":"conjugation","prompt":"Il faut que nous ___ prêts. (être)","answer":"soyons","explanation":"Être: que nous soyons."},
+    {"type":"order","prompt":"Remets dans l'ordre :","answer":"Je veux que tu viennes","explanation":"Вираз бажання + que + підмет + subjonctif.","words":["que","viennes","Je veux","tu"]},
+    {"type":"correct","prompt":"Corrige : Il faut que vous êtes prudents.","answer":"Il faut que vous soyez prudents","explanation":"Після il faut que потрібен subjonctif: soyez."},
+    {"type":"translation","prompt":"Переклади: «Я хочу, щоб ти прийшов».","answer":"Je veux que tu viennes","explanation":"Après je veux que, on utilise le subjonctif."}
   ]
 }
