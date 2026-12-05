@@ -8,68 +8,32 @@
     "Passé composé позначає завершену подію або дію, що просуває розповідь уперед.",
     "Imparfait часто створює фон, а passé composé називає подію на цьому тлі."
   ],
-  "formula": "FOND / HABITUDE → IMPARFAIT · ÉVÉNEMENT ACHEVÉ → PASSÉ COMPOSÉ",
-  "examples": [
+  "formula": "",
+  "formulaCards": [
     {
-      "fr": "Il pleuvait quand je suis sortie.",
-      "uk": "Йшов дощ, коли я вийшла."
+      "label": "IMPARFAIT",
+      "formula": "RADICAL + -ais · -ais · -ait · -ions · -iez · -aient",
+      "note": "Основа зазвичай утворюється від форми nous у présent без -ons. Виняток: être → ét-.",
+      "example": "nous parlons → je parlais"
     },
     {
-      "fr": "Quand j’étais petite, je lisais beaucoup.",
-      "uk": "Коли я була маленькою, я багато читала."
-    },
-    {
-      "fr": "Soudain, le téléphone a sonné.",
-      "uk": "Раптом задзвонив телефон."
+      "label": "PASSÉ COMPOSÉ",
+      "formula": "AVOIR / ÊTRE au présent + PARTICIPE PASSÉ",
+      "note": "Допоміжне дієслово обираємо за правилами passé composé; з être participe passé узгоджується з підметом.",
+      "example": "j’ai parlé · elle est partie"
     }
   ],
+  "examples": [
+    {"fr":"Il pleuvait quand je suis sortie.","uk":"Йшов дощ, коли я вийшла."},
+    {"fr":"Quand j’étais petite, je lisais beaucoup.","uk":"Коли я була маленькою, я багато читала."},
+    {"fr":"Soudain, le téléphone a sonné.","uk":"Раптом задзвонив телефон."}
+  ],
   "exercises": [
-    {
-      "type": "choice",
-      "prompt": "Quand j’étais enfant, je ___ au parc tous les jours.",
-      "answer": "jouais",
-      "explanation": "Повторювана звичка в минулому: imparfait.",
-      "options": [
-        "jouais",
-        "ai joué",
-        "joue"
-      ]
-    },
-    {
-      "type": "complete",
-      "prompt": "Il ___ quand nous sommes arrivés. (pleuvoir)",
-      "answer": "pleuvait",
-      "explanation": "Дощ створює фонову ситуацію: imparfait."
-    },
-    {
-      "type": "conjugation",
-      "prompt": "Hier, elle ___ (partir).",
-      "answer": "est partie",
-      "explanation": "Partir використовує être; жіночий рід: partie."
-    },
-    {
-      "type": "order",
-      "prompt": "Remets dans l'ordre :",
-      "answer": "J'étudiais quand il a téléphoné",
-      "explanation": "Тривала дія у imparfait + подія у passé composé.",
-      "words": [
-        "quand",
-        "J'étudiais",
-        "il",
-        "a téléphoné"
-      ]
-    },
-    {
-      "type": "correct",
-      "prompt": "Corrige : Tous les étés, nous sommes allés à la mer.",
-      "answer": "Tous les étés, nous allions à la mer",
-      "explanation": "Для регулярної звички в минулому використовуємо imparfait."
-    },
-    {
-      "type": "translation",
-      "prompt": "Переклади: «Я читала, коли він прийшов».",
-      "answer": "Je lisais quand il est arrivé",
-      "explanation": "Lire є фоновою дією (imparfait), arrivée є завершеною подією."
-    }
+    {"type":"choice","prompt":"Quand j’étais enfant, je ___ au parc tous les jours.","answer":"jouais","explanation":"Повторювана звичка в минулому: imparfait.","options":["jouais","ai joué","joue"]},
+    {"type":"complete","prompt":"Il ___ quand nous sommes arrivés. (pleuvoir)","answer":"pleuvait","explanation":"Дощ створює фонову ситуацію: imparfait."},
+    {"type":"conjugation","prompt":"Hier, elle ___ (partir).","answer":"est partie","explanation":"Partir використовує être; жіночий рід: partie."},
+    {"type":"order","prompt":"Remets dans l'ordre :","answer":"J'étudiais quand il a téléphoné","explanation":"Тривала дія у imparfait + подія у passé composé.","words":["quand","J'étudiais","il","a téléphoné"]},
+    {"type":"correct","prompt":"Corrige : Tous les étés, nous sommes allés à la mer.","answer":"Tous les étés, nous allions à la mer","explanation":"Для регулярної звички в минулому використовуємо imparfait."},
+    {"type":"translation","prompt":"Переклади: «Я читала, коли він прийшов».","answer":"Je lisais quand il est arrivé","explanation":"Lire є фоновою дією (imparfait), arrivée є завершеною подією."}
   ]
 }
