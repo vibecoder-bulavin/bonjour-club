@@ -47,3 +47,26 @@
 .mode-choice:hover .mode-choice-arrow,.mode-choice:focus-visible .mode-choice-arrow{transform:translateX(5px)!important}
 .mode-choice:active{transform:translateY(1px)!important;box-shadow:0 1px 0 #06168530!important}
 #backToModes,#backToSummaryModes{cursor:pointer}
+
+/* Clean three-tab grammar lesson layout */
+.grammar-tabs{display:flex;gap:8px;align-items:center;margin:24px 0 20px;padding:5px;background:#eef2fa;border-radius:16px;width:fit-content;max-width:100%}
+.grammar-tab{border:1px solid transparent;background:transparent;color:var(--blue);border-radius:12px;padding:11px 20px;font:800 13px Montserrat,sans-serif;cursor:pointer;transition:background .18s,color .18s,box-shadow .18s,transform .18s}
+.grammar-tab:hover{background:#fff;box-shadow:0 3px 12px #06168512;transform:translateY(-1px)}
+.grammar-tab.active{background:var(--blue);color:#fff;box-shadow:0 3px 10px #06168522}
+.grammar-tab:focus-visible{outline:3px solid #fcab4f;outline-offset:3px}
+.grammar-content{width:100%;max-width:900px}
+.grammar-pane{display:none}
+.grammar-pane.active{display:block}
+.grammar-pane>.panel,.grammar-pane>.exercise-box{margin-bottom:16px}
+#practicePane .exercise-box{max-width:100%;padding:24px}
+#practicePane .exercise-prompt:empty{display:none}
+#practicePane .mode-picker{margin:0}
+#practicePane .mode-intro{font-size:13px;margin:0 0 14px}
+#practicePane .type-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#practicePane .type-button{min-height:76px;padding:15px 16px;border:1px solid var(--line);background:#fff;border-radius:15px;box-shadow:0 3px 12px #06168508;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s,background .18s}
+#practicePane .type-button:hover{background:#f4f7ff;border-color:#9bb6ed;transform:translateY(-2px);box-shadow:0 8px 18px #06168512}
+#practicePane .type-button strong{font:800 13px/1.35 Montserrat;color:var(--blue)}
+#practicePane .type-button span{font:600 10px Montserrat;color:var(--muted)}
+#practicePane .exercise-actions{margin-top:16px}
+#practicePane #summary{max-width:100%}
+@media(max-width:600px){.grammar-tabs{width:100%;gap:4px;justify-content:space-between}.grammar-tab{flex:1;padding:10px 8px;font-size:11px}.grammar-content{max-width:100%}#practicePane .type-grid{grid-template-columns:1fr}#practicePane .exercise-box{padding:18px}}
