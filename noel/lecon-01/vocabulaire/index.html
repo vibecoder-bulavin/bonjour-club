@@ -1,4 +1,4 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Le Noël enchanté · Leçon 01"><title>Découvre les mots · Le Noël enchanté</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/noel/noel.css"><style>
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Le Noël enchanté · Leçon 01"><title>Découvre les mots · Le Noël enchanté</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/noel/noel.css"><style>
 .lesson-page{max-width:1180px;margin:0 auto;padding:34px 5vw 90px;color:#fff8e9}
 .lesson-back{display:inline-flex;gap:9px;align-items:center;color:#f5c46b;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.7px;margin:5px 0 35px}
 .lesson-heading{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-bottom:30px;border-bottom:1px solid #fff8e94a}
@@ -12,6 +12,23 @@
 .lesson-section-head h2{font-size:clamp(25px,3vw,38px);letter-spacing:-1.1px;margin:8px 0 0;color:#fff8e9}
 .lesson-section-head p{max-width:420px;color:#e8e1d5;line-height:1.7;font-size:13px;margin:0}
 .vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+
+/* Brand typography: Outfit display + Manrope supporting */
+.lesson-page{font-family:'Manrope',sans-serif}
+.lesson-page h1,.lesson-page h2,.flashcard-term,.flashcard-translation{font-family:'Outfit',sans-serif}
+.lesson-page button{font-family:'Manrope',sans-serif}
+.lesson-heading h1{font-weight:800;letter-spacing:-1.8px}
+.lesson-section-head h2{font-weight:750;letter-spacing:-.7px}
+.lesson-eyebrow,.flashcard-top,.flashcard-kicker{font-family:'Manrope',sans-serif;letter-spacing:1.2px}
+/* Keep the card geometry identical on both sides */
+.flashcard{width:100%;height:360px;min-height:360px;box-sizing:border-box;overflow:hidden;padding:32px clamp(20px,4vw,42px)}
+.flashcard-term{font-weight:800;letter-spacing:-.8px}
+.flashcard-answer{box-sizing:border-box;max-height:150px;overflow:auto}
+.flashcard-translation{font-weight:800}
+.flashcard-hint{font-family:'Manrope',sans-serif;font-size:13px}
+.flashcard-controls button,.flashcard-mode button,.match-choice,.lesson-action,.lesson-reset{font-family:'Manrope',sans-serif}
+@media(max-width:680px){.flashcard{height:340px;min-height:340px;padding:24px 18px}.flashcard-answer{max-height:145px}}
+
 /* Compact vocabulary flashcards */
 .flashcard-wrap{max-width:760px;margin:0 auto}
 .flashcard-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;color:#f5c46b;font-size:11px;font-weight:800;letter-spacing:.7px}
