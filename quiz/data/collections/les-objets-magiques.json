@@ -1,0 +1,50 @@
+{
+  "id": "les-objets-magiques",
+  "title": "Les objets magiques",
+  "level": "A1",
+  "description": "Découvre les objets magiques de l'univers de Poudlard.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Un livre",
+      "back": "книжка"
+    },
+    {
+      "id": "word-02",
+      "front": "Une baguette magique",
+      "back": "чарівна паличка"
+    },
+    {
+      "id": "word-03",
+      "front": "Une potion",
+      "back": "зілля"
+    },
+    {
+      "id": "word-04",
+      "front": "Un balai",
+      "back": "мітла"
+    },
+    {
+      "id": "word-05",
+      "front": "Un chapeau",
+      "back": "капелюх"
+    },
+    {
+      "id": "word-06",
+      "front": "Une bougie",
+      "back": "свічка"
+    },
+    {
+      "id": "word-07",
+      "front": "Un sac",
+      "back": "сумка, рюкзак"
+    },
+    {
+      "id": "word-08",
+      "front": "J'ai",
+      "back": "Я маю"
+    }
+  ]
+}
