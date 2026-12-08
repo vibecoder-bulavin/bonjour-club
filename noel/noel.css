@@ -1043,3 +1043,56 @@ main{
   .how-it-works{margin:4px 10px 18px;padding:24px 18px 26px;border-radius:22px}
 }
 
+
+
+/* LESSON CARD TYPOGRAPHY — improve readability without changing layout or content */
+.lesson-gallery .lesson-meta{
+  font-size:12px;
+  line-height:1.35;
+  letter-spacing:1.1px;
+}
+.lesson-gallery .lesson-info h3{
+  font-size:clamp(22px,2vw,29px);
+  line-height:1.12;
+  margin:12px 0 10px;
+}
+.lesson-gallery .lesson-info>p{
+  font-size:clamp(16px,1.25vw,19px);
+  line-height:1.55;
+  margin-bottom:12px;
+}
+.lesson-gallery .lesson-outcome{
+  font-size:clamp(15px,1.15vw,17px);
+  line-height:1.5;
+  padding-left:12px;
+  margin-bottom:10px;
+}
+.lesson-gallery .lesson-state{
+  font-size:11px;
+  line-height:1.4;
+  letter-spacing:1px;
+}
+.lesson-gallery .lesson-topics span{
+  font-size:12px;
+  line-height:1.35;
+  padding:6px 9px;
+}
+.lesson-gallery .lesson-start{
+  font-size:13px;
+  padding:10px 14px;
+}
+@media(max-width:760px){
+  .lesson-gallery .lesson-meta{font-size:11px}
+  .lesson-gallery .lesson-info h3{font-size:21px}
+  .lesson-gallery .lesson-info>p{font-size:15px}
+  .lesson-gallery .lesson-outcome{font-size:14px}
+  .lesson-gallery .lesson-state{font-size:10px}
+  .lesson-gallery .lesson-topics span{font-size:11px;padding:5px 8px}
+}
+@media(max-width:420px){
+  .lesson-gallery .lesson-card{grid-template-columns:1fr}
+  .lesson-gallery .lesson-info{padding:16px 15px}
+  .lesson-gallery .lesson-info h3{font-size:22px}
+  .lesson-gallery .lesson-info>p{font-size:15px}
+  .lesson-gallery .lesson-outcome{font-size:14px}
+}
