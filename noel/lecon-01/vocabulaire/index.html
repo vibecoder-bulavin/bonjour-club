@@ -25,6 +25,13 @@
 .flashcard-term{font-weight:800;letter-spacing:-.8px}
 .flashcard-answer{box-sizing:border-box;max-height:150px;overflow:auto}
 .flashcard-translation{font-weight:800}
+
+.flashcard-answer{display:none;width:min(100%,520px);margin-top:16px;padding:17px 19px;border-radius:6px;background:#fff8e9;color:#123d2e;text-align:left}
+.flashcard.is-flipped .flashcard-answer{display:block}
+.flashcard-translation{display:block;font-weight:800;margin:0 0 12px}
+.flashcard-example{display:block;margin:0;color:#234b3b;font-size:12px;line-height:1.6}
+.flashcard-example-translation{display:block;margin:5px 0 0;color:#52675e;font-size:11px;line-height:1.5}
+
 .flashcard-hint{font-family:'Manrope',sans-serif;font-size:13px}
 .flashcard-controls button,.flashcard-mode button,.match-choice,.lesson-action,.lesson-reset{font-family:'Manrope',sans-serif}
 @media(max-width:680px){.flashcard{height:340px;min-height:340px;padding:24px 18px}.flashcard-answer{max-height:145px}}
