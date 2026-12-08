@@ -67,3 +67,78 @@ footer{max-width:1120px;margin:auto;padding:20px 22px 30px;border-top:1px solid 
 @media(max-width:760px){main{padding:14px 14px 0}.hero{grid-template-columns:1fr;min-height:unset;padding:34px 26px 56px}.hero-copy{padding-bottom:0}.hero-art{height:310px;margin-top:4px}.hero:before{width:330px;height:330px;right:-5%;top:38%}.hero-bottom{left:26px;right:26px}.hero-bottom span:last-child{display:none}.intro{padding:70px 4px}.intro-content{grid-template-columns:1fr;gap:22px}.course{margin-bottom:68px;padding:28px 20px}.course-head{align-items:flex-start;flex-direction:column}.course-count{margin:0}.lessons-list{grid-template-columns:1fr}.lesson-card{grid-template-columns:34% 1fr;min-height:220px}.lesson-visual{min-height:220px}.lesson-info{padding:16px 14px}.lesson-info h3{font-size:15px;margin-top:12px}.lesson-info>p{font-size:10px}.lesson-outcome{font-size:9px}.course-foot{flex-direction:column;gap:5px}.closing{align-items:flex-start;flex-direction:column;padding-bottom:65px}.closing-snow{right:5%;top:5px;font-size:100px}footer{margin:0 14px;padding-inline:0;flex-direction:column;gap:5px}}
 @media(max-width:420px){.lesson-card{grid-template-columns:1fr}.lesson-visual{min-height:145px}.lesson-visual:before{width:130px;height:130px}.lesson-visual:after{width:95px;height:95px}.visual-symbol{font-size:52px}.lesson-info{min-height:210px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* FESTIVE LAYER — Christmas atmosphere while keeping the Bonjour Club palette */
+.hero{
+ background:
+  radial-gradient(ellipse at 82% 82%,#1734a8 0%,transparent 34%),
+  radial-gradient(ellipse at 8% 100%,#102b9a 0%,transparent 42%),
+  linear-gradient(135deg,#061685 0%,#09145f 100%);
+}
+.hero:after{
+ content:"";position:absolute;z-index:1;left:4%;right:4%;top:0;height:44px;
+ border-bottom:2px solid #fff18475;border-radius:0 0 50% 50%;
+ background:
+  radial-gradient(circle,#fff184 0 3px,transparent 4px) 0 28px/58px 18px repeat-x,
+  radial-gradient(circle,#fcab4f 0 3px,transparent 4px) 29px 34px/58px 18px repeat-x;
+ filter:drop-shadow(0 0 5px #fff18480);
+ pointer-events:none;
+}
+.hero-art:after{
+ content:"";position:absolute;inset:0;pointer-events:none;opacity:.72;
+ background:
+  radial-gradient(circle at 8% 32%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 22% 68%,#fff 0 2px,transparent 3px),
+  radial-gradient(circle at 48% 18%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 72% 54%,#fff 0 2px,transparent 3px),
+  radial-gradient(circle at 88% 72%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 62% 88%,#fff 0 1.5px,transparent 2.5px);
+ animation:twinkle 4s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.35}to{opacity:.9}}
+.tree-front:after{
+ content:"";position:absolute;z-index:3;inset:8px 8px 0;
+ background:
+  radial-gradient(circle at 50% 10%,#fff184 0 4px,transparent 5px),
+  radial-gradient(circle at 35% 36%,#fcab4f 0 4px,transparent 5px),
+  radial-gradient(circle at 67% 49%,#fff 0 3px,transparent 4px),
+  radial-gradient(circle at 27% 68%,#fbeae7 0 4px,transparent 5px),
+  radial-gradient(circle at 57% 78%,#fff184 0 4px,transparent 5px);
+ clip-path:polygon(50% 0,100% 100%,0 100%);
+}
+.moon{box-shadow:0 0 0 14px #fff18418,0 0 45px #fff18455}
+.gift{box-shadow:0 8px 18px #020b3c35}
+.snow{animation:snow-drift 5s ease-in-out infinite alternate}
+.snow-two{animation-delay:-2s}.snow-three{animation-delay:-3.5s}
+@keyframes snow-drift{from{transform:translate3d(-5px,-8px,0);opacity:.35}to{transform:translate3d(8px,12px,0);opacity:1}}
+.intro{position:relative}
+.intro:after{content:"✳";position:absolute;right:4%;top:34px;color:var(--coral);font-size:38px;transform:rotate(12deg)}
+.course{
+ position:relative;overflow:hidden;
+ background:
+  radial-gradient(circle at 96% 4%,#fff1849c 0 4px,transparent 5px),
+  radial-gradient(circle at 92% 9%,#fff 0 2px,transparent 3px),
+  linear-gradient(145deg,#d9ebff 0%,#c9e2fc 100%);
+}
+.course:before{content:"✦  ✳  ✦";position:absolute;right:34px;top:24px;color:#fcab4f;font-size:17px;letter-spacing:13px;opacity:.9}
+.lesson-card{border:1px solid #fff;box-shadow:0 8px 24px #06168512;transition:transform .22s,box-shadow .22s}
+.lesson-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px #06168520}
+.lesson-visual:before{border:1px solid #06168520;box-shadow:0 0 0 12px #ffffff20}
+.visual-market{background:radial-gradient(circle at 50% 48%,#fff8c4 0 22%,transparent 23%),linear-gradient(145deg,#fff184,#ffd98e)}
+.visual-decor{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#fbeae7,#f8d4d7)}
+.visual-gifts{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#dceeff,#b8d7ff)}
+.visual-winter{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#d0e6fd,#a9d2fa)}
+.visual-table{background:radial-gradient(circle at 50% 45%,#fff8e8 0 20%,transparent 21%),linear-gradient(145deg,#ffe5c8,#ffd09a)}
+.visual-finale{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#e9e7ff,#d4d0ff)}
+.lesson-visual:after{border-color:#ffffffa8}
+.lesson-visual-mark{background:#ffffffb8;border-radius:99px;padding:5px 8px}
+.visual-symbol{text-shadow:0 5px 14px #06168520}
+.access-free{box-shadow:0 0 0 1px #f4d94c inset}
+.access-premium{background:#e8edff}
+.closing{background:radial-gradient(ellipse at 90% 30%,#fbeae7 0%,transparent 36%)}
+.closing:after{content:"❄  ✧  ❄";position:absolute;right:4%;bottom:22px;color:#b9d8fa;font-size:25px;letter-spacing:12px}
+@media(max-width:760px){
+ .hero:after{left:7%;right:7%;height:34px;background-size:46px 16px}
+ .course:before{right:18px;top:16px;font-size:13px}
+ .intro:after{right:5%;top:24px;font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){.hero-art:after,.snow{animation:none}}
