@@ -1,0 +1,121 @@
+{
+  "id": "harry-potter",
+  "title": "Harry Potter",
+  "level": "A2",
+  "description": "Лексика за мотивами світу Гаррі Поттера: магічні місця, спогади, пригоди та особисті якості.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "un château",
+      "back": "замок",
+      "definition": "Un grand bâtiment ancien où vivaient autrefois des rois ou des seigneurs.",
+      "example": "Le château de Poudlard est immense.",
+      "exampleTranslation": "Замок Гоґвортс величезний."
+    },
+    {
+      "id": "word-02",
+      "front": "une cheminée",
+      "back": "камін",
+      "definition": "Une construction dans un mur qui sert à faire un feu et à évacuer la fumée.",
+      "example": "En hiver, nous aimons nous réchauffer près de la cheminée.",
+      "exampleTranslation": "Взимку ми любимо зігріватися біля каміна."
+    },
+    {
+      "id": "word-03",
+      "front": "une bougie",
+      "back": "свічка",
+      "definition": "Un petit objet de cire qui produit de la lumière quand on l'allume.",
+      "example": "Hermione allume une bougie dans la pièce sombre.",
+      "exampleTranslation": "Герміона запалює свічку в темній кімнаті."
+    },
+    {
+      "id": "word-04",
+      "front": "un sapin",
+      "back": "ялинка",
+      "definition": "Un arbre avec des aiguilles, souvent décoré pour Noël.",
+      "example": "Le grand sapin de Noël est décoré de lumières.",
+      "exampleTranslation": "Велика різдвяна ялинка прикрашена вогниками."
+    },
+    {
+      "id": "word-05",
+      "front": "une décoration",
+      "back": "прикраса",
+      "definition": "Un objet qui sert à rendre un lieu plus joli.",
+      "example": "Chaque décoration du château crée une ambiance magique.",
+      "exampleTranslation": "Кожна прикраса замку створює чарівну атмосферу."
+    },
+    {
+      "id": "word-06",
+      "front": "une aventure",
+      "back": "пригода",
+      "definition": "Une expérience souvent nouvelle, surprenante ou pleine de dangers.",
+      "example": "Harry et ses amis vivent une nouvelle aventure.",
+      "exampleTranslation": "Гаррі та його друзі переживають нову пригоду."
+    },
+    {
+      "id": "word-07",
+      "front": "un souvenir",
+      "back": "спогад",
+      "definition": "Une image ou une idée du passé que l'on garde dans sa mémoire.",
+      "example": "Cette photo me rappelle un beau souvenir d'enfance.",
+      "exampleTranslation": "Ця фотографія нагадує мені гарний спогад із дитинства."
+    },
+    {
+      "id": "word-08",
+      "front": "l'enfance (f.)",
+      "back": "дитинство",
+      "definition": "La période de la vie entre la naissance et l'adolescence.",
+      "example": "Harry a passé une partie de son enfance chez les Dursley.",
+      "exampleTranslation": "Гаррі провів частину свого дитинства у Дурслів."
+    },
+    {
+      "id": "word-09",
+      "front": "le courage",
+      "back": "сміливість",
+      "definition": "La force de faire quelque chose malgré la peur ou le danger.",
+      "example": "Il faut du courage pour faire face à ses peurs.",
+      "exampleTranslation": "Потрібна сміливість, щоб протистояти своїм страхам."
+    },
+    {
+      "id": "word-10",
+      "front": "grandir (v.)",
+      "back": "дорослішати",
+      "definition": "Devenir plus grand, plus âgé ou plus mature.",
+      "example": "Les personnages grandissent et apprennent de leurs erreurs.",
+      "exampleTranslation": "Персонажі дорослішають і вчаться на своїх помилках."
+    },
+    {
+      "id": "word-11",
+      "front": "se souvenir de (v.)",
+      "back": "пам'ятати",
+      "definition": "Garder quelque chose dans sa mémoire et pouvoir le rappeler.",
+      "example": "Je me souviens de mes premières lectures de Harry Potter.",
+      "exampleTranslation": "Я пам'ятаю, як уперше читала «Гаррі Поттера»."
+    },
+    {
+      "id": "word-12",
+      "front": "faire face à (v.)",
+      "back": "стикатися з чимось",
+      "definition": "Agir devant une difficulté ou une situation difficile sans l'éviter.",
+      "example": "Les amis doivent faire face à de nombreux dangers.",
+      "exampleTranslation": "Друзям доводиться стикатися з багатьма небезпеками."
+    },
+    {
+      "id": "word-13",
+      "front": "retrouver (v.)",
+      "back": "знову знаходити; повертатися до",
+      "definition": "Trouver de nouveau une personne ou une chose que l'on avait perdue ou quittée.",
+      "example": "Après les vacances, Harry retrouve ses amis à Poudlard.",
+      "exampleTranslation": "Після канікул Гаррі знову зустрічає друзів у Гоґвортсі."
+    },
+    {
+      "id": "word-14",
+      "front": "avoir envie de (v.)",
+      "back": "хотіти; мати бажання",
+      "definition": "Avoir le désir de faire quelque chose ou d'obtenir quelque chose.",
+      "example": "J'ai envie de relire toute la saga cet hiver.",
+      "exampleTranslation": "Мені хочеться перечитати всю сагу цієї зими."
+    }
+  ]
+}
