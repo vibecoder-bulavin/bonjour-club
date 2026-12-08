@@ -12,6 +12,32 @@
 .lesson-section-head h2{font-size:clamp(25px,3vw,38px);letter-spacing:-1.1px;margin:8px 0 0;color:#fff8e9}
 .lesson-section-head p{max-width:420px;color:#e8e1d5;line-height:1.7;font-size:13px;margin:0}
 .vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+/* Compact vocabulary flashcards */
+.flashcard-wrap{max-width:760px;margin:0 auto}
+.flashcard-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;color:#f5c46b;font-size:11px;font-weight:800;letter-spacing:.7px}
+.flashcard-progress{height:5px;border-radius:9px;background:#fff8e922;overflow:hidden;margin-bottom:18px}
+.flashcard-progress span{display:block;width:7.69%;height:100%;background:#f5c46b;transition:width .25s}
+.flashcard{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:290px;padding:clamp(24px,5vw,48px);border:1px solid #f5c46b88;border-radius:10px;background:radial-gradient(ellipse at 50% 0%,#286348,#123d2e 75%);box-shadow:0 16px 38px #061b1640;text-align:center;cursor:pointer;perspective:1000px}
+.flashcard:focus-visible{outline:3px solid #f5c46b;outline-offset:4px}
+.flashcard-kicker{color:#f5c46b;font-size:10px;font-weight:900;letter-spacing:2px}
+.flashcard-term{margin:18px 0 10px;color:#fff8e9;font-size:clamp(27px,5vw,43px);font-weight:900;line-height:1.15;letter-spacing:-1px}
+.flashcard-hint{margin:12px 0 0;color:#e8e1d5;font-size:11px}
+.flashcard-answer{display:none;width:min(100%,520px);margin-top:16px;padding:17px 19px;border-radius:6px;background:#fff8e9;color:#123d2e;text-align:left}
+.flashcard.is-flipped .flashcard-answer{display:block}
+.flashcard-translation{margin:0 0 10px;color:#123d2e;font-size:19px;font-weight:900}
+.flashcard-example{margin:0;color:#234b3b;font-size:12px;line-height:1.6}
+.flashcard-example strong{color:#123d2e}
+.flashcard-example-translation{margin:5px 0 0;color:#52675e;font-size:11px;line-height:1.5}
+.flashcard-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
+.flashcard-controls button{min-height:43px;padding:10px 15px;border:1px solid #f5c46b77;border-radius:4px;background:transparent;color:#fff8e9;font:800 11px Montserrat,sans-serif;cursor:pointer}
+.flashcard-controls button.primary{border:0;background:#bd2639;box-shadow:3px 3px 0 #f5c46b}
+.flashcard-controls button:disabled{opacity:.35;cursor:not-allowed}
+.flashcard-mode{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}
+.flashcard-mode button{padding:9px 13px;border:1px solid #fff8e955;border-radius:4px;background:transparent;color:#fff8e9;font:700 10px Montserrat,sans-serif;cursor:pointer}
+.flashcard-mode button[aria-pressed=true]{border-color:#f5c46b;background:#f5c46b;color:#123d2e}
+.flashcard-finish{display:none;margin-top:14px;padding:15px;border:1px solid #f5c46b77;border-radius:6px;color:#f5c46b;text-align:center;font-size:12px;font-weight:800}
+.flashcard-finish.visible{display:block}
+
 .vocab-card{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;padding:17px 18px;border:1px solid #fff8e933;border-radius:7px;background:linear-gradient(140deg,#194b38,#123d2e);min-height:110px}
 .vocab-index{display:grid;place-items:center;width:34px;height:34px;background:#fff8e9;color:#123d2e;border-radius:4px;font-size:11px;font-weight:900;box-shadow:3px 3px 0 #f5c46b}
 .vocab-word{font-size:17px;font-weight:800;color:#fff8e9;line-height:1.35}
@@ -103,20 +129,28 @@
   <div><div class="lesson-eyebrow">LE VOCABULAIRE DU MARCHÉ</div><h2 id="vocab-title">Що ти бачиш навколо?</h2></div>
   <p>13 слів, які допоможуть тобі описати різдвяний ярмарок. Читай приклади вголос і звертай увагу на артиклі.</p>
  </div>
- <div class="vocab-grid" id="vocab-grid">
-  <article class="vocab-card"><span class="vocab-index">01</span><div><div class="vocab-word">Un marché de Noël</div><div class="vocab-translation">Різдвяний ярмарок</div><div class="vocab-example"><em>Le marché de Noël est à Paris.</em><br>Різдвяний ярмарок у Парижі.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">02</span><div><div class="vocab-word">Un chalet</div><div class="vocab-translation">Дерев’яний ярмарковий будиночок</div><div class="vocab-example"><em>C’est un petit chalet.</em><br>Це маленький будиночок.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">03</span><div><div class="vocab-word">Un stand</div><div class="vocab-translation">Торгова ятка</div><div class="vocab-example"><em>Il y a un stand de biscuits.</em><br>Тут є ятка з печивом.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">04</span><div><div class="vocab-word">Un sapin</div><div class="vocab-translation">Ялинка</div><div class="vocab-example"><em>Le sapin est magnifique.</em><br>Ялинка чудова.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">05</span><div><div class="vocab-word">Une décoration</div><div class="vocab-translation">Прикраса</div><div class="vocab-example"><em>J’aime cette décoration.</em><br>Мені подобається ця прикраса.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">06</span><div><div class="vocab-word">Une lumière</div><div class="vocab-translation">Вогник, світло</div><div class="vocab-example"><em>Une lumière brille dans le sapin.</em><br>Вогник сяє на ялинці.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">07</span><div><div class="vocab-word">Un cadeau</div><div class="vocab-translation">Подарунок</div><div class="vocab-example"><em>C’est un cadeau pour mon amie.</em><br>Це подарунок для моєї подруги.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">08</span><div><div class="vocab-word">Un jouet</div><div class="vocab-translation">Іграшка</div><div class="vocab-example"><em>L’enfant regarde un jouet.</em><br>Дитина розглядає іграшку.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">09</span><div><div class="vocab-word">Un biscuit</div><div class="vocab-translation">Печиво</div><div class="vocab-example"><em>Je goûte un biscuit.</em><br>Я куштую печиво.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">10</span><div><div class="vocab-word">Un chocolat chaud</div><div class="vocab-translation">Гарячий шоколад</div><div class="vocab-example"><em>Je bois un chocolat chaud.</em><br>Я п’ю гарячий шоколад.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">11</span><div><div class="vocab-word">Acheter</div><div class="vocab-translation">Купувати</div><div class="vocab-example"><em>On peut acheter un cadeau.</em><br>Можна купити подарунок.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">12</span><div><div class="vocab-word">Regarder</div><div class="vocab-translation">Дивитися, розглядати</div><div class="vocab-example"><em>On peut regarder les décorations.</em><br>Можна розглядати прикраси.</div></div></article>
-  <article class="vocab-card"><span class="vocab-index">13</span><div><div class="vocab-word">Goûter</div><div class="vocab-translation">Куштувати</div><div class="vocab-example"><em>On peut goûter des biscuits.</em><br>Можна скуштувати печиво.</div></div></article>
+ <div class="flashcard-wrap" id="flashcard-app">
+  <div class="flashcard-mode" role="group" aria-label="Режим карток">
+   <button type="button" data-mode="learn" aria-pressed="true">Вивчення</button>
+   <button type="button" data-mode="recall" aria-pressed="false">Повторення</button>
+  </div>
+  <div class="flashcard-top"><span id="flashcard-label">CARTE 01 · LE VOCABULAIRE</span><span id="flashcard-count">01 / 13</span></div>
+  <div class="flashcard-progress"><span id="flashcard-bar"></span></div>
+  <button class="flashcard" id="flashcard" type="button" aria-label="Відкрити переклад слова">
+   <span class="flashcard-kicker" id="flashcard-kicker">MOT EN FRANÇAIS</span>
+   <span class="flashcard-term" id="flashcard-term">Un marché de Noël</span>
+   <span class="flashcard-hint" id="flashcard-hint">Натисни на картку, щоб побачити переклад</span>
+   <span class="flashcard-answer" id="flashcard-answer">
+    <span class="flashcard-translation" id="flashcard-translation">Різдвяний ярмарок</span>
+    <span class="flashcard-example" id="flashcard-example"><strong>Le marché de Noël est à Paris.</strong></span>
+    <span class="flashcard-example-translation" id="flashcard-example-translation">Різдвяний ярмарок у Парижі.</span>
+   </span>
+  </button>
+  <div class="flashcard-controls">
+   <button type="button" id="flashcard-prev" disabled>← Назад</button>
+   <button type="button" class="primary" id="flashcard-next">Далі →</button>
+  </div>
+  <div class="flashcard-finish" id="flashcard-finish">Bravo ! Ти переглянула всі 13 карток. Можна перейти до вправи нижче.</div>
  </div>
  <div class="lesson-note"><strong>À retenir :</strong> іменники вчимо разом з артиклем (un / une). Так ти одразу запам’ятовуєш рід слова. Три останні слова — дієслова в інфінітиві.</div>
 </section><section class="lesson-section" aria-labelledby="match-title">
@@ -163,6 +197,44 @@
   <div class="match-actions"><button class="lesson-action" id="match-check" type="button">VÉRIFIER LES RÉPONSES</button><button class="lesson-reset" id="match-reset" type="button">Recommencer</button></div>
  </div>
 </section><nav class="lesson-step-nav"><a href="/noel/lecon-01/marche/">← <span>Précédent</span></a><a class="lesson-next" href="/noel/lecon-01/grammaire/"><span>Continuer</span> <b>→</b></a></nav></main><footer><span>© 2026 Français avec Vlada · Bonjour Club</span><span>LE NOËL ENCHANTÉ ❄</span></footer><script src="/quiz/shared-components.js"></script><script>
+
+(()=>{
+ const app=document.getElementById("flashcard-app");if(!app)return;
+ const cards=[
+  ["Un marché de Noël","Різдвяний ярмарок","Le marché de Noël est à Paris.","Різдвяний ярмарок у Парижі."],
+  ["Un chalet","Дерев’яний ярмарковий будиночок","C’est un petit chalet.","Це маленький будиночок."],
+  ["Un stand","Торгова ятка","Il y a un stand de biscuits.","Тут є ятка з печивом."],
+  ["Un sapin","Ялинка","Le sapin est magnifique.","Ялинка чудова."],
+  ["Une décoration","Прикраса","J’aime cette décoration.","Мені подобається ця прикраса."],
+  ["Une lumière","Вогник, світло","Une lumière brille dans le sapin.","Вогник сяє на ялинці."],
+  ["Un cadeau","Подарунок","C’est un cadeau pour mon amie.","Це подарунок для моєї подруги."],
+  ["Un jouet","Іграшка","L’enfant regarde un jouet.","Дитина розглядає іграшку."],
+  ["Un biscuit","Печиво","Je goûte un biscuit.","Я куштую печиво."],
+  ["Un chocolat chaud","Гарячий шоколад","Je bois un chocolat chaud.","Я п’ю гарячий шоколад."],
+  ["Acheter","Купувати","On peut acheter un cadeau.","Можна купити подарунок."],
+  ["Regarder","Дивитися, розглядати","On peut regarder les décorations.","Можна розглядати прикраси."],
+  ["Goûter","Куштувати","On peut goûter des biscuits.","Можна скуштувати печиво."]
+ ];
+ let index=0,flipped=false,mode="learn";
+ const el=id=>document.getElementById(id);
+ function render(){
+  const item=cards[index];el("flashcard-term").textContent=item[0];el("flashcard-translation").textContent=item[1];el("flashcard-example").textContent=item[2];el("flashcard-example-translation").textContent=item[3];
+  el("flashcard-count").textContent=String(index+1).padStart(2,"0")+" / "+cards.length;
+  el("flashcard-label").textContent="CARTE "+String(index+1).padStart(2,"0")+" · LE VOCABULAIRE";
+  el("flashcard-bar").style.width=((index+1)/cards.length*100)+"%";
+  el("flashcard-kicker").textContent=mode==="learn"?"MOT EN FRANÇAIS":"À TOI DE TE SOUVENIR";
+  el("flashcard-hint").textContent=flipped?"Натисни ще раз, щоб приховати відповідь":mode==="learn"?"Натисни на картку, щоб побачити переклад":"Згадай переклад, а потім відкрий відповідь";
+  el("flashcard").classList.toggle("is-flipped",flipped);
+  el("flashcard-prev").disabled=index===0;
+  el("flashcard-next").textContent=index===cards.length-1?"Завершити ✓":"Далі →";
+  el("flashcard-finish").classList.toggle("visible",index===cards.length-1&&flipped);
+ }
+ el("flashcard").addEventListener("click",()=>{flipped=!flipped;render()});
+ el("flashcard-prev").addEventListener("click",()=>{if(index>0){index--;flipped=false;render()}});
+ el("flashcard-next").addEventListener("click",()=>{if(index<cards.length-1){index++;flipped=false;render()}else{index=0;flipped=false;render();}});
+ app.querySelectorAll("[data-mode]").forEach(btn=>btn.addEventListener("click",()=>{mode=btn.dataset.mode;flipped=false;app.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));render()}));
+ render();
+})();
 (()=>{
  const french=document.getElementById('match-french'), ukrainian=document.getElementById('match-ukrainian');
  const feedback=document.getElementById('match-feedback'), count=document.getElementById('match-count'), bar=document.getElementById('match-bar');
