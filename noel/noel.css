@@ -389,3 +389,18 @@ main{padding-top:0}
  .hero-bottom{left:18px;right:18px}
 }
 @media(prefers-reduced-motion:reduce){.paris-snow{animation:none}}
+
+
+/* HERO TYPE FIT — keep the title inside the left editorial column */
+@media (min-width:761px){
+  .hero-copy{width:100%;max-width:560px;min-width:0}
+  .hero h1{
+    max-width:100%;
+    font-size:clamp(58px,6.2vw,88px);
+    letter-spacing:-4px;
+    overflow-wrap:normal;
+  }
+}
+@media (min-width:761px) and (max-width:1100px){
+  .hero h1{font-size:clamp(56px,6.6vw,74px);letter-spacing:-3px}
+}
