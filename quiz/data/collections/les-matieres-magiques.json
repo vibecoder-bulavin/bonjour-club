@@ -1,0 +1,50 @@
+{
+  "id": "les-matieres-magiques",
+  "title": "Les matières magiques",
+  "level": "A1",
+  "description": "Découvre les matières enseignées à Poudlard et exprime tes goûts.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Les potions",
+      "back": "зіллєваріння"
+    },
+    {
+      "id": "word-02",
+      "front": "La botanique",
+      "back": "ботаніка"
+    },
+    {
+      "id": "word-03",
+      "front": "L'astronomie",
+      "back": "астрономія"
+    },
+    {
+      "id": "word-04",
+      "front": "Les sortilèges",
+      "back": "заклинання"
+    },
+    {
+      "id": "word-05",
+      "front": "J'aime",
+      "back": "Я люблю"
+    },
+    {
+      "id": "word-06",
+      "front": "Tu aimes",
+      "back": "Ти любиш"
+    },
+    {
+      "id": "word-07",
+      "front": "Il / Elle aime",
+      "back": "Він / Вона любить"
+    },
+    {
+      "id": "word-08",
+      "front": "Je n'aime pas",
+      "back": "Я не люблю"
+    }
+  ]
+}
