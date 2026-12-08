@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Découvre les mots du marché de Noël — Le Noël enchanté, Bonjour Club.">
-<title>Découvre les mots · Le Noël enchanté</title>
+<title>Leçon 01 · Une invitation magique · Le Noël enchanté</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -58,6 +58,51 @@
  .match-column:last-child{margin-top:5px}
  .match-choice{min-height:42px}
 }
+
+/* Lesson 01 story sequence: letter, comprehension and arrival at the market */
+.story-section{margin-top:58px}
+.letter-scene{max-width:760px;margin:0 auto;padding:24px clamp(16px,4vw,42px);border:1px solid #f5c46b77;border-radius:10px;background:linear-gradient(145deg,#194b38,#0d3028);box-shadow:0 18px 45px #061b1640}
+.letter-topline,.letter-footer{display:flex;justify-content:space-between;gap:12px;color:#f5c46b;font-size:9px;font-weight:900;letter-spacing:1.6px}
+.letter-paper{position:relative;max-width:560px;margin:24px auto;padding:clamp(24px,4vw,42px);background:#fff8e9;color:#123d2e;box-shadow:7px 8px 0 #bd2639;border-radius:3px;transform:rotate(-.4deg)}
+.letter-paper h3{font-size:clamp(22px,3vw,30px);margin:0 0 20px;color:#123d2e}
+.letter-paper p{font-size:14px;line-height:1.8;margin:0 0 12px;color:#234b3b}
+.letter-paper .letter-sign{margin-top:24px;line-height:1.9;color:#bd2639}
+.letter-seal{position:absolute;right:22px;top:20px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#bd2639;color:#f5c46b;box-shadow:0 0 0 4px #bd263933;font-size:19px}
+.letter-footer{justify-content:center;padding:8px 0 2px}
+.letter-questions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.letter-question{padding:18px;border:1px solid #fff8e933;border-radius:7px;background:#194b38}
+.letter-question strong{display:block;min-height:42px;color:#fff8e9;font-size:13px;line-height:1.5}
+.letter-question>div{display:grid;gap:7px;margin-top:12px}
+.letter-question button{padding:9px 10px;border:1px solid #fff8e94a;border-radius:4px;background:#123d2e;color:#fff8e9;text-align:left;font:600 11px Montserrat,sans-serif;cursor:pointer}
+.letter-question button:hover{border-color:#f5c46b}
+.letter-question button.correct{border-color:#8ac49c;background:#204f3b}
+.letter-question button.incorrect{border-color:#bd2639;background:#542b32}
+.letter-question p{min-height:30px;margin:10px 0 0;color:#f5c46b;font-size:11px;line-height:1.5}
+.letter-result{grid-column:1/-1;color:#f5c46b;font-size:12px;font-weight:800;letter-spacing:.5px}
+.market-scene{position:relative;min-height:330px;overflow:hidden;border:1px solid #f5c46b77;border-radius:9px;background:radial-gradient(ellipse at 50% 85%,#39745b 0,#174936 48%,#0b2b23 100%)}
+.market-sky{position:absolute;inset:0 0 35%}
+.market-moon{position:absolute;right:13%;top:12%;width:58px;height:58px;border-radius:50%;background:#f5c46b;box-shadow:0 0 35px #f5c46b77}
+.market-star{position:absolute;color:#f5c46b}.star-one{left:15%;top:22%;font-size:22px}.star-two{left:70%;top:30%;font-size:18px}
+.market-eiffel{position:absolute;left:50%;top:17px;transform:translateX(-50%);height:235px;width:130px}
+.market-eiffel:before,.market-eiffel:after{content:"";position:absolute;bottom:0;width:8px;height:225px;background:#f5c46b;transform-origin:bottom; border-radius:8px}
+.market-eiffel:before{left:28px;transform:skewX(-13deg)}.market-eiffel:after{right:28px;transform:skewX(13deg)}
+.market-eiffel i{position:absolute;left:63px;top:0;width:5px;height:35px;background:#f5c46b}
+.market-eiffel b{position:absolute;left:17px;right:17px;top:112px;height:7px;background:#f5c46b;box-shadow:0 45px 0 -1px #f5c46b}
+.market-eiffel span{position:absolute;left:27px;right:27px;bottom:36px;height:7px;background:#f5c46b}
+.market-stalls{position:absolute;left:5%;right:5%;bottom:35px;display:flex;align-items:end;justify-content:space-between;gap:20px}
+.market-stall{position:relative;width:30%;height:125px;background:#fff2d6;border:5px solid #f5c46b;box-shadow:0 10px 20px #061b1655}
+.stall-roof{position:absolute;left:-8px;right:-8px;top:-23px;height:25px;background:#bd2639;clip-path:polygon(0 100%,50% 0,100% 100%)}
+.stall-awning{position:absolute;left:-4px;right:-4px;top:0;height:22px;background:repeating-linear-gradient(90deg,#bd2639 0 18px,#fff8e9 18px 36px)}
+.stall-window{position:absolute;left:15%;right:15%;top:42px;height:40px;background:#f5c46b;border:4px solid #fff8e9}
+.market-stall b{position:absolute;bottom:5px;left:0;right:0;text-align:center;color:#123d2e;font-size:8px;letter-spacing:1.2px}
+.stall-right{transform:scale(.9);transform-origin:bottom right}
+.market-tree{position:relative;width:130px;height:175px;flex:0 0 130px;background:#0b4a36;clip-path:polygon(50% 0,63% 28%,100% 28%,72% 52%,94% 52%,65% 76%,83% 76%,50% 100%,17% 76%,35% 76%,6% 52%,28% 52%,0 28%,37% 28%);margin-bottom:0}
+.market-tree i{position:absolute;color:#f5c46b;font-style:normal}.market-tree i:nth-child(1){top:24%;left:48%}.market-tree i:nth-child(2){top:50%;left:28%;color:#bd2639}.market-tree i:nth-child(3){top:66%;right:25%}
+.market-caption{position:absolute;bottom:0;left:0;right:0;padding:10px;text-align:center;background:#bd2639;color:#fff8e9;font-size:9px;font-weight:900;letter-spacing:2px}
+.market-prompt{margin:18px 0 12px;color:#fff8e9;font-weight:700}
+.market-observe{display:flex;gap:8px;flex-wrap:wrap}
+.market-observe span{padding:8px 12px;border:1px solid #f5c46b77;border-radius:4px;color:#f5c46b;font-size:11px;font-weight:700}
+@media(max-width:760px){.letter-questions{grid-template-columns:1fr}.letter-question strong{min-height:0}.market-scene{min-height:260px}.market-stalls{left:3%;right:3%;gap:8px}.market-stall{width:31%;height:105px}.market-tree{width:95px;flex-basis:95px;height:140px}.market-eiffel{transform:translateX(-50%) scale(.8);transform-origin:top center}}
 </style>
 </head>
 <body>
@@ -66,12 +111,59 @@
 <a class="lesson-back" href="/noel/#parcours">← RETOUR AUX SIX LEÇONS</a>
 <header class="lesson-heading">
  <div>
-  <div class="lesson-eyebrow">LEÇON 01 · UNE INVITATION MAGIQUE · ÉTAPE 03</div>
-  <h1>Découvre <span>les mots.</span></h1>
-  <p>Ти вже потрапила на різдвяний ярмарок. Час роздивитися все навколо, познайомитися з новими словами та навчитися використовувати їх у простих реченнях.</p>
+  <div class="lesson-eyebrow">BONJOUR CLUB · LE NOËL ENCHANTÉ · A1+</div>
+  <h1>Une invitation <span>magique.</span></h1>
+  <p>На тебе чекає маленька різдвяна пригода. Прочитай загадковий лист, завітай на ярмарок у Парижі та познайомся з усім, що там можна побачити й зробити.</p>
  </div>
- <div class="lesson-number">03</div>
+ <div class="lesson-number">01</div>
 </header>
+
+<section class="story-section lesson-section" aria-labelledby="letter-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">ÉTAPE 01 · UNE LETTRE MYSTÉRIEUSE</div><h2 id="letter-title">На тебе чекає лист…</h2></div>
+  <p>Хтось залишив для тебе запрошення. Відкрий його та дізнайся, куди вирушиш цієї зими.</p>
+ </div>
+ <div class="letter-scene">
+  <div class="letter-topline"><span>UNE LETTRE POUR TOI</span><span>PARIS · DÉCEMBRE</span></div>
+  <div class="letter-paper">
+   <div class="letter-seal">✦</div>
+   <h3>Chère amie,</h3>
+   <p>Je t’invite à un magnifique marché de Noël à Paris !</p>
+   <p>Il y a des lumières, des cadeaux et du chocolat chaud.</p>
+   <p>On peut regarder les décorations, acheter des cadeaux et goûter des biscuits.</p>
+   <p>Viens découvrir la magie de Noël avec moi !</p>
+   <p class="letter-sign">À bientôt !<br><strong>Ton amie mystérieuse ♡</strong></p>
+  </div>
+  <div class="letter-footer">UNE SURPRISE T’ATTEND…</div>
+ </div>
+</section>
+
+<section class="story-section lesson-section" aria-labelledby="comprehension-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">ÉTAPE 02 · COMPRÉHENSION</div><h2 id="comprehension-title">Ти все зрозуміла?</h2></div>
+  <p>Прочитай лист ще раз і обери правильну відповідь. Не поспішай, повертайся до тексту, якщо потрібно.</p>
+ </div>
+ <div class="letter-questions" id="letter-questions">
+  <article class="letter-question" data-answer="paris"><strong>01. Où est-ce que tu es invitée ?</strong><div><button type="button" data-value="paris">À Paris</button><button type="button" data-value="bruxelles">À Bruxelles</button><button type="button" data-value="maison">À la maison</button></div><p aria-live="polite"></p></article>
+  <article class="letter-question" data-answer="biscuits"><strong>02. Qu’est-ce qu’on peut goûter ?</strong><div><button type="button" data-value="cadeaux">Des cadeaux</button><button type="button" data-value="biscuits">Des biscuits</button><button type="button" data-value="decorations">Des décorations</button></div><p aria-live="polite"></p></article>
+  <article class="letter-question" data-answer="lumieres"><strong>03. Qu’est-ce qu’il y a au marché ?</strong><div><button type="button" data-value="voitures">Des voitures et des livres</button><button type="button" data-value="fleurs">Des fleurs et des animaux</button><button type="button" data-value="lumieres">Des lumières et des cadeaux</button></div><p aria-live="polite"></p></article>
+  <div class="letter-result" id="letter-result" aria-live="polite">0 / 3 réponses correctes</div>
+ </div>
+</section>
+
+<section class="story-section lesson-section" aria-labelledby="market-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">ÉTAPE 03 · BIENVENUE AU MARCHÉ !</div><h2 id="market-title">Bienvenue à Paris !</h2></div>
+  <p>Ти прибула на ярмарок. Роздивись навколо: що тут є? Що можна робити?</p>
+ </div>
+ <div class="market-scene" role="img" aria-label="Ілюстративна сцена різдвяного ярмарку в Парижі">
+  <div class="market-sky"><span class="market-star star-one">✦</span><span class="market-star star-two">✧</span><span class="market-moon"></span><div class="market-eiffel"><i></i><b></b><span></span></div></div>
+  <div class="market-stalls"><div class="market-stall"><span class="stall-roof"></span><span class="stall-awning"></span><span class="stall-window"></span><b>CADEAUX</b></div><div class="market-tree"><i>✦</i><i>●</i><i>✦</i></div><div class="market-stall stall-right"><span class="stall-roof"></span><span class="stall-awning"></span><span class="stall-window"></span><b>DOUCEURS</b></div></div>
+  <div class="market-caption">MARCHÉ DE NOËL · PARIS</div>
+ </div>
+ <p class="market-prompt">Regarde autour de toi. Qu’est-ce que tu vois ?</p>
+ <div class="market-observe"><span>Un chalet</span><span>Un stand</span><span>Un sapin</span><span>Des lumières</span><span>Des cadeaux</span></div>
+</section>
 
 <section class="lesson-section" aria-labelledby="vocab-title">
  <div class="lesson-section-head">
@@ -173,6 +265,22 @@
   matched.clear();selected=null;resetWrong();feedback.textContent='Спробуй ще раз. Обери французьке слово, а потім переклад.';paint();
  });
  paint();
+})();
+</script>
+
+<script>
+(()=>{
+ const qs=[...document.querySelectorAll('.letter-question')];
+ const result=document.getElementById('letter-result');
+ function update(){const n=qs.filter(q=>q.querySelector('button.correct')).length;result.textContent=n+' / 3 réponses correctes';}
+ qs.forEach(q=>q.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  q.querySelectorAll('button').forEach(x=>x.classList.remove('correct','incorrect'));
+  const ok=b.dataset.value===q.dataset.answer;
+  b.classList.add(ok?'correct':'incorrect');
+  q.querySelector('p').textContent=ok?'Très bien ! Bonne réponse.':'Pas tout à fait. Relis la lettre et réessaie.';
+  if(ok){q.querySelectorAll('button').forEach(x=>{x.disabled=true});}
+  update();
+ })));
 })();
 </script>
 </body>
