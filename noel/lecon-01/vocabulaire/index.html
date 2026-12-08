@@ -156,7 +156,88 @@
 .lesson-step-nav .lesson-next{padding:13px 17px;border-radius:4px;background:#bd2639;color:#fff8e9;box-shadow:3px 3px 0 #f5c46b}
 .lesson-step-nav .lesson-next b{font-size:18px}
 @media(max-width:600px){.lesson-step-nav a{font-size:10px}.lesson-step-nav .lesson-next{padding:12px}}
-</style></head><body><bonjour-header></bonjour-header><main class="lesson-page"><a class="lesson-back" href="/noel/#parcours">← RETOUR AUX SIX LEÇONS</a><header class="lesson-heading"><div><div class="lesson-eyebrow">LEÇON 01 · UNE INVITATION MAGIQUE · ÉTAPE 04</div><h1>Découvre les <span>mots</span></h1><p>Познайомся з новими словами та потренуйся поєднувати французькі слова з українськими перекладами.</p></div><div class="lesson-number">04</div></header><section class="lesson-section" aria-labelledby="vocab-title">
+</style><style>
+/* Editorial Christmas art direction — scoped to this lesson only */
+body{background:#e8dfd0!important}
+.lesson-page{max-width:1180px;margin:24px auto 50px;padding:clamp(22px,4vw,54px) clamp(18px,5vw,62px) 72px;background-color:#f5eddf;background-image:radial-gradient(#9b80651a .7px,transparent .7px),linear-gradient(115deg,#fffaf0 0%,#f5eddf 55%,#eee2d0 100%);background-size:7px 7px,100% 100%;color:#173d30;box-shadow:0 18px 55px #1a2c2020;border:1px solid #d6c6ab;font-family:Montserrat,sans-serif}
+.lesson-back{color:#8c2935;margin:0 0 25px;font-size:10px;letter-spacing:1px}
+.lesson-heading{position:relative;grid-template-columns:1fr 90px;align-items:center;padding:clamp(24px,4vw,42px);border:1px solid #d7c5a8;background:linear-gradient(135deg,#fffaf1,#f0e5d2);box-shadow:5px 5px 0 #bd26391a}
+.lesson-heading:after{content:"";position:absolute;left:18px;right:18px;bottom:8px;height:1px;background:linear-gradient(90deg,transparent,#c4a878,transparent)}
+.lesson-eyebrow{color:#8c2935;font-size:9px;letter-spacing:2px}
+.lesson-heading h1{color:#173d30;font-family:Montserrat,sans-serif;font-size:clamp(36px,5.7vw,64px);letter-spacing:-2px}
+.lesson-heading h1 span{color:#9a2938;font-style:italic}
+.lesson-heading p{color:#5d6256;font-size:13px;line-height:1.85}
+.lesson-number{width:78px;height:78px;border:1px solid #9a2938;border-radius:50%;color:#9a2938;position:relative;font-family:Montserrat,sans-serif;font-size:22px;box-shadow:inset 0 0 0 4px #9a29381a}
+.lesson-number:after{content:"";position:absolute;inset:5px;border:1px dashed #9a293877;border-radius:50%}
+.lesson-number span{font-size:21px;font-weight:900}.lesson-number small{font-size:7px;letter-spacing:1px;margin-top:-17px;font-weight:800}
+.editorial-deck{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 3px 0;color:#8c2935;font-size:8px;font-weight:900;letter-spacing:1.5px}
+.lesson-section{margin-top:48px}
+.lesson-section-head{padding-bottom:14px;border-bottom:1px solid #cbb99b;margin-bottom:20px}
+.lesson-section-head h2{color:#173d30;font-family:Montserrat,sans-serif;font-size:clamp(23px,3vw,32px)}
+.lesson-section-head p{color:#626456;font-size:11px}
+.lesson-section-head .lesson-eyebrow{color:#9a2938}
+.flashcard-top{color:#8c2935}
+.flashcard-progress{background:#173d3020}
+.flashcard{border:1px solid #c7a86c;background:radial-gradient(ellipse at 50% 0%,#286348,#123d2e 75%);box-shadow:0 14px 28px #173d3026,5px 5px 0 #bd26391a}
+.flashcard-mode button{border-color:#b9a98e;color:#173d30;background:#fffaf0}
+.flashcard-mode button[aria-pressed=true]{background:#173d30;color:#fff8e9;border-color:#173d30}
+.flashcard-controls button{border-color:#b9a98e;color:#173d30;background:#fffaf0}
+.flashcard-controls button.primary{background:#9a2938;color:#fff8e9}
+.flashcard-finish{color:#173d30;border-color:#c7a86c;background:#f9f1e4}
+.lesson-note{background:#eee3d1;color:#4c5c4d;border-left-color:#9a2938}
+.exercises-section{padding:clamp(16px,3vw,28px);border:1px solid #d8c6a8;background:#efe5d5;box-shadow:4px 4px 0 #173d3010}
+.exercise-card{border:1px solid #d3c1a2;border-radius:5px;background:#fff9ef;box-shadow:0 3px 10px #173d300b;transition:transform .2s,box-shadow .2s}
+.exercise-card:hover{box-shadow:0 7px 18px #173d3014}
+.exercise-card>summary{padding:16px 18px}
+.exercise-number{background:#9a2938;color:#fff8e9;box-shadow:2px 2px 0 #d9b879}
+.exercise-summary strong{color:#173d30;font-family:Montserrat,sans-serif;font-size:14px}
+.exercise-summary small{color:#777365}
+.exercise-chevron{color:#9a2938}
+.exercise-art{width:78px;height:60px;flex:0 0 78px;filter:drop-shadow(0 3px 2px #173d3010)}
+.exercise-body{border-top:1px solid #e4d7c2}
+.exercise-instruction{color:#626456;font-size:11px}
+.exercise-chip,.sort-chip,.word-chip,.choice-option{background:#f1e8d9;color:#173d30;border-color:#d4c2a4}
+.exercise-chip.selected,.sort-chip.selected{background:#e4d3b8;border-color:#9a2938}
+.exercise-chip.correct,.sort-chip.correct{background:#e2ecdf;color:#24563c;border-color:#8ba98a}
+.sort-zone{background:#f4ecdf;border-color:#bca77f}
+.sort-zone h3{color:#8c2935}
+.sort-items .sort-chip{background:#e4ecdf}
+.word-chip.used{opacity:.3}
+.sentence-row{color:#273f34}
+.sentence-row select{background:#f7f0e5;color:#173d30;border-color:#c8b38f}
+.choice-question{background:#f2e9dc;border-color:#d8c7aa}
+.choice-question p{color:#173d30}
+.choice-option.selected{background:#e8d7ba;border-color:#9a2938}
+.choice-option.correct{background:#e2ecdf;border-color:#83a78b;color:#24563c}
+.choice-option.incorrect{background:#f4e0dc;border-color:#bd2639;color:#7a2632}
+.exercise-feedback{color:#8c2935}
+.exercise-reset,.exercise-check{color:#173d30;border-color:#b9a98e}
+.exercise-check{background:#9a2938;color:#fff8e9;border:0}
+.exercise-reset{background:#fffaf1}
+.passport-section{margin-top:30px}
+.passport-card{position:relative;overflow:hidden;border:1px solid #c7a86c;border-radius:3px;background:linear-gradient(135deg,#fff9ee,#eee2cf);box-shadow:5px 5px 0 #173d3015;color:#173d30}
+.passport-card:before{content:"";position:absolute;inset:9px;border:1px solid #d6c4a3;pointer-events:none}
+.passport-card h2{color:#173d30;font-family:Montserrat,sans-serif;font-size:clamp(27px,4vw,38px)}
+.passport-card>p{color:#626456}
+.passport-kicker{color:#9a2938}
+.passport-stamp{border:1px dashed #bda77d;color:#817864;background:#f7f0e5}
+.passport-stamp.earned{color:#9a2938;border:1px solid #9a2938;background:#9a29380d;box-shadow:0 0 0 3px #9a293811}
+.passport-bottom{border-top:1px solid #d8c6a8;color:#8c2935}
+.passport-review{border:1px solid #c7a86c;border-radius:3px;background:#eee2cf;color:#173d30}
+.passport-review h2{color:#173d30;font-family:Montserrat,sans-serif}
+.review-card,.review-result{background:#fff9ef;border-color:#d7c5a8}
+.review-card h3,.review-result h3{color:#173d30}
+.review-card p,.review-result p{color:#626456}
+.review-option{background:#f1e8d9;border-color:#d4c2a4;color:#173d30}
+.review-option.correct{background:#e2ecdf;color:#24563c}
+.review-option.incorrect{background:#f4e0dc;color:#7a2632}
+.review-feedback{color:#8c2935}
+.lesson-step-nav{border-color:#cbb99b}
+.lesson-step-nav a{color:#8c2935}
+.lesson-step-nav .lesson-next{background:#9a2938}
+@media(max-width:680px){body{background:#f5eddf!important}.lesson-page{margin:0 auto 24px;padding:18px 14px 50px;box-shadow:none;border-left:0;border-right:0}.lesson-heading{grid-template-columns:1fr 58px;gap:8px;padding:18px 14px}.lesson-number{width:54px;height:54px}.lesson-number span{font-size:16px}.lesson-number small{font-size:6px;margin-top:-12px}.editorial-deck{font-size:7px}.exercise-card>summary{gap:9px;padding:13px 11px}.exercise-art{width:55px;height:45px;flex-basis:55px}.exercise-summary strong{font-size:12px}.exercise-summary small{font-size:9px}.exercises-section{padding:12px}.passport-stamps{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.exercise-card,.passport-stamp,.flashcard-progress span{transition:none!important;animation:none!important}}
+</style></head><body><bonjour-header></bonjour-header><main class="lesson-page"><a class="lesson-back" href="/noel/#parcours">← RETOUR AUX SIX LEÇONS</a><header class="lesson-heading"><div><div class="lesson-eyebrow">LEÇON 01 · UNE INVITATION MAGIQUE · ÉTAPE 04</div><h1>Découvre les <span>mots</span></h1><p>Познайомся з новими словами та потренуйся поєднувати французькі слова з українськими перекладами.</p></div><div class="lesson-number"><span>04</span><small>24 DÉC.</small></div></header><div class="editorial-deck"><span>✳ UNE PETITE AVENTURE EN FRANÇAIS ✳</span><span>PARIS · ÉDITION DE NOËL 2026</span></div><section class="lesson-section" aria-labelledby="vocab-title">
  <div class="lesson-section-head">
   <div><div class="lesson-eyebrow">LE VOCABULAIRE DU MARCHÉ</div><h2 id="vocab-title">Що ти бачиш навколо?</h2></div>
   <p>13 слів, які допоможуть тобі описати різдвяний ярмарок. Читай приклади вголос і звертай увагу на артиклі.</p>
