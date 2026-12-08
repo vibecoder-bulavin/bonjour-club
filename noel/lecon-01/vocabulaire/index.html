@@ -36,6 +36,14 @@
 .flashcard-controls button,.flashcard-mode button,.match-choice,.lesson-action,.lesson-reset{font-family:'Manrope',sans-serif}
 @media(max-width:680px){.flashcard{height:340px;min-height:340px;padding:24px 18px}.flashcard-answer{max-height:145px}}
 
+
+/* Explicit vertical layout for the answer side */
+#flashcard.is-flipped #flashcard-answer{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:8px!important;width:100%!important;max-width:520px!important;box-sizing:border-box!important;text-align:left!important}
+#flashcard-answer #flashcard-translation,
+#flashcard-answer #flashcard-example,
+#flashcard-answer #flashcard-example-translation{display:block!important;position:static!important;float:none!important;width:100%!important;max-width:100%!important;margin:0!important;text-align:left!important;white-space:normal!important}
+#flashcard-answer #flashcard-translation{margin-bottom:4px!important}
+
 /* Compact vocabulary flashcards */
 .flashcard-wrap{max-width:760px;margin:0 auto}
 .flashcard-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;color:#f5c46b;font-size:11px;font-weight:800;letter-spacing:.7px}
@@ -164,11 +172,11 @@
    <span class="flashcard-kicker" id="flashcard-kicker">MOT EN FRANÇAIS</span>
    <span class="flashcard-term" id="flashcard-term">Un marché de Noël</span>
    <span class="flashcard-hint" id="flashcard-hint">Натисни на картку, щоб побачити переклад</span>
-   <span class="flashcard-answer" id="flashcard-answer">
-    <span class="flashcard-translation" id="flashcard-translation">Різдвяний ярмарок</span>
-    <span class="flashcard-example" id="flashcard-example"><strong>Le marché de Noël est à Paris.</strong></span>
-    <span class="flashcard-example-translation" id="flashcard-example-translation">Різдвяний ярмарок у Парижі.</span>
-   </span>
+   <div class="flashcard-answer" id="flashcard-answer">
+    <div class="flashcard-translation" id="flashcard-translation">Різдвяний ярмарок</div>
+    <div class="flashcard-example" id="flashcard-example">Le marché de Noël est à Paris.</div>
+    <div class="flashcard-example-translation" id="flashcard-example-translation">Різдвяний ярмарок у Парижі.</div>
+   </div>
   </button>
   <div class="flashcard-controls">
    <button type="button" id="flashcard-prev" disabled>← Назад</button>
