@@ -140,7 +140,7 @@ async function loadCollections(){
    if(!response.ok)throw new Error('Не вдалося завантажити колекцію: '+id);
    return response.json();
   }));
-  collections=files.map((data,i)=>({id:data.id,title:data.title,level:data.level,desc:data.description,tone:i%2?'blush':'blue',symbol:i%2?'✦':'✳',words:data.cards.map(card=>[card.front,card.back,card.example||'',card.exampleTranslation||'',card.explanation||'',card.definition||''])}));
+  collections=files.map((data,i)=>({id:data.id,title:data.title,level:data.level,group:data.group||'',desc:data.description,tone:i%2?'blush':'blue',symbol:i%2?'✦':'✳',words:data.cards.map(card=>[card.front,card.back,card.example||'',card.exampleTranslation||'',card.explanation||'',card.definition||''])}));
   renderCollections();
   const params=new URLSearchParams(window.location.search);
   const pathParts=window.location.pathname.split('/').filter(Boolean);
