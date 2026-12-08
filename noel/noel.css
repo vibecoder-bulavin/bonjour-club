@@ -969,3 +969,76 @@ main{
     background-position:60% center;
   }
 }
+
+
+/* APPROVED FULL-PAGE COMPOSITION — preserve the existing full-screen hero and header.
+   The parchment is only the course roadmap; lesson cards sit directly on burgundy. */
+.course{
+  margin:0;
+  padding:28px clamp(24px,5vw,58px) 30px;
+}
+.lesson-gallery{
+  margin:0 0 24px;
+  padding:0 clamp(18px,2.5vw,30px) 22px;
+  background:transparent;
+}
+.lesson-gallery .lessons-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 14px;
+}
+.lesson-gallery .lesson-card{
+  min-height:0;
+  grid-template-columns:36% minmax(0,1fr);
+}
+.lesson-gallery .course-foot{
+  margin-top:20px;
+  border-top:1px solid #fff0d844;
+  color:#fff0d8;
+}
+.lesson-gallery .lesson-card:nth-child(4n+1),
+.lesson-gallery .lesson-card:nth-child(4n+4){
+  background:#fff0d8;
+}
+.lesson-gallery .lesson-card:nth-child(4n+2),
+.lesson-gallery .lesson-card:nth-child(4n+3){
+  background:#073d2d;
+}
+.how-it-works{
+  margin:4px 18px 22px;
+  padding:28px clamp(24px,5vw,58px) 30px;
+  color:#fff0d8;
+  background:
+    radial-gradient(ellipse at 92% 10%,#324b99 0,transparent 36%),
+    linear-gradient(135deg,#17275f 0%,#101d4e 100%);
+  border:2px solid #fff0d8;
+  border-radius:28px;
+  box-shadow:0 8px 0 #3f0614, inset 0 0 0 1px #ffffff30;
+  clip-path:none;
+  filter:none;
+  overflow:hidden;
+  position:relative;
+}
+.how-it-works:before{
+  content:"✦";
+  position:absolute;right:36%;top:30px;
+  color:#f5c64f;font-size:28px;
+}
+.how-heading h2{color:#fff0d8}
+.how-heading .section-index{color:#f5c64f}
+.how-steps{gap:12px}
+.how-step{
+  min-height:112px;
+  padding:16px 15px;
+  background:#fff0d8;
+  border:1px solid #e8cba7;
+  border-radius:20px;
+}
+.how-step>span{background:#820f25;color:#fff0d8}
+.how-step h3{color:#760d20}
+.how-step p{color:#321b20}
+@media(max-width:760px){
+  .lesson-gallery{padding:0 10px 18px}
+  .lesson-gallery .lessons-list{grid-template-columns:1fr}
+  .how-it-works{margin:4px 10px 18px;padding:24px 18px 26px;border-radius:22px}
+}
