@@ -691,3 +691,254 @@ footer{
     background-position:center,center,82% center;
   }
 }
+
+
+/* APPROVED LANDING PAGE ART DIRECTION — Le Noël enchanté only
+   The shared Bonjour Club header is intentionally untouched. */
+:root{
+  --noel-red:#760d20;
+  --noel-red-deep:#4d0717;
+  --noel-red-light:#b9233b;
+  --noel-green:#073d2d;
+  --noel-green-deep:#052c21;
+  --noel-green-soft:#14513b;
+  --noel-cream:#fff0d8;
+  --noel-gold:#f5c64f;
+}
+html,body{background:#650b1c}
+body{
+  color:var(--noel-cream);
+  background:
+    radial-gradient(ellipse at 12% 18%,#a51b2c 0,transparent 36%),
+    radial-gradient(ellipse at 92% 62%,#8d1025 0,transparent 42%),
+    linear-gradient(180deg,#650b1c,#4e0717 48%,#650b1c);
+}
+main{
+  width:100%;
+  max-width:1100px;
+  padding:0 18px 34px;
+  overflow:hidden;
+}
+/* Hero: one wide photographic banner, no changes to the site navigation */
+.hero{
+  min-height:205px;
+  margin:12px 0 0;
+  padding:25px clamp(28px,8vw,100px);
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  border-radius:20px 20px 5px 5px;
+  background-color:#650b1c;
+  background-image:
+    linear-gradient(90deg,rgba(74,5,20,.12),rgba(74,5,20,.02) 65%,rgba(74,5,20,.12)),
+    url('/noel/images/noel-hero.png');
+  background-size:cover;
+  background-position:center 55%;
+  color:#fff5e4;
+  box-shadow:0 10px 24px #26020c55;
+}
+.hero:before,.hero:after{display:none!important}
+.hero-copy{
+  width:auto;max-width:520px;
+  padding:0;position:relative;z-index:3;
+  text-shadow:0 2px 16px #2c0009aa;
+}
+.hero .eyebrow{
+  margin:0 0 8px;padding:0;
+  background:none;color:#fff0d8;
+  font-size:9px;letter-spacing:2px;
+}
+.hero .hero-kicker,.hero .hero-lead,.hero .hero-actions,.hero-bottom{display:none!important}
+.hero h1{
+  margin:0;
+  color:#fff2df;
+  font-size:clamp(54px,7vw,86px);
+  line-height:.83;
+  letter-spacing:-4px;
+  font-weight:900;
+}
+.hero h1 span{color:#f5c64f;font-size:.55em;vertical-align:middle}
+.hero-tag{
+  position:absolute;z-index:4;
+  right:clamp(22px,6vw,76px);top:50%;
+  transform:translateY(-50%) rotate(3deg);
+  width:142px;min-height:145px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:18px 12px 13px;
+  color:#760d20;text-align:center;
+  background:#fff0d8;
+  clip-path:polygon(50% 0,61% 7%,74% 3%,82% 13%,96% 18%,91% 33%,100% 47%,92% 60%,96% 76%,82% 82%,74% 96%,60% 91%,50% 100%,39% 92%,24% 97%,17% 84%,4% 78%,9% 62%,0 48%,8% 35%,4% 20%,19% 15%,27% 4%,40% 8%);
+  filter:drop-shadow(4px 7px 3px #25020c88);
+}
+.hero-tag:before{
+  content:"";position:absolute;top:-16px;left:50%;
+  width:78px;height:40px;transform:translateX(-50%);
+  border:8px solid #bd1730;border-radius:60% 60% 10% 10%;
+  border-bottom:0;z-index:-1;
+}
+.hero-tag span{font-size:34px;line-height:1;font-weight:900}
+.hero-tag strong{font-size:14px;line-height:1.1;font-weight:900}
+.hero-tag i{font-style:normal;color:#e3ad25;font-size:18px;margin-top:3px}
+.hero-art.paris-scene{display:none!important}
+
+/* Intro: preserve all existing copy, but make it the second visual block */
+.intro{
+  margin:0;
+  padding:22px clamp(24px,6vw,66px) 28px;
+  color:var(--noel-cream);
+  background:linear-gradient(180deg,#073d2d,#052f23);
+  position:relative;
+}
+.intro:after{
+  content:"✦";position:absolute;right:5%;top:26px;
+  color:var(--noel-gold);font-size:27px;
+}
+.intro-label,.storyline,.section-index{color:var(--noel-gold)}
+.intro-label{font-size:9px;letter-spacing:1.7px;font-weight:900}
+.storyline{font-size:9px;letter-spacing:1.4px;margin:6px 0 13px}
+.intro-content{
+  display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;
+}
+.intro h2{
+  color:var(--noel-cream);font-size:clamp(31px,4vw,48px);
+  line-height:.98;letter-spacing:-1.7px;margin:0;
+}
+.intro-text{max-width:520px;border-left:1px solid #f5c64f77;padding-left:28px}
+.intro-text p{color:#fff0d8;font-size:13px;line-height:1.55;margin:0 0 10px}
+.intro-text .intro-small{
+  color:#f4dfc3;border-left:4px solid var(--noel-gold);
+  padding-left:13px;font-size:11px;margin:12px 0 0;
+}
+
+/* Course overview on torn cream paper */
+.course{
+  position:relative;
+  margin:0 0 18px;
+  padding:30px clamp(24px,5vw,58px) 32px;
+  color:#4b1020;
+  background:#fff0d8;
+  border:0;border-top:0;border-radius:0;
+  clip-path:polygon(1% 1%,4% 1.4%,7% .6%,11% 1.2%,15% .5%,19% 1.1%,24% .5%,29% 1.2%,34% .5%,39% 1.2%,44% .5%,49% 1.2%,54% .5%,59% 1.2%,64% .5%,69% 1.2%,74% .5%,79% 1.2%,84% .5%,89% 1.2%,94% .5%,99% 1.4%,99.5% 7%,99% 14%,99.5% 21%,99% 28%,99.5% 35%,99% 42%,99.5% 49%,99% 56%,99.5% 63%,99% 70%,99.5% 77%,99% 84%,99.5% 91%,99% 99%,95% 98.7%,90% 99.4%,85% 98.7%,80% 99.4%,75% 98.7%,70% 99.4%,65% 98.7%,60% 99.4%,55% 98.7%,50% 99.4%,45% 98.7%,40% 99.4%,35% 98.7%,30% 99.4%,25% 98.7%,20% 99.4%,15% 98.7%,10% 99.4%,5% 98.7%,1% 99%,.5% 93%,1% 86%,.5% 79%,1% 72%,.5% 65%,1% 58%,.5% 51%,1% 44%,.5% 37%,1% 30%,.5% 23%,1% 16%,.5% 9%);
+  filter:drop-shadow(0 8px 0 #3f0614);
+  box-shadow:none;
+}
+.course-head{align-items:flex-end;gap:18px}
+.course-head h2{
+  color:#780e21;font-size:clamp(29px,4vw,43px);
+  line-height:.98;letter-spacing:-1.4px;margin:9px 0 0;
+}
+.course-lead{color:#32151b;font-size:12px;line-height:1.5;margin:10px 0 17px;max-width:650px}
+.course-count{background:#f5c64f;color:#42101b;border-radius:30px;padding:9px 14px;font-size:9px;font-weight:900;white-space:nowrap}
+.journey-track{
+  margin:18px 0 22px;padding:0 10px;
+  border:0;border-radius:0;background:transparent;
+}
+.journey-track b{background:#820f25;color:#fff0d8;width:36px;height:36px}
+.journey-track small{color:#760d20;font-size:8px;letter-spacing:.7px}
+.journey-track i{background:#8a5d50;height:1px}
+.storyline span{color:#bd2639}
+
+/* Six lesson cards: keep the current 2-column order and all current photos/copy */
+.lessons-list{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 14px;
+}
+.lesson-card{
+  min-width:0;overflow:hidden;
+  display:grid;grid-template-columns:36% minmax(0,1fr);
+  border:1px solid #fff0d866;border-radius:17px;
+  box-shadow:0 5px 15px #28030c55;
+  background:#073d2d;
+}
+.lesson-card:nth-child(4n+1),.lesson-card:nth-child(4n+4){background:#fff0d8}
+.lesson-card:nth-child(4n+1) .lesson-info,
+.lesson-card:nth-child(4n+4) .lesson-info{color:#4b1020}
+.lesson-card:nth-child(4n+1) .lesson-info h3,
+.lesson-card:nth-child(4n+4) .lesson-info h3{color:#760d20}
+.lesson-card:nth-child(4n+1) .lesson-info>p,
+.lesson-card:nth-child(4n+4) .lesson-info>p,
+.lesson-card:nth-child(4n+1) .lesson-outcome,
+.lesson-card:nth-child(4n+4) .lesson-outcome{color:#321b20}
+.lesson-card:nth-child(4n+1) .lesson-outcome strong,
+.lesson-card:nth-child(4n+4) .lesson-outcome strong{color:#8b182b}
+.lesson-card:nth-child(4n+1) .lesson-topics span,
+.lesson-card:nth-child(4n+4) .lesson-topics span{color:#5d1b25;border-color:#8b182b55}
+.lesson-card:nth-child(4n+1) .lesson-state,
+.lesson-card:nth-child(4n+4) .lesson-state{color:#8b182b;border-top-color:#8b182b55}
+.lesson-info{min-width:0;padding:14px 13px 13px}
+.lesson-meta{font-size:8px;letter-spacing:.9px}
+.lesson-info h3{font-size:clamp(14px,1.55vw,19px);line-height:1.05;margin:7px 0 8px}
+.lesson-info>p{font-size:10px;line-height:1.42;margin:0 0 8px}
+.lesson-outcome{font-size:9px;line-height:1.4;padding-left:9px;margin:0 0 6px}
+.lesson-state{font-size:7px;letter-spacing:.8px;margin-top:8px;margin-bottom:9px;padding-top:8px}
+.lesson-topics{gap:5px;margin-bottom:8px}
+.lesson-topics span{font-size:6.5px;padding:4px 5px}
+.lesson-visual{min-height:100%;height:auto}
+.lesson-visual-mark{left:10px;top:10px}
+.visual-caption{left:9px;bottom:10px;font-size:7px}
+.lesson-start{font-size:8px;padding:8px 10px;margin-top:7px}
+.course-foot{border-top:1px solid #8b182b55;color:#760d20;padding-top:13px;font-size:8px}
+
+/* Final route block: second cream-paper panel, burgundy accents */
+.how-it-works{
+  margin:0 0 22px;padding:28px clamp(24px,5vw,58px) 30px;
+  color:#4b1020;background:#fff0d8;
+  border:0;border-radius:0;box-shadow:none;
+  clip-path:polygon(1% 1%,5% .5%,10% 1.2%,15% .5%,20% 1.2%,25% .5%,30% 1.2%,35% .5%,40% 1.2%,45% .5%,50% 1.2%,55% .5%,60% 1.2%,65% .5%,70% 1.2%,75% .5%,80% 1.2%,85% .5%,90% 1.2%,95% .5%,99% 1.2%,99.5% 10%,99% 20%,99.5% 30%,99% 40%,99.5% 50%,99% 60%,99.5% 70%,99% 80%,99.5% 90%,99% 99%,95% 98.7%,90% 99.4%,85% 98.7%,80% 99.4%,75% 98.7%,70% 99.4%,65% 98.7%,60% 99.4%,55% 98.7%,50% 99.4%,45% 98.7%,40% 99.4%,35% 98.7%,30% 99.4%,25% 98.7%,20% 99.4%,15% 98.7%,10% 99.4%,5% 98.7%,1% 99%,.5% 90%,1% 80%,.5% 70%,1% 60%,.5% 50%,1% 40%,.5% 30%,1% 20%,.5% 10%);
+  filter:drop-shadow(0 8px 0 #3f0614);
+}
+.how-heading{margin-bottom:20px}
+.how-heading h2{color:#780e21;font-size:clamp(29px,4vw,42px);line-height:1;margin:8px 0 0}
+.how-step{
+  min-height:112px;padding:15px 14px;gap:12px;
+  background:#fff6e8;border:1px solid #8b182b66;border-radius:22px;
+}
+.how-step>span{display:grid;place-items:center;flex:0 0 40px;height:32px;border-radius:30px;background:#820f25;color:#fff0d8;font-size:15px}
+.how-step h3{color:#760d20;font-size:14px;margin:0 0 8px}
+.how-step p{color:#321b20;font-size:10px;line-height:1.45}
+.closing{display:none}
+footer{background:transparent;color:#fff0d8;border-top:1px solid #fff0d833;padding:18px 22px}
+
+/* Responsive layout */
+@media(max-width:760px){
+  main{padding:0 10px 22px}
+  .hero{min-height:190px;margin-top:8px;padding:24px 20px;border-radius:14px 14px 4px 4px;background-position:60% center}
+  .hero h1{font-size:clamp(48px,12vw,66px);letter-spacing:-2.8px}
+  .hero-tag{right:12px;width:104px;min-height:112px;padding:12px 8px}
+  .hero-tag span{font-size:27px}.hero-tag strong{font-size:10px}
+  .intro{padding:20px 20px 24px}
+  .intro-content{grid-template-columns:1fr;gap:16px}
+  .intro h2{font-size:clamp(30px,8vw,42px)}
+  .intro-text{padding-left:16px}
+  .course{padding:24px 18px 26px}
+  .course-head{align-items:flex-start;flex-direction:column}
+  .course-count{align-self:flex-start}
+  .journey-track{gap:4px;padding:0;margin:16px 0 18px}
+  .journey-track b{width:28px;height:28px;font-size:9px}
+  .journey-track small{font-size:5px;letter-spacing:.2px}
+  .journey-track i{min-width:3px}
+  .lessons-list{grid-template-columns:1fr;gap:12px}
+  .lesson-card{grid-template-columns:35% minmax(0,1fr);border-radius:13px}
+  .lesson-info{padding:13px 12px}
+  .lesson-info h3{font-size:16px}
+  .lesson-info>p{font-size:10px}
+  .lesson-outcome{font-size:9px}
+  .lesson-topics span{font-size:7px}
+  .how-it-works{padding:24px 18px 26px}
+  .how-steps{grid-template-columns:1fr;gap:9px}
+  .how-step{min-height:unset;padding:14px;border-radius:16px}
+}
+@media(max-width:420px){
+  .hero{min-height:170px;padding-inline:16px}
+  .hero-tag{width:88px;min-height:96px;right:7px}
+  .hero-tag span{font-size:23px}.hero-tag strong{font-size:9px}
+  .hero h1{font-size:47px}
+  .course-head h2{font-size:29px}
+  .lesson-card{grid-template-columns:33% minmax(0,1fr)}
+  .lesson-info{padding:11px 9px}
+  .lesson-info h3{font-size:14px}
+  .lesson-info>p{font-size:9px}
+  .lesson-outcome{font-size:8px}
+  .lesson-topics span{font-size:6px;padding:4px}
+}
