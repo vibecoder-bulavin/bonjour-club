@@ -134,7 +134,7 @@ function restartTest(){testIndex=0;testCorrect=0;testMistakes=[];testPlan=buildF
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2300)}
 async function loadCollections(){
  try{
-  const ids=['salutations-relations','expressions-questions-utiles','apparence-physique','traits-de-caractere','comment-se-faire-des-amis','amour-et-telerealite','relations-familiales-amour','famileo-journal-familial','harry-potter','bienvenue-a-poudlard','enchantee-faisons-connaissance','a-toi-de-choisir'];
+  const ids=['salutations-relations','expressions-questions-utiles','apparence-physique','traits-de-caractere','comment-se-faire-des-amis','amour-et-telerealite','relations-familiales-amour','famileo-journal-familial','harry-potter','bienvenue-a-poudlard','enchantee-faisons-connaissance','a-toi-de-choisir','les-objets-magiques'];
   const files=await Promise.all(ids.map(async id=>{
    const response=await fetch('/quiz/data/collections/'+id+'.json');
    if(!response.ok)throw new Error('Не вдалося завантажити колекцію: '+id);
