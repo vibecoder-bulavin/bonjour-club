@@ -1,0 +1,50 @@
+{
+  "id": "ma-chambre-a-poudlard",
+  "title": "Ma chambre à Poudlard",
+  "level": "A1",
+  "description": "Découvre les meubles et les objets de ta chambre à Poudlard.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Un lit",
+      "back": "ліжко"
+    },
+    {
+      "id": "word-02",
+      "front": "Une table",
+      "back": "стіл"
+    },
+    {
+      "id": "word-03",
+      "front": "Une chaise",
+      "back": "стілець"
+    },
+    {
+      "id": "word-04",
+      "front": "Une armoire",
+      "back": "шафа"
+    },
+    {
+      "id": "word-05",
+      "front": "Une fenêtre",
+      "back": "вікно"
+    },
+    {
+      "id": "word-06",
+      "front": "Une lampe",
+      "back": "лампа"
+    },
+    {
+      "id": "word-07",
+      "front": "Il y a",
+      "back": "Є / знаходиться"
+    },
+    {
+      "id": "word-08",
+      "front": "C'est",
+      "back": "Це"
+    }
+  ]
+}
