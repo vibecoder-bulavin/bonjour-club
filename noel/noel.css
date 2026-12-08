@@ -596,3 +596,15 @@ footer{
   .lesson-topics{gap:6px}
   .lesson-topics span{padding:5px 8px;font-size:7px}
 }
+
+
+/* Entry link for the first available lesson block */
+.lesson-start{
+  display:inline-flex;align-items:center;justify-content:space-between;gap:18px;
+  margin-top:14px;padding:10px 13px;border-radius:4px;
+  background:#bd2639;color:#fff8e9;text-decoration:none;
+  font-size:10px;font-weight:800;letter-spacing:.35px;
+  box-shadow:3px 3px 0 #f5c46b;
+  transition:transform .15s,box-shadow .15s;
+}
+.lesson-start:hover{transform:translateY(-2px);box-shadow:3px 5px 0 #f5c46b}
