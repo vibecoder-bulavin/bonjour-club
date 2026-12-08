@@ -1,0 +1,51 @@
+{
+  "id": "bienvenue-a-poudlard",
+  "title": "Bienvenue à Poudlard !",
+  "level": "A1",
+  "description": "Découvre les lieux de Poudlard et apprends à les nommer en français.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "un château",
+      "back": "замок",
+      "example": "Le château de Poudlard est très grand.",
+      "exampleTranslation": "Замок Гоґвортс дуже великий."
+    },
+    {
+      "id": "word-02",
+      "front": "une salle de classe",
+      "back": "класна кімната",
+      "example": "Les élèves sont dans la salle de classe.",
+      "exampleTranslation": "Учні перебувають у класній кімнаті."
+    },
+    {
+      "id": "word-03",
+      "front": "une bibliothèque",
+      "back": "бібліотека",
+      "example": "Je lis un livre à la bibliothèque.",
+      "exampleTranslation": "Я читаю книжку в бібліотеці."
+    },
+    {
+      "id": "word-04",
+      "front": "un dortoir",
+      "back": "спальня, кімната гуртожитку",
+      "example": "Harry dort dans un dortoir avec ses amis.",
+      "exampleTranslation": "Гаррі спить у кімнаті гуртожитку зі своїми друзями."
+    },
+    {
+      "id": "word-05",
+      "front": "une salle à manger",
+      "back": "їдальня",
+      "example": "Les élèves mangent dans la salle à manger.",
+      "exampleTranslation": "Учні їдять в їдальні."
+    },
+    {
+      "id": "word-06",
+      "front": "un couloir",
+      "back": "коридор",
+      "example": "Les élèves marchent dans le couloir.",
+      "exampleTranslation": "Учні йдуть коридором."
+    }
+  ]
+}
