@@ -1,0 +1,1098 @@
+:root{--blue:#061685;--sky:#D0E6FD;--coral:#FCAB4F;--lemon:#FFF184;--blush:#FBEAE7;--white:#fff;--ink:#17204B;--muted:#68718e;--line:#e4e9f4;--font:'Montserrat',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+main{max-width:1120px;margin:0 auto;padding:24px 22px 0}
+.hero{min-height:570px;position:relative;overflow:hidden;border-radius:28px;background:var(--blue);color:#fff;padding:clamp(34px,6vw,76px);display:grid;grid-template-columns:1.04fr .96fr;align-items:center}
+.hero:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff24;border-radius:50%;right:7%;top:6%;pointer-events:none}
+.hero-copy{position:relative;z-index:2;max-width:530px;padding-bottom:24px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:10px;letter-spacing:2px;font-weight:800;color:var(--lemon);margin:0 0 24px}
+.eyebrow-dot{width:7px;height:7px;background:var(--coral);border-radius:50%;display:inline-block}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(54px,7vw,88px);line-height:.91;letter-spacing:-4px;font-weight:900;margin:0 0 24px}
+h1 span{color:var(--lemon)}
+.hero-lead{max-width:440px;color:#e1e8ff;font-size:clamp(15px,1.5vw,18px);line-height:1.7;margin-bottom:28px}
+.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;gap:20px;text-decoration:none;border-radius:99px;padding:14px 21px;font-size:13px;font-weight:800;transition:transform .2s,filter .2s}
+.button:hover{transform:translateY(-2px);filter:brightness(.96)}
+.button-light{background:var(--lemon);color:var(--blue)}
+.button span{font-size:17px}
+.hero-note{font-size:10px;color:#d0dcff;letter-spacing:.3px}
+.hero-art{position:relative;height:430px;min-width:0}
+.art-orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;transform:rotate(-25deg)}
+.orbit-one{width:380px;height:240px;left:2%;top:18%}.orbit-two{width:300px;height:180px;left:13%;top:28%}
+.moon{position:absolute;width:104px;height:104px;border-radius:50%;background:var(--lemon);right:13%;top:5%;box-shadow:0 0 0 14px #fff18418}
+.star{position:absolute;color:var(--coral);line-height:1}.star-a{font-size:30px;left:13%;top:13%}.star-b{font-size:22px;right:5%;top:42%;color:var(--lemon)}.star-c{font-size:25px;left:4%;bottom:22%;color:var(--lemon)}
+.tree{position:absolute;bottom:55px;display:flex;flex-direction:column;align-items:center}.tree i{display:block;width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid var(--c);margin-top:-7px}
+.tree-back{left:10%;bottom:65px;--w:73px;--h:90px;--c:#D0E6FD;transform:scale(.8);transform-origin:bottom}.tree-front{left:36%;bottom:56px;--w:98px;--h:120px;--c:#FCAB4F;z-index:2}.tree-front i:nth-child(2){border-bottom-color:#FFF184}
+.tree-trunk{position:absolute;left:calc(36% - 10px);bottom:33px;width:20px;height:35px;background:#fff;border-radius:3px}
+.gift{position:absolute;bottom:34px;border-radius:5px}.gift:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:8px;transform:translateX(-50%);background:var(--blue)}.gift:after{content:"";position:absolute;left:50%;top:-9px;width:22px;height:12px;border:4px solid var(--lemon);border-radius:50% 50% 0 50%;transform:translateX(-90%) rotate(18deg)}
+.gift-one{width:65px;height:48px;left:65%;background:var(--lemon)}.gift-two{width:52px;height:39px;left:78%;bottom:35px;background:var(--blush)}.gift-two:before{background:var(--coral)}
+.snow{position:absolute;width:7px;height:7px;background:#fff;border-radius:50%;opacity:.8}.snow-one{left:4%;top:44%}.snow-two{right:12%;bottom:29%;width:5px;height:5px}.snow-three{right:28%;top:30%;width:4px;height:4px}
+.art-caption{position:absolute;right:2%;bottom:7%;font-size:9px;line-height:1.4;letter-spacing:2px;font-weight:800;color:#dbe5ff;text-align:right}
+.hero-bottom{position:absolute;bottom:0;left:clamp(34px,6vw,76px);right:clamp(34px,6vw,76px);border-top:1px solid #ffffff35;padding:15px 0;display:flex;justify-content:space-between;gap:12px;font-size:8px;letter-spacing:1.4px;color:#dbe5ff}
+.intro{padding:clamp(76px,10vw,126px) 2px 82px}.intro-label,.section-index{font-size:10px;letter-spacing:1.8px;font-weight:800;color:var(--blue)}
+.intro-content{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;margin-top:24px;align-items:start}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.08;letter-spacing:-1.8px;font-weight:900;color:var(--blue);margin-bottom:0}
+.intro-text{padding-top:7px}.intro-text p{font-size:16px;line-height:1.8;max-width:480px}.intro-text .intro-small{font-size:13px;color:var(--muted);border-left:3px solid var(--coral);padding-left:15px;margin-top:22px}
+.course{background:var(--sky);border-radius:26px;padding:clamp(30px,5vw,58px);margin-bottom:90px}
+.course-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.course-head h2{margin-top:18px}
+.course-count{font-size:9px;letter-spacing:1.3px;font-weight:800;background:#fff;color:var(--blue);padding:10px 13px;border-radius:99px;white-space:nowrap;margin-bottom:5px}
+.course-lead{max-width:650px;font-size:14px;line-height:1.8;color:#465477;margin:22px 0 30px}
+.lessons-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lesson-card{background:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:38% 1fr;min-height:250px;box-shadow:0 5px 18px #0616850a}
+.lesson-visual{position:relative;overflow:hidden;min-height:250px;display:flex;align-items:center;justify-content:center;color:var(--blue)}
+.lesson-visual:before,.lesson-visual:after{content:"";position:absolute;border:1px solid #06168525;border-radius:50%}
+.lesson-visual:before{width:190px;height:190px}.lesson-visual:after{width:135px;height:135px}
+.visual-market{background:var(--lemon)}.visual-decor{background:var(--blush)}.visual-gifts{background:#DCEBFF}.visual-winter{background:#D0E6FD}.visual-table{background:#FFE5C8}.visual-finale{background:#E9E7FF}
+.lesson-visual-mark{position:absolute;left:16px;top:15px;font-size:10px;font-weight:800;letter-spacing:1px}
+.visual-symbol{position:relative;z-index:1;font-size:68px;font-weight:500;line-height:1}
+.visual-caption{position:absolute;z-index:1;bottom:17px;left:15px;font-size:8px;line-height:1.35;letter-spacing:1.5px;font-weight:900}
+.lesson-info{padding:20px 19px 18px;display:flex;flex-direction:column;align-items:flex-start}
+.lesson-meta{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:8px;letter-spacing:1px;font-weight:800;color:var(--muted)}
+.access-free,.access-premium{padding:5px 8px;border-radius:99px;font-size:7px;letter-spacing:.8px}
+.access-free{background:var(--lemon);color:var(--blue)}.access-premium{background:#edf0fb;color:var(--blue)}
+.lesson-info h3{font-size:17px;line-height:1.25;font-weight:900;color:var(--blue);margin:15px 0 8px;letter-spacing:-.4px}
+.lesson-info>p{font-size:11px;line-height:1.65;color:#5e6885;margin-bottom:12px}
+.lesson-outcome{font-size:10px;line-height:1.6;color:#5e6885;border-left:2px solid var(--coral);padding-left:10px;margin-bottom:15px}
+.lesson-outcome strong{color:var(--blue)}
+.lesson-state{margin-top:auto;font-size:7px;letter-spacing:1.1px;font-weight:800;color:#a0a8ba}
+.course-foot{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #06168520;padding-top:17px;margin-top:25px;font-size:8px;letter-spacing:1.3px;font-weight:800;color:#52618e}
+.closing{position:relative;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:28px;padding:20px 2px 92px}
+.closing .eyebrow{color:var(--blue);margin-bottom:16px}.closing h2{font-size:clamp(34px,4vw,48px)}
+.button-blue{background:var(--blue);color:#fff;position:relative;z-index:1}.closing-snow{position:absolute;right:18%;top:-45px;font-size:150px;line-height:1;color:var(--blush);z-index:-1}
+footer{max-width:1120px;margin:auto;padding:20px 22px 30px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:9px;letter-spacing:1px;color:var(--muted)}
+@media(max-width:900px){.lessons-list{grid-template-columns:1fr}.lesson-card{grid-template-columns:34% 1fr}.lesson-visual{min-height:230px}}
+@media(max-width:760px){main{padding:14px 14px 0}.hero{grid-template-columns:1fr;min-height:unset;padding:34px 26px 56px}.hero-copy{padding-bottom:0}.hero-art{height:310px;margin-top:4px}.hero:before{width:330px;height:330px;right:-5%;top:38%}.hero-bottom{left:26px;right:26px}.hero-bottom span:last-child{display:none}.intro{padding:70px 4px}.intro-content{grid-template-columns:1fr;gap:22px}.course{margin-bottom:68px;padding:28px 20px}.course-head{align-items:flex-start;flex-direction:column}.course-count{margin:0}.lessons-list{grid-template-columns:1fr}.lesson-card{grid-template-columns:34% 1fr;min-height:220px}.lesson-visual{min-height:220px}.lesson-info{padding:16px 14px}.lesson-info h3{font-size:15px;margin-top:12px}.lesson-info>p{font-size:10px}.lesson-outcome{font-size:9px}.course-foot{flex-direction:column;gap:5px}.closing{align-items:flex-start;flex-direction:column;padding-bottom:65px}.closing-snow{right:5%;top:5px;font-size:100px}footer{margin:0 14px;padding-inline:0;flex-direction:column;gap:5px}}
+@media(max-width:420px){.lesson-card{grid-template-columns:1fr}.lesson-visual{min-height:145px}.lesson-visual:before{width:130px;height:130px}.lesson-visual:after{width:95px;height:95px}.visual-symbol{font-size:52px}.lesson-info{min-height:210px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* FESTIVE LAYER — Christmas atmosphere while keeping the Bonjour Club palette */
+.hero{
+ background:
+  radial-gradient(ellipse at 82% 82%,#1734a8 0%,transparent 34%),
+  radial-gradient(ellipse at 8% 100%,#102b9a 0%,transparent 42%),
+  linear-gradient(135deg,#061685 0%,#09145f 100%);
+}
+.hero:after{
+ content:"";position:absolute;z-index:1;left:4%;right:4%;top:0;height:44px;
+ border-bottom:2px solid #fff18475;border-radius:0 0 50% 50%;
+ background:
+  radial-gradient(circle,#fff184 0 3px,transparent 4px) 0 28px/58px 18px repeat-x,
+  radial-gradient(circle,#fcab4f 0 3px,transparent 4px) 29px 34px/58px 18px repeat-x;
+ filter:drop-shadow(0 0 5px #fff18480);
+ pointer-events:none;
+}
+.hero-art:after{
+ content:"";position:absolute;inset:0;pointer-events:none;opacity:.72;
+ background:
+  radial-gradient(circle at 8% 32%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 22% 68%,#fff 0 2px,transparent 3px),
+  radial-gradient(circle at 48% 18%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 72% 54%,#fff 0 2px,transparent 3px),
+  radial-gradient(circle at 88% 72%,#fff 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 62% 88%,#fff 0 1.5px,transparent 2.5px);
+ animation:twinkle 4s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.35}to{opacity:.9}}
+.tree-front:after{
+ content:"";position:absolute;z-index:3;inset:8px 8px 0;
+ background:
+  radial-gradient(circle at 50% 10%,#fff184 0 4px,transparent 5px),
+  radial-gradient(circle at 35% 36%,#fcab4f 0 4px,transparent 5px),
+  radial-gradient(circle at 67% 49%,#fff 0 3px,transparent 4px),
+  radial-gradient(circle at 27% 68%,#fbeae7 0 4px,transparent 5px),
+  radial-gradient(circle at 57% 78%,#fff184 0 4px,transparent 5px);
+ clip-path:polygon(50% 0,100% 100%,0 100%);
+}
+.moon{box-shadow:0 0 0 14px #fff18418,0 0 45px #fff18455}
+.gift{box-shadow:0 8px 18px #020b3c35}
+.snow{animation:snow-drift 5s ease-in-out infinite alternate}
+.snow-two{animation-delay:-2s}.snow-three{animation-delay:-3.5s}
+@keyframes snow-drift{from{transform:translate3d(-5px,-8px,0);opacity:.35}to{transform:translate3d(8px,12px,0);opacity:1}}
+.intro{position:relative}
+.intro:after{content:"✳";position:absolute;right:4%;top:34px;color:var(--coral);font-size:38px;transform:rotate(12deg)}
+.course{
+ position:relative;overflow:hidden;
+ background:
+  radial-gradient(circle at 96% 4%,#fff1849c 0 4px,transparent 5px),
+  radial-gradient(circle at 92% 9%,#fff 0 2px,transparent 3px),
+  linear-gradient(145deg,#d9ebff 0%,#c9e2fc 100%);
+}
+.course:before{content:"✦  ✳  ✦";position:absolute;right:34px;top:24px;color:#fcab4f;font-size:17px;letter-spacing:13px;opacity:.9}
+.lesson-card{border:1px solid #fff;box-shadow:0 8px 24px #06168512;transition:transform .22s,box-shadow .22s}
+.lesson-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px #06168520}
+.lesson-visual:before{border:1px solid #06168520;box-shadow:0 0 0 12px #ffffff20}
+.visual-market{background:radial-gradient(circle at 50% 48%,#fff8c4 0 22%,transparent 23%),linear-gradient(145deg,#fff184,#ffd98e)}
+.visual-decor{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#fbeae7,#f8d4d7)}
+.visual-gifts{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#dceeff,#b8d7ff)}
+.visual-winter{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#d0e6fd,#a9d2fa)}
+.visual-table{background:radial-gradient(circle at 50% 45%,#fff8e8 0 20%,transparent 21%),linear-gradient(145deg,#ffe5c8,#ffd09a)}
+.visual-finale{background:radial-gradient(circle at 50% 45%,#fff 0 20%,transparent 21%),linear-gradient(145deg,#e9e7ff,#d4d0ff)}
+.lesson-visual:after{border-color:#ffffffa8}
+.lesson-visual-mark{background:#ffffffb8;border-radius:99px;padding:5px 8px}
+.visual-symbol{text-shadow:0 5px 14px #06168520}
+.access-free{box-shadow:0 0 0 1px #f4d94c inset}
+.access-premium{background:#e8edff}
+.closing{background:radial-gradient(ellipse at 90% 30%,#fbeae7 0%,transparent 36%)}
+.closing:after{content:"❄  ✧  ❄";position:absolute;right:4%;bottom:22px;color:#b9d8fa;font-size:25px;letter-spacing:12px}
+@media(max-width:760px){
+ .hero:after{left:7%;right:7%;height:34px;background-size:46px 16px}
+ .course:before{right:18px;top:16px;font-size:13px}
+ .intro:after{right:5%;top:24px;font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){.hero-art:after,.snow{animation:none}}
+
+
+/* PARIS CHRISTMAS EDITION — editorial city scene in the Bonjour Club palette */
+.hero{
+  min-height:620px;
+  background:
+    radial-gradient(ellipse at 50% 78%,#243ca5 0%,transparent 42%),
+    linear-gradient(145deg,#061685 0%,#080f50 100%);
+}
+.hero-copy{max-width:510px}
+.hero-art.paris-scene{height:490px;isolation:isolate;overflow:hidden;border-radius:22px;background:linear-gradient(180deg,#07134f 0%,#102b83 68%,#d0e6fd 68%,#fff 100%);box-shadow:inset 0 0 70px #020a3d55}
+.paris-sky{position:absolute;inset:0 0 32%;background:radial-gradient(circle at 75% 20%,#fff18418 0 2px,transparent 3px),radial-gradient(circle at 16% 28%,#fff 0 1px,transparent 2px),radial-gradient(circle at 35% 12%,#fff 0 1px,transparent 2px)}
+.paris-moon{position:absolute;right:13%;top:9%;width:66px;height:66px;border-radius:50%;background:#fff184;box-shadow:0 0 0 12px #fff18418,0 0 38px #fff18477}
+.paris-star{position:absolute;color:#fff184;font-style:normal;text-shadow:0 0 12px #fff184}
+.paris-star.star-a{left:12%;top:16%;font-size:24px}.paris-star.star-b{right:7%;top:44%;font-size:20px}.paris-star.star-c{left:38%;top:9%;font-size:18px;color:#fcab4f}
+.paris-facade{position:absolute;z-index:2;bottom:25%;width:34%;height:44%;background:linear-gradient(90deg,#d9e8ff,#fff 48%,#c2d9fa);border:2px solid #fff;box-shadow:0 0 28px #06168555}
+.facade-left{left:-2%;height:40%;transform:skewY(-2deg)}
+.facade-right{right:-2%;height:47%;width:32%;transform:skewY(2deg)}
+.paris-facade .roof{position:absolute;left:-7%;top:-25px;width:114%;height:28px;background:#fcab4f;clip-path:polygon(0 100%,50% 0,100% 100%);filter:drop-shadow(0 3px 0 #fff184)}
+.paris-facade i{position:relative;display:inline-block;width:17%;height:27px;margin:17px 3% 0;background:#fff184;border:3px solid #fff;box-shadow:0 0 13px #fff184aa}
+.paris-facade .shop-awning{position:absolute;bottom:0;left:8%;width:84%;height:32px;background:repeating-linear-gradient(90deg,#fcab4f 0 15px,#fff 15px 30px);border-top:3px solid #fff;border-bottom:3px solid #fff}
+.eiffel-tower{position:absolute;z-index:3;left:34%;bottom:22%;height:75%;width:34%;filter:drop-shadow(0 0 10px #fff18466)}
+.paris-market{position:absolute;z-index:4;bottom:11%;width:34%;height:24%;background:#fcab4f;border:3px solid #fff184;box-shadow:0 8px 18px #06168555}
+.paris-market:before{content:"";position:absolute;left:-8%;top:-35%;width:116%;height:42%;background:repeating-linear-gradient(90deg,#fff 0 18px,#fcab4f 18px 36px);clip-path:polygon(0 100%,8% 0,92% 0,100% 100%)}
+.paris-market span{position:absolute;left:12%;right:12%;top:35%;height:45%;background:#fff184;border:3px solid #fff}
+.paris-market i{position:absolute;z-index:2;left:44%;top:38%;font-style:normal;font-size:20px;color:#061685}
+.paris-market b{position:absolute;z-index:2;bottom:3px;left:0;right:0;text-align:center;font-size:8px;letter-spacing:2px;color:#061685}
+.market-left{left:4%}.market-right{right:4%;background:#fbeae7}
+.paris-lamp{position:absolute;z-index:4;left:28%;bottom:15%;height:38%;width:5px;background:#061685}
+.paris-lamp:before{content:"";position:absolute;left:-14px;top:-7px;width:32px;height:32px;border:5px solid #061685;border-radius:50% 50% 4px 4px;background:#fff184;box-shadow:0 0 24px #fff184}
+.paris-lamp i{position:absolute;left:-21px;top:17px;width:44px;height:4px;background:#061685}
+.paris-lamp b{position:absolute;left:-10px;top:31px;width:24px;height:4px;background:#061685}
+.paris-garland{position:absolute;z-index:5;left:0;right:0;top:10%;height:42px;border-top:3px solid #fcab4f;border-radius:50%;transform:rotate(3deg)}
+.paris-garland:before{content:"";position:absolute;left:0;right:0;top:-7px;height:15px;background:radial-gradient(circle,#fff184 0 4px,transparent 5px) 0 0/34px 18px repeat-x;filter:drop-shadow(0 0 7px #fff184)}
+.paris-ground{position:absolute;z-index:3;left:-10%;right:-10%;bottom:0;height:17%;background:linear-gradient(180deg,#fff 0%,#d0e6fd 100%);border-radius:50% 50% 0 0/24% 24% 0 0}
+.paris-snow{position:absolute;z-index:6;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff}
+.paris-snow.snow-a{left:18%;top:38%}.paris-snow.snow-b{left:55%;top:24%;width:4px;height:4px}.paris-snow.snow-c{right:18%;top:53%}.paris-snow.snow-d{left:72%;top:38%;width:8px;height:8px}.paris-snow.snow-e{left:40%;top:54%;width:4px;height:4px}
+.paris-stamp{position:absolute;z-index:7;right:3%;top:39%;padding:10px 12px;background:#fff184;color:#061685;font-size:10px;line-height:1.15;letter-spacing:1.5px;font-weight:800;transform:rotate(5deg);box-shadow:4px 5px 0 #fcab4f}
+.paris-stamp strong{font-size:17px}.paris-stamp small{display:block;font-size:6px;letter-spacing:1px;margin-top:5px}
+.hero-art.paris-scene:after{content:"";position:absolute;z-index:8;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 48%,#020a3d35 100%)}
+.lesson-card{position:relative}
+.lesson-visual{min-height:250px}
+.lesson-visual:before{width:205px;height:205px;border:2px solid #ffffffb5;box-shadow:0 0 0 9px #fff8,0 0 0 18px #0616850a}
+.lesson-visual:after{width:145px;height:145px;border:1px dashed #06168555}
+.visual-symbol{z-index:2;font-size:76px;color:#061685;text-shadow:0 3px 0 #fff,0 8px 18px #06168522}
+.visual-caption{z-index:3;background:#fff;padding:6px 9px;border-radius:2px;box-shadow:3px 3px 0 #fcab4f}
+.visual-market{background:radial-gradient(circle at 50% 48%,#fff184 0 18%,transparent 19%),linear-gradient(135deg,#fff8d3,#fcab4f)}
+.visual-decor{background:radial-gradient(circle at 50% 48%,#fff 0 18%,transparent 19%),linear-gradient(135deg,#fbeae7,#f6c8d0)}
+.visual-gifts{background:radial-gradient(circle at 50% 48%,#fff 0 18%,transparent 19%),linear-gradient(135deg,#dceeff,#b3d2ff)}
+.visual-winter{background:radial-gradient(circle at 50% 48%,#fff 0 18%,transparent 19%),linear-gradient(135deg,#eaf5ff,#a9d2fa)}
+.visual-table{background:radial-gradient(circle at 50% 48%,#fff8e8 0 18%,transparent 19%),linear-gradient(135deg,#fff0d9,#fcab4f)}
+.visual-finale{background:radial-gradient(circle at 50% 48%,#fff 0 18%,transparent 19%),linear-gradient(135deg,#e9e7ff,#c6c4ff)}
+.course{background:linear-gradient(145deg,#d0e6fd 0%,#eaf4ff 100%)}
+.course:before{content:"✦  ✧  ✦  ✧";font-size:20px;color:#fcab4f;letter-spacing:10px}
+.closing{padding-top:45px}
+.closing:before{content:"";position:absolute;right:4%;top:0;width:180px;height:110px;border:2px solid #fcab4f;border-bottom:0;border-radius:100px 100px 0 0;opacity:.5}
+@media(max-width:760px){
+ .hero-art.paris-scene{height:350px;margin-top:18px}
+ .paris-facade{height:42%;bottom:25%}
+ .eiffel-tower{height:76%;bottom:21%}
+ .paris-stamp{right:1%;top:36%;transform:scale(.85) rotate(5deg)}
+ .paris-market{height:22%;bottom:10%}
+ .paris-lamp{display:none}
+}
+@media(max-width:420px){
+ .hero-art.paris-scene{height:300px}
+ .paris-market{width:38%}
+ .paris-stamp{font-size:8px;padding:7px}
+ .paris-stamp strong{font-size:13px}
+ .lesson-visual:before{width:155px;height:155px}
+ .lesson-visual:after{width:112px;height:112px}
+ .visual-symbol{font-size:58px}
+}
+@media(prefers-reduced-motion:reduce){.paris-snow{animation:none}}
+
+
+/* HERO REDESIGN — Paris Christmas cover, Montserrat typography retained */
+:root{
+  --noel-green:#123d2e;
+  --noel-green-deep:#09271f;
+  --noel-red:#bd2639;
+  --noel-red-light:#e34b56;
+  --noel-cream:#fff8e9;
+}
+main{padding-top:0}
+.hero{
+  width:100vw;
+  max-width:none;
+  margin-left:calc(50% - 50vw);
+  min-height:min(760px,calc(100svh - 70px));
+  border-radius:0;
+  padding:clamp(48px,7vw,100px) max(34px,calc((100vw - 1120px)/2 + 22px)) 72px;
+  grid-template-columns:minmax(360px,.88fr) minmax(480px,1.12fr);
+  gap:20px;
+  background:
+    radial-gradient(ellipse at 75% 65%,#246044 0%,transparent 42%),
+    radial-gradient(ellipse at 12% 100%,#1d563f 0%,transparent 45%),
+    linear-gradient(130deg,var(--noel-green-deep),var(--noel-green) 62%,#174b37);
+  box-shadow:inset 0 -12px 35px #061b1555;
+}
+.hero:before{
+  width:620px;height:620px;right:4%;top:3%;
+  border:1px solid #fff8e933;
+  box-shadow:0 0 0 22px #fff8e908,0 0 0 55px #fff8e905;
+}
+.hero:after{
+  content:"";position:absolute;z-index:4;left:0;right:0;top:0;height:12px;
+  background:linear-gradient(90deg,var(--noel-red) 0 33.3%,var(--lemon) 33.3% 66.6%,var(--noel-green) 66.6%);
+  opacity:.95;
+}
+.hero-copy{max-width:560px;padding:0 0 40px;z-index:5}
+.hero .eyebrow{color:#fff8e9;margin-bottom:18px}
+.hero .eyebrow-dot{background:var(--noel-red-light);box-shadow:0 0 0 5px #e34b562b}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  margin:0 0 24px;padding:7px 12px;
+  border:1px solid #fff8e95c;border-radius:3px;
+  color:#fff8e9;font-size:9px;font-weight:800;letter-spacing:2px;
+}
+.hero-kicker:before{content:"✦";color:var(--lemon);font-size:12px}
+.hero h1{
+  font-size:clamp(64px,8.2vw,112px);
+  line-height:.88;letter-spacing:-5px;
+  color:#fff8e9;text-shadow:0 5px 25px #061b1555;
+}
+.hero h1 span{color:#f5c46b}
+.hero-lead{max-width:430px;color:#f5eee2;font-size:clamp(15px,1.45vw,18px);line-height:1.75}
+.hero .button-light{background:var(--noel-red);color:#fff8e9;border-radius:4px;padding:16px 22px;box-shadow:5px 5px 0 #f5c46b}
+.hero .button-light:hover{transform:translateY(-3px);box-shadow:7px 8px 0 #f5c46b}
+.hero-note{color:#e5e9d8;font-weight:700;letter-spacing:1px}
+.hero-art.paris-scene{
+  height:clamp(430px,45vw,570px);
+  align-self:center;
+  border-radius:4px 4px 80px 4px;
+  border:1px solid #fff8e955;
+  background:
+    radial-gradient(ellipse at 52% 70%,#1b6348 0%,transparent 52%),
+    linear-gradient(180deg,#0d3028 0%,#194c3a 70%,#e9e1d0 70%,#fff8e9 100%);
+  box-shadow:0 25px 55px #041a145c,12px 12px 0 #bd2639;
+}
+.paris-sky{background:radial-gradient(circle at 75% 20%,#f5c46b24 0 2px,transparent 3px),radial-gradient(circle at 16% 28%,#fff8e9 0 1px,transparent 2px),radial-gradient(circle at 35% 12%,#fff8e9 0 1px,transparent 2px)}
+.paris-moon{background:#f5c46b;box-shadow:0 0 0 12px #f5c46b20,0 0 48px #f5c46b99}
+.paris-star{color:#f5c46b;text-shadow:0 0 12px #f5c46b}
+.paris-facade{
+  background:linear-gradient(90deg,#f6e8d2,#fff8e9 48%,#ead8bd);
+  border-color:#fff8e9;box-shadow:0 0 28px #061b1555;
+}
+.paris-facade .roof{background:var(--noel-red);filter:drop-shadow(0 3px 0 #f5c46b)}
+.paris-facade i{background:#f5c46b;border-color:#fff8e9;box-shadow:0 0 15px #f5c46b99}
+.paris-facade .shop-awning{background:repeating-linear-gradient(90deg,var(--noel-red) 0 15px,#fff8e9 15px 30px);border-color:#fff8e9}
+.eiffel-tower{filter:drop-shadow(0 0 13px #f5c46b88)}
+.eiffel-tower path{stroke:#f5c46b}
+.eiffel-tower circle{fill:var(--noel-red-light)}
+.paris-market{background:var(--noel-red);border-color:#f5c46b;box-shadow:0 10px 24px #061b1577}
+.paris-market:before{background:repeating-linear-gradient(90deg,#fff8e9 0 18px,var(--noel-red) 18px 36px)}
+.paris-market span{background:#f5c46b;border-color:#fff8e9}
+.paris-market i,.paris-market b{color:var(--noel-green-deep)}
+.market-right{background:var(--noel-green);border-color:#f5c46b}
+.paris-lamp,.paris-lamp i,.paris-lamp b{background:#102d25}
+.paris-lamp:before{border-color:#102d25;background:#f5c46b;box-shadow:0 0 28px #f5c46b}
+.paris-garland{border-color:#f5c46b}
+.paris-garland:before{background:radial-gradient(circle,var(--noel-red-light) 0 4px,transparent 5px) 0 0/34px 18px repeat-x;filter:drop-shadow(0 0 7px #f5c46b)}
+.paris-ground{background:linear-gradient(180deg,#fff8e9,#e9e1d0)}
+.paris-stamp{
+  top:37%;right:2%;padding:13px 15px;
+  background:var(--noel-red);color:#fff8e9;
+  border:2px solid #f5c46b;box-shadow:5px 6px 0 #09271f;
+  transform:rotate(5deg);text-align:center;
+}
+.paris-stamp strong{color:#f5c46b;font-size:20px}
+.paris-stamp small{color:#fff8e9}
+.paris-snow{background:#fff8e9;box-shadow:0 0 9px #fff8e9}
+.paris-lamp{display:block}
+.christmas-tree{
+  position:absolute;z-index:5;right:11%;bottom:15%;width:115px;height:230px;
+  filter:drop-shadow(0 7px 8px #061b1555);
+}
+.christmas-tree i{
+  position:absolute;left:50%;width:0;height:0;transform:translateX(-50%);
+  border-left:var(--tree-w) solid transparent;border-right:var(--tree-w) solid transparent;
+  border-bottom:var(--tree-h) solid #0d5a3b;
+}
+.christmas-tree i:nth-child(1){--tree-w:42px;--tree-h:75px;top:0}
+.christmas-tree i:nth-child(2){--tree-w:58px;--tree-h:92px;top:45px;border-bottom-color:#0b4b34}
+.christmas-tree i:nth-child(3){--tree-w:76px;--tree-h:105px;top:95px;border-bottom-color:#0a402e}
+.christmas-tree b{position:absolute;left:48px;bottom:0;width:20px;height:32px;background:#9c5935}
+.christmas-tree span{
+  position:absolute;inset:30px 12px 34px;
+  background:
+   radial-gradient(circle at 50% 3%,#f5c46b 0 4px,transparent 5px),
+   radial-gradient(circle at 28% 30%,#bd2639 0 5px,transparent 6px),
+   radial-gradient(circle at 72% 45%,#f5c46b 0 5px,transparent 6px),
+   radial-gradient(circle at 40% 65%,#fff8e9 0 4px,transparent 5px),
+   radial-gradient(circle at 67% 80%,#bd2639 0 5px,transparent 6px);
+}
+.christmas-tree:before{
+  content:"★";position:absolute;z-index:2;top:-23px;left:42px;
+  color:#f5c46b;font-size:28px;text-shadow:0 0 14px #f5c46b;
+}
+.hero-bow{position:absolute;z-index:6;color:var(--noel-red-light);font-size:34px;text-shadow:0 2px 0 #f5c46b}
+.bow-one{left:10%;top:28%;transform:rotate(-18deg)}.bow-two{right:12%;top:17%;font-size:27px;transform:rotate(15deg)}
+.hero-bottom{
+  left:max(34px,calc((100vw - 1120px)/2 + 22px));
+  right:max(34px,calc((100vw - 1120px)/2 + 22px));
+  border-color:#fff8e955;color:#f5eee2;
+}
+.intro{padding-top:clamp(76px,9vw,112px)}
+.course{border-top:5px solid var(--noel-red)}
+.course-count{background:var(--noel-green);color:#fff8e9}
+.access-free{background:#dcebdd;color:var(--noel-green);box-shadow:0 0 0 1px #83aa8a inset}
+.access-premium{background:#f8e1e2;color:#a21f32}
+.lesson-visual-mark{background:#fff8e9;color:var(--noel-green);border:1px solid #bd263955}
+.visual-caption{box-shadow:3px 3px 0 var(--noel-red)}
+.lesson-state{color:var(--noel-red);letter-spacing:1.2px}
+.closing .eyebrow{color:var(--noel-green)}
+.button-blue{background:var(--noel-green);border-radius:4px}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:10px;padding-left:34px;padding-right:34px}
+ .hero h1{font-size:clamp(58px,8vw,82px)}
+ .hero-art.paris-scene{height:420px}
+ .christmas-tree{right:8%;transform:scale(.8);transform-origin:bottom right}
+}
+@media(max-width:760px){
+ .hero{
+  width:100vw;margin-left:calc(50% - 50vw);
+  display:flex;flex-direction:column;align-items:stretch;
+  min-height:unset;padding:58px 22px 66px;gap:8px;
+ }
+ .hero-copy{padding:0}
+ .hero h1{font-size:clamp(60px,14vw,88px);letter-spacing:-3px}
+ .hero-lead{max-width:540px}
+ .hero-art.paris-scene{width:100%;height:360px;margin-top:22px;border-radius:4px 4px 55px 4px}
+ .hero-bottom{left:22px;right:22px}
+ .paris-stamp{right:1%;top:34%;transform:scale(.82) rotate(5deg)}
+ .christmas-tree{right:8%;bottom:14%;transform:scale(.72);transform-origin:bottom right}
+ .bow-one{top:12%;left:5%}.bow-two{right:9%;top:8%}
+}
+@media(max-width:420px){
+ .hero{padding-inline:18px}
+ .hero-art.paris-scene{height:300px}
+ .christmas-tree{transform:scale(.58);right:4%;bottom:13%}
+ .paris-market{width:38%}
+ .paris-stamp{top:31%;font-size:8px;padding:7px}
+ .paris-stamp strong{font-size:14px}
+ .hero-bottom{left:18px;right:18px}
+}
+@media(prefers-reduced-motion:reduce){.paris-snow{animation:none}}
+
+
+/* HERO TYPE FIT — keep the title inside the left editorial column */
+@media (min-width:761px){
+  .hero-copy{width:100%;max-width:560px;min-width:0}
+  .hero h1{
+    max-width:100%;
+    font-size:clamp(58px,6.2vw,88px);
+    letter-spacing:-4px;
+    overflow-wrap:normal;
+  }
+}
+@media (min-width:761px) and (max-width:1100px){
+  .hero h1{font-size:clamp(56px,6.6vw,74px);letter-spacing:-3px}
+}
+
+
+/* FULL PAGE CHRISTMAS PALETTE — extend the hero green across the whole page */
+:root{
+  --noel-green:#123d2e;
+  --noel-green-deep:#09271f;
+  --noel-green-soft:#194b38;
+  --noel-cream:#fff8e9;
+  --noel-gold:#f5c46b;
+}
+html,body{background:var(--noel-green)}
+body{color:var(--noel-cream)}
+main{background:transparent}
+.intro,
+.closing{color:var(--noel-cream)}
+.intro-label,.section-index,
+.closing .eyebrow{color:var(--noel-gold)}
+.intro h2,.closing h2{color:var(--noel-cream)}
+.intro h2 span,.closing h2 span{color:var(--noel-gold)}
+.intro-text p{color:#f4eee3}
+.intro-text .intro-small{color:#e8dfd0;border-left-color:var(--noel-gold)}
+.course{
+  background:transparent;
+  border:1px solid #fff8e94a;
+  border-top:5px solid var(--noel-red);
+  color:var(--noel-cream);
+  box-shadow:0 18px 50px #061b1530;
+}
+.course-head h2{color:var(--noel-cream)}
+.course-head h2 span{color:var(--noel-gold)}
+.course-lead{color:#eee7d9}
+.course-count{background:var(--noel-gold);color:var(--noel-green-deep)}
+.lesson-card{
+  background:var(--noel-green-soft);
+  border:1px solid #fff8e92b;
+  box-shadow:0 8px 22px #061b1538;
+}
+.lesson-info h3{color:var(--noel-cream)}
+.lesson-info>p,.lesson-outcome{color:#e8e1d5}
+.lesson-outcome{border-left-color:var(--noel-gold)}
+.lesson-outcome strong{color:var(--noel-gold)}
+.lesson-meta{color:#e4ddcf}
+.lesson-state{color:var(--noel-gold)}
+.access-free{background:var(--noel-gold);color:var(--noel-green-deep);box-shadow:none}
+.access-premium{background:#bd2639;color:var(--noel-cream)}
+.course-foot{border-top-color:#fff8e94a;color:#e8e1d5}
+.lesson-visual-mark{background:var(--noel-cream);color:var(--noel-green-deep)}
+.closing .button-blue{background:var(--noel-red);color:var(--noel-cream);box-shadow:5px 5px 0 var(--noel-gold)}
+.closing-snow{color:#fff8e91a}
+.closing:before{border-color:var(--noel-gold)}
+footer{
+  background:var(--noel-green);
+  color:#e8e1d5;
+  border-top-color:#fff8e94a;
+}
+
+
+/* Illustrated lesson covers */
+.lesson-visual{padding:0;background:var(--noel-green);isolation:isolate}
+.lesson-visual:before,.lesson-visual:after{display:none}
+.lesson-art{
+  position:absolute;inset:0;width:100%;height:100%;
+  display:block;object-fit:cover;
+  filter:saturate(.96);
+}
+.lesson-visual-mark{
+  z-index:2;left:12px;top:12px;
+  padding:5px 8px;border-radius:2px;
+  background:#fff8e9;color:#123d2e;
+  box-shadow:2px 2px 0 #f5c46b;
+}
+.lesson-caption,.visual-caption{
+  z-index:3;left:12px;bottom:12px;
+  padding:6px 8px;background:#123d2e;color:#fff8e9;
+  box-shadow:3px 3px 0 #bd2639;
+}
+
+
+/* LE NOEL JOURNEY — connected lessons, clearer lesson structure, and a simple how-it-works guide */
+.storyline{
+  margin:16px 0 0;
+  color:var(--noel-gold);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.storyline span{display:inline-block;margin-left:8px;color:var(--noel-red-light)}
+.course-lead{max-width:720px}
+.journey-track{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:8px;margin:26px 0 30px;padding:17px 18px;
+  border:1px solid #f5c46b55;border-radius:6px;
+  background:linear-gradient(90deg,#194b38,#0d3028);
+}
+.journey-track span{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.journey-track b{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--noel-gold);color:var(--noel-green-deep);
+  font-size:11px;font-weight:900;
+}
+.journey-track small{font-size:7px;letter-spacing:1px;font-weight:800;color:var(--noel-cream);white-space:nowrap}
+.journey-track i{height:1px;flex:1;min-width:8px;background:linear-gradient(90deg,var(--noel-gold),#f5c46b55)}
+.lesson-info{padding:19px 18px 17px}
+.lesson-topics{
+  display:flex;flex-wrap:wrap;gap:5px;margin:0 0 13px;
+}
+.lesson-topics span{
+  padding:4px 6px;border:1px solid #f5c46b55;border-radius:2px;
+  color:#fff8e9;font-size:7px;line-height:1.2;font-weight:700;letter-spacing:.15px;
+}
+.lesson-state{
+  display:inline-flex;align-items:center;gap:7px;
+  padding-top:9px;border-top:1px solid #fff8e92a;
+  color:var(--noel-gold);font-size:7px;letter-spacing:1px;
+}
+.lesson-state:before{
+  content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;
+  background:var(--noel-red-light);box-shadow:0 0 0 3px #bd263933;
+}
+.lesson-state-free{color:var(--noel-cream)}
+.how-it-works{
+  position:relative;margin:0 0 82px;padding:clamp(30px,5vw,56px);
+  border:1px solid #fff8e94a;border-radius:8px;
+  background:linear-gradient(145deg,#194b38,#0d3028);
+  box-shadow:0 18px 50px #061b1530;
+}
+.how-heading{margin-bottom:28px}
+.how-heading h2{margin-top:16px;color:var(--noel-cream)}
+.how-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.how-step{
+  display:flex;gap:15px;align-items:flex-start;
+  min-height:130px;padding:20px 17px;
+  border:1px solid #fff8e92c;border-radius:5px;
+  background:#123d2e;
+}
+.how-step>span{
+  color:var(--noel-gold);font-size:27px;line-height:1;
+  font-weight:900;letter-spacing:-1px;
+}
+.how-step h3{margin:0 0 9px;color:var(--noel-cream);font-size:15px;font-weight:900}
+.how-step p{margin:0;color:#e8e1d5;font-size:11px;line-height:1.7}
+@media(max-width:760px){
+  .storyline{font-size:8px;letter-spacing:1.3px}
+  .journey-track{gap:4px;padding:13px 8px;margin:22px 0}
+  .journey-track b{width:27px;height:27px;font-size:9px}
+  .journey-track small{font-size:5px;letter-spacing:.4px}
+  .journey-track i{min-width:3px}
+  .how-steps{grid-template-columns:1fr}
+  .how-step{min-height:unset;padding:16px}
+  .how-it-works{margin-bottom:60px;padding:26px 20px}
+}
+@media(max-width:420px){
+  .journey-track small{font-size:4.5px}
+  .lesson-topics span{font-size:6px}
+}
+
+
+/* Better breathing room between the lesson divider, availability label and topic tags */
+.lesson-state{
+  display:flex;
+  width:min(100%,280px);
+  box-sizing:border-box;
+  margin-top:18px;
+  margin-bottom:17px;
+  padding-top:14px;
+  align-items:center;
+  gap:9px;
+  border-top:1px solid #fff8e94a;
+  font-size:8px;
+  letter-spacing:1.15px;
+}
+.lesson-topics{
+  gap:7px 8px;
+  margin:0 0 15px;
+}
+.lesson-topics span{
+  padding:6px 9px;
+  font-size:8px;
+  line-height:1.25;
+  letter-spacing:.2px;
+}
+@media(max-width:760px){
+  .lesson-state{
+    width:min(100%,280px);
+    margin-top:15px;
+    margin-bottom:15px;
+    padding-top:12px;
+    font-size:7px;
+  }
+  .lesson-topics{gap:6px}
+  .lesson-topics span{padding:5px 8px;font-size:7px}
+}
+
+
+/* Entry link for the first available lesson block */
+.lesson-start{
+  display:inline-flex;align-items:center;justify-content:space-between;gap:18px;
+  margin-top:14px;padding:10px 13px;border-radius:4px;
+  background:#bd2639;color:#fff8e9;text-decoration:none;
+  font-size:10px;font-weight:800;letter-spacing:.35px;
+  box-shadow:3px 3px 0 #f5c46b;
+  transition:transform .15s,box-shadow .15s;
+}
+.lesson-start:hover{transform:translateY(-2px);box-shadow:3px 5px 0 #f5c46b}
+
+
+/* REAL CHRISTMAS HERO PHOTO — scoped to /noel/ only */
+.hero{
+  display:block;
+  min-height:clamp(520px,48vw,680px);
+  background-color:#650b1c;
+  background-image:
+    linear-gradient(90deg,rgba(74,5,20,.18) 0%,rgba(74,5,20,.04) 58%,transparent 100%),
+    url('/noel/images/noel-hero.png');
+  background-size:cover;
+  background-position:center;
+}
+.hero:before{display:none}
+.hero:after{display:none}
+.hero-copy{
+  width:min(100%,560px);
+  max-width:560px;
+  padding-top:clamp(18px,4vw,48px);
+  padding-bottom:70px;
+}
+.hero-art.paris-scene{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  width:100%;
+  height:100%;
+  min-width:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  pointer-events:none;
+}
+.hero-art.paris-scene > *{display:none!important}
+.hero-bottom{z-index:3}
+@media(max-width:760px){
+  .hero{
+    min-height:600px;
+    padding:48px 22px 66px;
+    display:block;
+    background-position:58% center;
+  }
+  .hero-copy{padding:0 0 70px;max-width:100%}
+  .hero-art.paris-scene{display:block;width:100%;height:100%;margin:0}
+}
+@media(max-width:420px){
+  .hero{min-height:570px;padding-inline:18px;background-position:60% center}
+}
+
+
+/* HERO READABILITY + MOBILE CROP — keep the lantern visible and protect text contrast */
+.hero{
+  background-image:
+    linear-gradient(90deg,rgba(49,4,14,.82) 0%,rgba(49,4,14,.66) 43%,rgba(49,4,14,.18) 76%,rgba(49,4,14,.04) 100%),
+    linear-gradient(0deg,rgba(49,4,14,.28),transparent 42%),
+    url('/noel/images/noel-hero.png');
+  background-position:center,center,70% center;
+}
+.hero-copy{
+  text-shadow:0 2px 18px rgba(32,0,8,.35);
+}
+.hero .eyebrow,
+.hero .hero-lead,
+.hero .hero-note{
+  color:#fff8ed;
+  text-shadow:0 2px 12px rgba(25,0,5,.65);
+}
+.hero .eyebrow{
+  background:rgba(48,3,14,.28);
+  width:fit-content;
+  padding:7px 10px;
+  border-radius:3px;
+}
+@media(max-width:760px){
+  .hero{
+    background-image:
+      linear-gradient(90deg,rgba(49,4,14,.82) 0%,rgba(49,4,14,.62) 52%,rgba(49,4,14,.24) 100%),
+      linear-gradient(0deg,rgba(49,4,14,.34),transparent 48%),
+      url('/noel/images/noel-hero.png');
+    background-position:center,center,82% center;
+  }
+}
+
+
+/* APPROVED LANDING PAGE ART DIRECTION — Le Noël enchanté only
+   The shared Bonjour Club header is intentionally untouched. */
+:root{
+  --noel-red:#760d20;
+  --noel-red-deep:#4d0717;
+  --noel-red-light:#b9233b;
+  --noel-green:#073d2d;
+  --noel-green-deep:#052c21;
+  --noel-green-soft:#14513b;
+  --noel-cream:#fff0d8;
+  --noel-gold:#f5c64f;
+}
+html,body{background:#650b1c}
+body{
+  color:var(--noel-cream);
+  background:
+    radial-gradient(ellipse at 12% 18%,#a51b2c 0,transparent 36%),
+    radial-gradient(ellipse at 92% 62%,#8d1025 0,transparent 42%),
+    linear-gradient(180deg,#650b1c,#4e0717 48%,#650b1c);
+}
+main{
+  width:100%;
+  max-width:1100px;
+  padding:0 18px 34px;
+  overflow:hidden;
+}
+/* Hero: one wide photographic banner, no changes to the site navigation */
+.hero{
+  min-height:205px;
+  margin:12px 0 0;
+  padding:25px clamp(28px,8vw,100px);
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  border-radius:20px 20px 5px 5px;
+  background-color:#650b1c;
+  background-image:
+    linear-gradient(90deg,rgba(74,5,20,.12),rgba(74,5,20,.02) 65%,rgba(74,5,20,.12)),
+    url('/noel/images/noel-hero.png');
+  background-size:cover;
+  background-position:center 55%;
+  color:#fff5e4;
+  box-shadow:0 10px 24px #26020c55;
+}
+.hero:before,.hero:after{display:none!important}
+.hero-copy{
+  width:auto;max-width:520px;
+  padding:0;position:relative;z-index:3;
+  text-shadow:0 2px 16px #2c0009aa;
+}
+.hero .eyebrow{
+  margin:0 0 8px;padding:0;
+  background:none;color:#fff0d8;
+  font-size:9px;letter-spacing:2px;
+}
+.hero .hero-kicker,.hero .hero-lead,.hero .hero-actions,.hero-bottom{display:none!important}
+.hero h1{
+  margin:0;
+  color:#fff2df;
+  font-size:clamp(54px,7vw,86px);
+  line-height:.83;
+  letter-spacing:-4px;
+  font-weight:900;
+}
+.hero h1 span{color:#f5c64f;font-size:.55em;vertical-align:middle}
+.hero-tag{
+  position:absolute;z-index:4;
+  right:clamp(22px,6vw,76px);top:50%;
+  transform:translateY(-50%) rotate(3deg);
+  width:142px;min-height:145px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:18px 12px 13px;
+  color:#760d20;text-align:center;
+  background:#fff0d8;
+  clip-path:polygon(50% 0,61% 7%,74% 3%,82% 13%,96% 18%,91% 33%,100% 47%,92% 60%,96% 76%,82% 82%,74% 96%,60% 91%,50% 100%,39% 92%,24% 97%,17% 84%,4% 78%,9% 62%,0 48%,8% 35%,4% 20%,19% 15%,27% 4%,40% 8%);
+  filter:drop-shadow(4px 7px 3px #25020c88);
+}
+.hero-tag:before{
+  content:"";position:absolute;top:-16px;left:50%;
+  width:78px;height:40px;transform:translateX(-50%);
+  border:8px solid #bd1730;border-radius:60% 60% 10% 10%;
+  border-bottom:0;z-index:-1;
+}
+.hero-tag span{font-size:34px;line-height:1;font-weight:900}
+.hero-tag strong{font-size:14px;line-height:1.1;font-weight:900}
+.hero-tag i{font-style:normal;color:#e3ad25;font-size:18px;margin-top:3px}
+.hero-art.paris-scene{display:none!important}
+
+/* Intro: preserve all existing copy, but make it the second visual block */
+.intro{
+  margin:0;
+  padding:22px clamp(24px,6vw,66px) 28px;
+  color:var(--noel-cream);
+  background:linear-gradient(180deg,#073d2d,#052f23);
+  position:relative;
+}
+.intro:after{
+  content:"✦";position:absolute;right:5%;top:26px;
+  color:var(--noel-gold);font-size:27px;
+}
+.intro-label,.storyline,.section-index{color:var(--noel-gold)}
+.intro-label{font-size:9px;letter-spacing:1.7px;font-weight:900}
+.storyline{font-size:9px;letter-spacing:1.4px;margin:6px 0 13px}
+.intro-content{
+  display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;
+}
+.intro h2{
+  color:var(--noel-cream);font-size:clamp(31px,4vw,48px);
+  line-height:.98;letter-spacing:-1.7px;margin:0;
+}
+.intro-text{max-width:520px;border-left:1px solid #f5c64f77;padding-left:28px}
+.intro-text p{color:#fff0d8;font-size:13px;line-height:1.55;margin:0 0 10px}
+.intro-text .intro-small{
+  color:#f4dfc3;border-left:4px solid var(--noel-gold);
+  padding-left:13px;font-size:11px;margin:12px 0 0;
+}
+
+/* Course overview on torn cream paper */
+.course{
+  position:relative;
+  margin:0 0 18px;
+  padding:30px clamp(24px,5vw,58px) 32px;
+  color:#4b1020;
+  background:#fff0d8;
+  border:0;border-top:0;border-radius:0;
+  clip-path:polygon(1% 1%,4% 1.4%,7% .6%,11% 1.2%,15% .5%,19% 1.1%,24% .5%,29% 1.2%,34% .5%,39% 1.2%,44% .5%,49% 1.2%,54% .5%,59% 1.2%,64% .5%,69% 1.2%,74% .5%,79% 1.2%,84% .5%,89% 1.2%,94% .5%,99% 1.4%,99.5% 7%,99% 14%,99.5% 21%,99% 28%,99.5% 35%,99% 42%,99.5% 49%,99% 56%,99.5% 63%,99% 70%,99.5% 77%,99% 84%,99.5% 91%,99% 99%,95% 98.7%,90% 99.4%,85% 98.7%,80% 99.4%,75% 98.7%,70% 99.4%,65% 98.7%,60% 99.4%,55% 98.7%,50% 99.4%,45% 98.7%,40% 99.4%,35% 98.7%,30% 99.4%,25% 98.7%,20% 99.4%,15% 98.7%,10% 99.4%,5% 98.7%,1% 99%,.5% 93%,1% 86%,.5% 79%,1% 72%,.5% 65%,1% 58%,.5% 51%,1% 44%,.5% 37%,1% 30%,.5% 23%,1% 16%,.5% 9%);
+  filter:drop-shadow(0 8px 0 #3f0614);
+  box-shadow:none;
+}
+.course-head{align-items:flex-end;gap:18px}
+.course-head h2{
+  color:#780e21;font-size:clamp(29px,4vw,43px);
+  line-height:.98;letter-spacing:-1.4px;margin:9px 0 0;
+}
+.course-lead{color:#32151b;font-size:12px;line-height:1.5;margin:10px 0 17px;max-width:650px}
+.course-count{background:#f5c64f;color:#42101b;border-radius:30px;padding:9px 14px;font-size:9px;font-weight:900;white-space:nowrap}
+.journey-track{
+  margin:18px 0 22px;padding:0 10px;
+  border:0;border-radius:0;background:transparent;
+}
+.journey-track b{background:#820f25;color:#fff0d8;width:36px;height:36px}
+.journey-track small{color:#760d20;font-size:8px;letter-spacing:.7px}
+.journey-track i{background:#8a5d50;height:1px}
+.storyline span{color:#bd2639}
+
+/* Six lesson cards: keep the current 2-column order and all current photos/copy */
+.lessons-list{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 14px;
+}
+.lesson-card{
+  min-width:0;overflow:hidden;
+  display:grid;grid-template-columns:36% minmax(0,1fr);
+  border:1px solid #fff0d866;border-radius:17px;
+  box-shadow:0 5px 15px #28030c55;
+  background:#073d2d;
+}
+.lesson-card:nth-child(4n+1),.lesson-card:nth-child(4n+4){background:#fff0d8}
+.lesson-card:nth-child(4n+1) .lesson-info,
+.lesson-card:nth-child(4n+4) .lesson-info{color:#4b1020}
+.lesson-card:nth-child(4n+1) .lesson-info h3,
+.lesson-card:nth-child(4n+4) .lesson-info h3{color:#760d20}
+.lesson-card:nth-child(4n+1) .lesson-info>p,
+.lesson-card:nth-child(4n+4) .lesson-info>p,
+.lesson-card:nth-child(4n+1) .lesson-outcome,
+.lesson-card:nth-child(4n+4) .lesson-outcome{color:#321b20}
+.lesson-card:nth-child(4n+1) .lesson-outcome strong,
+.lesson-card:nth-child(4n+4) .lesson-outcome strong{color:#8b182b}
+.lesson-card:nth-child(4n+1) .lesson-topics span,
+.lesson-card:nth-child(4n+4) .lesson-topics span{color:#5d1b25;border-color:#8b182b55}
+.lesson-card:nth-child(4n+1) .lesson-state,
+.lesson-card:nth-child(4n+4) .lesson-state{color:#8b182b;border-top-color:#8b182b55}
+.lesson-info{min-width:0;padding:14px 13px 13px}
+.lesson-meta{font-size:8px;letter-spacing:.9px}
+.lesson-info h3{font-size:clamp(14px,1.55vw,19px);line-height:1.05;margin:7px 0 8px}
+.lesson-info>p{font-size:10px;line-height:1.42;margin:0 0 8px}
+.lesson-outcome{font-size:9px;line-height:1.4;padding-left:9px;margin:0 0 6px}
+.lesson-state{font-size:7px;letter-spacing:.8px;margin-top:8px;margin-bottom:9px;padding-top:8px}
+.lesson-topics{gap:5px;margin-bottom:8px}
+.lesson-topics span{font-size:6.5px;padding:4px 5px}
+.lesson-visual{min-height:100%;height:auto}
+.lesson-visual-mark{left:10px;top:10px}
+.visual-caption{left:9px;bottom:10px;font-size:7px}
+.lesson-start{font-size:8px;padding:8px 10px;margin-top:7px}
+.course-foot{border-top:1px solid #8b182b55;color:#760d20;padding-top:13px;font-size:8px}
+
+/* Final route block: second cream-paper panel, burgundy accents */
+.how-it-works{
+  margin:0 0 22px;padding:28px clamp(24px,5vw,58px) 30px;
+  color:#4b1020;background:#fff0d8;
+  border:0;border-radius:0;box-shadow:none;
+  clip-path:polygon(1% 1%,5% .5%,10% 1.2%,15% .5%,20% 1.2%,25% .5%,30% 1.2%,35% .5%,40% 1.2%,45% .5%,50% 1.2%,55% .5%,60% 1.2%,65% .5%,70% 1.2%,75% .5%,80% 1.2%,85% .5%,90% 1.2%,95% .5%,99% 1.2%,99.5% 10%,99% 20%,99.5% 30%,99% 40%,99.5% 50%,99% 60%,99.5% 70%,99% 80%,99.5% 90%,99% 99%,95% 98.7%,90% 99.4%,85% 98.7%,80% 99.4%,75% 98.7%,70% 99.4%,65% 98.7%,60% 99.4%,55% 98.7%,50% 99.4%,45% 98.7%,40% 99.4%,35% 98.7%,30% 99.4%,25% 98.7%,20% 99.4%,15% 98.7%,10% 99.4%,5% 98.7%,1% 99%,.5% 90%,1% 80%,.5% 70%,1% 60%,.5% 50%,1% 40%,.5% 30%,1% 20%,.5% 10%);
+  filter:drop-shadow(0 8px 0 #3f0614);
+}
+.how-heading{margin-bottom:20px}
+.how-heading h2{color:#780e21;font-size:clamp(29px,4vw,42px);line-height:1;margin:8px 0 0}
+.how-step{
+  min-height:112px;padding:15px 14px;gap:12px;
+  background:#fff6e8;border:1px solid #8b182b66;border-radius:22px;
+}
+.how-step>span{display:grid;place-items:center;flex:0 0 40px;height:32px;border-radius:30px;background:#820f25;color:#fff0d8;font-size:15px}
+.how-step h3{color:#760d20;font-size:14px;margin:0 0 8px}
+.how-step p{color:#321b20;font-size:10px;line-height:1.45}
+.closing{display:none}
+footer{background:transparent;color:#fff0d8;border-top:1px solid #fff0d833;padding:18px 22px}
+
+/* Responsive layout */
+@media(max-width:760px){
+  main{padding:0 10px 22px}
+  .hero{min-height:190px;margin-top:8px;padding:24px 20px;border-radius:14px 14px 4px 4px;background-position:60% center}
+  .hero h1{font-size:clamp(48px,12vw,66px);letter-spacing:-2.8px}
+  .hero-tag{right:12px;width:104px;min-height:112px;padding:12px 8px}
+  .hero-tag span{font-size:27px}.hero-tag strong{font-size:10px}
+  .intro{padding:20px 20px 24px}
+  .intro-content{grid-template-columns:1fr;gap:16px}
+  .intro h2{font-size:clamp(30px,8vw,42px)}
+  .intro-text{padding-left:16px}
+  .course{padding:24px 18px 26px}
+  .course-head{align-items:flex-start;flex-direction:column}
+  .course-count{align-self:flex-start}
+  .journey-track{gap:4px;padding:0;margin:16px 0 18px}
+  .journey-track b{width:28px;height:28px;font-size:9px}
+  .journey-track small{font-size:5px;letter-spacing:.2px}
+  .journey-track i{min-width:3px}
+  .lessons-list{grid-template-columns:1fr;gap:12px}
+  .lesson-card{grid-template-columns:35% minmax(0,1fr);border-radius:13px}
+  .lesson-info{padding:13px 12px}
+  .lesson-info h3{font-size:16px}
+  .lesson-info>p{font-size:10px}
+  .lesson-outcome{font-size:9px}
+  .lesson-topics span{font-size:7px}
+  .how-it-works{padding:24px 18px 26px}
+  .how-steps{grid-template-columns:1fr;gap:9px}
+  .how-step{min-height:unset;padding:14px;border-radius:16px}
+}
+@media(max-width:420px){
+  .hero{min-height:170px;padding-inline:16px}
+  .hero-tag{width:88px;min-height:96px;right:7px}
+  .hero-tag span{font-size:23px}.hero-tag strong{font-size:9px}
+  .hero h1{font-size:47px}
+  .course-head h2{font-size:29px}
+  .lesson-card{grid-template-columns:33% minmax(0,1fr)}
+  .lesson-info{padding:11px 9px}
+  .lesson-info h3{font-size:14px}
+  .lesson-info>p{font-size:9px}
+  .lesson-outcome{font-size:8px}
+  .lesson-topics span{font-size:6px;padding:4px}
+}
+
+
+/* HERO RESTORE — full-screen opening banner; all later sections stay intact */
+main{
+  max-width:none;
+  padding:0 0 34px;
+}
+.hero{
+  width:100%;
+  height:calc(100svh - 70px);
+  min-height:620px;
+  margin:0;
+  border-radius:0;
+  padding:clamp(34px,7vw,100px);
+  background-position:center center;
+}
+@media(max-width:760px){
+  main{padding:0 0 22px}
+  .hero{
+    height:calc(100svh - 60px);
+    min-height:560px;
+    margin:0;
+    padding:28px 22px;
+    border-radius:0;
+    background-position:60% center;
+  }
+}
+
+
+/* APPROVED FULL-PAGE COMPOSITION — preserve the existing full-screen hero and header.
+   The parchment is only the course roadmap; lesson cards sit directly on burgundy. */
+.course{
+  margin:0;
+  padding:28px clamp(24px,5vw,58px) 30px;
+}
+.lesson-gallery{
+  margin:0 0 24px;
+  padding:0 clamp(18px,2.5vw,30px) 22px;
+  background:transparent;
+}
+.lesson-gallery .lessons-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 14px;
+}
+.lesson-gallery .lesson-card{
+  min-height:0;
+  grid-template-columns:36% minmax(0,1fr);
+}
+.lesson-gallery .course-foot{
+  margin-top:20px;
+  border-top:1px solid #fff0d844;
+  color:#fff0d8;
+}
+.lesson-gallery .lesson-card:nth-child(4n+1),
+.lesson-gallery .lesson-card:nth-child(4n+4){
+  background:#fff0d8;
+}
+.lesson-gallery .lesson-card:nth-child(4n+2),
+.lesson-gallery .lesson-card:nth-child(4n+3){
+  background:#073d2d;
+}
+.how-it-works{
+  margin:4px 18px 22px;
+  padding:28px clamp(24px,5vw,58px) 30px;
+  color:#fff0d8;
+  background:
+    radial-gradient(ellipse at 92% 10%,#324b99 0,transparent 36%),
+    linear-gradient(135deg,#17275f 0%,#101d4e 100%);
+  border:2px solid #fff0d8;
+  border-radius:28px;
+  box-shadow:0 8px 0 #3f0614, inset 0 0 0 1px #ffffff30;
+  clip-path:none;
+  filter:none;
+  overflow:hidden;
+  position:relative;
+}
+.how-it-works:before{
+  content:"✦";
+  position:absolute;right:36%;top:30px;
+  color:#f5c64f;font-size:28px;
+}
+.how-heading h2{color:#fff0d8}
+.how-heading .section-index{color:#f5c64f}
+.how-steps{gap:12px}
+.how-step{
+  min-height:112px;
+  padding:16px 15px;
+  background:#fff0d8;
+  border:1px solid #e8cba7;
+  border-radius:20px;
+}
+.how-step>span{background:#820f25;color:#fff0d8}
+.how-step h3{color:#760d20}
+.how-step p{color:#321b20}
+@media(max-width:760px){
+  .lesson-gallery{padding:0 10px 18px}
+  .lesson-gallery .lessons-list{grid-template-columns:1fr}
+  .how-it-works{margin:4px 10px 18px;padding:24px 18px 26px;border-radius:22px}
+}
+
+
+
+/* LESSON CARD TYPOGRAPHY — improve readability without changing layout or content */
+.lesson-gallery .lesson-meta{
+  font-size:12px;
+  line-height:1.35;
+  letter-spacing:1.1px;
+}
+.lesson-gallery .lesson-info h3{
+  font-size:clamp(22px,2vw,29px);
+  line-height:1.12;
+  margin:12px 0 10px;
+}
+.lesson-gallery .lesson-info>p{
+  font-size:clamp(16px,1.25vw,19px);
+  line-height:1.55;
+  margin-bottom:12px;
+}
+.lesson-gallery .lesson-outcome{
+  font-size:clamp(15px,1.15vw,17px);
+  line-height:1.5;
+  padding-left:12px;
+  margin-bottom:10px;
+}
+.lesson-gallery .lesson-state{
+  font-size:11px;
+  line-height:1.4;
+  letter-spacing:1px;
+}
+.lesson-gallery .lesson-topics span{
+  font-size:12px;
+  line-height:1.35;
+  padding:6px 9px;
+}
+.lesson-gallery .lesson-start{
+  font-size:13px;
+  padding:10px 14px;
+}
+@media(max-width:760px){
+  .lesson-gallery .lesson-meta{font-size:11px}
+  .lesson-gallery .lesson-info h3{font-size:21px}
+  .lesson-gallery .lesson-info>p{font-size:15px}
+  .lesson-gallery .lesson-outcome{font-size:14px}
+  .lesson-gallery .lesson-state{font-size:10px}
+  .lesson-gallery .lesson-topics span{font-size:11px;padding:5px 8px}
+}
+@media(max-width:420px){
+  .lesson-gallery .lesson-card{grid-template-columns:1fr}
+  .lesson-gallery .lesson-info{padding:16px 15px}
+  .lesson-gallery .lesson-info h3{font-size:22px}
+  .lesson-gallery .lesson-info>p{font-size:15px}
+  .lesson-gallery .lesson-outcome{font-size:14px}
+}

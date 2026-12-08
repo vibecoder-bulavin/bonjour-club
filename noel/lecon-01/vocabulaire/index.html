@@ -1,0 +1,325 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Le Noël enchanté · Leçon 01"><title>Découvre les mots · Le Noël enchanté</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/noel/noel.css"><style>
+.lesson-page{max-width:1180px;margin:0 auto;padding:34px 5vw 90px;color:#fff8e9}
+.lesson-back{display:inline-flex;gap:9px;align-items:center;color:#f5c46b;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.7px;margin:5px 0 35px}
+.lesson-heading{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-bottom:30px;border-bottom:1px solid #fff8e94a}
+.lesson-eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#f5c46b}
+.lesson-heading h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-2.8px;margin:12px 0;color:#fff8e9}
+.lesson-heading h1 span{color:#f5c46b}
+.lesson-heading p{max-width:600px;color:#e8e1d5;line-height:1.8;margin:0}
+.lesson-number{display:grid;place-items:center;width:76px;height:76px;border:1px solid #f5c46b;border-radius:50%;color:#f5c46b;font-size:22px;font-weight:900}
+.lesson-section{margin-top:54px}
+.lesson-section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+.lesson-section-head h2{font-size:clamp(25px,3vw,38px);letter-spacing:-1.1px;margin:8px 0 0;color:#fff8e9}
+.lesson-section-head p{max-width:420px;color:#e8e1d5;line-height:1.7;font-size:13px;margin:0}
+.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+
+/* Brand typography: Outfit display + Manrope supporting */
+.lesson-page{font-family:'Manrope',sans-serif}
+.lesson-page h1,.lesson-page h2,.flashcard-term,.flashcard-translation{font-family:'Outfit',sans-serif}
+.lesson-page button{font-family:'Manrope',sans-serif}
+.lesson-heading h1{font-weight:800;letter-spacing:-1.8px}
+.lesson-section-head h2{font-weight:750;letter-spacing:-.7px}
+.lesson-eyebrow,.flashcard-top,.flashcard-kicker{font-family:'Manrope',sans-serif;letter-spacing:1.2px}
+/* Keep the card geometry identical on both sides */
+.flashcard{width:100%;height:360px;min-height:360px;box-sizing:border-box;overflow:hidden;padding:32px clamp(20px,4vw,42px)}
+.flashcard-term{font-weight:800;letter-spacing:-.8px}
+.flashcard-answer{box-sizing:border-box;max-height:150px;overflow:auto}
+.flashcard-translation{font-weight:800}
+
+.flashcard-answer{display:none;width:min(100%,520px);margin-top:16px;padding:17px 19px;border-radius:6px;background:#fff8e9;color:#123d2e;text-align:left}
+.flashcard.is-flipped .flashcard-answer{display:block}
+.flashcard-translation{display:block;font-weight:800;margin:0 0 12px}
+.flashcard-example{display:block;margin:0;color:#234b3b;font-size:12px;line-height:1.6}
+.flashcard-example-translation{display:block;margin:5px 0 0;color:#52675e;font-size:11px;line-height:1.5}
+
+.flashcard-hint{font-family:'Manrope',sans-serif;font-size:13px}
+.flashcard-controls button,.flashcard-mode button,.match-choice,.lesson-action,.lesson-reset{font-family:'Manrope',sans-serif}
+@media(max-width:680px){.flashcard{height:340px;min-height:340px;padding:24px 18px}.flashcard-answer{max-height:145px}}
+
+
+/* Explicit vertical layout for the answer side */
+#flashcard.is-flipped #flashcard-answer{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:8px!important;width:100%!important;max-width:520px!important;box-sizing:border-box!important;text-align:left!important}
+#flashcard-answer #flashcard-translation,
+#flashcard-answer #flashcard-example,
+#flashcard-answer #flashcard-example-translation{display:block!important;position:static!important;float:none!important;width:100%!important;max-width:100%!important;margin:0!important;text-align:left!important;white-space:normal!important}
+#flashcard-answer #flashcard-translation{margin-bottom:4px!important}
+
+/* Compact vocabulary flashcards */
+.flashcard-wrap{max-width:760px;margin:0 auto}
+.flashcard-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;color:#f5c46b;font-size:11px;font-weight:800;letter-spacing:.7px}
+.flashcard-progress{height:5px;border-radius:9px;background:#fff8e922;overflow:hidden;margin-bottom:18px}
+.flashcard-progress span{display:block;width:7.69%;height:100%;background:#f5c46b;transition:width .25s}
+.flashcard{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:290px;padding:clamp(24px,5vw,48px);border:1px solid #f5c46b88;border-radius:10px;background:radial-gradient(ellipse at 50% 0%,#286348,#123d2e 75%);box-shadow:0 16px 38px #061b1640;text-align:center;cursor:pointer;perspective:1000px}
+.flashcard:focus-visible{outline:3px solid #f5c46b;outline-offset:4px}
+.flashcard-kicker{color:#f5c46b;font-size:10px;font-weight:900;letter-spacing:2px}
+.flashcard-term{margin:18px 0 10px;color:#fff8e9;font-size:clamp(27px,5vw,43px);font-weight:900;line-height:1.15;letter-spacing:-1px}
+.flashcard-hint{margin:12px 0 0;color:#e8e1d5;font-size:11px}
+.flashcard-answer{display:none;width:min(100%,520px);margin-top:16px;padding:17px 19px;border-radius:6px;background:#fff8e9;color:#123d2e;text-align:left}
+.flashcard.is-flipped .flashcard-answer{display:block}
+.flashcard-translation{margin:0 0 10px;color:#123d2e;font-size:19px;font-weight:900}
+.flashcard-example{margin:0;color:#234b3b;font-size:12px;line-height:1.6}
+.flashcard-example strong{color:#123d2e}
+.flashcard-example-translation{margin:5px 0 0;color:#52675e;font-size:11px;line-height:1.5}
+.flashcard-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
+.flashcard-controls button{min-height:43px;padding:10px 15px;border:1px solid #f5c46b77;border-radius:4px;background:transparent;color:#fff8e9;font:800 11px Montserrat,sans-serif;cursor:pointer}
+.flashcard-controls button.primary{border:0;background:#bd2639;box-shadow:3px 3px 0 #f5c46b}
+.flashcard-controls button:disabled{opacity:.35;cursor:not-allowed}
+.flashcard-mode{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}
+.flashcard-mode button{padding:9px 13px;border:1px solid #fff8e955;border-radius:4px;background:transparent;color:#fff8e9;font:700 10px Montserrat,sans-serif;cursor:pointer}
+.flashcard-mode button[aria-pressed=true]{border-color:#f5c46b;background:#f5c46b;color:#123d2e}
+.flashcard-finish{display:none;margin-top:14px;padding:15px;border:1px solid #f5c46b77;border-radius:6px;color:#f5c46b;text-align:center;font-size:12px;font-weight:800}
+.flashcard-finish.visible{display:block}
+
+.vocab-card{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;padding:17px 18px;border:1px solid #fff8e933;border-radius:7px;background:linear-gradient(140deg,#194b38,#123d2e);min-height:110px}
+.vocab-index{display:grid;place-items:center;width:34px;height:34px;background:#fff8e9;color:#123d2e;border-radius:4px;font-size:11px;font-weight:900;box-shadow:3px 3px 0 #f5c46b}
+.vocab-word{font-size:17px;font-weight:800;color:#fff8e9;line-height:1.35}
+.vocab-translation{font-size:12px;color:#f5c46b;margin-top:4px}
+.vocab-example{font-size:12px;line-height:1.6;color:#e8e1d5;margin-top:9px}
+.vocab-example em{font-style:normal;color:#fff8e9;font-weight:700}
+.match-panel{padding:clamp(18px,3vw,30px);border:1px solid #f5c46b66;border-radius:9px;background:#0d3028}
+.match-instructions{color:#e8e1d5;font-size:13px;line-height:1.7;margin:0 0 20px}
+.match-progress{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#f5c46b;font-size:11px;font-weight:800;letter-spacing:.6px;margin-bottom:13px}
+.match-track{height:5px;background:#fff8e922;border-radius:9px;overflow:hidden;margin-bottom:20px}
+.match-track span{display:block;width:0;height:100%;background:#f5c46b;transition:width .2s}
+.match-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.match-column{display:grid;gap:8px;align-content:start}
+.match-choice{width:100%;min-height:45px;padding:10px 12px;border:1px solid #fff8e94a;border-radius:5px;background:#194b38;color:#fff8e9;text-align:left;font:600 12px Montserrat,sans-serif;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.match-choice:hover{border-color:#f5c46b;transform:translateY(-1px)}
+.match-choice.selected{border-color:#f5c46b;background:#315d45;box-shadow:inset 0 0 0 1px #f5c46b}
+.match-choice.matched{border-color:#6fba8c;background:#173f32;color:#b9e2c6;opacity:.72;cursor:default}
+.match-choice.wrong{border-color:#bd2639;background:#562b32}
+.match-feedback{min-height:22px;margin:15px 0 0;color:#f5c46b;font-size:12px;line-height:1.6}
+.match-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.lesson-action{border:0;border-radius:4px;padding:12px 17px;background:#bd2639;color:#fff8e9;font:800 11px Montserrat,sans-serif;letter-spacing:.4px;cursor:pointer;box-shadow:3px 3px 0 #f5c46b}
+.lesson-reset{border:1px solid #fff8e955;border-radius:4px;padding:11px 15px;background:transparent;color:#fff8e9;font:700 11px Montserrat,sans-serif;cursor:pointer}
+.lesson-note{margin-top:22px;padding:16px 18px;border-left:3px solid #f5c46b;background:#194b38;color:#e8e1d5;font-size:12px;line-height:1.7}
+@media(max-width:680px){
+ .lesson-page{padding:24px 18px 65px}
+ .lesson-heading{grid-template-columns:1fr}
+ .lesson-number{display:none}
+ .lesson-heading h1{letter-spacing:-1.6px}
+ .lesson-section-head{display:block}
+ .lesson-section-head p{margin-top:12px}
+ .vocab-grid{grid-template-columns:1fr}
+ .match-columns{grid-template-columns:1fr;gap:9px}
+ .match-column:last-child{margin-top:5px}
+ .match-choice{min-height:42px}
+}
+
+/* Lesson 01 story sequence: letter, comprehension and arrival at the market */
+.story-section{margin-top:58px}
+.letter-scene{max-width:760px;margin:0 auto;padding:24px clamp(16px,4vw,42px);border:1px solid #f5c46b77;border-radius:10px;background:linear-gradient(145deg,#194b38,#0d3028);box-shadow:0 18px 45px #061b1640}
+.letter-topline,.letter-footer{display:flex;justify-content:space-between;gap:12px;color:#f5c46b;font-size:9px;font-weight:900;letter-spacing:1.6px}
+.letter-paper{position:relative;max-width:560px;margin:24px auto;padding:clamp(24px,4vw,42px);background:#fff8e9;color:#123d2e;box-shadow:7px 8px 0 #bd2639;border-radius:3px;transform:rotate(-.4deg)}
+.letter-paper h3{font-size:clamp(22px,3vw,30px);margin:0 0 20px;color:#123d2e}
+.letter-paper p{font-size:14px;line-height:1.8;margin:0 0 12px;color:#234b3b}
+.letter-paper .letter-sign{margin-top:24px;line-height:1.9;color:#bd2639}
+.letter-seal{position:absolute;right:22px;top:20px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#bd2639;color:#f5c46b;box-shadow:0 0 0 4px #bd263933;font-size:19px}
+.letter-footer{justify-content:center;padding:8px 0 2px}
+.letter-questions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.letter-question{padding:18px;border:1px solid #fff8e933;border-radius:7px;background:#194b38}
+.letter-question strong{display:block;min-height:42px;color:#fff8e9;font-size:13px;line-height:1.5}
+.letter-question>div{display:grid;gap:7px;margin-top:12px}
+.letter-question button{padding:9px 10px;border:1px solid #fff8e94a;border-radius:4px;background:#123d2e;color:#fff8e9;text-align:left;font:600 11px Montserrat,sans-serif;cursor:pointer}
+.letter-question button:hover{border-color:#f5c46b}
+.letter-question button.correct{border-color:#8ac49c;background:#204f3b}
+.letter-question button.incorrect{border-color:#bd2639;background:#542b32}
+.letter-question p{min-height:30px;margin:10px 0 0;color:#f5c46b;font-size:11px;line-height:1.5}
+.letter-result{grid-column:1/-1;color:#f5c46b;font-size:12px;font-weight:800;letter-spacing:.5px}
+.market-scene{position:relative;min-height:330px;overflow:hidden;border:1px solid #f5c46b77;border-radius:9px;background:radial-gradient(ellipse at 50% 85%,#39745b 0,#174936 48%,#0b2b23 100%)}
+.market-sky{position:absolute;inset:0 0 35%}
+.market-moon{position:absolute;right:13%;top:12%;width:58px;height:58px;border-radius:50%;background:#f5c46b;box-shadow:0 0 35px #f5c46b77}
+.market-star{position:absolute;color:#f5c46b}.star-one{left:15%;top:22%;font-size:22px}.star-two{left:70%;top:30%;font-size:18px}
+.market-eiffel{position:absolute;left:50%;top:17px;transform:translateX(-50%);height:235px;width:130px}
+.market-eiffel:before,.market-eiffel:after{content:"";position:absolute;bottom:0;width:8px;height:225px;background:#f5c46b;transform-origin:bottom; border-radius:8px}
+.market-eiffel:before{left:28px;transform:skewX(-13deg)}.market-eiffel:after{right:28px;transform:skewX(13deg)}
+.market-eiffel i{position:absolute;left:63px;top:0;width:5px;height:35px;background:#f5c46b}
+.market-eiffel b{position:absolute;left:17px;right:17px;top:112px;height:7px;background:#f5c46b;box-shadow:0 45px 0 -1px #f5c46b}
+.market-eiffel span{position:absolute;left:27px;right:27px;bottom:36px;height:7px;background:#f5c46b}
+.market-stalls{position:absolute;left:5%;right:5%;bottom:35px;display:flex;align-items:end;justify-content:space-between;gap:20px}
+.market-stall{position:relative;width:30%;height:125px;background:#fff2d6;border:5px solid #f5c46b;box-shadow:0 10px 20px #061b1655}
+.stall-roof{position:absolute;left:-8px;right:-8px;top:-23px;height:25px;background:#bd2639;clip-path:polygon(0 100%,50% 0,100% 100%)}
+.stall-awning{position:absolute;left:-4px;right:-4px;top:0;height:22px;background:repeating-linear-gradient(90deg,#bd2639 0 18px,#fff8e9 18px 36px)}
+.stall-window{position:absolute;left:15%;right:15%;top:42px;height:40px;background:#f5c46b;border:4px solid #fff8e9}
+.market-stall b{position:absolute;bottom:5px;left:0;right:0;text-align:center;color:#123d2e;font-size:8px;letter-spacing:1.2px}
+.stall-right{transform:scale(.9);transform-origin:bottom right}
+.market-tree{position:relative;width:130px;height:175px;flex:0 0 130px;background:#0b4a36;clip-path:polygon(50% 0,63% 28%,100% 28%,72% 52%,94% 52%,65% 76%,83% 76%,50% 100%,17% 76%,35% 76%,6% 52%,28% 52%,0 28%,37% 28%);margin-bottom:0}
+.market-tree i{position:absolute;color:#f5c46b;font-style:normal}.market-tree i:nth-child(1){top:24%;left:48%}.market-tree i:nth-child(2){top:50%;left:28%;color:#bd2639}.market-tree i:nth-child(3){top:66%;right:25%}
+.market-caption{position:absolute;bottom:0;left:0;right:0;padding:10px;text-align:center;background:#bd2639;color:#fff8e9;font-size:9px;font-weight:900;letter-spacing:2px}
+.market-prompt{margin:18px 0 12px;color:#fff8e9;font-weight:700}
+.market-observe{display:flex;gap:8px;flex-wrap:wrap}
+.market-observe span{padding:8px 12px;border:1px solid #f5c46b77;border-radius:4px;color:#f5c46b;font-size:11px;font-weight:700}
+@media(max-width:760px){.letter-questions{grid-template-columns:1fr}.letter-question strong{min-height:0}.market-scene{min-height:260px}.market-stalls{left:3%;right:3%;gap:8px}.market-stall{width:31%;height:105px}.market-tree{width:95px;flex-basis:95px;height:140px}.market-eiffel{transform:translateX(-50%) scale(.8);transform-origin:top center}}
+
+.lesson-step-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:48px 0 0;padding-top:22px;border-top:1px solid #fff8e94a}
+.lesson-step-nav a{display:inline-flex;align-items:center;gap:10px;color:#f5c46b;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.5px}
+.lesson-step-nav .lesson-next{padding:13px 17px;border-radius:4px;background:#bd2639;color:#fff8e9;box-shadow:3px 3px 0 #f5c46b}
+.lesson-step-nav .lesson-next b{font-size:18px}
+@media(max-width:600px){.lesson-step-nav a{font-size:10px}.lesson-step-nav .lesson-next{padding:12px}}
+</style><style>
+</style></head><body><bonjour-header></bonjour-header><main class="lesson-page"><a class="lesson-back" href="/noel/#parcours">← RETOUR AUX SIX LEÇONS</a><header class="lesson-heading"><div><div class="lesson-eyebrow">LEÇON 01 · UNE INVITATION MAGIQUE · ÉTAPE 04</div><h1>Découvre les <span>mots</span></h1><p>Познайомся з новими словами та потренуйся поєднувати французькі слова з українськими перекладами.</p></div><div class="lesson-number">04</div></header><section class="lesson-section" aria-labelledby="vocab-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">LE VOCABULAIRE DU MARCHÉ</div><h2 id="vocab-title">Що ти бачиш навколо?</h2></div>
+  <p>13 слів, які допоможуть тобі описати різдвяний ярмарок. Читай приклади вголос і звертай увагу на артиклі.</p>
+ </div>
+ <div class="flashcard-wrap" id="flashcard-app">
+  <div class="flashcard-mode" role="group" aria-label="Режим карток">
+   <button type="button" data-mode="learn" aria-pressed="true">Вивчення</button>
+   <button type="button" data-mode="recall" aria-pressed="false">Повторення</button>
+  </div>
+  <div class="flashcard-top"><span id="flashcard-label">CARTE 01 · LE VOCABULAIRE</span><span id="flashcard-count">01 / 13</span></div>
+  <div class="flashcard-progress"><span id="flashcard-bar"></span></div>
+  <button class="flashcard" id="flashcard" type="button" aria-label="Відкрити переклад слова">
+   <span class="flashcard-kicker" id="flashcard-kicker">MOT EN FRANÇAIS</span>
+   <span class="flashcard-term" id="flashcard-term">Un marché de Noël</span>
+   <span class="flashcard-hint" id="flashcard-hint">Натисни на картку, щоб побачити переклад</span>
+   <div class="flashcard-answer" id="flashcard-answer">
+    <div class="flashcard-translation" id="flashcard-translation">Різдвяний ярмарок</div>
+    <div class="flashcard-example" id="flashcard-example">Le marché de Noël est à Paris.</div>
+    <div class="flashcard-example-translation" id="flashcard-example-translation">Різдвяний ярмарок у Парижі.</div>
+   </div>
+  </button>
+  <div class="flashcard-controls">
+   <button type="button" id="flashcard-prev" disabled>← Назад</button>
+   <button type="button" class="primary" id="flashcard-next">Далі →</button>
+  </div>
+  <div class="flashcard-finish" id="flashcard-finish">Bravo ! Ти переглянула всі 13 карток. Можна перейти до вправи нижче.</div>
+ </div>
+ <div class="lesson-note"><strong>À retenir :</strong> іменники вчимо разом з артиклем (un / une). Так ти одразу запам’ятовуєш рід слова. Три останні слова — дієслова в інфінітиві.</div>
+</section><section class="lesson-section exercises-section" aria-labelledby="exercises-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">PLACE AUX EXERCICES</div><h2 id="exercises-title">Тепер потренуймося!</h2></div>
+  <p>Чотири короткі вправи. Кожна тренує окрему навичку, тож рухайся крок за кроком.</p>
+ </div>
+ <div class="exercise-list">
+  <details class="exercise-card" open>
+   <summary><span class="exercise-number">01</span><span class="exercise-summary"><strong>Associe les mots</strong><small>З’єднай французькі слова з перекладами · 10 пар</small></span><svg class="exercise-art art-pairs" viewBox="0 0 100 76" aria-hidden="true"><path d="M12 61h76" stroke="#f5c46b" stroke-width="1.5" opacity=".55"/><path d="M22 30 39 15l17 15v28H22z" fill="#bd2639" stroke="#f5c46b" stroke-width="2"/><path d="M30 30h18v28H30z" fill="#fff0d6"/><path d="M39 15v43M22 30h34" stroke="#f5c46b" stroke-width="2"/><path d="M39 15v-7m-5 3h10" stroke="#f5c46b" stroke-width="2"/><circle cx="74" cy="25" r="11" fill="#f5c46b"/><path d="M70 14v-5h8v5M74 25v8m-4-4h8" stroke="#123d2e" stroke-width="2" fill="none"/><path d="M66 51q8-10 16 0" fill="none" stroke="#8ac49c" stroke-width="3" stroke-linecap="round"/></svg><span class="exercise-chevron">＋</span></summary>
+   <div class="exercise-body"><p class="exercise-instruction">Перетягни французьке слово до відповідного українського перекладу. На телефоні можна просто натиснути спочатку на слово, а потім на переклад.</p>
+    <div class="exercise-match-grid"><div class="exercise-match-side" id="ex1-fr"></div><div class="exercise-match-side" id="ex1-uk"></div></div>
+    <div class="exercise-footer"><span class="exercise-feedback" id="ex1-feedback" aria-live="polite">Знайдено: 0 / 10</span><button class="exercise-reset" type="button" id="ex1-reset">Скинути</button></div>
+   </div>
+  </details>
+  <details class="exercise-card">
+   <summary><span class="exercise-number">02</span><span class="exercise-summary"><strong>Objets ou actions ?</strong><small>Розподіли слова на дві категорії · 13 карток</small></span><svg class="exercise-art art-sort" viewBox="0 0 100 76" aria-hidden="true"><path d="M12 62h76" stroke="#f5c46b" stroke-width="1.5" opacity=".55"/><path d="M20 55 38 20l18 35z" fill="#1d694b" stroke="#8ac49c" stroke-width="2"/><path d="m25 43 13-25 13 25M31 55l7-13 7 13" fill="none" stroke="#f5c46b" stroke-width="2"/><path d="M34 55h8v8h-8z" fill="#9b6039"/><path d="M66 29h19v28H66z" fill="#bd2639" stroke="#f5c46b" stroke-width="2"/><path d="M75.5 29v28M66 39h19" stroke="#f5c46b" stroke-width="2"/><path d="M75 29q-10-12 0-13 10 1 0 13" fill="#f5c46b"/><circle cx="20" cy="16" r="3" fill="#f5c46b"/><circle cx="87" cy="12" r="2" fill="#f5c46b"/></svg><span class="exercise-chevron">＋</span></summary>
+   <div class="exercise-body"><p class="exercise-instruction">Перетягни кожне слово до правильної категорії. На телефоні натисни на слово, а потім на категорію.</p>
+    <div class="sort-bank" id="ex2-bank"></div>
+    <div class="sort-columns"><div class="sort-zone" data-category="objects"><h3>Les objets et les lieux</h3><div class="sort-items" id="ex2-objects"></div></div><div class="sort-zone" data-category="actions"><h3>Les actions</h3><div class="sort-items" id="ex2-actions"></div></div></div>
+    <div class="exercise-footer"><span class="exercise-feedback" id="ex2-feedback" aria-live="polite">Розподілено: 0 / 13</span><button class="exercise-reset" type="button" id="ex2-reset">Скинути</button></div>
+   </div>
+  </details>
+  <details class="exercise-card">
+   <summary><span class="exercise-number">03</span><span class="exercise-summary"><strong>Complète les phrases</strong><small>Заповни пропуски словами з банку · 6 речень</small></span><svg class="exercise-art art-fill" viewBox="0 0 100 76" aria-hidden="true"><path d="M14 61h72" stroke="#f5c46b" stroke-width="1.5" opacity=".55"/><path d="M18 40h42q-2 22-21 22T18 40z" fill="#fff0d6" stroke="#f5c46b" stroke-width="2"/><path d="M60 45h7q8 0 8 8t-8 8h-9" fill="none" stroke="#f5c46b" stroke-width="3"/><path d="M23 39q4-8 8 0t8 0 8 0" fill="none" stroke="#bd2639" stroke-width="2"/><path d="M32 29q-5-7 1-12m10 12q-5-7 1-12" fill="none" stroke="#fff0d6" stroke-width="2" stroke-linecap="round"/><path d="M76 22q-5-9 2-13 7 5-2 13zm0 0q-10-5-13 2 6 7 13-2z" fill="#1d694b" stroke="#8ac49c" stroke-width="1.5"/><circle cx="82" cy="47" r="8" fill="#bd2639" stroke="#f5c46b" stroke-width="2"/><path d="M82 39v-4" stroke="#f5c46b" stroke-width="2"/></svg><span class="exercise-chevron">＋</span></summary>
+   <div class="exercise-body"><p class="exercise-instruction">Обери слово з банку та встав його у відповідне речення. Переклад під час виконання не показується.</p>
+    <div class="word-bank" id="ex3-bank"></div><div class="sentence-list" id="ex3-sentences"></div>
+    <div class="exercise-footer"><span class="exercise-feedback" id="ex3-feedback" aria-live="polite">Заповнено: 0 / 6</span><button class="exercise-check" type="button" id="ex3-check">Vérifier</button><button class="exercise-reset" type="button" id="ex3-reset">Скинути</button></div>
+   </div>
+  </details>
+  <details class="exercise-card">
+   <summary><span class="exercise-number">04</span><span class="exercise-summary"><strong>Que peut-on faire ?</strong><small>Обери дієслово для кожної ситуації · 5 запитань</small></span><svg class="exercise-art art-actions" viewBox="0 0 100 76" aria-hidden="true"><path d="M10 62h80" stroke="#f5c46b" stroke-width="1.5" opacity=".55"/><path d="M14 40h35v22H14z" fill="#bd2639" stroke="#f5c46b" stroke-width="2"/><path d="M10 40 31 19l22 21z" fill="#fff0d6" stroke="#f5c46b" stroke-width="2"/><path d="M24 49h14v13H24z" fill="#f5c46b"/><path d="M65 19q10-8 18 0v18H65z" fill="#1d694b" stroke="#8ac49c" stroke-width="2"/><path d="M68 26h12M68 31h12" stroke="#f5c46b" stroke-width="2"/><path d="M68 39q-6 10-1 18m15-18q6 10 1 18" fill="none" stroke="#fff0d6" stroke-width="2"/><circle cx="74" cy="14" r="5" fill="#f5c46b"/><path d="M74 5v-3m-8 5-2-2m18 2 2-2" stroke="#f5c46b" stroke-width="1.5"/></svg><span class="exercise-chevron">＋</span></summary>
+   <div class="exercise-body"><p class="exercise-instruction">Прочитай ситуацію та обери дієслово, яке найкраще підходить. Переклад не показується.</p>
+    <div class="choice-list" id="ex4-questions"></div>
+    <div class="exercise-footer"><span class="exercise-feedback" id="ex4-feedback" aria-live="polite">Відповіді: 0 / 5</span><button class="exercise-check" type="button" id="ex4-check">Vérifier</button><button class="exercise-reset" type="button" id="ex4-reset">Скинути</button></div>
+   </div>
+  </details>
+ </div>
+</section>
+<section class="passport-section" aria-labelledby="passport-title">
+ <div class="passport-card"><div class="passport-kicker">LE NOËL ENCHANTÉ · TON PETIT VOYAGE</div><h2 id="passport-title">Passeport de Noël</h2><p>Пройди чотири етапи різдвяної прогулянки та збери всі святкові печатки.</p>
+  <div class="passport-stamps"><div class="passport-stamp" id="passport-stamp-1"><span>01</span><strong>Les cadeaux</strong><small>Les mots</small></div><div class="passport-stamp" id="passport-stamp-2"><span>02</span><strong>Le marché</strong><small>Les catégories</small></div><div class="passport-stamp" id="passport-stamp-3"><span>03</span><strong>Paris</strong><small>La promenade</small></div><div class="passport-stamp" id="passport-stamp-4"><span>04</span><strong>La mission</strong><small>Les actions</small></div></div>
+  <div class="passport-bottom"><span id="passport-progress">0 / 4 печатки</span><span>Un souvenir de Noël ❄</span></div>
+  <div id="passport-unlock" hidden><p class="passport-unlocked">Усі печатки зібрано! Час перевірити, що залишилося в пам’яті.</p><button type="button" class="exercise-check passport-start" id="passport-start">Почати фінальне повторення →</button></div>
+ </div>
+ <div class="passport-review" id="passport-review" hidden><div class="passport-kicker">DERNIÈRE ÉTAPE</div><h2>Les cinq derniers mots</h2><div class="review-card" id="review-card"><div class="review-progress" id="review-progress"></div><h3 id="review-word"></h3><p>Обери правильний переклад.</p><div class="review-options" id="review-options"></div><div class="review-feedback" id="review-feedback" aria-live="polite"></div><button type="button" class="exercise-check" id="review-next" hidden>Наступне слово →</button></div><div class="review-result" id="review-result" hidden><div class="passport-kicker">BRAVO !</div><h3>Твій результат</h3><strong id="review-result-score">0 / 5</strong><p id="review-result-message"></p></div></div>
+</section>
+<style>
+.exercises-section{margin-top:42px}.exercise-list{display:grid;gap:12px;max-width:900px;margin:0 auto}
+.exercise-card{border:1px solid #f5c46b55;border-radius:8px;background:#0d3028;overflow:hidden}
+.exercise-card>summary{display:flex;align-items:center;gap:14px;padding:17px 19px;cursor:pointer;list-style:none}
+.exercise-card>summary::-webkit-details-marker{display:none}
+.exercise-number{display:grid;place-items:center;flex:0 0 38px;height:38px;border-radius:5px;background:#f5c46b;color:#123d2e;font-size:12px;font-weight:900}
+.exercise-summary{display:grid;gap:4px;min-width:0}.exercise-summary strong{color:#fff8e9;font:800 16px Outfit,sans-serif}.exercise-summary small{color:#cfcfc3;font-size:11px;line-height:1.5}
+.exercise-chevron{margin-left:auto;color:#f5c46b;font-size:22px;transition:transform .2s}.exercise-card[open] .exercise-chevron{transform:rotate(45deg)}
+.exercise-body{padding:0 19px 19px;border-top:1px solid #fff8e922}.exercise-instruction{color:#e8e1d5;font-size:12px;line-height:1.7;margin:15px 0}
+.exercise-match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.exercise-match-side{display:grid;gap:7px;align-content:start}
+.exercise-chip,.sort-chip,.word-chip,.choice-option{border:1px solid #fff8e94a;border-radius:5px;background:#194b38;color:#fff8e9;padding:10px 12px;font:600 12px Manrope,sans-serif;text-align:left;cursor:pointer}
+.exercise-chip.selected,.sort-chip.selected{border-color:#f5c46b;background:#315d45}.exercise-chip.correct,.sort-chip.correct{border-color:#8ac49c;background:#204f3b;color:#c5e7ce}.exercise-chip:disabled{opacity:.6;cursor:default}
+.exercise-footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px}.exercise-feedback{color:#f5c46b;font-size:11px;font-weight:800;margin-right:auto}
+.exercise-reset,.exercise-check{border:1px solid #fff8e955;border-radius:4px;padding:9px 13px;background:transparent;color:#fff8e9;font:800 10px Manrope,sans-serif;cursor:pointer}.exercise-check{border:0;background:#bd2639;box-shadow:2px 2px 0 #f5c46b}
+.sort-bank,.word-bank{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 15px}.sort-columns{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sort-zone{min-height:110px;padding:12px;border:1px dashed #f5c46b77;border-radius:6px;background:#123d2e}.sort-zone h3{margin:0 0 10px;color:#f5c46b;font:800 11px Manrope,sans-serif;text-transform:uppercase;letter-spacing:.5px}.sort-items{display:flex;flex-wrap:wrap;gap:6px;min-height:36px}.sort-chip{padding:8px 10px;font-size:11px}.word-chip{padding:7px 10px;font-size:11px;cursor:pointer}.word-chip.used{opacity:.35;pointer-events:none}
+.sentence-list{display:grid;gap:10px}.sentence-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#fff8e9;font-size:13px;line-height:1.8}.sentence-row select{max-width:190px;padding:8px 10px;border:1px solid #f5c46b77;border-radius:4px;background:#194b38;color:#fff8e9;font:600 12px Manrope,sans-serif}.sentence-row.correct select{border-color:#8ac49c}.sentence-row.incorrect select{border-color:#bd2639}
+.choice-list{display:grid;gap:12px}.choice-question{padding:12px;border:1px solid #fff8e933;border-radius:6px;background:#194b38}.choice-question p{margin:0 0 9px;color:#fff8e9;font-size:12px;line-height:1.6}.choice-options{display:flex;gap:7px;flex-wrap:wrap}.choice-option{padding:8px 12px;font-size:11px}.choice-option.selected{border-color:#f5c46b;background:#315d45}.choice-option.correct{border-color:#8ac49c;background:#204f3b}.choice-option.incorrect{border-color:#bd2639;background:#562b32}
+
+.exercise-art{width:78px;height:62px;flex:0 0 78px;overflow:visible;filter:drop-shadow(0 4px 8px #061b1633)}
+.exercise-card>summary{min-height:88px}
+.exercise-card>summary .exercise-chevron{flex:0 0 18px}
+@media(max-width:600px){.exercise-art{width:58px;height:48px;flex-basis:58px}.exercise-card>summary{min-height:76px}}
+@media(max-width:600px){.exercise-card>summary{padding:14px 12px;gap:10px}.exercise-body{padding:0 12px 14px}.exercise-match-grid,.sort-columns{grid-template-columns:1fr}.exercise-match-side{grid-template-columns:1fr 1fr}.sentence-row{font-size:12px}.sentence-row select{max-width:100%}}
+.passport-section{max-width:900px;margin:36px auto 28px}.passport-card,.passport-review{padding:26px;border:1px solid #f5c46b77;border-radius:10px;background:linear-gradient(135deg,#123d2e,#0b2b24);box-shadow:0 12px 30px #061b1633;color:#fff8e9}.passport-kicker{color:#f5c46b;font-size:9px;font-weight:900;letter-spacing:2px}.passport-card h2,.passport-review h2{margin:8px 0;color:#fff8e9;font:800 clamp(26px,4vw,36px) Outfit,sans-serif}.passport-card>p{color:#d9d4c8;font-size:12px;line-height:1.7}.passport-stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}.passport-stamp{min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px dashed #f5c46b77;border-radius:8px;color:#cfcfc3;opacity:.65;text-align:center;transition:.25s}.passport-stamp>span{display:grid;place-items:center;width:34px;height:34px;border:1px solid currentColor;border-radius:50%;font:800 12px Outfit}.passport-stamp strong{font:800 11px Outfit}.passport-stamp small{font-size:9px}.passport-stamp.earned{opacity:1;color:#f5c46b;border:1px solid #f5c46b;background:#f5c46b12;transform:translateY(-3px);box-shadow:0 5px 16px #f5c46b18}.passport-bottom{display:flex;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid #fff8e92b;color:#f5c46b;font-size:10px;font-weight:800}.passport-unlocked{color:#bfe4c8;font-size:12px}.passport-start{margin-top:5px}.passport-review{margin-top:16px}.review-card,.review-result{max-width:560px;margin:15px auto 0;padding:22px;border:1px solid #f5c46b55;border-radius:8px;background:#0d3028;text-align:center}.review-progress{color:#f5c46b;font-size:10px;font-weight:800;letter-spacing:1px}.review-card h3,.review-result h3{margin:12px 0;color:#fff8e9;font:800 26px Outfit}.review-card p,.review-result p{color:#d9d4c8;font-size:12px}.review-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:17px 0}.review-option{padding:12px 9px;border:1px solid #fff8e955;border-radius:5px;background:#194b38;color:#fff8e9;font:600 11px Manrope;cursor:pointer}.review-option.correct{border-color:#8ac49c;background:#204f3b}.review-option.incorrect{border-color:#bd2639;background:#562b32}.review-option:disabled{cursor:default}.review-feedback{min-height:22px;margin:10px 0;color:#f5c46b;font-size:11px}.review-result>strong{display:block;color:#f5c46b;font:900 48px Outfit}.matched{animation:pairPop .35s ease}.wrong-flash,.zone-wrong{animation:wrongShake .35s ease;border-color:#bd2639!important}@keyframes pairPop{50%{transform:scale(1.05);box-shadow:0 0 0 3px #8ac49c33}}@keyframes wrongShake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}.placed-chip{cursor:default}@media(max-width:600px){.passport-card,.passport-review{padding:18px 14px}.passport-stamps{grid-template-columns:1fr 1fr}.passport-stamp{min-height:88px}.passport-bottom{font-size:9px}.review-options{grid-template-columns:1fr}}</style>
+<nav class="lesson-step-nav"><a href="/noel/lecon-01/marche/">← <span>Précédent</span></a><a class="lesson-next" href="/noel/lecon-01/grammaire/"><span>Continuer</span> <b>→</b></a></nav></main><footer><span>© 2026 Français avec Vlada · Bonjour Club</span><span>LE NOËL ENCHANTÉ ❄</span></footer><script src="/quiz/shared-components.js"></script><script>
+
+(()=>{
+ const app=document.getElementById("flashcard-app");if(!app)return;
+ const cards=[
+  ["Un marché de Noël","Різдвяний ярмарок","Le marché de Noël est à Paris.","Різдвяний ярмарок у Парижі."],
+  ["Un chalet","Дерев’яний ярмарковий будиночок","C’est un petit chalet.","Це маленький будиночок."],
+  ["Un stand","Торгова ятка","Il y a un stand de biscuits.","Тут є ятка з печивом."],
+  ["Un sapin","Ялинка","Le sapin est magnifique.","Ялинка чудова."],
+  ["Une décoration","Прикраса","J’aime cette décoration.","Мені подобається ця прикраса."],
+  ["Une lumière","Вогник, світло","Une lumière brille dans le sapin.","Вогник сяє на ялинці."],
+  ["Un cadeau","Подарунок","C’est un cadeau pour mon amie.","Це подарунок для моєї подруги."],
+  ["Un jouet","Іграшка","L’enfant regarde un jouet.","Дитина розглядає іграшку."],
+  ["Un biscuit","Печиво","Je goûte un biscuit.","Я куштую печиво."],
+  ["Un chocolat chaud","Гарячий шоколад","Je bois un chocolat chaud.","Я п’ю гарячий шоколад."],
+  ["Acheter","Купувати","On peut acheter un cadeau.","Можна купити подарунок."],
+  ["Regarder","Дивитися, розглядати","On peut regarder les décorations.","Можна розглядати прикраси."],
+  ["Goûter","Куштувати","On peut goûter des biscuits.","Можна скуштувати печиво."]
+ ];
+ let index=0,flipped=false,mode="learn";
+ const el=id=>document.getElementById(id);
+ function render(){
+  const item=cards[index];el("flashcard-term").textContent=item[0];el("flashcard-translation").textContent=item[1];el("flashcard-example").textContent=item[2];el("flashcard-example-translation").textContent=item[3];
+  el("flashcard-count").textContent=String(index+1).padStart(2,"0")+" / "+cards.length;
+  el("flashcard-label").textContent="CARTE "+String(index+1).padStart(2,"0")+" · LE VOCABULAIRE";
+  el("flashcard-bar").style.width=((index+1)/cards.length*100)+"%";
+  el("flashcard-kicker").textContent=mode==="learn"?"MOT EN FRANÇAIS":"À TOI DE TE SOUVENIR";
+  el("flashcard-hint").textContent=flipped?"Натисни ще раз, щоб приховати відповідь":mode==="learn"?"Натисни на картку, щоб побачити переклад":"Згадай переклад, а потім відкрий відповідь";
+  el("flashcard").classList.toggle("is-flipped",flipped);
+  el("flashcard-prev").disabled=index===0;
+  el("flashcard-next").textContent=index===cards.length-1?"Завершити ✓":"Далі →";
+  el("flashcard-finish").classList.toggle("visible",index===cards.length-1&&flipped);
+ }
+ el("flashcard").addEventListener("click",()=>{flipped=!flipped;render()});
+ el("flashcard-prev").addEventListener("click",()=>{if(index>0){index--;flipped=false;render()}});
+ el("flashcard-next").addEventListener("click",()=>{if(index<cards.length-1){index++;flipped=false;render()}else{index=0;flipped=false;render();}});
+ app.querySelectorAll("[data-mode]").forEach(btn=>btn.addEventListener("click",()=>{mode=btn.dataset.mode;flipped=false;app.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));render()}));
+ render();
+})();
+(()=>{
+ const $=id=>document.getElementById(id),shuffle=a=>[...a].sort(()=>Math.random()-.5);
+ const pairs=[["Un sapin","Ялинка"],["Un cadeau","Подарунок"],["Un chalet","Дерев’яний ярмарковий будиночок"],["Un biscuit","Печиво"],["Un marché de Noël","Різдвяний ярмарок"],["Une lumière","Вогник, світло"],["Un chocolat chaud","Гарячий шоколад"],["Un jouet","Іграшка"],["Un stand","Торгова ятка"],["Une décoration","Прикраса"]];
+ const progress=[false,false,false,false];
+ function stamp(n){progress[n-1]=true;const p=$("passport-stamp-"+n);p.classList.add("earned");p.setAttribute("aria-label","Етап "+n+" завершено");$("passport-progress").textContent=progress.filter(Boolean).length+" / 4 печатки";if(progress.every(Boolean)){$("passport-unlock").hidden=false}}
+ let selected=null,done=new Set();
+ function render1(){$("ex1-fr").innerHTML=shuffle(pairs.map((p,i)=>({v:p[0],i}))).map(x=>'<button class="exercise-chip" data-i="'+x.i+'">'+x.v+'</button>').join("");$("ex1-uk").innerHTML=shuffle(pairs.map((p,i)=>({v:p[1],i}))).map(x=>'<button class="exercise-chip" data-i="'+x.i+'">'+x.v+'</button>').join("");[...$("ex1-fr").children,...$("ex1-uk").children].forEach(b=>b.onclick=()=>{if(b.classList.contains("correct"))return;if(!selected){selected=b;b.classList.add("selected");return}if(selected.parentElement===b.parentElement){selected.classList.remove("selected");selected=b;b.classList.add("selected");return}if(selected.dataset.i===b.dataset.i){const a=selected;selected=null;a.classList.remove("selected");a.classList.add("correct","matched");b.classList.add("correct","matched");a.disabled=b.disabled=true;done.add(b.dataset.i);$("ex1-feedback").textContent="Знайдено: "+done.size+" / 10"+(done.size===10?" · Усі подарунки на місці!":"")}else{selected.classList.remove("selected");selected=null;b.classList.add("wrong-flash");$("ex1-feedback").textContent="Це не пара. Спробуй ще раз.";setTimeout(()=>b.classList.remove("wrong-flash"),450)}if(done.size===10)stamp(1)});$("ex1-feedback").textContent="Знайдено: 0 / 10"}
+ $("ex1-reset").onclick=()=>{done.clear();selected=null;progress[0]=false;$("passport-stamp-1").classList.remove("earned");$("passport-unlock").hidden=true;render1()};
+ const nouns=["Un marché de Noël","Un chalet","Un stand","Un sapin","Une décoration","Une lumière","Un cadeau","Un jouet","Un biscuit","Un chocolat chaud"],verbs=["Acheter","Regarder","Goûter"],allSort=shuffle([...nouns.map(v=>[v,"objects"]),...verbs.map(v=>[v,"actions"])]);
+ let sortSelected=null,sorted=new Set();
+ function render2(){$("ex2-bank").innerHTML=allSort.filter(x=>!sorted.has(x[0])).map(x=>'<button class="sort-chip" draggable="true" data-word="'+x[0]+'">'+x[0]+'</button>').join("");["objects","actions"].forEach(cat=>{$("ex2-"+cat).innerHTML=allSort.filter(x=>sorted.has(x[0])&&x[1]===cat).map(x=>'<span class="sort-chip correct placed-chip">'+x[0]+' ✓</span>').join("")});$("ex2-bank").querySelectorAll("button").forEach(b=>{b.onclick=()=>{sortSelected=b.dataset.word;$("ex2-bank").querySelectorAll("button").forEach(x=>x.classList.toggle("selected",x===b));$("ex2-feedback").textContent="Обери категорію для «"+sortSelected+"»."};b.ondragstart=e=>e.dataTransfer.setData("text/plain",b.dataset.word)});document.querySelectorAll(".sort-zone").forEach(z=>{z.ondragover=e=>e.preventDefault();z.ondrop=e=>{e.preventDefault();place(e.dataTransfer.getData("text/plain"),z.dataset.category)};z.onclick=()=>{if(sortSelected)place(sortSelected,z.dataset.category)}});$("ex2-feedback").textContent="Розподілено: "+sorted.size+" / 13"+(sorted.size===13?" · Ярмарок готовий!":"")}
+ function place(word,cat){if(!word||sorted.has(word))return;const item=allSort.find(x=>x[0]===word);if(item[1]===cat){sorted.add(word);sortSelected=null;render2();if(sorted.size===13)stamp(2)}else{$("ex2-feedback").textContent="Це слово не належить до цієї категорії. Спробуй ще раз.";$("ex2-"+cat).classList.add("zone-wrong");setTimeout(()=>$("ex2-"+cat).classList.remove("zone-wrong"),450)}}
+ $("ex2-reset").onclick=()=>{sorted.clear();sortSelected=null;progress[1]=false;$("passport-stamp-2").classList.remove("earned");$("passport-unlock").hidden=true;render2()};
+ const bank=["marché","sapin","chalet","cadeau","biscuit","chocolat chaud","décoration","jouet"],answers=["marché","sapin","chalet","cadeau","biscuit","chocolat chaud"],before=["Nous arrivons au ","Au milieu de la place, un grand ","À côté, il y a un petit ","Je veux acheter un ","Ensuite, je goûte un ","Pour finir, je bois un "],after=[" de Noël."," brille."," en bois."," pour mon amie."," délicieux.","."];
+ function render3(){$("ex3-bank").innerHTML=bank.map(w=>'<button type="button" class="word-chip" data-word="'+w+'">'+w+'</button>').join("");$("ex3-sentences").innerHTML=before.map((pre,i)=>'<label class="sentence-row"><span>'+(i+1)+'. '+pre+'</span><select data-i="'+i+'" aria-label="Пропуск '+(i+1)+'"><option value="">Обрати слово…</option>'+bank.map(w=>'<option value="'+w+'">'+w+'</option>').join("")+'</select><span>'+after[i]+'</span></label>').join("");$("ex3-sentences").querySelectorAll("select").forEach(x=>x.onchange=()=>{x.parentElement.classList.remove("correct","incorrect");const used=[...$("ex3-sentences").querySelectorAll("select")].map(y=>y.value);$("ex3-bank").querySelectorAll("button").forEach(b=>b.classList.toggle("used",used.includes(b.dataset.word)));$("ex3-feedback").textContent="Заповнено: "+used.filter(Boolean).length+" / 6"});$("ex3-bank").querySelectorAll("button").forEach(b=>b.onclick=()=>{const empty=[...$("ex3-sentences").querySelectorAll("select")].find(x=>!x.value);if(empty){empty.value=b.dataset.word;empty.dispatchEvent(new Event("change"))}})}
+ $("ex3-check").onclick=()=>{let n=0;$("ex3-sentences").querySelectorAll("select").forEach((x,i)=>{const ok=x.value===answers[i];x.parentElement.classList.toggle("correct",ok);x.parentElement.classList.toggle("incorrect",!!x.value&&!ok);if(ok)n++});$("ex3-feedback").textContent="Правильно: "+n+" / 6"+(n===6?" · Tu connais bien Paris !":" · Перевір помилки й спробуй ще раз.");if(n===6)stamp(3)};
+ $("ex3-reset").onclick=()=>{progress[2]=false;$("passport-stamp-3").classList.remove("earned");$("passport-unlock").hidden=true;render3();$("ex3-feedback").textContent="Заповнено: 0 / 6"};
+ const qs=[["Tu as froid. Tu entres dans un chalet. Tu peux…",["acheter un chocolat chaud","regarder un sapin","goûter une décoration"],0],["Tu vois une jolie décoration. Tu peux…",["goûter une décoration","regarder la décoration","acheter un biscuit"],1],["Tu as faim et tu vois des biscuits. Tu peux…",["goûter un biscuit","regarder un chocolat","acheter une lumière"],0],["Tu cherches un cadeau pour ton amie. Tu peux…",["goûter un cadeau","acheter un cadeau","regarder un biscuit"],1],["Tu as envie d’une boisson chaude. Tu peux…",["acheter un chocolat chaud","regarder un chalet","goûter un sapin"],0]];
+ function render4(){$("ex4-questions").innerHTML=qs.map((q,i)=>'<div class="choice-question"><p><strong>'+(i+1)+'.</strong> '+q[0]+'</p><div class="choice-options">'+q[1].map((v,j)=>'<button class="choice-option" data-q="'+i+'" data-v="'+j+'">'+String.fromCharCode(97+j)+') '+v+'</button>').join("")+'</div></div>').join("");$("ex4-questions").querySelectorAll("button").forEach(b=>b.onclick=()=>{const g=b.parentElement;g.querySelectorAll("button").forEach(x=>x.classList.remove("selected","correct","incorrect"));b.classList.add("selected");$("ex4-feedback").textContent="Відповіді: "+$("ex4-questions").querySelectorAll(".choice-option.selected").length+" / 5"})}
+ $("ex4-check").onclick=()=>{let n=0;qs.forEach((q,i)=>{const g=$("ex4-questions").children[i];g.querySelectorAll("button").forEach(b=>{const chosen=b.classList.contains("selected"),correct=Number(b.dataset.v)===q[2];b.classList.toggle("correct",correct);b.classList.toggle("incorrect",chosen&&!correct)});if(g.querySelector(".choice-option.selected")?.dataset.v==q[2])n++});$("ex4-feedback").textContent="Правильно: "+n+" / 5"+(n===5?" · Mission accomplie !":" · Переглянь правильні відповіді.");if(n===5)stamp(4)};
+ $("ex4-reset").onclick=()=>{progress[3]=false;$("passport-stamp-4").classList.remove("earned");$("passport-unlock").hidden=true;render4();$("ex4-feedback").textContent="Відповіді: 0 / 5"};
+ const allWords=[["Un marché de Noël","Різдвяний ярмарок"],["Un chalet","Дерев’яний ярмарковий будиночок"],["Un stand","Торгова ятка"],["Un sapin","Ялинка"],["Une décoration","Прикраса"],["Une lumière","Вогник, світло"],["Un cadeau","Подарунок"],["Un jouet","Іграшка"],["Un biscuit","Печиво"],["Un chocolat chaud","Гарячий шоколад"],["Acheter","Купувати"],["Regarder","Дивитися, розглядати"],["Goûter","Куштувати"]];
+ let review=[],reviewIndex=0,reviewScore=0;
+ $("passport-start").onclick=()=>{review=shuffle(allWords).slice(0,5);reviewIndex=0;reviewScore=0;$("passport-review").hidden=false;renderReview();$("passport-review").scrollIntoView({behavior:"smooth",block:"start"})};
+ function renderReview(){const item=review[reviewIndex],opts=shuffle([item[1],...shuffle(allWords.filter(x=>x!==item)).slice(0,3).map(x=>x[1])]);$("review-progress").textContent="Слово "+(reviewIndex+1)+" / 5";$("review-word").textContent=item[0];$("review-options").innerHTML=opts.map(v=>'<button type="button" class="review-option">'+v+'</button>').join("");$("review-feedback").textContent="Згадай переклад без підказки.";$("review-next").hidden=true;$("review-options").querySelectorAll("button").forEach(b=>b.onclick=()=>{if($("review-options").dataset.answered==="1")return;$("review-options").dataset.answered="1";const ok=b.textContent===item[1];if(ok)reviewScore++;$("review-options").querySelectorAll("button").forEach(x=>{if(x.textContent===item[1])x.classList.add("correct");else if(x===b)x.classList.add("incorrect");x.disabled=true});$("review-feedback").textContent=ok?"Bravo ! Правильно.":"Правильна відповідь: "+item[1];$("review-next").hidden=false;$("review-next").textContent=reviewIndex===4?"Побачити результат":"Наступне слово →"})}
+ $("review-next").onclick=()=>{if(reviewIndex<4){reviewIndex++;$("review-options").dataset.answered="";renderReview()}else{$("review-card").hidden=true;$("review-result").hidden=false;$("review-result-score").textContent=reviewScore+" / 5";$("review-result-message").textContent=reviewScore===5?"Excellent ! Усі слова запам’яталися.":reviewScore>=3?"Très bien ! Ще трохи практики — і буде ідеально.":"Гарний початок! Повернися до карток і повтори слова."}};
+ render1();render2();render3();render4();
+})();
+</script></body></html>

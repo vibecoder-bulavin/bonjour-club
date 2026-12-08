@@ -1,0 +1,104 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Le Noël enchanté · Leçon 01"><title>Bienvenue au marché · Le Noël enchanté</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/noel/noel.css"><style>
+.lesson-page{max-width:1180px;margin:0 auto;padding:34px 5vw 90px;color:#fff8e9}
+.lesson-back{display:inline-flex;gap:9px;align-items:center;color:#f5c46b;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.7px;margin:5px 0 35px}
+.lesson-heading{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-bottom:30px;border-bottom:1px solid #fff8e94a}
+.lesson-eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#f5c46b}
+.lesson-heading h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-2.8px;margin:12px 0;color:#fff8e9}
+.lesson-heading h1 span{color:#f5c46b}
+.lesson-heading p{max-width:600px;color:#e8e1d5;line-height:1.8;margin:0}
+.lesson-number{display:grid;place-items:center;width:76px;height:76px;border:1px solid #f5c46b;border-radius:50%;color:#f5c46b;font-size:22px;font-weight:900}
+.lesson-section{margin-top:54px}
+.lesson-section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+.lesson-section-head h2{font-size:clamp(25px,3vw,38px);letter-spacing:-1.1px;margin:8px 0 0;color:#fff8e9}
+.lesson-section-head p{max-width:420px;color:#e8e1d5;line-height:1.7;font-size:13px;margin:0}
+@media(max-width:680px){.lesson-page{padding:24px 18px 65px}.lesson-heading{grid-template-columns:1fr}.lesson-number{display:none}.lesson-heading h1{letter-spacing:-1.6px}.lesson-section-head{display:block}.lesson-section-head p{margin-top:12px}}
+.story-section{margin-top:58px}
+.market-scene{position:relative;width:min(100%,930px);aspect-ratio:3/2;margin:0 auto;overflow:visible}
+.market-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#0d3028;padding:8px;box-sizing:border-box;border:1px solid #f5c46b77;border-radius:9px;box-shadow:0 18px 45px #061b1640}
+.market-hotspot{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:38px;height:38px;border:2px solid #fff8e9;border-radius:50%;background:#bd2639;color:#fff8e9;font:800 16px Montserrat,sans-serif;box-shadow:0 0 0 5px #bd263955,0 4px 14px #061b1680;cursor:pointer;display:grid;place-items:center;transition:transform .18s,background .18s;z-index:2}
+.market-hotspot:hover,.market-hotspot:focus-visible,.market-hotspot[aria-expanded=true]{transform:translate(-50%,-50%) scale(1.14);background:#f5c46b;color:#173b30;outline:2px solid #fff8e9;outline-offset:3px}
+.market-popup{position:absolute;z-index:5;left:var(--popup-x,50%);top:var(--popup-y,50%);transform:translate(-50%,-50%);width:min(290px,calc(100% - 28px));padding:18px 20px 17px;background:#fff8e9;color:#173b30;border:1px solid #f5c46b;border-radius:10px;box-shadow:0 16px 42px #061b1680}
+.market-popup[hidden]{display:none}
+.market-popup-close{position:absolute;right:9px;top:7px;border:0;background:transparent;color:#173b30;font-size:23px;cursor:pointer;line-height:1}
+.market-popup h3{margin:0 28px 5px 0;font:800 20px Montserrat,sans-serif;color:#9e2635}
+.market-popup .market-translation{margin:0 0 12px;font-weight:700;font-size:13px}
+.market-popup .market-example{margin:0;font-size:13px;line-height:1.55}
+.market-popup .market-example-translation{margin:5px 0 0;color:#52675e;font-size:12px;line-height:1.5}
+.market-prompt{margin:18px 0 12px;color:#fff8e9;font-weight:700}
+.market-observe{display:flex;gap:8px;flex-wrap:wrap}
+.market-observe button{padding:8px 12px;border:1px solid #f5c46b77;border-radius:4px;color:#f5c46b;background:transparent;font:700 11px Montserrat,sans-serif;cursor:pointer}
+.market-observe button:hover,.market-observe button:focus-visible{background:#f5c46b;color:#173b30}
+@media(max-width:680px){.market-scene{width:100%}.market-image{padding:5px}.market-hotspot{width:32px;height:32px;font-size:13px}.market-popup{padding:15px 16px}.market-popup h3{font-size:17px}}
+.market-prompt{margin:18px 0 12px;color:#fff8e9;font-weight:700}
+.market-observe{display:flex;gap:8px;flex-wrap:wrap}
+.market-observe span{padding:8px 12px;border:1px solid #f5c46b77;border-radius:4px;color:#f5c46b;font-size:11px;font-weight:700}
+.lesson-step-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:48px 0 0;padding-top:22px;border-top:1px solid #fff8e94a}
+.lesson-step-nav a{display:inline-flex;align-items:center;gap:10px;color:#f5c46b;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.5px}
+.lesson-step-nav .lesson-next{padding:13px 17px;border-radius:4px;background:#bd2639;color:#fff8e9;box-shadow:3px 3px 0 #f5c46b}
+.lesson-step-nav .lesson-next b{font-size:18px}
+@media(max-width:600px){.lesson-step-nav a{font-size:10px}.lesson-step-nav .lesson-next{padding:12px}}
+</style></head><body><bonjour-header></bonjour-header><main class="lesson-page"><a class="lesson-back" href="/noel/#parcours">← RETOUR AUX SIX LEÇONS</a><header class="lesson-heading"><div><div class="lesson-eyebrow">LEÇON 01 · UNE INVITATION MAGIQUE · ÉTAPE 03</div><h1>Bienvenue au <span>marché</span></h1><p>Te voilà arrivée au marché de Noël. Observe les décorations, les chalets et les lumières.</p></div><div class="lesson-number">03</div></header><section class="story-section lesson-section" aria-labelledby="market-title">
+ <div class="lesson-section-head">
+  <div><div class="lesson-eyebrow">ÉTAPE 03 · BIENVENUE AU MARCHÉ !</div><h2 id="market-title">Bienvenue à Paris !</h2></div>
+  <p>Ти прибула на ярмарок. Роздивись навколо: натискай на позначки, щоб дізнатися нові слова.</p>
+ </div>
+ <div class="market-scene" id="market-scene">
+  <img class="market-image" src="/noel/lecon-01/marche/marche-noel-clean.png" alt="Різдвяний ярмарок у Парижі з дерев'яним будиночком, прилавком, вогниками, прикрасами, ялинкою, подарунками, іграшками, печивом і гарячим шоколадом">
+  <button class="market-hotspot" style="--x:17%;--y:28%" data-word="chalet" aria-label="Un chalet" aria-expanded="false">1</button>
+  <button class="market-hotspot" style="--x:43%;--y:45%" data-word="stand" aria-label="Un stand" aria-expanded="false">2</button>
+  <button class="market-hotspot" style="--x:53%;--y:13%" data-word="lumiere" aria-label="Une lumière" aria-expanded="false">3</button>
+  <button class="market-hotspot" style="--x:91%;--y:29%" data-word="decoration" aria-label="Une décoration" aria-expanded="false">4</button>
+  <button class="market-hotspot" style="--x:88%;--y:52%" data-word="sapin" aria-label="Un sapin" aria-expanded="false">5</button>
+  <button class="market-hotspot" style="--x:84%;--y:83%" data-word="cadeau" aria-label="Un cadeau" aria-expanded="false">6</button>
+  <button class="market-hotspot" style="--x:18%;--y:57%" data-word="jouet" aria-label="Un jouet" aria-expanded="false">7</button>
+  <button class="market-hotspot" style="--x:39%;--y:84%" data-word="biscuit" aria-label="Un biscuit" aria-expanded="false">8</button>
+  <button class="market-hotspot" style="--x:61%;--y:82%" data-word="chocolat" aria-label="Un chocolat chaud" aria-expanded="false">9</button>
+  <aside class="market-popup" id="market-popup" role="dialog" aria-live="polite" aria-label="Картка французького слова" hidden>
+   <button class="market-popup-close" type="button" aria-label="Закрити">×</button>
+   <h3 id="market-word"></h3><p class="market-translation" id="market-translation"></p>
+   <p class="market-example" id="market-example"></p><p class="market-example-translation" id="market-example-translation"></p>
+  </aside>
+ </div>
+ <p class="market-prompt">Regarde autour de toi. Qu’est-ce que tu vois ? Натисни на цифри, щоб відкрити слова.</p>
+ <div class="market-observe" aria-label="Слова для повторення">
+  <button type="button" data-word="chalet">Un chalet</button><button type="button" data-word="stand">Un stand</button><button type="button" data-word="lumiere">Une lumière</button><button type="button" data-word="decoration">Une décoration</button><button type="button" data-word="sapin">Un sapin</button><button type="button" data-word="cadeau">Un cadeau</button><button type="button" data-word="jouet">Un jouet</button><button type="button" data-word="biscuit">Un biscuit</button><button type="button" data-word="chocolat">Un chocolat chaud</button>
+ </div>
+</section>
+<script>
+(()=>{
+ const words={
+  chalet:{word:"Un chalet",translation:"Дерев'яний будиночок",example:"Nous achetons du chocolat chaud dans un chalet.",exampleTranslation:"Ми купуємо гарячий шоколад у дерев'яному будиночку."},
+  stand:{word:"Un stand",translation:"Торговий прилавок",example:"Il y a des jouets sur ce stand.",exampleTranslation:"На цьому прилавку є іграшки."},
+  lumiere:{word:"Une lumière",translation:"Вогник, світло",example:"La lumière est très jolie.",exampleTranslation:"Вогник дуже гарний."},
+  decoration:{word:"Une décoration",translation:"Прикраса",example:"J'aime cette décoration de Noël.",exampleTranslation:"Мені подобається ця різдвяна прикраса."},
+  sapin:{word:"Un sapin",translation:"Ялинка",example:"Le sapin est grand et magnifique.",exampleTranslation:"Ялинка велика й чудова."},
+  cadeau:{word:"Un cadeau",translation:"Подарунок",example:"J'offre un cadeau à mon amie.",exampleTranslation:"Я дарую подарунок своїй подрузі."},
+  jouet:{word:"Un jouet",translation:"Іграшка",example:"L'enfant choisit un jouet.",exampleTranslation:"Дитина обирає іграшку."},
+  biscuit:{word:"Un biscuit",translation:"Печиво",example:"Je mange un biscuit au chocolat.",exampleTranslation:"Я їм шоколадне печиво."},
+  chocolat:{word:"Un chocolat chaud",translation:"Гарячий шоколад",example:"Nous buvons un chocolat chaud.",exampleTranslation:"Ми п'ємо гарячий шоколад."}
+ };
+ const scene=document.getElementById("market-scene");
+ const popup=document.getElementById("market-popup");
+ if(!scene||!popup)return;
+ const wordEl=document.getElementById("market-word"),translationEl=document.getElementById("market-translation"),exampleEl=document.getElementById("market-example"),exampleTranslationEl=document.getElementById("market-example-translation");
+ const close=()=>{popup.hidden=true;scene.querySelectorAll(".market-hotspot").forEach(b=>b.setAttribute("aria-expanded","false"));};
+ const open=(key,button)=>{
+  const item=words[key];if(!item)return;
+  wordEl.textContent=item.word;translationEl.textContent=item.translation;exampleEl.textContent=item.example;exampleTranslationEl.textContent=item.exampleTranslation;
+  scene.querySelectorAll(".market-hotspot").forEach(b=>b.setAttribute("aria-expanded",String(b===button)));
+  const x=button&&button.classList.contains("market-hotspot")?parseFloat(button.style.getPropertyValue("--x")):50;
+  const y=button&&button.classList.contains("market-hotspot")?parseFloat(button.style.getPropertyValue("--y")):50;
+  popup.style.setProperty("--popup-x",Math.max(20,Math.min(80,x))+"%");
+  popup.style.setProperty("--popup-y",Math.max(22,Math.min(78,y))+"%");
+  popup.hidden=false;
+ };
+ scene.addEventListener("click",e=>{
+  const button=e.target.closest("[data-word]");
+  if(button){open(button.dataset.word,button);return;}
+  if(!e.target.closest(".market-popup"))close();
+ });
+ popup.querySelector(".market-popup-close").addEventListener("click",close);
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+ document.querySelectorAll(".market-observe [data-word]").forEach(button=>button.addEventListener("click",()=>open(button.dataset.word,null)));
+})();
+</script><nav class="lesson-step-nav"><a href="/noel/lecon-01/comprehension/">← <span>Précédent</span></a><a class="lesson-next" href="/noel/lecon-01/vocabulaire/"><span>Découvrir les mots</span> <b>→</b></a></nav></main><footer><span>© 2026 Français avec Vlada · Bonjour Club</span><span>LE NOËL ENCHANTÉ ❄</span></footer><script src="/quiz/shared-components.js"></script></body></html>
