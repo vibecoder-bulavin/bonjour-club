@@ -1,0 +1,70 @@
+{
+  "id": "les-animaux-magiques",
+  "title": "Les animaux magiques",
+  "level": "A1",
+  "description": "Découvre les animaux magiques et apprends à les décrire.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Un hibou",
+      "back": "пугач / сова"
+    },
+    {
+      "id": "word-02",
+      "front": "Un chat",
+      "back": "кіт"
+    },
+    {
+      "id": "word-03",
+      "front": "Un dragon",
+      "back": "дракон"
+    },
+    {
+      "id": "word-04",
+      "front": "Un lapin",
+      "back": "кролик"
+    },
+    {
+      "id": "word-05",
+      "front": "Une souris",
+      "back": "миша"
+    },
+    {
+      "id": "word-06",
+      "front": "Grand / grande",
+      "back": "великий / велика"
+    },
+    {
+      "id": "word-07",
+      "front": "Petit / petite",
+      "back": "маленький / маленька"
+    },
+    {
+      "id": "word-08",
+      "front": "Noir / noire",
+      "back": "чорний / чорна"
+    },
+    {
+      "id": "word-09",
+      "front": "Blanc / blanche",
+      "back": "білий / біла"
+    },
+    {
+      "id": "word-10",
+      "front": "Mignon / mignonne",
+      "back": "милий / мила"
+    },
+    {
+      "id": "word-11",
+      "front": "Il est",
+      "back": "Він є"
+    },
+    {
+      "id": "word-12",
+      "front": "Elle est",
+      "back": "Вона є"
+    }
+  ]
+}
