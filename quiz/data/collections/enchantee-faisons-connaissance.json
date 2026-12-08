@@ -1,0 +1,55 @@
+{
+  "id": "enchantee-faisons-connaissance",
+  "title": "Enchanté(e) ! Faisons connaissance",
+  "level": "A1",
+  "description": "Fais connaissance et apprends à te présenter en français.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Salut !",
+      "back": "Привіт!"
+    },
+    {
+      "id": "word-02",
+      "front": "Bonjour !",
+      "back": "Добрий день! / Вітаю!"
+    },
+    {
+      "id": "word-03",
+      "front": "Je m'appelle…",
+      "back": "Мене звати…"
+    },
+    {
+      "id": "word-04",
+      "front": "Et toi ?",
+      "back": "А тебе?"
+    },
+    {
+      "id": "word-05",
+      "front": "Tu as quel âge ?",
+      "back": "Скільки тобі років?"
+    },
+    {
+      "id": "word-06",
+      "front": "J'ai … ans.",
+      "back": "Мені … років."
+    },
+    {
+      "id": "word-07",
+      "front": "Tu viens d'où ?",
+      "back": "Звідки ти?"
+    },
+    {
+      "id": "word-08",
+      "front": "Je viens de…",
+      "back": "Я з…"
+    },
+    {
+      "id": "word-09",
+      "front": "Enchanté(e) !",
+      "back": "Приємно познайомитися!"
+    }
+  ]
+}
