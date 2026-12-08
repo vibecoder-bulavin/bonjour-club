@@ -216,3 +216,176 @@ footer{max-width:1120px;margin:auto;padding:20px 22px 30px;border-top:1px solid 
  .visual-symbol{font-size:58px}
 }
 @media(prefers-reduced-motion:reduce){.paris-snow{animation:none}}
+
+
+/* HERO REDESIGN — Paris Christmas cover, Montserrat typography retained */
+:root{
+  --noel-green:#123d2e;
+  --noel-green-deep:#09271f;
+  --noel-red:#bd2639;
+  --noel-red-light:#e34b56;
+  --noel-cream:#fff8e9;
+}
+main{padding-top:0}
+.hero{
+  width:100vw;
+  max-width:none;
+  margin-left:calc(50% - 50vw);
+  min-height:min(760px,calc(100svh - 70px));
+  border-radius:0;
+  padding:clamp(48px,7vw,100px) max(34px,calc((100vw - 1120px)/2 + 22px)) 72px;
+  grid-template-columns:minmax(360px,.88fr) minmax(480px,1.12fr);
+  gap:20px;
+  background:
+    radial-gradient(ellipse at 75% 65%,#246044 0%,transparent 42%),
+    radial-gradient(ellipse at 12% 100%,#1d563f 0%,transparent 45%),
+    linear-gradient(130deg,var(--noel-green-deep),var(--noel-green) 62%,#174b37);
+  box-shadow:inset 0 -12px 35px #061b1555;
+}
+.hero:before{
+  width:620px;height:620px;right:4%;top:3%;
+  border:1px solid #fff8e933;
+  box-shadow:0 0 0 22px #fff8e908,0 0 0 55px #fff8e905;
+}
+.hero:after{
+  content:"";position:absolute;z-index:4;left:0;right:0;top:0;height:12px;
+  background:linear-gradient(90deg,var(--noel-red) 0 33.3%,var(--lemon) 33.3% 66.6%,var(--noel-green) 66.6%);
+  opacity:.95;
+}
+.hero-copy{max-width:560px;padding:0 0 40px;z-index:5}
+.hero .eyebrow{color:#fff8e9;margin-bottom:18px}
+.hero .eyebrow-dot{background:var(--noel-red-light);box-shadow:0 0 0 5px #e34b562b}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  margin:0 0 24px;padding:7px 12px;
+  border:1px solid #fff8e95c;border-radius:3px;
+  color:#fff8e9;font-size:9px;font-weight:800;letter-spacing:2px;
+}
+.hero-kicker:before{content:"✦";color:var(--lemon);font-size:12px}
+.hero h1{
+  font-size:clamp(64px,8.2vw,112px);
+  line-height:.88;letter-spacing:-5px;
+  color:#fff8e9;text-shadow:0 5px 25px #061b1555;
+}
+.hero h1 span{color:#f5c46b}
+.hero-lead{max-width:430px;color:#f5eee2;font-size:clamp(15px,1.45vw,18px);line-height:1.75}
+.hero .button-light{background:var(--noel-red);color:#fff8e9;border-radius:4px;padding:16px 22px;box-shadow:5px 5px 0 #f5c46b}
+.hero .button-light:hover{transform:translateY(-3px);box-shadow:7px 8px 0 #f5c46b}
+.hero-note{color:#e5e9d8;font-weight:700;letter-spacing:1px}
+.hero-art.paris-scene{
+  height:clamp(430px,45vw,570px);
+  align-self:center;
+  border-radius:4px 4px 80px 4px;
+  border:1px solid #fff8e955;
+  background:
+    radial-gradient(ellipse at 52% 70%,#1b6348 0%,transparent 52%),
+    linear-gradient(180deg,#0d3028 0%,#194c3a 70%,#e9e1d0 70%,#fff8e9 100%);
+  box-shadow:0 25px 55px #041a145c,12px 12px 0 #bd2639;
+}
+.paris-sky{background:radial-gradient(circle at 75% 20%,#f5c46b24 0 2px,transparent 3px),radial-gradient(circle at 16% 28%,#fff8e9 0 1px,transparent 2px),radial-gradient(circle at 35% 12%,#fff8e9 0 1px,transparent 2px)}
+.paris-moon{background:#f5c46b;box-shadow:0 0 0 12px #f5c46b20,0 0 48px #f5c46b99}
+.paris-star{color:#f5c46b;text-shadow:0 0 12px #f5c46b}
+.paris-facade{
+  background:linear-gradient(90deg,#f6e8d2,#fff8e9 48%,#ead8bd);
+  border-color:#fff8e9;box-shadow:0 0 28px #061b1555;
+}
+.paris-facade .roof{background:var(--noel-red);filter:drop-shadow(0 3px 0 #f5c46b)}
+.paris-facade i{background:#f5c46b;border-color:#fff8e9;box-shadow:0 0 15px #f5c46b99}
+.paris-facade .shop-awning{background:repeating-linear-gradient(90deg,var(--noel-red) 0 15px,#fff8e9 15px 30px);border-color:#fff8e9}
+.eiffel-tower{filter:drop-shadow(0 0 13px #f5c46b88)}
+.eiffel-tower path{stroke:#f5c46b}
+.eiffel-tower circle{fill:var(--noel-red-light)}
+.paris-market{background:var(--noel-red);border-color:#f5c46b;box-shadow:0 10px 24px #061b1577}
+.paris-market:before{background:repeating-linear-gradient(90deg,#fff8e9 0 18px,var(--noel-red) 18px 36px)}
+.paris-market span{background:#f5c46b;border-color:#fff8e9}
+.paris-market i,.paris-market b{color:var(--noel-green-deep)}
+.market-right{background:var(--noel-green);border-color:#f5c46b}
+.paris-lamp,.paris-lamp i,.paris-lamp b{background:#102d25}
+.paris-lamp:before{border-color:#102d25;background:#f5c46b;box-shadow:0 0 28px #f5c46b}
+.paris-garland{border-color:#f5c46b}
+.paris-garland:before{background:radial-gradient(circle,var(--noel-red-light) 0 4px,transparent 5px) 0 0/34px 18px repeat-x;filter:drop-shadow(0 0 7px #f5c46b)}
+.paris-ground{background:linear-gradient(180deg,#fff8e9,#e9e1d0)}
+.paris-stamp{
+  top:37%;right:2%;padding:13px 15px;
+  background:var(--noel-red);color:#fff8e9;
+  border:2px solid #f5c46b;box-shadow:5px 6px 0 #09271f;
+  transform:rotate(5deg);text-align:center;
+}
+.paris-stamp strong{color:#f5c46b;font-size:20px}
+.paris-stamp small{color:#fff8e9}
+.paris-snow{background:#fff8e9;box-shadow:0 0 9px #fff8e9}
+.paris-lamp{display:block}
+.christmas-tree{
+  position:absolute;z-index:5;right:11%;bottom:15%;width:115px;height:230px;
+  filter:drop-shadow(0 7px 8px #061b1555);
+}
+.christmas-tree i{
+  position:absolute;left:50%;width:0;height:0;transform:translateX(-50%);
+  border-left:var(--tree-w) solid transparent;border-right:var(--tree-w) solid transparent;
+  border-bottom:var(--tree-h) solid #0d5a3b;
+}
+.christmas-tree i:nth-child(1){--tree-w:42px;--tree-h:75px;top:0}
+.christmas-tree i:nth-child(2){--tree-w:58px;--tree-h:92px;top:45px;border-bottom-color:#0b4b34}
+.christmas-tree i:nth-child(3){--tree-w:76px;--tree-h:105px;top:95px;border-bottom-color:#0a402e}
+.christmas-tree b{position:absolute;left:48px;bottom:0;width:20px;height:32px;background:#9c5935}
+.christmas-tree span{
+  position:absolute;inset:30px 12px 34px;
+  background:
+   radial-gradient(circle at 50% 3%,#f5c46b 0 4px,transparent 5px),
+   radial-gradient(circle at 28% 30%,#bd2639 0 5px,transparent 6px),
+   radial-gradient(circle at 72% 45%,#f5c46b 0 5px,transparent 6px),
+   radial-gradient(circle at 40% 65%,#fff8e9 0 4px,transparent 5px),
+   radial-gradient(circle at 67% 80%,#bd2639 0 5px,transparent 6px);
+}
+.christmas-tree:before{
+  content:"★";position:absolute;z-index:2;top:-23px;left:42px;
+  color:#f5c46b;font-size:28px;text-shadow:0 0 14px #f5c46b;
+}
+.hero-bow{position:absolute;z-index:6;color:var(--noel-red-light);font-size:34px;text-shadow:0 2px 0 #f5c46b}
+.bow-one{left:10%;top:28%;transform:rotate(-18deg)}.bow-two{right:12%;top:17%;font-size:27px;transform:rotate(15deg)}
+.hero-bottom{
+  left:max(34px,calc((100vw - 1120px)/2 + 22px));
+  right:max(34px,calc((100vw - 1120px)/2 + 22px));
+  border-color:#fff8e955;color:#f5eee2;
+}
+.intro{padding-top:clamp(76px,9vw,112px)}
+.course{border-top:5px solid var(--noel-red)}
+.course-count{background:var(--noel-green);color:#fff8e9}
+.access-free{background:#dcebdd;color:var(--noel-green);box-shadow:0 0 0 1px #83aa8a inset}
+.access-premium{background:#f8e1e2;color:#a21f32}
+.lesson-visual-mark{background:#fff8e9;color:var(--noel-green);border:1px solid #bd263955}
+.visual-caption{box-shadow:3px 3px 0 var(--noel-red)}
+.lesson-state{color:var(--noel-red);letter-spacing:1.2px}
+.closing .eyebrow{color:var(--noel-green)}
+.button-blue{background:var(--noel-green);border-radius:4px}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:10px;padding-left:34px;padding-right:34px}
+ .hero h1{font-size:clamp(58px,8vw,82px)}
+ .hero-art.paris-scene{height:420px}
+ .christmas-tree{right:8%;transform:scale(.8);transform-origin:bottom right}
+}
+@media(max-width:760px){
+ .hero{
+  width:100vw;margin-left:calc(50% - 50vw);
+  display:flex;flex-direction:column;align-items:stretch;
+  min-height:unset;padding:58px 22px 66px;gap:8px;
+ }
+ .hero-copy{padding:0}
+ .hero h1{font-size:clamp(60px,14vw,88px);letter-spacing:-3px}
+ .hero-lead{max-width:540px}
+ .hero-art.paris-scene{width:100%;height:360px;margin-top:22px;border-radius:4px 4px 55px 4px}
+ .hero-bottom{left:22px;right:22px}
+ .paris-stamp{right:1%;top:34%;transform:scale(.82) rotate(5deg)}
+ .christmas-tree{right:8%;bottom:14%;transform:scale(.72);transform-origin:bottom right}
+ .bow-one{top:12%;left:5%}.bow-two{right:9%;top:8%}
+}
+@media(max-width:420px){
+ .hero{padding-inline:18px}
+ .hero-art.paris-scene{height:300px}
+ .christmas-tree{transform:scale(.58);right:4%;bottom:13%}
+ .paris-market{width:38%}
+ .paris-stamp{top:31%;font-size:8px;padding:7px}
+ .paris-stamp strong{font-size:14px}
+ .hero-bottom{left:18px;right:18px}
+}
+@media(prefers-reduced-motion:reduce){.paris-snow{animation:none}}
