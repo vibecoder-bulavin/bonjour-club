@@ -1,0 +1,75 @@
+{
+  "id": "une-aventure-magique",
+  "title": "Une aventure magique",
+  "level": "A1",
+  "description": "Vocabulaire de l'aventure magique",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Un bruit",
+      "back": "звук, шум"
+    },
+    {
+      "id": "word-02",
+      "front": "Une fenêtre",
+      "back": "вікно"
+    },
+    {
+      "id": "word-03",
+      "front": "Une lettre",
+      "back": "лист"
+    },
+    {
+      "id": "word-04",
+      "front": "Un bec",
+      "back": "дзьоб"
+    },
+    {
+      "id": "word-05",
+      "front": "Suivre",
+      "back": "слідувати, йти за кимось"
+    },
+    {
+      "id": "word-06",
+      "front": "Une carte",
+      "back": "карта"
+    },
+    {
+      "id": "word-07",
+      "front": "Ouvrir",
+      "back": "відкривати"
+    },
+    {
+      "id": "word-08",
+      "front": "Je lis",
+      "back": "Я читаю"
+    },
+    {
+      "id": "word-09",
+      "front": "Je regarde",
+      "back": "Я дивлюся"
+    },
+    {
+      "id": "word-10",
+      "front": "Je prends",
+      "back": "Я беру"
+    },
+    {
+      "id": "word-11",
+      "front": "Je suis",
+      "back": "Я йду за кимось"
+    },
+    {
+      "id": "word-12",
+      "front": "J'ouvre",
+      "back": "Я відкриваю"
+    },
+    {
+      "id": "word-13",
+      "front": "Il y a",
+      "back": "Є / знаходиться"
+    }
+  ]
+}
