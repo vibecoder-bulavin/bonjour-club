@@ -1,0 +1,70 @@
+{
+  "id": "a-toi-de-choisir",
+  "title": "À toi de choisir !",
+  "level": "A1",
+  "description": "Découvre les qualités et les maisons de Poudlard.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Le courage",
+      "back": "сміливість"
+    },
+    {
+      "id": "word-02",
+      "front": "L'intelligence",
+      "back": "інтелект, розум"
+    },
+    {
+      "id": "word-03",
+      "front": "La gentillesse",
+      "back": "доброта"
+    },
+    {
+      "id": "word-04",
+      "front": "L'ambition",
+      "back": "амбіційність"
+    },
+    {
+      "id": "word-05",
+      "front": "Courageux / courageuse",
+      "back": "сміливий / смілива"
+    },
+    {
+      "id": "word-06",
+      "front": "Intelligent / intelligente",
+      "back": "розумний / розумна"
+    },
+    {
+      "id": "word-07",
+      "front": "Gentil / gentille",
+      "back": "добрий / добра"
+    },
+    {
+      "id": "word-08",
+      "front": "Ambitieux / ambitieuse",
+      "back": "амбіційний / амбіційна"
+    },
+    {
+      "id": "word-09",
+      "front": "Gryffondor",
+      "back": "Ґрифіндор"
+    },
+    {
+      "id": "word-10",
+      "front": "Serdaigle",
+      "back": "Рейвенклов"
+    },
+    {
+      "id": "word-11",
+      "front": "Poufsouffle",
+      "back": "Гафелпаф"
+    },
+    {
+      "id": "word-12",
+      "front": "Serpentard",
+      "back": "Слизерин"
+    }
+  ]
+}
