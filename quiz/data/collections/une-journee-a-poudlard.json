@@ -1,0 +1,80 @@
+{
+  "id": "une-journee-a-poudlard",
+  "title": "Une journée à Poudlard",
+  "level": "A1",
+  "description": "Découvre les activités quotidiennes et les moments de la journée à Poudlard.",
+  "languagePair": "fr-uk",
+  "group": "Une lettre de Poudlard · Niveau A1",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Se réveiller",
+      "back": "прокидатися"
+    },
+    {
+      "id": "word-02",
+      "front": "Prendre le petit-déjeuner",
+      "back": "снідати"
+    },
+    {
+      "id": "word-03",
+      "front": "Aller en cours",
+      "back": "іти на уроки"
+    },
+    {
+      "id": "word-04",
+      "front": "Étudier",
+      "back": "навчатися, вивчати"
+    },
+    {
+      "id": "word-05",
+      "front": "Lire",
+      "back": "читати"
+    },
+    {
+      "id": "word-06",
+      "front": "Dormir",
+      "back": "спати"
+    },
+    {
+      "id": "word-07",
+      "front": "Le matin",
+      "back": "ранок"
+    },
+    {
+      "id": "word-08",
+      "front": "À midi",
+      "back": "опівдні"
+    },
+    {
+      "id": "word-09",
+      "front": "L'après-midi",
+      "back": "після обіду"
+    },
+    {
+      "id": "word-10",
+      "front": "Le soir",
+      "back": "вечір"
+    },
+    {
+      "id": "word-11",
+      "front": "La nuit",
+      "back": "ніч"
+    },
+    {
+      "id": "word-12",
+      "front": "Je lis",
+      "back": "Я читаю"
+    },
+    {
+      "id": "word-13",
+      "front": "J'étudie",
+      "back": "Я навчаюся"
+    },
+    {
+      "id": "word-14",
+      "front": "Je dors",
+      "back": "Я сплю"
+    }
+  ]
+}
