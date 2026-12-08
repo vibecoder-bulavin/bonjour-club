@@ -559,3 +559,40 @@ footer{
   .journey-track small{font-size:4.5px}
   .lesson-topics span{font-size:6px}
 }
+
+
+/* Better breathing room between the lesson divider, availability label and topic tags */
+.lesson-state{
+  display:flex;
+  width:min(100%,280px);
+  box-sizing:border-box;
+  margin-top:18px;
+  margin-bottom:17px;
+  padding-top:14px;
+  align-items:center;
+  gap:9px;
+  border-top:1px solid #fff8e94a;
+  font-size:8px;
+  letter-spacing:1.15px;
+}
+.lesson-topics{
+  gap:7px 8px;
+  margin:0 0 15px;
+}
+.lesson-topics span{
+  padding:6px 9px;
+  font-size:8px;
+  line-height:1.25;
+  letter-spacing:.2px;
+}
+@media(max-width:760px){
+  .lesson-state{
+    width:min(100%,280px);
+    margin-top:15px;
+    margin-bottom:15px;
+    padding-top:12px;
+    font-size:7px;
+  }
+  .lesson-topics{gap:6px}
+  .lesson-topics span{padding:5px 8px;font-size:7px}
+}
