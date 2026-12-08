@@ -480,3 +480,82 @@ footer{
   padding:6px 8px;background:#123d2e;color:#fff8e9;
   box-shadow:3px 3px 0 #bd2639;
 }
+
+
+/* LE NOEL JOURNEY — connected lessons, clearer lesson structure, and a simple how-it-works guide */
+.storyline{
+  margin:16px 0 0;
+  color:var(--noel-gold);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.storyline span{display:inline-block;margin-left:8px;color:var(--noel-red-light)}
+.course-lead{max-width:720px}
+.journey-track{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:8px;margin:26px 0 30px;padding:17px 18px;
+  border:1px solid #f5c46b55;border-radius:6px;
+  background:linear-gradient(90deg,#194b38,#0d3028);
+}
+.journey-track span{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.journey-track b{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--noel-gold);color:var(--noel-green-deep);
+  font-size:11px;font-weight:900;
+}
+.journey-track small{font-size:7px;letter-spacing:1px;font-weight:800;color:var(--noel-cream);white-space:nowrap}
+.journey-track i{height:1px;flex:1;min-width:8px;background:linear-gradient(90deg,var(--noel-gold),#f5c46b55)}
+.lesson-info{padding:19px 18px 17px}
+.lesson-topics{
+  display:flex;flex-wrap:wrap;gap:5px;margin:0 0 13px;
+}
+.lesson-topics span{
+  padding:4px 6px;border:1px solid #f5c46b55;border-radius:2px;
+  color:#fff8e9;font-size:7px;line-height:1.2;font-weight:700;letter-spacing:.15px;
+}
+.lesson-state{
+  display:inline-flex;align-items:center;gap:7px;
+  padding-top:9px;border-top:1px solid #fff8e92a;
+  color:var(--noel-gold);font-size:7px;letter-spacing:1px;
+}
+.lesson-state:before{
+  content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;
+  background:var(--noel-red-light);box-shadow:0 0 0 3px #bd263933;
+}
+.lesson-state-free{color:var(--noel-cream)}
+.how-it-works{
+  position:relative;margin:0 0 82px;padding:clamp(30px,5vw,56px);
+  border:1px solid #fff8e94a;border-radius:8px;
+  background:linear-gradient(145deg,#194b38,#0d3028);
+  box-shadow:0 18px 50px #061b1530;
+}
+.how-heading{margin-bottom:28px}
+.how-heading h2{margin-top:16px;color:var(--noel-cream)}
+.how-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.how-step{
+  display:flex;gap:15px;align-items:flex-start;
+  min-height:130px;padding:20px 17px;
+  border:1px solid #fff8e92c;border-radius:5px;
+  background:#123d2e;
+}
+.how-step>span{
+  color:var(--noel-gold);font-size:27px;line-height:1;
+  font-weight:900;letter-spacing:-1px;
+}
+.how-step h3{margin:0 0 9px;color:var(--noel-cream);font-size:15px;font-weight:900}
+.how-step p{margin:0;color:#e8e1d5;font-size:11px;line-height:1.7}
+@media(max-width:760px){
+  .storyline{font-size:8px;letter-spacing:1.3px}
+  .journey-track{gap:4px;padding:13px 8px;margin:22px 0}
+  .journey-track b{width:27px;height:27px;font-size:9px}
+  .journey-track small{font-size:5px;letter-spacing:.4px}
+  .journey-track i{min-width:3px}
+  .how-steps{grid-template-columns:1fr}
+  .how-step{min-height:unset;padding:16px}
+  .how-it-works{margin-bottom:60px;padding:26px 20px}
+}
+@media(max-width:420px){
+  .journey-track small{font-size:4.5px}
+  .lesson-topics span{font-size:6px}
+}
