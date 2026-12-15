@@ -1,0 +1,345 @@
+{
+  "id": "les-loisirs",
+  "title": "Les loisirs",
+  "level": "A2",
+  "description": "Les loisirs, les sorties, les activités culturelles et sportives.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Le château",
+      "back": "замок",
+      "example": "Nous visitons un vieux château pendant les vacances.",
+      "exampleTranslation": "Ми відвідуємо старий замок під час канікул."
+    },
+    {
+      "id": "word-02",
+      "front": "Le cinéma",
+      "back": "кінотеатр",
+      "example": "Je vais au cinéma avec mes amis le samedi.",
+      "exampleTranslation": "Я ходжу в кіно з друзями в суботу."
+    },
+    {
+      "id": "word-03",
+      "front": "Le cirque",
+      "back": "цирк",
+      "example": "Les enfants adorent aller au cirque.",
+      "exampleTranslation": "Діти обожнюють ходити до цирку."
+    },
+    {
+      "id": "word-04",
+      "front": "Le monument",
+      "back": "пам’ятник, визначна пам’ятка",
+      "example": "Nous visitons un monument historique à Paris.",
+      "exampleTranslation": "Ми відвідуємо історичну пам’ятку в Парижі."
+    },
+    {
+      "id": "word-05",
+      "front": "Le musée",
+      "back": "музей",
+      "example": "Ma sœur aime visiter les musées d’art.",
+      "exampleTranslation": "Моя сестра любить відвідувати художні музеї."
+    },
+    {
+      "id": "word-06",
+      "front": "Le théâtre",
+      "back": "театр",
+      "example": "Ce soir, nous allons au théâtre.",
+      "exampleTranslation": "Сьогодні ввечері ми йдемо до театру."
+    },
+    {
+      "id": "word-07",
+      "front": "Aller au cirque",
+      "back": "ходити до цирку",
+      "example": "Dimanche, je vais au cirque avec mes enfants.",
+      "exampleTranslation": "У неділю я йду до цирку зі своїми дітьми."
+    },
+    {
+      "id": "word-08",
+      "front": "Aller à un concert",
+      "back": "ходити на концерт",
+      "example": "Nous allons à un concert de musique française.",
+      "exampleTranslation": "Ми йдемо на концерт французької музики."
+    },
+    {
+      "id": "word-09",
+      "front": "Aller à un festival",
+      "back": "ходити на фестиваль",
+      "example": "Chaque été, ils vont à un festival de musique.",
+      "exampleTranslation": "Щоліта вони ходять на музичний фестиваль."
+    },
+    {
+      "id": "word-10",
+      "front": "Faire une balade / une promenade",
+      "back": "гуляти, прогулюватися",
+      "example": "Après le déjeuner, nous faisons une promenade dans le parc.",
+      "exampleTranslation": "Після обіду ми гуляємо в парку."
+    },
+    {
+      "id": "word-11",
+      "front": "Faire une visite (guidée)",
+      "back": "здійснювати (екскурсійну) прогулянку",
+      "example": "Nous faisons une visite guidée du château.",
+      "exampleTranslation": "Ми здійснюємо екскурсію замком."
+    },
+    {
+      "id": "word-12",
+      "front": "Visiter une exposition",
+      "back": "відвідувати виставку",
+      "example": "J'aime visiter des expositions de photographie.",
+      "exampleTranslation": "Я люблю відвідувати фотовиставки."
+    },
+    {
+      "id": "word-13",
+      "front": "Visiter un monument",
+      "back": "відвідувати пам’ятку",
+      "example": "Les touristes visitent un monument célèbre.",
+      "exampleTranslation": "Туристи відвідують відому пам’ятку."
+    },
+    {
+      "id": "word-14",
+      "front": "Visiter un musée",
+      "back": "відвідувати музей",
+      "example": "Nous visitons un musée pendant notre voyage à Rome.",
+      "exampleTranslation": "Ми відвідуємо музей під час нашої подорожі до Рима."
+    },
+    {
+      "id": "word-15",
+      "front": "Voir une pièce de théâtre",
+      "back": "дивитися театральну виставу",
+      "example": "Je voudrais voir une pièce de théâtre avec mes amis.",
+      "exampleTranslation": "Я хотіла б подивитися театральну виставу з друзями."
+    },
+    {
+      "id": "word-16",
+      "front": "Voir un spectacle",
+      "back": "дивитися шоу, виставу",
+      "example": "Les enfants regardent un spectacle de magie.",
+      "exampleTranslation": "Діти дивляться магічне шоу."
+    },
+    {
+      "id": "word-17",
+      "front": "L'accrobranche (m.)",
+      "back": "мотузковий парк",
+      "example": "Pendant les vacances, nous faisons de l'accrobranche.",
+      "exampleTranslation": "Під час канікул ми відвідуємо мотузковий парк."
+    },
+    {
+      "id": "word-18",
+      "front": "Le canoë (kayak)",
+      "back": "каное, каяк",
+      "example": "En été, je fais du canoë sur la rivière.",
+      "exampleTranslation": "Влітку я катаюся на каное по річці."
+    },
+    {
+      "id": "word-19",
+      "front": "L'escalade (f.)",
+      "back": "скелелазіння",
+      "example": "Mon frère fait de l'escalade deux fois par semaine.",
+      "exampleTranslation": "Мій брат займається скелелазінням двічі на тиждень."
+    },
+    {
+      "id": "word-20",
+      "front": "Le foot (ball)",
+      "back": "футбол",
+      "example": "Les garçons jouent au foot après les cours.",
+      "exampleTranslation": "Хлопці грають у футбол після занять."
+    },
+    {
+      "id": "word-21",
+      "front": "Le jardinage",
+      "back": "садівництво",
+      "example": "Ma grand-mère adore le jardinage.",
+      "exampleTranslation": "Моя бабуся обожнює садівництво."
+    },
+    {
+      "id": "word-22",
+      "front": "Le stand-up paddle",
+      "back": "сапбординг",
+      "example": "Nous faisons du stand-up paddle à la plage.",
+      "exampleTranslation": "Ми займаємося сапбордингом на пляжі."
+    },
+    {
+      "id": "word-23",
+      "front": "La randonnée",
+      "back": "піший похід",
+      "example": "Nous faisons une randonnée dans les montagnes.",
+      "exampleTranslation": "Ми вирушаємо в піший похід у гори."
+    },
+    {
+      "id": "word-24",
+      "front": "Les sports aquatiques",
+      "back": "водні види спорту",
+      "example": "J'aime pratiquer les sports aquatiques en été.",
+      "exampleTranslation": "Я люблю займатися водними видами спорту влітку."
+    },
+    {
+      "id": "word-25",
+      "front": "Les sports nautiques",
+      "back": "водні види спорту",
+      "example": "Les sports nautiques sont très populaires dans cette région.",
+      "exampleTranslation": "Водні види спорту дуже популярні в цьому регіоні."
+    },
+    {
+      "id": "word-26",
+      "front": "Le vélo",
+      "back": "велосипед, їзда на велосипеді",
+      "example": "Je fais du vélo tous les matins.",
+      "exampleTranslation": "Я катаюся на велосипеді щоранку."
+    },
+    {
+      "id": "word-27",
+      "front": "La via ferrata",
+      "back": "віа феррата, маршрут для скелелазіння",
+      "example": "Nous faisons une via ferrata pendant notre voyage.",
+      "exampleTranslation": "Ми проходимо маршрут віа феррата під час нашої подорожі."
+    },
+    {
+      "id": "word-28",
+      "front": "Le bricolage",
+      "back": "майстрування, дрібний ремонт",
+      "example": "Mon père aime le bricolage et répare souvent les meubles.",
+      "exampleTranslation": "Мій тато любить майструвати й часто ремонтує меблі."
+    },
+    {
+      "id": "word-29",
+      "front": "Les jeux de société",
+      "back": "настільні ігри",
+      "example": "Le vendredi soir, nous jouons aux jeux de société.",
+      "exampleTranslation": "У п'ятницю ввечері ми граємо в настільні ігри."
+    },
+    {
+      "id": "word-30",
+      "front": "Les jeux vidéo",
+      "back": "відеоігри",
+      "example": "Mon frère passe beaucoup de temps à jouer aux jeux vidéo.",
+      "exampleTranslation": "Мій брат проводить багато часу за відеоіграми."
+    },
+    {
+      "id": "word-31",
+      "front": "Le judo",
+      "back": "дзюдо",
+      "example": "Ma fille pratique le judo depuis trois ans.",
+      "exampleTranslation": "Моя донька займається дзюдо вже три роки."
+    },
+    {
+      "id": "word-32",
+      "front": "La peinture",
+      "back": "живопис, малювання",
+      "example": "La peinture est mon activité préférée.",
+      "exampleTranslation": "Живопис — моє улюблене заняття."
+    },
+    {
+      "id": "word-33",
+      "front": "Bricoler",
+      "back": "майструвати, робити дрібний ремонт",
+      "example": "Mon grand-père aime bricoler dans son garage.",
+      "exampleTranslation": "Мій дідусь любить майструвати у своєму гаражі."
+    },
+    {
+      "id": "word-34",
+      "front": "Être amateur / amatrice",
+      "back": "бути аматором / аматоркою",
+      "example": "Je suis amatrice de photographie, mais je ne suis pas professionnelle.",
+      "exampleTranslation": "Я фотограф-аматор, але не професіонал."
+    },
+    {
+      "id": "word-35",
+      "front": "Être professionnel(le)",
+      "back": "бути професіоналом / професіоналкою",
+      "example": "Elle est musicienne professionnelle.",
+      "exampleTranslation": "Вона професійна музикантка."
+    },
+    {
+      "id": "word-36",
+      "front": "Faire du vélo",
+      "back": "кататися на велосипеді",
+      "example": "Nous faisons du vélo tous les dimanches.",
+      "exampleTranslation": "Ми катаємося на велосипеді щонеділі."
+    },
+    {
+      "id": "word-37",
+      "front": "Faire de l'escalade",
+      "back": "займатися скелелазінням",
+      "example": "Il fait de l'escalade avec ses amis.",
+      "exampleTranslation": "Він займається скелелазінням зі своїми друзями."
+    },
+    {
+      "id": "word-38",
+      "front": "Faire de l'accrobranche",
+      "back": "відвідувати мотузковий парк",
+      "example": "Les enfants veulent faire de l'accrobranche ce week-end.",
+      "exampleTranslation": "Діти хочуть відвідати мотузковий парк цими вихідними."
+    },
+    {
+      "id": "word-39",
+      "front": "Faire une compétition de…",
+      "back": "брати участь у змаганнях із…",
+      "example": "Je vais faire une compétition de natation samedi.",
+      "exampleTranslation": "У суботу я братиму участь у змаганнях із плавання."
+    },
+    {
+      "id": "word-40",
+      "front": "Faire une randonnée",
+      "back": "ходити в піший похід",
+      "example": "Nous aimons faire une randonnée en montagne.",
+      "exampleTranslation": "Ми любимо ходити в піші походи в горах."
+    },
+    {
+      "id": "word-41",
+      "front": "Faire une via ferrata",
+      "back": "проходити маршрут віа феррата",
+      "example": "Ils veulent faire une via ferrata pendant leurs vacances.",
+      "exampleTranslation": "Вони хочуть пройти маршрут віа феррата під час канікул."
+    },
+    {
+      "id": "word-42",
+      "front": "Jardiner",
+      "back": "займатися садівництвом",
+      "example": "Ma mère aime jardiner le matin.",
+      "exampleTranslation": "Моя мама любить займатися садівництвом вранці."
+    },
+    {
+      "id": "word-43",
+      "front": "Jouer au foot",
+      "back": "грати у футбол",
+      "example": "Nous jouons au foot après le travail.",
+      "exampleTranslation": "Ми граємо у футбол після роботи."
+    },
+    {
+      "id": "word-44",
+      "front": "Jouer aux jeux vidéo",
+      "back": "грати у відеоігри",
+      "example": "Il joue aux jeux vidéo avec ses amis en ligne.",
+      "exampleTranslation": "Він грає у відеоігри зі своїми друзями онлайн."
+    },
+    {
+      "id": "word-45",
+      "front": "Peindre",
+      "back": "малювати фарбами",
+      "example": "Elle aime peindre des paysages.",
+      "exampleTranslation": "Вона любить малювати пейзажі."
+    },
+    {
+      "id": "word-46",
+      "front": "Faire un tableau",
+      "back": "створювати картину",
+      "example": "Je veux faire un tableau pour décorer ma chambre.",
+      "exampleTranslation": "Я хочу створити картину, щоб прикрасити свою кімнату."
+    },
+    {
+      "id": "word-47",
+      "front": "Regarder une série",
+      "back": "дивитися серіал",
+      "example": "Le soir, je regarde une série avant de dormir.",
+      "exampleTranslation": "Увечері я дивлюся серіал перед сном."
+    },
+    {
+      "id": "word-48",
+      "front": "Regarder un match",
+      "back": "дивитися матч",
+      "example": "Nous regardons un match de football à la télévision.",
+      "exampleTranslation": "Ми дивимося футбольний матч по телевізору."
+    }
+  ]
+}
