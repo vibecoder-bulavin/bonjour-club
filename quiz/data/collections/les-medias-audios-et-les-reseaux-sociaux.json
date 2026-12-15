@@ -1,0 +1,184 @@
+{
+  "id": "les-medias-audios-et-les-reseaux-sociaux",
+  "title": "Les médias audios et les réseaux sociaux",
+  "level": "A2",
+  "description": "Les médias audio, les podcasts et les réseaux sociaux",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "medias-audios-reseaux-01",
+      "front": "L'auditeur, l'auditrice",
+      "back": "слухач, слухачка",
+      "example": "Cette auditrice écoute la radio tous les matins.",
+      "exampleTranslation": "Ця слухачка слухає радіо щоранку."
+    },
+    {
+      "id": "medias-audios-reseaux-02",
+      "front": "Les contenus sonores (m.)",
+      "back": "аудіоконтент, звуковий контент",
+      "example": "J'aime écouter des contenus sonores pendant mes promenades.",
+      "exampleTranslation": "Я люблю слухати аудіоконтент під час прогулянок."
+    },
+    {
+      "id": "medias-audios-reseaux-03",
+      "front": "L'écoute (f.)",
+      "back": "прослуховування, слухання",
+      "example": "L'écoute de podcasts m'aide à améliorer mon français.",
+      "exampleTranslation": "Прослуховування подкастів допомагає мені покращувати французьку."
+    },
+    {
+      "id": "medias-audios-reseaux-04",
+      "front": "Écouter des podcasts",
+      "back": "слухати подкасти",
+      "example": "Je préfère écouter des podcasts plutôt que regarder la télévision.",
+      "exampleTranslation": "Я віддаю перевагу прослуховуванню подкастів, а не перегляду телевізора."
+    },
+    {
+      "id": "medias-audios-reseaux-05",
+      "front": "L'émission de radio (f.)",
+      "back": "радіопередача",
+      "example": "Cette émission de radio parle de l'actualité internationale.",
+      "exampleTranslation": "Ця радіопередача розповідає про міжнародні новини."
+    },
+    {
+      "id": "medias-audios-reseaux-06",
+      "front": "L'épisode (m.)",
+      "back": "епізод, випуск",
+      "example": "J'écoute un nouvel épisode de ce podcast chaque semaine.",
+      "exampleTranslation": "Я слухаю новий випуск цього подкасту щотижня."
+    },
+    {
+      "id": "medias-audios-reseaux-07",
+      "front": "Le programme de radio",
+      "back": "радіопрограма",
+      "example": "Mon père écoute ce programme de radio tous les soirs.",
+      "exampleTranslation": "Мій батько слухає цю радіопрограму щовечора."
+    },
+    {
+      "id": "medias-audios-reseaux-08",
+      "front": "Raconter",
+      "back": "розповідати",
+      "example": "Elle aime raconter des histoires dans son podcast.",
+      "exampleTranslation": "Вона любить розповідати історії у своєму подкасті."
+    },
+    {
+      "id": "medias-audios-reseaux-09",
+      "front": "La voix",
+      "back": "голос",
+      "example": "Cette chanteuse a une très belle voix.",
+      "exampleTranslation": "У цієї співачки дуже гарний голос."
+    },
+    {
+      "id": "medias-audios-reseaux-10",
+      "front": "Commenter",
+      "back": "коментувати",
+      "example": "J'aime commenter les photos de mes amis sur Instagram.",
+      "exampleTranslation": "Я люблю коментувати фотографії друзів в Instagram."
+    },
+    {
+      "id": "medias-audios-reseaux-11",
+      "front": "Être connecté(e)",
+      "back": "бути підключеним, бути онлайн",
+      "example": "Je suis toujours connectée à Internet pendant mes cours.",
+      "exampleTranslation": "Я завжди підключена до інтернету під час своїх занять."
+    },
+    {
+      "id": "medias-audios-reseaux-12",
+      "front": "Être en contact (avec)",
+      "back": "підтримувати зв'язок (із кимось)",
+      "example": "Je reste en contact avec mes amis d'enfance.",
+      "exampleTranslation": "Я підтримую зв'язок із друзями дитинства."
+    },
+    {
+      "id": "medias-audios-reseaux-13",
+      "front": "Être sur un réseau social",
+      "back": "бути в соціальній мережі",
+      "example": "Elle est sur plusieurs réseaux sociaux.",
+      "exampleTranslation": "Вона зареєстрована в кількох соціальних мережах."
+    },
+    {
+      "id": "medias-audios-reseaux-14",
+      "front": "Les fausses nouvelles / les intox",
+      "back": "фейкові новини, дезінформація",
+      "example": "Il faut vérifier les informations pour éviter les fausses nouvelles.",
+      "exampleTranslation": "Потрібно перевіряти інформацію, щоб уникати фейкових новин."
+    },
+    {
+      "id": "medias-audios-reseaux-15",
+      "front": "L'internaute (m. / f.)",
+      "back": "інтернет-користувач / інтернет-користувачка",
+      "example": "Cet internaute partage beaucoup de vidéos sur Internet.",
+      "exampleTranslation": "Цей інтернет-користувач публікує багато відео в інтернеті."
+    },
+    {
+      "id": "medias-audios-reseaux-16",
+      "front": "Ouvrir un compte sur / s'inscrire sur un réseau social",
+      "back": "створити акаунт / зареєструватися в соціальній мережі",
+      "example": "Je veux ouvrir un compte sur Instagram pour mon entreprise.",
+      "exampleTranslation": "Я хочу створити акаунт в Instagram для своєї компанії."
+    },
+    {
+      "id": "medias-audios-reseaux-17",
+      "front": "Fermer son compte sur",
+      "back": "закрити свій акаунт",
+      "example": "Il a décidé de fermer son compte sur Facebook.",
+      "exampleTranslation": "Він вирішив закрити свій акаунт у Facebook."
+    },
+    {
+      "id": "medias-audios-reseaux-18",
+      "front": "Quitter un réseau social",
+      "back": "піти із соціальної мережі, видалити свій профіль",
+      "example": "Elle veut quitter les réseaux sociaux pendant un mois.",
+      "exampleTranslation": "Вона хоче на місяць піти із соціальних мереж."
+    },
+    {
+      "id": "medias-audios-reseaux-19",
+      "front": "Poster des photos",
+      "back": "публікувати фотографії",
+      "example": "Nous aimons poster des photos de nos voyages.",
+      "exampleTranslation": "Ми любимо публікувати фотографії з наших подорожей."
+    },
+    {
+      "id": "medias-audios-reseaux-20",
+      "front": "Regarder une vidéo",
+      "back": "дивитися відео",
+      "example": "Je regarde une vidéo pour apprendre une nouvelle recette.",
+      "exampleTranslation": "Я дивлюся відео, щоб навчитися готувати нову страву."
+    },
+    {
+      "id": "medias-audios-reseaux-21",
+      "front": "Suivre quelqu'un sur un réseau",
+      "back": "стежити за кимось у соціальній мережі",
+      "example": "Je suis plusieurs professeurs de français sur Instagram.",
+      "exampleTranslation": "Я стежу за кількома викладачами французької в Instagram."
+    },
+    {
+      "id": "medias-audios-reseaux-22",
+      "front": "Diffuser une information",
+      "back": "поширювати інформацію",
+      "example": "Les médias diffusent une information importante.",
+      "exampleTranslation": "Медіа поширюють важливу інформацію."
+    },
+    {
+      "id": "medias-audios-reseaux-23",
+      "front": "Un outil / un moyen de communication",
+      "back": "інструмент / засіб комунікації",
+      "example": "Internet est un moyen de communication très pratique.",
+      "exampleTranslation": "Інтернет — дуже зручний засіб комунікації."
+    },
+    {
+      "id": "medias-audios-reseaux-24",
+      "front": "Sensibiliser un public",
+      "back": "привертати увагу аудиторії до певної проблеми",
+      "example": "Cette campagne veut sensibiliser le public à la protection de l'environnement.",
+      "exampleTranslation": "Ця кампанія хоче привернути увагу громадськості до захисту довкілля."
+    },
+    {
+      "id": "medias-audios-reseaux-25",
+      "front": "Transmettre des connaissances",
+      "back": "передавати знання",
+      "example": "Les podcasts permettent de transmettre des connaissances facilement.",
+      "exampleTranslation": "Подкасти дозволяють легко передавати знання."
+    }
+  ]
+}
