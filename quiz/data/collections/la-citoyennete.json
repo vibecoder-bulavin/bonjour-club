@@ -1,0 +1,331 @@
+{
+  "id": "la-citoyennete",
+  "title": "La citoyenneté",
+  "level": "B1",
+  "description": "La citoyenneté, la démocratie, la solidarité et l’engagement dans la société.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Avoir la nationalité belge, française…",
+      "back": "мати бельгійське, французьке громадянство",
+      "example": "Il a la nationalité française depuis sa naissance.",
+      "exampleTranslation": "Він має французьке громадянство від народження."
+    },
+    {
+      "id": "word-02",
+      "front": "Être majeur(e) ≠ être mineur(e)",
+      "back": "бути повнолітнім ≠ бути неповнолітнім",
+      "example": "En France, il faut être majeur pour voter aux élections présidentielles.",
+      "exampleTranslation": "У Франції потрібно бути повнолітнім, щоб голосувати на президентських виборах."
+    },
+    {
+      "id": "word-03",
+      "front": "Être réfugié(e)",
+      "back": "бути біженцем / біженкою",
+      "example": "Cette famille est réfugiée depuis plusieurs années.",
+      "exampleTranslation": "Ця сім'я вже кілька років є біженцями."
+    },
+    {
+      "id": "word-04",
+      "front": "Être sans-papiers",
+      "back": "не мати офіційних документів на проживання",
+      "example": "Certaines personnes vivent en France sans-papiers.",
+      "exampleTranslation": "Деякі люди живуть у Франції без офіційних документів."
+    },
+    {
+      "id": "word-05",
+      "front": "Être un(e) ressortissant(e) belge, français(e)…",
+      "back": "бути громадянином / громадянкою Бельгії, Франції тощо",
+      "example": "Elle est ressortissante belge et travaille à Paris.",
+      "exampleTranslation": "Вона є громадянкою Бельгії та працює в Парижі."
+    },
+    {
+      "id": "word-06",
+      "front": "L'abstentionnisme (m.)",
+      "back": "абсентеїзм, ухилення від голосування",
+      "example": "L'abstentionnisme augmente lors de certaines élections.",
+      "exampleTranslation": "Рівень неучасті у голосуванні зростає під час деяких виборів."
+    },
+    {
+      "id": "word-07",
+      "front": "Le droit de vote",
+      "back": "право голосу",
+      "example": "Le droit de vote est un droit fondamental.",
+      "exampleTranslation": "Право голосу є основоположним правом."
+    },
+    {
+      "id": "word-08",
+      "front": "L'électeur, l'électrice",
+      "back": "виборець, виборчиня",
+      "example": "Chaque électeur reçoit une carte électorale.",
+      "exampleTranslation": "Кожен виборець отримує виборчу картку."
+    },
+    {
+      "id": "word-09",
+      "front": "Les élections (f.)",
+      "back": "вибори",
+      "example": "Les élections municipales auront lieu au printemps.",
+      "exampleTranslation": "Муніципальні вибори відбудуться навесні."
+    },
+    {
+      "id": "word-10",
+      "front": "L'éligibilité (f.)",
+      "back": "право бути обраним, виборність",
+      "example": "L'âge est une condition d'éligibilité dans certains pays.",
+      "exampleTranslation": "Вік є однією з умов права бути обраним у деяких країнах."
+    },
+    {
+      "id": "word-11",
+      "front": "Prendre part à la vie démocratique",
+      "back": "брати участь у демократичному житті",
+      "example": "Les citoyens doivent prendre part à la vie démocratique.",
+      "exampleTranslation": "Громадяни повинні брати участь у демократичному житті."
+    },
+    {
+      "id": "word-12",
+      "front": "L'Assemblée nationale",
+      "back": "Національна асамблея",
+      "example": "L'Assemblée nationale vote les lois.",
+      "exampleTranslation": "Національна асамблея голосує за закони."
+    },
+    {
+      "id": "word-13",
+      "front": "La Chambre des députés",
+      "back": "Палата депутатів",
+      "example": "La Chambre des députés participe au travail législatif.",
+      "exampleTranslation": "Палата депутатів бере участь у законодавчій діяльності."
+    },
+    {
+      "id": "word-14",
+      "front": "Le Code civil",
+      "back": "Цивільний кодекс",
+      "example": "Le Code civil définit les règles concernant les droits des citoyens.",
+      "exampleTranslation": "Цивільний кодекс визначає правила щодо прав громадян."
+    },
+    {
+      "id": "word-15",
+      "front": "La démocratie",
+      "back": "демократія",
+      "example": "La démocratie repose sur la participation des citoyens.",
+      "exampleTranslation": "Демократія ґрунтується на участі громадян."
+    },
+    {
+      "id": "word-16",
+      "front": "Le gouvernement",
+      "back": "уряд",
+      "example": "Le gouvernement propose de nouvelles mesures économiques.",
+      "exampleTranslation": "Уряд пропонує нові економічні заходи."
+    },
+    {
+      "id": "word-17",
+      "front": "Le/la ministre",
+      "back": "міністр / міністерка",
+      "example": "La ministre de la Culture a présenté un nouveau projet.",
+      "exampleTranslation": "Міністерка культури представила новий проєкт."
+    },
+    {
+      "id": "word-18",
+      "front": "La politique",
+      "back": "політика",
+      "example": "Elle s'intéresse beaucoup à la politique.",
+      "exampleTranslation": "Вона дуже цікавиться політикою."
+    },
+    {
+      "id": "word-19",
+      "front": "Le Sénat",
+      "back": "Сенат",
+      "example": "Le Sénat participe à l'élaboration des lois.",
+      "exampleTranslation": "Сенат бере участь у розробці законів."
+    },
+    {
+      "id": "word-20",
+      "front": "La bienveillance",
+      "back": "доброзичливість, прихильність",
+      "example": "La bienveillance est essentielle dans les relations humaines.",
+      "exampleTranslation": "Доброзичливість є важливою у людських стосунках."
+    },
+    {
+      "id": "word-21",
+      "front": "La bonté",
+      "back": "доброта",
+      "example": "Sa bonté inspire les personnes qui l'entourent.",
+      "exampleTranslation": "Його доброта надихає людей навколо нього."
+    },
+    {
+      "id": "word-22",
+      "front": "L'égalité (f.)",
+      "back": "рівність",
+      "example": "L'égalité entre les hommes et les femmes doit être respectée.",
+      "exampleTranslation": "Рівність між чоловіками та жінками повинна дотримуватися."
+    },
+    {
+      "id": "word-23",
+      "front": "La grâce",
+      "back": "грація, витонченість, милосердя",
+      "example": "Elle a répondu avec beaucoup de grâce.",
+      "exampleTranslation": "Вона відповіла з великою витонченістю."
+    },
+    {
+      "id": "word-24",
+      "front": "La solidarité",
+      "back": "солідарність, взаємопідтримка",
+      "example": "La solidarité permet d'aider les personnes en difficulté.",
+      "exampleTranslation": "Солідарність дозволяє допомагати людям у скрутному становищі."
+    },
+    {
+      "id": "word-25",
+      "front": "Agir",
+      "back": "діяти",
+      "example": "Il est important d'agir pour protéger l'environnement.",
+      "exampleTranslation": "Важливо діяти, щоб захистити довкілля."
+    },
+    {
+      "id": "word-26",
+      "front": "L'association (f.)",
+      "back": "асоціація, громадська організація",
+      "example": "Elle travaille dans une association qui aide les enfants.",
+      "exampleTranslation": "Вона працює в громадській організації, яка допомагає дітям."
+    },
+    {
+      "id": "word-27",
+      "front": "Le/la bénévole",
+      "back": "волонтер / волонтерка",
+      "example": "Les bénévoles organisent une collecte de vêtements.",
+      "exampleTranslation": "Волонтери організовують збір одягу."
+    },
+    {
+      "id": "word-28",
+      "front": "Le collectif",
+      "back": "колектив, громадська група",
+      "example": "Un collectif de citoyens organise une manifestation.",
+      "exampleTranslation": "Група громадян організовує демонстрацію."
+    },
+    {
+      "id": "word-29",
+      "front": "Le/la militant(e)",
+      "back": "активіст / активістка",
+      "example": "Cette militante défend les droits des femmes.",
+      "exampleTranslation": "Ця активістка захищає права жінок."
+    },
+    {
+      "id": "word-30",
+      "front": "La structure",
+      "back": "структура, організація",
+      "example": "Cette structure accompagne les personnes sans emploi.",
+      "exampleTranslation": "Ця організація супроводжує людей без роботи."
+    },
+    {
+      "id": "word-31",
+      "front": "Accompagner",
+      "back": "супроводжувати, підтримувати",
+      "example": "L'association accompagne les familles en difficulté.",
+      "exampleTranslation": "Організація підтримує сім'ї, які опинилися у скрутному становищі."
+    },
+    {
+      "id": "word-32",
+      "front": "Accueillir",
+      "back": "приймати, зустрічати",
+      "example": "Le centre accueille les personnes sans-abri.",
+      "exampleTranslation": "Центр приймає бездомних людей."
+    },
+    {
+      "id": "word-33",
+      "front": "Coacher",
+      "back": "наставляти, тренувати",
+      "example": "Elle coache les jeunes qui cherchent un emploi.",
+      "exampleTranslation": "Вона наставляє молодих людей, які шукають роботу."
+    },
+    {
+      "id": "word-34",
+      "front": "Défendre un projet / une cause",
+      "back": "захищати проєкт / справу",
+      "example": "Il défend une cause qui lui tient à cœur.",
+      "exampleTranslation": "Він захищає справу, яка йому небайдужа."
+    },
+    {
+      "id": "word-35",
+      "front": "Motiver",
+      "back": "мотивувати",
+      "example": "Son discours a motivé toute l'équipe.",
+      "exampleTranslation": "Його промова мотивувала всю команду."
+    },
+    {
+      "id": "word-36",
+      "front": "Prendre en charge",
+      "back": "брати на себе відповідальність, піклуватися",
+      "example": "L'association prend en charge les personnes isolées.",
+      "exampleTranslation": "Організація піклується про самотніх людей."
+    },
+    {
+      "id": "word-37",
+      "front": "Prendre soin",
+      "back": "піклуватися, доглядати",
+      "example": "Il faut prendre soin des personnes âgées.",
+      "exampleTranslation": "Потрібно піклуватися про людей похилого віку."
+    },
+    {
+      "id": "word-38",
+      "front": "Se battre",
+      "back": "боротися",
+      "example": "Elle se bat pour défendre les droits des enfants.",
+      "exampleTranslation": "Вона бореться за захист прав дітей."
+    },
+    {
+      "id": "word-39",
+      "front": "Soutenir",
+      "back": "підтримувати",
+      "example": "Nous devons soutenir les personnes en difficulté.",
+      "exampleTranslation": "Ми повинні підтримувати людей у скрутному становищі."
+    },
+    {
+      "id": "word-40",
+      "front": "Définir un projet professionnel",
+      "back": "визначити професійний проєкт",
+      "example": "Il souhaite définir un projet professionnel qui lui correspond.",
+      "exampleTranslation": "Він хоче визначити професійний напрям, який йому підходить."
+    },
+    {
+      "id": "word-41",
+      "front": "L'émancipation (f.)",
+      "back": "емансипація, звільнення від залежності",
+      "example": "L'éducation joue un rôle important dans l'émancipation des femmes.",
+      "exampleTranslation": "Освіта відіграє важливу роль в емансипації жінок."
+    },
+    {
+      "id": "word-42",
+      "front": "Être vulnérable",
+      "back": "бути вразливим",
+      "example": "Les enfants sont particulièrement vulnérables face à certaines situations.",
+      "exampleTranslation": "Діти особливо вразливі перед певними ситуаціями."
+    },
+    {
+      "id": "word-43",
+      "front": "La précarité",
+      "back": "нестабільне матеріальне становище, соціальна незахищеність",
+      "example": "La précarité touche de nombreuses familles.",
+      "exampleTranslation": "Соціальна незахищеність торкається багатьох сімей."
+    },
+    {
+      "id": "word-44",
+      "front": "La reconstruction de soi",
+      "back": "відновлення себе, особистісне відновлення",
+      "example": "Après cette période difficile, elle commence sa reconstruction personnelle.",
+      "exampleTranslation": "Після цього складного періоду вона починає відновлювати себе."
+    },
+    {
+      "id": "word-45",
+      "front": "S'intégrer",
+      "back": "інтегруватися, адаптуватися до суспільства",
+      "example": "Il est parfois difficile de s'intégrer dans un nouveau pays.",
+      "exampleTranslation": "Іноді складно інтегруватися в новій країні."
+    },
+    {
+      "id": "word-46",
+      "front": "Traverser une période difficile",
+      "back": "переживати складний період",
+      "example": "Elle traverse une période difficile depuis son licenciement.",
+      "exampleTranslation": "Вона переживає складний період після звільнення."
+    }
+  ]
+}
