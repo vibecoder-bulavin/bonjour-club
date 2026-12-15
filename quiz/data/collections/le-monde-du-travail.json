@@ -1,0 +1,345 @@
+{
+  "id": "le-monde-du-travail",
+  "title": "Le monde du travail",
+  "level": "A2",
+  "description": "Les secteurs professionnels, les métiers, l'emploi et le recrutement",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "monde-travail-01",
+      "front": "La beauté",
+      "back": "краса, індустрія краси",
+      "example": "Elle travaille dans le secteur de la beauté depuis trois ans.",
+      "exampleTranslation": "Вона працює в індустрії краси вже три роки."
+    },
+    {
+      "id": "monde-travail-02",
+      "front": "Le bien-être",
+      "back": "добробут, здоров'я та гармонія, велнес",
+      "example": "Le secteur du bien-être propose des activités pour se sentir mieux.",
+      "exampleTranslation": "Сфера велнесу пропонує заняття для покращення самопочуття."
+    },
+    {
+      "id": "monde-travail-03",
+      "front": "La communication",
+      "back": "комунікація, зв'язки з громадськістю",
+      "example": "Elle travaille dans la communication d'une grande entreprise.",
+      "exampleTranslation": "Вона працює у сфері комунікацій великої компанії."
+    },
+    {
+      "id": "monde-travail-04",
+      "front": "La formation",
+      "back": "навчання, професійна підготовка",
+      "example": "Cette entreprise propose une formation pour les nouveaux employés.",
+      "exampleTranslation": "Ця компанія пропонує навчання для нових працівників."
+    },
+    {
+      "id": "monde-travail-05",
+      "front": "L'informatique (f.)",
+      "back": "інформаційні технології, ІТ",
+      "example": "Il travaille dans l'informatique depuis cinq ans.",
+      "exampleTranslation": "Він працює в ІТ уже п'ять років."
+    },
+    {
+      "id": "monde-travail-06",
+      "front": "Le management",
+      "back": "менеджмент, управління",
+      "example": "Elle étudie le management à l'université.",
+      "exampleTranslation": "Вона вивчає менеджмент в університеті."
+    },
+    {
+      "id": "monde-travail-07",
+      "front": "Le marketing",
+      "back": "маркетинг",
+      "example": "Le marketing numérique est un secteur en pleine croissance.",
+      "exampleTranslation": "Цифровий маркетинг — це сфера, що активно розвивається."
+    },
+    {
+      "id": "monde-travail-08",
+      "front": "Le nettoyage",
+      "back": "прибирання, клінінг",
+      "example": "Cette entreprise propose des services de nettoyage.",
+      "exampleTranslation": "Ця компанія пропонує послуги з прибирання."
+    },
+    {
+      "id": "monde-travail-09",
+      "front": "Le numérique",
+      "back": "цифрові технології, цифрова сфера",
+      "example": "Le numérique transforme le monde du travail.",
+      "exampleTranslation": "Цифрові технології змінюють світ праці."
+    },
+    {
+      "id": "monde-travail-10",
+      "front": "La restauration",
+      "back": "ресторанна справа, громадське харчування",
+      "example": "Elle travaille dans la restauration depuis deux ans.",
+      "exampleTranslation": "Вона працює у сфері громадського харчування вже два роки."
+    },
+    {
+      "id": "monde-travail-11",
+      "front": "Le sport",
+      "back": "спорт",
+      "example": "Il aimerait travailler dans le secteur du sport.",
+      "exampleTranslation": "Він хотів би працювати у сфері спорту."
+    },
+    {
+      "id": "monde-travail-12",
+      "front": "L'agent(e) d'entretien",
+      "back": "прибиральник, прибиральниця",
+      "example": "L'agent d'entretien nettoie les bureaux chaque matin.",
+      "exampleTranslation": "Прибиральник прибирає офіси щоранку."
+    },
+    {
+      "id": "monde-travail-13",
+      "front": "Le/la chef(fe) d'entreprise",
+      "back": "керівник підприємства, підприємиця",
+      "example": "Elle est cheffe d'entreprise et dirige une équipe de dix personnes.",
+      "exampleTranslation": "Вона керівниця підприємства та очолює команду з десяти людей."
+    },
+    {
+      "id": "monde-travail-14",
+      "front": "L'entrepreneur(e)",
+      "back": "підприємець, підприємиця",
+      "example": "Il est entrepreneur et possède sa propre entreprise.",
+      "exampleTranslation": "Він підприємець і має власну компанію."
+    },
+    {
+      "id": "monde-travail-15",
+      "front": "Le coiffeur, la coiffeuse",
+      "back": "перукар, перукарка",
+      "example": "Je vais chez la coiffeuse pour changer de coupe.",
+      "exampleTranslation": "Я йду до перукарки, щоб змінити зачіску."
+    },
+    {
+      "id": "monde-travail-16",
+      "front": "L'esthéticien(ne)",
+      "back": "косметолог, косметологиня",
+      "example": "L'esthéticienne propose différents soins du visage.",
+      "exampleTranslation": "Косметологиня пропонує різні процедури для обличчя."
+    },
+    {
+      "id": "monde-travail-17",
+      "front": "Le formateur, la formatrice",
+      "back": "тренер, викладач професійних курсів",
+      "example": "La formatrice explique aux employés comment utiliser le logiciel.",
+      "exampleTranslation": "Викладачка пояснює працівникам, як користуватися програмою."
+    },
+    {
+      "id": "monde-travail-18",
+      "front": "L'ingénieur(e)",
+      "back": "інженер, інженерка",
+      "example": "Elle travaille comme ingénieure dans une entreprise technologique.",
+      "exampleTranslation": "Вона працює інженеркою в технологічній компанії."
+    },
+    {
+      "id": "monde-travail-19",
+      "front": "Le/la manucure",
+      "back": "майстер манікюру",
+      "example": "Je prends rendez-vous chez ma manucure chaque mois.",
+      "exampleTranslation": "Я записуюся до майстра манікюру щомісяця."
+    },
+    {
+      "id": "monde-travail-20",
+      "front": "Le masseur, la masseuse",
+      "back": "масажист, масажистка",
+      "example": "La masseuse travaille dans un centre de bien-être.",
+      "exampleTranslation": "Масажистка працює в оздоровчому центрі."
+    },
+    {
+      "id": "monde-travail-21",
+      "front": "Le/la secrétaire",
+      "back": "секретар, секретарка",
+      "example": "La secrétaire organise les rendez-vous du directeur.",
+      "exampleTranslation": "Секретарка організовує зустрічі директора."
+    },
+    {
+      "id": "monde-travail-22",
+      "front": "Le tatoueur, la tatoueuse",
+      "back": "тату-майстер, тату-майстриня",
+      "example": "Le tatoueur travaille dans un studio au centre-ville.",
+      "exampleTranslation": "Тату-майстер працює в студії в центрі міста."
+    },
+    {
+      "id": "monde-travail-23",
+      "front": "L'ambiance de travail (f.)",
+      "back": "робоча атмосфера",
+      "example": "Une bonne ambiance de travail motive les employés.",
+      "exampleTranslation": "Хороша робоча атмосфера мотивує працівників."
+    },
+    {
+      "id": "monde-travail-24",
+      "front": "Le coworking",
+      "back": "коворкінг",
+      "example": "Je travaille dans un espace de coworking avec d'autres indépendants.",
+      "exampleTranslation": "Я працюю в коворкінгу з іншими фрилансерами."
+    },
+    {
+      "id": "monde-travail-25",
+      "front": "L'emploi / le job (fam.)",
+      "back": "робота, зайнятість",
+      "example": "Elle cherche un emploi dans le domaine du marketing.",
+      "exampleTranslation": "Вона шукає роботу у сфері маркетингу."
+    },
+    {
+      "id": "monde-travail-26",
+      "front": "Le poste / le travail",
+      "back": "посада, робота",
+      "example": "Il a obtenu un poste de responsable dans une entreprise internationale.",
+      "exampleTranslation": "Він отримав посаду керівника в міжнародній компанії."
+    },
+    {
+      "id": "monde-travail-27",
+      "front": "L'employé(e) / le/la salarié(e)",
+      "back": "найманий працівник, працівниця",
+      "example": "Les employés de cette entreprise travaillent à distance.",
+      "exampleTranslation": "Працівники цієї компанії працюють дистанційно."
+    },
+    {
+      "id": "monde-travail-28",
+      "front": "L'entreprise / la société",
+      "back": "підприємство, компанія",
+      "example": "Mon mari travaille dans une petite entreprise.",
+      "exampleTranslation": "Мій чоловік працює в невеликій компанії."
+    },
+    {
+      "id": "monde-travail-29",
+      "front": "Les horaires (f., m.)",
+      "back": "графік роботи, робочі години",
+      "example": "Mes horaires de travail changent chaque semaine.",
+      "exampleTranslation": "Мій графік роботи змінюється щотижня."
+    },
+    {
+      "id": "monde-travail-30",
+      "front": "Le local",
+      "back": "приміщення, робоче приміщення",
+      "example": "Notre entreprise cherche un nouveau local pour ses bureaux.",
+      "exampleTranslation": "Наша компанія шукає нове приміщення для офісу."
+    },
+    {
+      "id": "monde-travail-31",
+      "front": "Le matériel",
+      "back": "обладнання, матеріали",
+      "example": "L'entreprise fournit le matériel nécessaire pour travailler.",
+      "exampleTranslation": "Компанія надає необхідне для роботи обладнання."
+    },
+    {
+      "id": "monde-travail-32",
+      "front": "Le tarif",
+      "back": "тариф, розцінка, вартість послуг",
+      "example": "Le tarif de cette prestation est de cinquante euros.",
+      "exampleTranslation": "Вартість цієї послуги становить п'ятдесят євро."
+    },
+    {
+      "id": "monde-travail-33",
+      "front": "Le travail à distance",
+      "back": "дистанційна робота",
+      "example": "Je préfère le travail à distance parce que je travaille de chez moi.",
+      "exampleTranslation": "Я віддаю перевагу дистанційній роботі, тому що працюю з дому."
+    },
+    {
+      "id": "monde-travail-34",
+      "front": "En présentiel",
+      "back": "очно, у фізичній присутності",
+      "example": "Nous avons une réunion en présentiel demain matin.",
+      "exampleTranslation": "Завтра вранці в нас буде очна зустріч."
+    },
+    {
+      "id": "monde-travail-35",
+      "front": "Le travail en équipe",
+      "back": "командна робота",
+      "example": "Le travail en équipe permet de partager les idées.",
+      "exampleTranslation": "Командна робота дозволяє ділитися ідеями."
+    },
+    {
+      "id": "monde-travail-36",
+      "front": "Collaboratif / collaborative",
+      "back": "спільний, колективний",
+      "example": "Nous utilisons un outil collaboratif pour organiser nos projets.",
+      "exampleTranslation": "Ми використовуємо інструмент для спільної роботи над проєктами."
+    },
+    {
+      "id": "monde-travail-37",
+      "front": "Le travailleur indépendant / la travailleuse indépendante",
+      "back": "самозайнятий працівник, незалежний фахівець / самозайнята працівниця",
+      "example": "Elle est travailleuse indépendante et travaille avec plusieurs clients.",
+      "exampleTranslation": "Вона працює як незалежна фахівчиня та співпрацює з кількома клієнтами."
+    },
+    {
+      "id": "monde-travail-38",
+      "front": "Les activités extra-professionnelles (f.) / les centres d'intérêt (m.)",
+      "back": "позаробочі заняття / сфери інтересів",
+      "example": "Dans son CV, elle présente ses activités extra-professionnelles.",
+      "exampleTranslation": "У своєму резюме вона вказує позаробочі заняття."
+    },
+    {
+      "id": "monde-travail-39",
+      "front": "L'annonce / l'offre d'emploi (f.)",
+      "back": "оголошення про роботу, вакансія",
+      "example": "J'ai trouvé une offre d'emploi intéressante sur Internet.",
+      "exampleTranslation": "Я знайшла цікаву вакансію в інтернеті."
+    },
+    {
+      "id": "monde-travail-40",
+      "front": "Le/la candidat(e)",
+      "back": "кандидат, кандидатка",
+      "example": "Le candidat passe un entretien avec le directeur.",
+      "exampleTranslation": "Кандидат проходить співбесіду з директором."
+    },
+    {
+      "id": "monde-travail-41",
+      "front": "Chercher / trouver du travail",
+      "back": "шукати / знаходити роботу",
+      "example": "Après ses études, elle veut trouver du travail à Paris.",
+      "exampleTranslation": "Після навчання вона хоче знайти роботу в Парижі."
+    },
+    {
+      "id": "monde-travail-42",
+      "front": "La compétence (f.)",
+      "back": "навичка, компетенція",
+      "example": "La maîtrise des langues étrangères est une compétence importante.",
+      "exampleTranslation": "Володіння іноземними мовами є важливою навичкою."
+    },
+    {
+      "id": "monde-travail-43",
+      "front": "Le curriculum vitae / le CV",
+      "back": "резюме",
+      "example": "Je dois envoyer mon CV à cette entreprise.",
+      "exampleTranslation": "Я маю надіслати своє резюме до цієї компанії."
+    },
+    {
+      "id": "monde-travail-44",
+      "front": "L'entretien (m.) d'embauche",
+      "back": "співбесіда при прийомі на роботу",
+      "example": "J'ai un entretien d'embauche lundi matin.",
+      "exampleTranslation": "У мене співбесіда при прийомі на роботу в понеділок вранці."
+    },
+    {
+      "id": "monde-travail-45",
+      "front": "L'expérience (f.)",
+      "back": "досвід",
+      "example": "Cette entreprise demande deux ans d'expérience professionnelle.",
+      "exampleTranslation": "Ця компанія вимагає два роки професійного досвіду."
+    },
+    {
+      "id": "monde-travail-46",
+      "front": "Le parcours",
+      "back": "професійний або життєвий шлях",
+      "example": "Son parcours professionnel est très intéressant.",
+      "exampleTranslation": "Її професійний шлях дуже цікавий."
+    },
+    {
+      "id": "monde-travail-47",
+      "front": "La recherche d'emploi",
+      "back": "пошук роботи",
+      "example": "La recherche d'emploi peut prendre plusieurs mois.",
+      "exampleTranslation": "Пошук роботи може тривати кілька місяців."
+    },
+    {
+      "id": "monde-travail-48",
+      "front": "Le recrutement",
+      "back": "набір персоналу, рекрутинг",
+      "example": "Le recrutement de nouveaux employés commence en septembre.",
+      "exampleTranslation": "Набір нових працівників починається у вересні."
+    }
+  ]
+}
