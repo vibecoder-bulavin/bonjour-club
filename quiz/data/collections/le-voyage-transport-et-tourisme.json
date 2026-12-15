@@ -1,0 +1,422 @@
+{
+  "id": "le-voyage-transport-et-tourisme",
+  "title": "Le voyage : transport et tourisme",
+  "level": "B1",
+  "description": "Les moyens de transport, les expériences touristiques et la découverte de nouveaux lieux.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "La carte routière",
+      "back": "автомобільна карта",
+      "example": "Nous avons utilisé une carte routière pour trouver notre chemin.",
+      "exampleTranslation": "Ми користувалися автомобільною картою, щоб знайти дорогу."
+    },
+    {
+      "id": "word-02",
+      "front": "Le ferroviaire",
+      "back": "залізничний транспорт, залізниця",
+      "example": "Le transport ferroviaire est pratique pour voyager entre les grandes villes.",
+      "exampleTranslation": "Залізничний транспорт зручний для подорожей між великими містами."
+    },
+    {
+      "id": "word-03",
+      "front": "Pédaler",
+      "back": "крутити педалі, їхати на велосипеді",
+      "example": "Il aime pédaler le long de la côte pendant les vacances.",
+      "exampleTranslation": "Він любить їздити на велосипеді вздовж узбережжя під час відпустки."
+    },
+    {
+      "id": "word-04",
+      "front": "Rouler toute la nuit",
+      "back": "їхати всю ніч",
+      "example": "Nous avons roulé toute la nuit pour arriver à destination le matin.",
+      "exampleTranslation": "Ми їхали всю ніч, щоб прибути до місця призначення вранці."
+    },
+    {
+      "id": "word-05",
+      "front": "Le TGV",
+      "back": "швидкісний поїзд (TGV)",
+      "example": "Nous avons pris le TGV pour aller de Paris à Lyon.",
+      "exampleTranslation": "Ми сіли на швидкісний поїзд, щоб дістатися з Парижа до Ліона."
+    },
+    {
+      "id": "word-06",
+      "front": "Le train de nuit",
+      "back": "нічний потяг",
+      "example": "Nous avons réservé des places dans un train de nuit.",
+      "exampleTranslation": "Ми забронювали місця в нічному потязі."
+    },
+    {
+      "id": "word-07",
+      "front": "Le trajet en correspondance",
+      "back": "поїздка з пересадкою",
+      "example": "Le trajet en correspondance dure environ six heures.",
+      "exampleTranslation": "Поїздка з пересадкою триває приблизно шість годин."
+    },
+    {
+      "id": "word-08",
+      "front": "Le vélo solaire",
+      "back": "велосипед на сонячній енергії",
+      "example": "Ce vélo solaire utilise l'énergie du soleil pour fonctionner.",
+      "exampleTranslation": "Цей велосипед використовує сонячну енергію для роботи."
+    },
+    {
+      "id": "word-09",
+      "front": "La voiture couchette",
+      "back": "автомобіль із місцем для ночівлі",
+      "example": "Nous avons choisi une voiture couchette pour dormir pendant le voyage.",
+      "exampleTranslation": "Ми обрали автомобіль із місцем для ночівлі, щоб спати під час подорожі."
+    },
+    {
+      "id": "word-10",
+      "front": "La compagnie aérienne",
+      "back": "авіакомпанія",
+      "example": "Cette compagnie aérienne propose des vols vers plusieurs pays.",
+      "exampleTranslation": "Ця авіакомпанія пропонує рейси до кількох країн."
+    },
+    {
+      "id": "word-11",
+      "front": "Le décollage de fusée",
+      "back": "запуск ракети",
+      "example": "Le décollage de la fusée a été retransmis en direct.",
+      "exampleTranslation": "Запуск ракети транслювали наживо."
+    },
+    {
+      "id": "word-12",
+      "front": "L'espace (m.)",
+      "back": "космос",
+      "example": "Depuis son enfance, il rêve de voyager dans l'espace.",
+      "exampleTranslation": "З дитинства він мріє подорожувати космосом."
+    },
+    {
+      "id": "word-13",
+      "front": "Faire le voyage en avion",
+      "back": "подорожувати літаком",
+      "example": "Nous préférons faire le voyage en avion pour gagner du temps.",
+      "exampleTranslation": "Ми віддаємо перевагу подорожі літаком, щоб заощадити час."
+    },
+    {
+      "id": "word-14",
+      "front": "La ligne aérienne",
+      "back": "авіалінія, авіамаршрут",
+      "example": "Cette ligne aérienne relie Paris à Tokyo.",
+      "exampleTranslation": "Цей авіамаршрут сполучає Париж і Токіо."
+    },
+    {
+      "id": "word-15",
+      "front": "La nacelle",
+      "back": "гондола повітряної кулі",
+      "example": "Les touristes sont montés dans la nacelle pour admirer le paysage.",
+      "exampleTranslation": "Туристи піднялися в гондолу, щоб помилуватися краєвидом."
+    },
+    {
+      "id": "word-16",
+      "front": "Naviguer",
+      "back": "плавати, здійснювати навігацію",
+      "example": "Nous allons naviguer le long de la côte méditerranéenne.",
+      "exampleTranslation": "Ми будемо плавати вздовж середземноморського узбережжя."
+    },
+    {
+      "id": "word-17",
+      "front": "S'envoler",
+      "back": "злітати, відлітати",
+      "example": "L'avion va s'envoler dans quelques minutes.",
+      "exampleTranslation": "Літак злетить за кілька хвилин."
+    },
+    {
+      "id": "word-18",
+      "front": "Le tourisme spatial",
+      "back": "космічний туризм",
+      "example": "Le tourisme spatial devient de plus en plus populaire.",
+      "exampleTranslation": "Космічний туризм стає дедалі популярнішим."
+    },
+    {
+      "id": "word-19",
+      "front": "Le voilier",
+      "back": "вітрильник, вітрильне судно",
+      "example": "Ils ont loué un voilier pour explorer les îles.",
+      "exampleTranslation": "Вони орендували вітрильник, щоб дослідити острови."
+    },
+    {
+      "id": "word-20",
+      "front": "Le vol (intérieur)",
+      "back": "внутрішній авіарейс",
+      "example": "Nous avons réservé un vol intérieur entre deux villes.",
+      "exampleTranslation": "Ми забронювали внутрішній авіарейс між двома містами."
+    },
+    {
+      "id": "word-21",
+      "front": "Le vol en ballon = en montgolfière",
+      "back": "політ на повітряній кулі",
+      "example": "Le vol en montgolfière au lever du soleil était magnifique.",
+      "exampleTranslation": "Політ на повітряній кулі на світанку був неймовірним."
+    },
+    {
+      "id": "word-22",
+      "front": "L'infrastructure touristique (f.)",
+      "back": "туристична інфраструктура",
+      "example": "Cette région possède une excellente infrastructure touristique.",
+      "exampleTranslation": "Цей регіон має чудову туристичну інфраструктуру."
+    },
+    {
+      "id": "word-23",
+      "front": "Planifier (le voyage)",
+      "back": "планувати (подорож)",
+      "example": "Nous devons planifier notre voyage plusieurs mois à l'avance.",
+      "exampleTranslation": "Нам потрібно спланувати подорож за кілька місяців."
+    },
+    {
+      "id": "word-24",
+      "front": "Le prestataire touristique",
+      "back": "постачальник туристичних послуг",
+      "example": "Le prestataire touristique nous a proposé plusieurs excursions.",
+      "exampleTranslation": "Постачальник туристичних послуг запропонував нам кілька екскурсій."
+    },
+    {
+      "id": "word-25",
+      "front": "Réserver à l'avance",
+      "back": "бронювати заздалегідь",
+      "example": "Il vaut mieux réserver les billets à l'avance.",
+      "exampleTranslation": "Краще бронювати квитки заздалегідь."
+    },
+    {
+      "id": "word-26",
+      "front": "Sur réservation",
+      "back": "за попереднім бронюванням",
+      "example": "La visite du château est possible uniquement sur réservation.",
+      "exampleTranslation": "Відвідати замок можна лише за попереднім бронюванням."
+    },
+    {
+      "id": "word-27",
+      "front": "Arpenter",
+      "back": "обходити, досліджувати пішки",
+      "example": "Nous avons arpenté les rues du vieux quartier toute la journée.",
+      "exampleTranslation": "Ми цілий день обходили вулиці старого району."
+    },
+    {
+      "id": "word-28",
+      "front": "Contempler",
+      "back": "споглядати, милуватися",
+      "example": "Elle aime contempler le coucher du soleil depuis la terrasse.",
+      "exampleTranslation": "Вона любить милуватися заходом сонця з тераси."
+    },
+    {
+      "id": "word-29",
+      "front": "Flâner",
+      "back": "неквапливо прогулюватися",
+      "example": "Nous avons passé l'après-midi à flâner dans les petites rues.",
+      "exampleTranslation": "Ми провели день, неквапливо прогулюючись маленькими вуличками."
+    },
+    {
+      "id": "word-30",
+      "front": "L'immersion (f.)",
+      "back": "занурення (у середовище, культуру)",
+      "example": "L'immersion dans la culture locale permet de mieux comprendre les habitants.",
+      "exampleTranslation": "Занурення в місцеву культуру допомагає краще зрозуміти мешканців."
+    },
+    {
+      "id": "word-31",
+      "front": "S'émerveiller",
+      "back": "захоплюватися, дивуватися красі",
+      "example": "Les enfants s'émerveillent devant les paysages de montagne.",
+      "exampleTranslation": "Діти захоплюються гірськими краєвидами."
+    },
+    {
+      "id": "word-32",
+      "front": "S'immerger",
+      "back": "занурюватися (у середовище, культуру)",
+      "example": "Je voudrais m'immerger dans la vie quotidienne des habitants.",
+      "exampleTranslation": "Я хотів би зануритися в повсякденне життя місцевих жителів."
+    },
+    {
+      "id": "word-33",
+      "front": "L'aventurier, l'aventurière",
+      "back": "шукач пригод, шукачка пригод",
+      "example": "Cet aventurier a traversé plusieurs pays à pied.",
+      "exampleTranslation": "Цей шукач пригод перетнув кілька країн пішки."
+    },
+    {
+      "id": "word-34",
+      "front": "Découvrir",
+      "back": "відкривати, досліджувати",
+      "example": "Nous aimons découvrir de nouvelles cultures pendant nos voyages.",
+      "exampleTranslation": "Ми любимо відкривати нові культури під час подорожей."
+    },
+    {
+      "id": "word-35",
+      "front": "L'expédition (f.)",
+      "back": "експедиція",
+      "example": "Une expédition scientifique est partie explorer la forêt tropicale.",
+      "exampleTranslation": "Наукова експедиція вирушила досліджувати тропічний ліс."
+    },
+    {
+      "id": "word-36",
+      "front": "L'exploration (f.)",
+      "back": "дослідження, розвідка",
+      "example": "L'exploration de cette région prendra plusieurs semaines.",
+      "exampleTranslation": "Дослідження цього регіону триватиме кілька тижнів."
+    },
+    {
+      "id": "word-37",
+      "front": "Faire une balade",
+      "back": "здійснювати прогулянку",
+      "example": "Nous allons faire une balade dans les montagnes demain.",
+      "exampleTranslation": "Завтра ми підемо на прогулянку в гори."
+    },
+    {
+      "id": "word-38",
+      "front": "Franchir des barrières",
+      "back": "долати бар'єри, перешкоди",
+      "example": "Voyager permet de franchir des barrières culturelles.",
+      "exampleTranslation": "Подорожі дозволяють долати культурні бар'єри."
+    },
+    {
+      "id": "word-39",
+      "front": "Hors des sentiers battus",
+      "back": "поза протоптаними туристичними маршрутами, у незвіданих місцях",
+      "example": "Nous préférons découvrir des endroits hors des sentiers battus.",
+      "exampleTranslation": "Ми віддаємо перевагу дослідженню місць поза популярними туристичними маршрутами."
+    },
+    {
+      "id": "word-40",
+      "front": "L'odyssée (f.)",
+      "back": "одіссея, тривала й сповнена пригод подорож",
+      "example": "Leur odyssée à travers l'Amérique du Sud a duré un an.",
+      "exampleTranslation": "Їхня сповнена пригод подорож Південною Америкою тривала рік."
+    },
+    {
+      "id": "word-41",
+      "front": "Se lancer dans un tour de France",
+      "back": "вирушити в подорож Францією",
+      "example": "Ils se sont lancés dans un tour de France à vélo.",
+      "exampleTranslation": "Вони вирушили в подорож Францією на велосипедах."
+    },
+    {
+      "id": "word-42",
+      "front": "L'écotourisme (m.)",
+      "back": "екотуризм",
+      "example": "L'écotourisme encourage les voyageurs à respecter la nature.",
+      "exampleTranslation": "Екотуризм заохочує мандрівників дбайливо ставитися до природи."
+    },
+    {
+      "id": "word-43",
+      "front": "L'impact environnemental (m.)",
+      "back": "вплив на навколишнє середовище",
+      "example": "Il faut réduire l'impact environnemental du tourisme.",
+      "exampleTranslation": "Потрібно зменшити вплив туризму на навколишнє середовище."
+    },
+    {
+      "id": "word-44",
+      "front": "Préserver un site",
+      "back": "зберігати, охороняти природну або історичну територію",
+      "example": "Les autorités cherchent à préserver ce site naturel.",
+      "exampleTranslation": "Влада намагається зберегти цю природну територію."
+    },
+    {
+      "id": "word-45",
+      "front": "Le slow tourisme",
+      "back": "повільний туризм",
+      "example": "Le slow tourisme permet de découvrir une région sans se presser.",
+      "exampleTranslation": "Повільний туризм дозволяє досліджувати регіон без поспіху."
+    },
+    {
+      "id": "word-46",
+      "front": "Le tourisme de masse",
+      "back": "масовий туризм",
+      "example": "Le tourisme de masse peut avoir des conséquences négatives sur l'environnement.",
+      "exampleTranslation": "Масовий туризм може мати негативні наслідки для довкілля."
+    },
+    {
+      "id": "word-47",
+      "front": "Le tourisme vert",
+      "back": "зелений туризм, екологічний туризм",
+      "example": "Le tourisme vert attire les personnes qui aiment la nature.",
+      "exampleTranslation": "Зелений туризм приваблює людей, які люблять природу."
+    },
+    {
+      "id": "word-48",
+      "front": "À deux pas (de)",
+      "back": "за два кроки від, зовсім поруч",
+      "example": "Notre hôtel se trouve à deux pas de la plage.",
+      "exampleTranslation": "Наш готель розташований за два кроки від пляжу."
+    },
+    {
+      "id": "word-49",
+      "front": "À notre porte",
+      "back": "біля наших дверей, зовсім поруч",
+      "example": "Il y a un magnifique parc à notre porte.",
+      "exampleTranslation": "Просто біля наших дверей є чудовий парк."
+    },
+    {
+      "id": "word-50",
+      "front": "Au bout du monde",
+      "back": "на краю світу, дуже далеко",
+      "example": "Ils ont décidé de voyager jusqu'au bout du monde.",
+      "exampleTranslation": "Вони вирішили подорожувати аж на край світу."
+    },
+    {
+      "id": "word-51",
+      "front": "Au coin de la rue",
+      "back": "за рогом вулиці",
+      "example": "La boulangerie se trouve au coin de la rue.",
+      "exampleTranslation": "Пекарня розташована за рогом."
+    },
+    {
+      "id": "word-52",
+      "front": "Au sommet",
+      "back": "на вершині",
+      "example": "Nous sommes arrivés au sommet de la montagne après trois heures de marche.",
+      "exampleTranslation": "Ми дісталися вершини гори після трьох годин ходьби."
+    },
+    {
+      "id": "word-53",
+      "front": "De long en large",
+      "back": "вздовж і впоперек",
+      "example": "Nous avons visité la ville de long en large.",
+      "exampleTranslation": "Ми обійшли все місто вздовж і впоперек."
+    },
+    {
+      "id": "word-54",
+      "front": "D'en haut",
+      "back": "згори, зверху",
+      "example": "D'en haut, la vue sur la vallée est magnifique.",
+      "exampleTranslation": "Згори відкривається неймовірний краєвид на долину."
+    },
+    {
+      "id": "word-55",
+      "front": "Le lointain",
+      "back": "далечінь, далека перспектива",
+      "example": "On apercevait les montagnes dans le lointain.",
+      "exampleTranslation": "Удалині було видно гори."
+    },
+    {
+      "id": "word-56",
+      "front": "Le long de",
+      "back": "уздовж",
+      "example": "Nous avons marché le long de la rivière.",
+      "exampleTranslation": "Ми йшли вздовж річки."
+    },
+    {
+      "id": "word-57",
+      "front": "Passer à travers",
+      "back": "проходити крізь, перетинати",
+      "example": "Le sentier passe à travers une forêt dense.",
+      "exampleTranslation": "Стежка проходить крізь густий ліс."
+    },
+    {
+      "id": "word-58",
+      "front": "La proximité",
+      "back": "близькість, сусідство",
+      "example": "La proximité de la mer rend cet hôtel très attractif.",
+      "exampleTranslation": "Близькість до моря робить цей готель дуже привабливим."
+    },
+    {
+      "id": "word-59",
+      "front": "Sur les hauteurs de",
+      "back": "на височині, на пагорбах над",
+      "example": "Nous avons loué une maison sur les hauteurs de Nice.",
+      "exampleTranslation": "Ми орендували будинок на височині над Ніццою."
+    }
+  ]
+}
