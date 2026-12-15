@@ -1,0 +1,357 @@
+{
+  "id": "vivre-en-ville",
+  "title": "Vivre en ville",
+  "level": "B1",
+  "description": "L'urbanisme, les nuisances, les services et les déplacements en ville.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L'urbanisme",
+      "back": "містобудування"
+    },
+    {
+      "id": "word-02",
+      "front": "L'agglomération (f.)",
+      "back": "міська агломерація",
+      "example": "Cette agglomération compte plus d'un million d'habitants.",
+      "exampleTranslation": "Ця міська агломерація налічує понад мільйон жителів."
+    },
+    {
+      "id": "word-03",
+      "front": "L'aménagement urbain (m.)",
+      "back": "міське планування, облаштування міського простору",
+      "example": "L'aménagement urbain permet de créer des espaces verts.",
+      "exampleTranslation": "Міське планування дозволяє створювати зелені зони."
+    },
+    {
+      "id": "word-04",
+      "front": "La disposition",
+      "back": "розташування, планування",
+      "example": "La disposition des bâtiments dans ce quartier est particulière.",
+      "exampleTranslation": "Розташування будівель у цьому районі незвичайне."
+    },
+    {
+      "id": "word-05",
+      "front": "L'espace public (m.)",
+      "back": "громадський простір",
+      "example": "Les parcs sont des espaces publics accessibles à tous.",
+      "exampleTranslation": "Парки є громадськими просторами, доступними для всіх."
+    },
+    {
+      "id": "word-06",
+      "front": "Faire construire",
+      "back": "замовляти будівництво, будувати на замовлення",
+      "example": "Ils veulent faire construire une maison à la campagne.",
+      "exampleTranslation": "Вони хочуть побудувати будинок на замовлення за містом."
+    },
+    {
+      "id": "word-07",
+      "front": "L'orientation (f.)",
+      "back": "орієнтація, розташування за сторонами світу",
+      "example": "L'orientation de cet appartement est idéale : il est plein sud.",
+      "exampleTranslation": "Орієнтація цієї квартири ідеальна: вона виходить на південь."
+    },
+    {
+      "id": "word-08",
+      "front": "Le terrain",
+      "back": "земельна ділянка, територія",
+      "example": "Nous avons acheté un terrain pour construire une maison.",
+      "exampleTranslation": "Ми купили земельну ділянку, щоб побудувати будинок."
+    },
+    {
+      "id": "word-09",
+      "front": "Le bouchon",
+      "back": "затор",
+      "example": "Il y a un énorme bouchon sur l'autoroute ce matin.",
+      "exampleTranslation": "Сьогодні вранці на автомагістралі величезний затор."
+    },
+    {
+      "id": "word-10",
+      "front": "L'embouteillage (m.)",
+      "back": "дорожній затор",
+      "example": "J'ai raté mon rendez-vous à cause d'un embouteillage.",
+      "exampleTranslation": "Я пропустив зустріч через дорожній затор."
+    },
+    {
+      "id": "word-11",
+      "front": "Le bruit",
+      "back": "шум",
+      "example": "Le bruit des voitures m'empêche de dormir.",
+      "exampleTranslation": "Шум автомобілів заважає мені спати."
+    },
+    {
+      "id": "word-12",
+      "front": "La foule",
+      "back": "натовп",
+      "example": "Il y avait une foule immense dans le centre-ville.",
+      "exampleTranslation": "У центрі міста був величезний натовп."
+    },
+    {
+      "id": "word-13",
+      "front": "Le monde",
+      "back": "багато людей, людно",
+      "example": "Il y a beaucoup de monde dans ce restaurant.",
+      "exampleTranslation": "У цьому ресторані дуже багато людей."
+    },
+    {
+      "id": "word-14",
+      "front": "La pollution de l'air / lumineuse / sonore",
+      "back": "забруднення повітря / світлове / шумове забруднення",
+      "example": "La pollution sonore est un problème dans les grandes villes.",
+      "exampleTranslation": "Шумове забруднення є проблемою у великих містах."
+    },
+    {
+      "id": "word-15",
+      "front": "La saleté",
+      "back": "бруд",
+      "example": "La saleté dans les rues donne une mauvaise image du quartier.",
+      "exampleTranslation": "Бруд на вулицях створює погане враження про район."
+    },
+    {
+      "id": "word-16",
+      "front": "Le tapage",
+      "back": "галас, шум, порушення тиші",
+      "example": "Les voisins font du tapage tous les soirs.",
+      "exampleTranslation": "Сусіди галасують щовечора."
+    },
+    {
+      "id": "word-17",
+      "front": "La vitesse",
+      "back": "швидкість",
+      "example": "Il faut réduire la vitesse dans les zones résidentielles.",
+      "exampleTranslation": "Потрібно знизити швидкість у житлових зонах."
+    },
+    {
+      "id": "word-18",
+      "front": "Le cabinet médical",
+      "back": "медичний кабінет, лікарський кабінет",
+      "example": "J'ai rendez-vous au cabinet médical à dix heures.",
+      "exampleTranslation": "У мене запис до лікаря на десяту годину."
+    },
+    {
+      "id": "word-19",
+      "front": "La clinique",
+      "back": "клініка",
+      "example": "Elle travaille dans une clinique privée.",
+      "exampleTranslation": "Вона працює у приватній клініці."
+    },
+    {
+      "id": "word-20",
+      "front": "La crèche",
+      "back": "ясла, дитячий садок для найменших",
+      "example": "Nous cherchons une crèche pour notre bébé.",
+      "exampleTranslation": "Ми шукаємо ясла для нашого малюка."
+    },
+    {
+      "id": "word-21",
+      "front": "Le petit commerce",
+      "back": "невеликий магазин, малий місцевий бізнес",
+      "example": "Les habitants préfèrent soutenir les petits commerces du quartier.",
+      "exampleTranslation": "Мешканці віддають перевагу підтримці невеликих магазинів району."
+    },
+    {
+      "id": "word-22",
+      "front": "La poste",
+      "back": "пошта, поштове відділення",
+      "example": "Je dois aller à la poste pour envoyer un colis.",
+      "exampleTranslation": "Мені потрібно піти на пошту, щоб відправити посилку."
+    },
+    {
+      "id": "word-23",
+      "front": "La station-service",
+      "back": "автозаправна станція",
+      "example": "Nous nous sommes arrêtés à la station-service pour faire le plein.",
+      "exampleTranslation": "Ми зупинилися на заправці, щоб заправити автомобіль."
+    },
+    {
+      "id": "word-24",
+      "front": "L'aller-retour (m.)",
+      "back": "поїздка туди й назад, квиток в обидва боки",
+      "example": "J'ai acheté un billet aller-retour pour Paris.",
+      "exampleTranslation": "Я купив квиток до Парижа й назад."
+    },
+    {
+      "id": "word-25",
+      "front": "La bicyclette = le vélo",
+      "back": "велосипед",
+      "example": "Je vais au travail à bicyclette tous les jours.",
+      "exampleTranslation": "Я щодня їжджу на роботу велосипедом."
+    },
+    {
+      "id": "word-26",
+      "front": "Le bus",
+      "back": "автобус",
+      "example": "Je prends le bus pour aller à l'université.",
+      "exampleTranslation": "Я їду до університету автобусом."
+    },
+    {
+      "id": "word-27",
+      "front": "Le car",
+      "back": "міжміський автобус, туристичний автобус",
+      "example": "Nous avons pris un car pour visiter les villages voisins.",
+      "exampleTranslation": "Ми сіли на автобус, щоб відвідати сусідні села."
+    },
+    {
+      "id": "word-28",
+      "front": "Le deux-roues",
+      "back": "двоколісний транспорт",
+      "example": "En ville, beaucoup de personnes utilisent un deux-roues.",
+      "exampleTranslation": "У місті багато людей користуються двоколісним транспортом."
+    },
+    {
+      "id": "word-29",
+      "front": "L'engin motorisé (m.)",
+      "back": "моторизований транспортний засіб",
+      "example": "Les engins motorisés sont interdits dans cette zone piétonne.",
+      "exampleTranslation": "Моторизованим транспортним засобам заборонено рухатися цією пішохідною зоною."
+    },
+    {
+      "id": "word-30",
+      "front": "Le transport en commun",
+      "back": "громадський транспорт",
+      "example": "Les transports en commun sont très pratiques dans cette ville.",
+      "exampleTranslation": "Громадський транспорт у цьому місті дуже зручний."
+    },
+    {
+      "id": "word-31",
+      "front": "Le véhicule",
+      "back": "транспортний засіб",
+      "example": "Chaque véhicule doit respecter les limitations de vitesse.",
+      "exampleTranslation": "Кожен транспортний засіб повинен дотримуватися обмежень швидкості."
+    },
+    {
+      "id": "word-32",
+      "front": "La voiture",
+      "back": "автомобіль, машина",
+      "example": "Elle préfère utiliser sa voiture pour aller travailler.",
+      "exampleTranslation": "Вона віддає перевагу автомобілю, щоб їздити на роботу."
+    },
+    {
+      "id": "word-33",
+      "front": "L'artère (f.)",
+      "back": "головна транспортна магістраль, велика вулиця",
+      "example": "Cette artère est souvent bloquée aux heures de pointe.",
+      "exampleTranslation": "Ця головна магістраль часто перевантажена в години пік."
+    },
+    {
+      "id": "word-34",
+      "front": "L'autoroute urbaine (f.)",
+      "back": "міська автомагістраль",
+      "example": "L'autoroute urbaine traverse toute la ville.",
+      "exampleTranslation": "Міська автомагістраль проходить через усе місто."
+    },
+    {
+      "id": "word-35",
+      "front": "La circulation",
+      "back": "дорожній рух, транспортний потік",
+      "example": "La circulation est dense dans le centre-ville le matin.",
+      "exampleTranslation": "Вранці в центрі міста інтенсивний дорожній рух."
+    },
+    {
+      "id": "word-36",
+      "front": "Le conducteur, la conductrice",
+      "back": "водій, водійка",
+      "example": "Le conducteur doit respecter les règles de circulation.",
+      "exampleTranslation": "Водій повинен дотримуватися правил дорожнього руху."
+    },
+    {
+      "id": "word-37",
+      "front": "Le / la cycliste",
+      "back": "велосипедист, велосипедистка",
+      "example": "Les cyclistes doivent porter un casque pour leur sécurité.",
+      "exampleTranslation": "Велосипедисти повинні носити шолом задля власної безпеки."
+    },
+    {
+      "id": "word-38",
+      "front": "Modérer la vitesse",
+      "back": "зменшувати швидкість",
+      "example": "Il faut modérer la vitesse près des écoles.",
+      "exampleTranslation": "Потрібно зменшувати швидкість поблизу шкіл."
+    },
+    {
+      "id": "word-39",
+      "front": "Le passage piéton",
+      "back": "пішохідний перехід",
+      "example": "Traversez toujours la rue sur le passage piéton.",
+      "exampleTranslation": "Завжди переходьте вулицю пішохідним переходом."
+    },
+    {
+      "id": "word-40",
+      "front": "Le passager, la passagère",
+      "back": "пасажир, пасажирка",
+      "example": "Les passagers doivent attacher leur ceinture de sécurité.",
+      "exampleTranslation": "Пасажири повинні пристібати ремені безпеки."
+    },
+    {
+      "id": "word-41",
+      "front": "Le / la piéton(ne)",
+      "back": "пішохід, пішохідка",
+      "example": "Les piétons ont la priorité sur ce passage.",
+      "exampleTranslation": "Пішоходи мають перевагу на цьому переході."
+    },
+    {
+      "id": "word-42",
+      "front": "La piste cyclable",
+      "back": "велосипедна доріжка",
+      "example": "La ville a construit une nouvelle piste cyclable.",
+      "exampleTranslation": "Місто побудувало нову велосипедну доріжку."
+    },
+    {
+      "id": "word-43",
+      "front": "La place de parking",
+      "back": "паркувальне місце",
+      "example": "Il n'y a aucune place de parking disponible ici.",
+      "exampleTranslation": "Тут немає жодного вільного паркувального місця."
+    },
+    {
+      "id": "word-44",
+      "front": "Le réseau",
+      "back": "мережа",
+      "example": "Le réseau de transports en commun est bien développé.",
+      "exampleTranslation": "Мережа громадського транспорту добре розвинена."
+    },
+    {
+      "id": "word-45",
+      "front": "La route",
+      "back": "дорога, шосе",
+      "example": "Cette route mène directement au centre-ville.",
+      "exampleTranslation": "Ця дорога веде безпосередньо до центру міста."
+    },
+    {
+      "id": "word-46",
+      "front": "La rue piétonne",
+      "back": "пішохідна вулиця",
+      "example": "Les voitures sont interdites dans cette rue piétonne.",
+      "exampleTranslation": "Рух автомобілів на цій пішохідній вулиці заборонений."
+    },
+    {
+      "id": "word-47",
+      "front": "Le stationnement",
+      "back": "паркування, стоянка",
+      "example": "Le stationnement est interdit devant cette entrée.",
+      "exampleTranslation": "Паркування перед цим входом заборонене."
+    },
+    {
+      "id": "word-48",
+      "front": "Le trottoir",
+      "back": "тротуар",
+      "example": "Les enfants marchent sur le trottoir.",
+      "exampleTranslation": "Діти йдуть тротуаром."
+    },
+    {
+      "id": "word-49",
+      "front": "Le tunnel",
+      "back": "тунель",
+      "example": "Nous devons passer par un tunnel pour arriver à l'autre quartier.",
+      "exampleTranslation": "Нам потрібно проїхати через тунель, щоб дістатися до іншого району."
+    },
+    {
+      "id": "word-50",
+      "front": "Verbaliser",
+      "back": "виписувати штраф, штрафувати",
+      "example": "La police peut verbaliser les conducteurs mal garés.",
+      "exampleTranslation": "Поліція може штрафувати водіїв, які неправильно паркуються."
+    }
+  ]
+}
