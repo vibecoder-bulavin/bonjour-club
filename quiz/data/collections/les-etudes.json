@@ -1,0 +1,247 @@
+{
+  "id": "les-etudes",
+  "title": "Les études",
+  "level": "A2",
+  "description": "Le système scolaire, les études, les examens et les diplômes",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "etudes-01",
+      "front": "L'école primaire",
+      "back": "початкова школа",
+      "example": "Les enfants commencent l'école primaire à six ans.",
+      "exampleTranslation": "Діти починають початкову школу в шість років."
+    },
+    {
+      "id": "etudes-02",
+      "front": "Le collège",
+      "back": "середня школа (для дітей 11–15 років)",
+      "example": "Mon frère entre au collège cette année.",
+      "exampleTranslation": "Мій брат цього року вступає до середньої школи."
+    },
+    {
+      "id": "etudes-03",
+      "front": "Le lycée",
+      "back": "старша школа, ліцей",
+      "example": "Elle étudie au lycée et prépare son baccalauréat.",
+      "exampleTranslation": "Вона навчається в ліцеї та готується до випускного іспиту."
+    },
+    {
+      "id": "etudes-04",
+      "front": "L'université (f.)",
+      "back": "університет",
+      "example": "Je vais étudier le droit à l'université.",
+      "exampleTranslation": "Я збираюся вивчати право в університеті."
+    },
+    {
+      "id": "etudes-05",
+      "front": "Apprendre",
+      "back": "вивчати, навчатися",
+      "example": "J'apprends le français depuis trois ans.",
+      "exampleTranslation": "Я вивчаю французьку вже три роки."
+    },
+    {
+      "id": "etudes-06",
+      "front": "Le cours",
+      "back": "урок, заняття, курс",
+      "example": "Mon cours de français commence à neuf heures.",
+      "exampleTranslation": "Мій урок французької починається о дев'ятій."
+    },
+    {
+      "id": "etudes-07",
+      "front": "Enseigner",
+      "back": "викладати, навчати",
+      "example": "Elle enseigne l'anglais dans une école privée.",
+      "exampleTranslation": "Вона викладає англійську в приватній школі."
+    },
+    {
+      "id": "etudes-08",
+      "front": "La matière",
+      "back": "навчальний предмет",
+      "example": "Quelle est ta matière préférée à l'école ?",
+      "exampleTranslation": "Який твій улюблений шкільний предмет?"
+    },
+    {
+      "id": "etudes-09",
+      "front": "La salle de classe / en classe",
+      "back": "класна кімната / на уроці",
+      "example": "Les élèves sont déjà dans la salle de classe.",
+      "exampleTranslation": "Учні вже в класній кімнаті."
+    },
+    {
+      "id": "etudes-10",
+      "front": "Un(e) élève",
+      "back": "учень, учениця",
+      "example": "Les élèves préparent un projet pour leur professeur.",
+      "exampleTranslation": "Учні готують проєкт для свого викладача."
+    },
+    {
+      "id": "etudes-11",
+      "front": "Un(e) étudiant(e)",
+      "back": "студент, студентка",
+      "example": "Mon amie est étudiante en médecine.",
+      "exampleTranslation": "Моя подруга студентка-медикиня."
+    },
+    {
+      "id": "etudes-12",
+      "front": "Un(e) professeur(e) / un(e) enseignant(e)",
+      "back": "викладач, викладачка; учитель, учителька",
+      "example": "Notre professeur explique la grammaire très clairement.",
+      "exampleTranslation": "Наш викладач дуже зрозуміло пояснює граматику."
+    },
+    {
+      "id": "etudes-13",
+      "front": "Le/la prof de français, de maths",
+      "back": "викладач французької мови, математики",
+      "example": "Notre prof de français nous donne beaucoup d'exercices.",
+      "exampleTranslation": "Наша викладачка французької дає нам багато вправ."
+    },
+    {
+      "id": "etudes-14",
+      "front": "L'année de césure (f.)",
+      "back": "академічна перерва, рік перерви в навчанні",
+      "example": "Après le lycée, elle a pris une année de césure pour voyager.",
+      "exampleTranslation": "Після ліцею вона взяла академічну перерву на рік, щоб подорожувати."
+    },
+    {
+      "id": "etudes-15",
+      "front": "Avoir bac +4",
+      "back": "мати чотири роки навчання після бакалаврату",
+      "example": "Elle a bac +4 et travaille dans une entreprise internationale.",
+      "exampleTranslation": "Вона має чотири роки вищої освіти після бакалаврату та працює в міжнародній компанії."
+    },
+    {
+      "id": "etudes-16",
+      "front": "Commencer ses études",
+      "back": "починати навчання",
+      "example": "Je vais commencer mes études à l'université en septembre.",
+      "exampleTranslation": "Я почну навчання в університеті у вересні."
+    },
+    {
+      "id": "etudes-17",
+      "front": "Arrêter ses études",
+      "back": "припиняти навчання",
+      "example": "Il a décidé d'arrêter ses études pour travailler.",
+      "exampleTranslation": "Він вирішив припинити навчання, щоб працювати."
+    },
+    {
+      "id": "etudes-18",
+      "front": "Être en première / deuxième / troisième année",
+      "back": "навчатися на першому / другому / третьому курсі",
+      "example": "Je suis en deuxième année de psychologie.",
+      "exampleTranslation": "Я навчаюся на другому курсі психології."
+    },
+    {
+      "id": "etudes-19",
+      "front": "Être étudiant(e) en informatique",
+      "back": "бути студентом / студенткою факультету інформатики",
+      "example": "Mon frère est étudiant en informatique.",
+      "exampleTranslation": "Мій брат навчається на факультеті інформатики."
+    },
+    {
+      "id": "etudes-20",
+      "front": "La fac de droit",
+      "back": "юридичний факультет",
+      "example": "Elle veut entrer à la fac de droit l'année prochaine.",
+      "exampleTranslation": "Вона хоче вступити на юридичний факультет наступного року."
+    },
+    {
+      "id": "etudes-21",
+      "front": "Faire des études littéraires",
+      "back": "вивчати літературу, здобувати гуманітарну освіту",
+      "example": "Elle fait des études littéraires à l'université.",
+      "exampleTranslation": "Вона вивчає літературу в університеті."
+    },
+    {
+      "id": "etudes-22",
+      "front": "La formation en alternance",
+      "back": "дуальна освіта (поєднання навчання з роботою)",
+      "example": "Je préfère une formation en alternance pour acquérir de l'expérience professionnelle.",
+      "exampleTranslation": "Я віддаю перевагу дуальній освіті, щоб отримати професійний досвід."
+    },
+    {
+      "id": "etudes-23",
+      "front": "Avoir une bonne / mauvaise note",
+      "back": "отримати хорошу / погану оцінку",
+      "example": "J'ai eu une bonne note à mon examen de français.",
+      "exampleTranslation": "Я отримала хорошу оцінку на іспиті з французької."
+    },
+    {
+      "id": "etudes-24",
+      "front": "La mention (assez bien / bien / très bien)",
+      "back": "відзнака (досить добре / добре / дуже добре)",
+      "example": "Elle a obtenu son diplôme avec la mention très bien.",
+      "exampleTranslation": "Вона отримала диплом із відзнакою «дуже добре»."
+    },
+    {
+      "id": "etudes-25",
+      "front": "Noter = mettre une note",
+      "back": "оцінювати, виставляти оцінку",
+      "example": "Le professeur note nos examens à la fin du semestre.",
+      "exampleTranslation": "Викладач оцінює наші іспити наприкінці семестру."
+    },
+    {
+      "id": "etudes-26",
+      "front": "Passer le bac / un examen",
+      "back": "складати випускний іспит / іспит",
+      "example": "Cette année, je vais passer le bac.",
+      "exampleTranslation": "Цього року я складатиму випускний іспит."
+    },
+    {
+      "id": "etudes-27",
+      "front": "Rater un examen ou une année",
+      "back": "провалити іспит або навчальний рік",
+      "example": "Il a raté son examen de mathématiques.",
+      "exampleTranslation": "Він провалив іспит із математики."
+    },
+    {
+      "id": "etudes-28",
+      "front": "Redoubler une classe / une année",
+      "back": "залишатися на повторний рік навчання",
+      "example": "Elle doit redoubler sa deuxième année à l'université.",
+      "exampleTranslation": "Вона має повторно пройти другий курс університету."
+    },
+    {
+      "id": "etudes-29",
+      "front": "Réussir un examen ou une année",
+      "back": "успішно скласти іспит або завершити навчальний рік",
+      "example": "J'ai beaucoup travaillé et j'ai réussi tous mes examens.",
+      "exampleTranslation": "Я багато працювала й успішно склала всі іспити."
+    },
+    {
+      "id": "etudes-30",
+      "front": "Le baccalauréat / le bac",
+      "back": "французький випускний іспит після ліцею",
+      "example": "Les élèves passent le baccalauréat à la fin du lycée.",
+      "exampleTranslation": "Учні складають випускний іспит наприкінці ліцею."
+    },
+    {
+      "id": "etudes-31",
+      "front": "Un bachelor (bac +3, diplôme privé)",
+      "back": "бакалаврський диплом (приватна програма, 3 роки після школи)",
+      "example": "Il prépare un bachelor en marketing dans une école privée.",
+      "exampleTranslation": "Він здобуває бакалаврський диплом із маркетингу в приватному навчальному закладі."
+    },
+    {
+      "id": "etudes-32",
+      "front": "Une licence (bac +3, diplôme national)",
+      "back": "ліценціат, диплом бакалаврського рівня (державний диплом, 3 роки після школи)",
+      "example": "Elle prépare une licence de psychologie à l'université.",
+      "exampleTranslation": "Вона здобуває диплом бакалаврського рівня з психології в університеті."
+    },
+    {
+      "id": "etudes-33",
+      "front": "Un master 1 / M1 (bac +4)",
+      "back": "перший рік магістратури",
+      "example": "Je suis en master 1 de communication.",
+      "exampleTranslation": "Я навчаюся на першому році магістратури з комунікацій."
+    },
+    {
+      "id": "etudes-34",
+      "front": "Un master 2 / M2 (bac +5)",
+      "back": "другий рік магістратури",
+      "example": "Après mon master 2, je voudrais travailler à l'étranger.",
+      "exampleTranslation": "Після другого року магістратури я хотіла б працювати за кордоном."
+    }
+  ]
+}
