@@ -1,0 +1,422 @@
+{
+  "id": "les-aliments",
+  "title": "Les aliments",
+  "level": "A2",
+  "description": "Les aliments, les ingrédients et les actions en cuisine",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "aliments-01",
+      "front": "L'aubergine (f.)",
+      "back": "баклажан",
+      "example": "J'aime cuisiner des aubergines avec des tomates et du fromage.",
+      "exampleTranslation": "Я люблю готувати баклажани з помідорами та сиром."
+    },
+    {
+      "id": "aliments-02",
+      "front": "L'avocat (m.)",
+      "back": "авокадо",
+      "example": "Je mange souvent un avocat au petit-déjeuner.",
+      "exampleTranslation": "Я часто їм авокадо на сніданок."
+    },
+    {
+      "id": "aliments-03",
+      "front": "La betterave",
+      "back": "буряк",
+      "example": "Ma mère prépare une salade avec de la betterave.",
+      "exampleTranslation": "Моя мама готує салат із буряком."
+    },
+    {
+      "id": "aliments-04",
+      "front": "La carotte",
+      "back": "морква",
+      "example": "Il faut ajouter deux carottes dans la soupe.",
+      "exampleTranslation": "Потрібно додати дві морквини в суп."
+    },
+    {
+      "id": "aliments-05",
+      "front": "Le céleri",
+      "back": "селера",
+      "example": "Je n'aime pas beaucoup le céleri dans les salades.",
+      "exampleTranslation": "Я не дуже люблю селеру в салатах."
+    },
+    {
+      "id": "aliments-06",
+      "front": "La courge",
+      "back": "гарбуз",
+      "example": "En automne, nous préparons une soupe à la courge.",
+      "exampleTranslation": "Восени ми готуємо гарбузовий суп."
+    },
+    {
+      "id": "aliments-07",
+      "front": "L'endive (f.)",
+      "back": "ендивій, цикорій",
+      "example": "Les endives sont délicieuses avec du fromage.",
+      "exampleTranslation": "Ендивій дуже смачний із сиром."
+    },
+    {
+      "id": "aliments-08",
+      "front": "Le navet",
+      "back": "ріпа",
+      "example": "Ajoutez un navet dans la soupe pour donner plus de goût.",
+      "exampleTranslation": "Додайте ріпу в суп, щоб надати йому більше смаку."
+    },
+    {
+      "id": "aliments-09",
+      "front": "L'oignon (m.)",
+      "back": "цибуля",
+      "example": "Je coupe un oignon pour préparer le dîner.",
+      "exampleTranslation": "Я нарізаю цибулю, щоб приготувати вечерю."
+    },
+    {
+      "id": "aliments-10",
+      "front": "Le poireau",
+      "back": "цибуля-порей",
+      "example": "Nous préparons une soupe avec des poireaux et des pommes de terre.",
+      "exampleTranslation": "Ми готуємо суп із цибулею-пореєм і картоплею."
+    },
+    {
+      "id": "aliments-11",
+      "front": "Le radis",
+      "back": "редиска",
+      "example": "Je mange des radis avec du pain et du fromage.",
+      "exampleTranslation": "Я їм редиску з хлібом і сиром."
+    },
+    {
+      "id": "aliments-12",
+      "front": "La farine",
+      "back": "борошно",
+      "example": "Pour faire un gâteau, il faut de la farine.",
+      "exampleTranslation": "Щоб приготувати пиріг, потрібне борошно."
+    },
+    {
+      "id": "aliments-13",
+      "front": "Les lentilles (f.)",
+      "back": "сочевиця",
+      "example": "Les lentilles sont riches en protéines.",
+      "exampleTranslation": "Сочевиця багата на білки."
+    },
+    {
+      "id": "aliments-14",
+      "front": "Les pois chiches (m.)",
+      "back": "нут",
+      "example": "J'aime préparer du houmous avec des pois chiches.",
+      "exampleTranslation": "Я люблю готувати хумус із нуту."
+    },
+    {
+      "id": "aliments-15",
+      "front": "Le riz",
+      "back": "рис",
+      "example": "Nous mangeons du riz avec du poulet et des légumes.",
+      "exampleTranslation": "Ми їмо рис із куркою та овочами."
+    },
+    {
+      "id": "aliments-16",
+      "front": "La semoule",
+      "back": "манна крупа, кус-кус",
+      "example": "Je prépare de la semoule avec des légumes.",
+      "exampleTranslation": "Я готую кус-кус з овочами."
+    },
+    {
+      "id": "aliments-17",
+      "front": "L'amande (f.)",
+      "back": "мигдаль",
+      "example": "Je mange quelques amandes comme collation.",
+      "exampleTranslation": "Я їм кілька мигдалин як перекус."
+    },
+    {
+      "id": "aliments-18",
+      "front": "La banane",
+      "back": "банан",
+      "example": "Je prends une banane quand j'ai faim.",
+      "exampleTranslation": "Я з'їдаю банан, коли голодна."
+    },
+    {
+      "id": "aliments-19",
+      "front": "La framboise",
+      "back": "малина",
+      "example": "J'ajoute des framboises dans mon yaourt.",
+      "exampleTranslation": "Я додаю малину до свого йогурту."
+    },
+    {
+      "id": "aliments-20",
+      "front": "La groseille",
+      "back": "порічка, червона смородина",
+      "example": "La groseille a un goût légèrement acide.",
+      "exampleTranslation": "Порічка має злегка кислий смак."
+    },
+    {
+      "id": "aliments-21",
+      "front": "Le kiwi",
+      "back": "ківі",
+      "example": "Je coupe un kiwi en deux pour le manger.",
+      "exampleTranslation": "Я розрізаю ківі навпіл, щоб його з'їсти."
+    },
+    {
+      "id": "aliments-22",
+      "front": "La mûre",
+      "back": "ожина",
+      "example": "Nous cueillons des mûres dans le jardin.",
+      "exampleTranslation": "Ми збираємо ожину в саду."
+    },
+    {
+      "id": "aliments-23",
+      "front": "La myrtille",
+      "back": "чорниця, лохина",
+      "example": "Elle prépare des muffins aux myrtilles.",
+      "exampleTranslation": "Вона готує мафіни з лохиною."
+    },
+    {
+      "id": "aliments-24",
+      "front": "La poire",
+      "back": "груша",
+      "example": "Cette poire est très sucrée et juteuse.",
+      "exampleTranslation": "Ця груша дуже солодка та соковита."
+    },
+    {
+      "id": "aliments-25",
+      "front": "La prune",
+      "back": "слива",
+      "example": "En été, ma grand-mère prépare une tarte aux prunes.",
+      "exampleTranslation": "Влітку моя бабуся готує пиріг зі сливами."
+    },
+    {
+      "id": "aliments-26",
+      "front": "Les raisins secs (m.)",
+      "back": "родзинки",
+      "example": "J'ajoute des raisins secs dans mon porridge.",
+      "exampleTranslation": "Я додаю родзинки до своєї вівсянки."
+    },
+    {
+      "id": "aliments-27",
+      "front": "Le bœuf",
+      "back": "яловичина",
+      "example": "Il prépare un plat avec du bœuf et des légumes.",
+      "exampleTranslation": "Він готує страву з яловичиною та овочами."
+    },
+    {
+      "id": "aliments-28",
+      "front": "Le mouton",
+      "back": "баранина, вівця",
+      "example": "Dans ce restaurant, on sert du mouton avec des pommes de terre.",
+      "exampleTranslation": "У цьому ресторані подають баранину з картоплею."
+    },
+    {
+      "id": "aliments-29",
+      "front": "Le poulet",
+      "back": "курка",
+      "example": "Je fais cuire le poulet avec des épices.",
+      "exampleTranslation": "Я готую курку зі спеціями."
+    },
+    {
+      "id": "aliments-30",
+      "front": "Le colin",
+      "back": "мерлуза, хек",
+      "example": "Pour le dîner, nous mangeons du colin avec du riz.",
+      "exampleTranslation": "На вечерю ми їмо хек із рисом."
+    },
+    {
+      "id": "aliments-31",
+      "front": "Les crevettes (f.)",
+      "back": "креветки",
+      "example": "J'adore les pâtes aux crevettes.",
+      "exampleTranslation": "Я обожнюю пасту з креветками."
+    },
+    {
+      "id": "aliments-32",
+      "front": "Le saumon",
+      "back": "лосось",
+      "example": "Elle prépare du saumon au four avec du citron.",
+      "exampleTranslation": "Вона готує лосося в духовці з лимоном."
+    },
+    {
+      "id": "aliments-33",
+      "front": "La cannelle",
+      "back": "кориця",
+      "example": "J'ajoute de la cannelle dans mon café.",
+      "exampleTranslation": "Я додаю корицю до своєї кави."
+    },
+    {
+      "id": "aliments-34",
+      "front": "La coriandre",
+      "back": "коріандр, кінза",
+      "example": "La coriandre donne un goût particulier à ce plat.",
+      "exampleTranslation": "Коріандр надає цій страві особливого смаку."
+    },
+    {
+      "id": "aliments-35",
+      "front": "Le cumin",
+      "back": "кмин",
+      "example": "Ajoutez un peu de cumin dans la sauce.",
+      "exampleTranslation": "Додайте трохи кмину в соус."
+    },
+    {
+      "id": "aliments-36",
+      "front": "Le curcuma",
+      "back": "куркума",
+      "example": "Le curcuma donne une belle couleur jaune au riz.",
+      "exampleTranslation": "Куркума надає рису гарного жовтого кольору."
+    },
+    {
+      "id": "aliments-37",
+      "front": "Le gingembre",
+      "back": "імбир",
+      "example": "Je prépare un thé au gingembre quand il fait froid.",
+      "exampleTranslation": "Я готую імбирний чай, коли холодно."
+    },
+    {
+      "id": "aliments-38",
+      "front": "La menthe",
+      "back": "м'ята",
+      "example": "J'ajoute de la menthe fraîche dans ma limonade.",
+      "exampleTranslation": "Я додаю свіжу м'яту до свого лимонаду."
+    },
+    {
+      "id": "aliments-39",
+      "front": "La muscade",
+      "back": "мускатний горіх",
+      "example": "Un peu de muscade donne un bon goût à la purée.",
+      "exampleTranslation": "Трохи мускатного горіха надає пюре приємного смаку."
+    },
+    {
+      "id": "aliments-40",
+      "front": "Le safran",
+      "back": "шафран",
+      "example": "Le safran est une épice très chère.",
+      "exampleTranslation": "Шафран — дуже дорога спеція."
+    },
+    {
+      "id": "aliments-41",
+      "front": "Une barquette de framboises",
+      "back": "лоток малини",
+      "example": "J'achète une barquette de framboises au marché.",
+      "exampleTranslation": "Я купую лоток малини на ринку."
+    },
+    {
+      "id": "aliments-42",
+      "front": "Une botte d'oignons",
+      "back": "пучок цибулі",
+      "example": "Il faut acheter une botte d'oignons pour la salade.",
+      "exampleTranslation": "Потрібно купити пучок цибулі для салату."
+    },
+    {
+      "id": "aliments-43",
+      "front": "Une boule de glace",
+      "back": "кулька морозива",
+      "example": "Je voudrais une boule de glace à la vanille.",
+      "exampleTranslation": "Я хотіла б кульку ванільного морозива."
+    },
+    {
+      "id": "aliments-44",
+      "front": "Un bouquet de menthe",
+      "back": "букет м'яти",
+      "example": "Elle achète un bouquet de menthe pour préparer du thé.",
+      "exampleTranslation": "Вона купує букет м'яти, щоб приготувати чай."
+    },
+    {
+      "id": "aliments-45",
+      "front": "Une feuille de menthe",
+      "back": "листочок м'яти",
+      "example": "Je décore mon dessert avec une feuille de menthe.",
+      "exampleTranslation": "Я прикрашаю свій десерт листочком м'яти."
+    },
+    {
+      "id": "aliments-46",
+      "front": "Une pincée de sel",
+      "back": "дрібка солі",
+      "example": "Ajoutez une pincée de sel dans la pâte.",
+      "exampleTranslation": "Додайте дрібку солі в тісто."
+    },
+    {
+      "id": "aliments-47",
+      "front": "Une tablette de chocolat",
+      "back": "плитка шоколаду",
+      "example": "J'achète une tablette de chocolat noir pour le dessert.",
+      "exampleTranslation": "Я купую плитку чорного шоколаду для десерту."
+    },
+    {
+      "id": "aliments-48",
+      "front": "Ajouter",
+      "back": "додавати",
+      "example": "N'oubliez pas d'ajouter du sel dans la soupe.",
+      "exampleTranslation": "Не забудьте додати сіль у суп."
+    },
+    {
+      "id": "aliments-49",
+      "front": "Couper (en morceaux)",
+      "back": "різати, нарізати (шматочками)",
+      "example": "Coupez les légumes en petits morceaux.",
+      "exampleTranslation": "Наріжте овочі маленькими шматочками."
+    },
+    {
+      "id": "aliments-50",
+      "front": "(Faire) cuire",
+      "back": "готувати, варити, смажити",
+      "example": "Je fais cuire les pommes de terre pendant vingt minutes.",
+      "exampleTranslation": "Я варю картоплю протягом двадцяти хвилин."
+    },
+    {
+      "id": "aliments-51",
+      "front": "Laver",
+      "back": "мити",
+      "example": "Il faut laver les fruits avant de les manger.",
+      "exampleTranslation": "Потрібно помити фрукти перед тим, як їх їсти."
+    },
+    {
+      "id": "aliments-52",
+      "front": "Mélanger",
+      "back": "змішувати",
+      "example": "Mélangez les œufs avec le lait et la farine.",
+      "exampleTranslation": "Змішайте яйця з молоком і борошном."
+    },
+    {
+      "id": "aliments-53",
+      "front": "Mettre au four / enfourner",
+      "back": "ставити в духовку",
+      "example": "Nous allons mettre le gâteau au four.",
+      "exampleTranslation": "Ми поставимо пиріг у духовку."
+    },
+    {
+      "id": "aliments-54",
+      "front": "Préchauffer le four",
+      "back": "розігрівати духовку",
+      "example": "Il faut préchauffer le four à 180 degrés.",
+      "exampleTranslation": "Потрібно розігріти духовку до 180 градусів."
+    },
+    {
+      "id": "aliments-55",
+      "front": "Préparer",
+      "back": "готувати, підготовлювати",
+      "example": "Je prépare une salade pour le dîner.",
+      "exampleTranslation": "Я готую салат на вечерю."
+    },
+    {
+      "id": "aliments-56",
+      "front": "Laisser refroidir",
+      "back": "залишати охолоджуватися",
+      "example": "Laissez refroidir le gâteau avant de le couper.",
+      "exampleTranslation": "Залиште пиріг охолонути перед тим, як його нарізати."
+    },
+    {
+      "id": "aliments-57",
+      "front": "Servir",
+      "back": "подавати",
+      "example": "Nous allons servir le dîner à huit heures.",
+      "exampleTranslation": "Ми подамо вечерю о восьмій годині."
+    },
+    {
+      "id": "aliments-58",
+      "front": "Sortir du four",
+      "back": "діставати з духовки",
+      "example": "Sortez le gâteau du four après trente minutes.",
+      "exampleTranslation": "Дістаньте пиріг із духовки через тридцять хвилин."
+    },
+    {
+      "id": "aliments-59",
+      "front": "Verser",
+      "back": "наливати, виливати",
+      "example": "Versez le lait dans un grand bol.",
+      "exampleTranslation": "Налийте молоко у велику миску."
+    }
+  ]
+}
