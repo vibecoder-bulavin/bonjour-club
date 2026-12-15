@@ -1,0 +1,380 @@
+{
+  "id": "la-langue-la-francophonie-et-lailleurs",
+  "title": "La langue, la francophonie et l'ailleurs",
+  "level": "B1",
+  "description": "La diversité linguistique, la francophonie et les expressions du monde francophone.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "La diversité linguistique",
+      "back": "мовне розмаїття",
+      "example": "La diversité linguistique est une richesse culturelle.",
+      "exampleTranslation": "Мовне розмаїття є культурним багатством."
+    },
+    {
+      "id": "word-02",
+      "front": "La langue étrangère",
+      "back": "іноземна мова",
+      "example": "J'apprends une langue étrangère pour voyager.",
+      "exampleTranslation": "Я вивчаю іноземну мову, щоб подорожувати."
+    },
+    {
+      "id": "word-03",
+      "front": "La langue locale / régionale",
+      "back": "місцева / регіональна мова",
+      "example": "Dans cette région, les habitants parlent une langue locale.",
+      "exampleTranslation": "У цьому регіоні мешканці розмовляють місцевою мовою."
+    },
+    {
+      "id": "word-04",
+      "front": "La langue maternelle",
+      "back": "рідна мова",
+      "example": "L'ukrainien est ma langue maternelle.",
+      "exampleTranslation": "Українська — моя рідна мова."
+    },
+    {
+      "id": "word-05",
+      "front": "La langue officielle",
+      "back": "офіційна мова",
+      "example": "Le français est une langue officielle en Belgique.",
+      "exampleTranslation": "Французька є офіційною мовою в Бельгії."
+    },
+    {
+      "id": "word-06",
+      "front": "La langue seconde",
+      "back": "друга мова",
+      "example": "Pour beaucoup d'habitants, le français est une langue seconde.",
+      "exampleTranslation": "Для багатьох мешканців французька є другою мовою."
+    },
+    {
+      "id": "word-07",
+      "front": "Le locuteur, la locutrice",
+      "back": "мовець, носій / носійка мови",
+      "example": "Cette application permet de communiquer avec des locuteurs natifs.",
+      "exampleTranslation": "Цей застосунок дозволяє спілкуватися з носіями мови."
+    },
+    {
+      "id": "word-08",
+      "front": "Faire un effort linguistique",
+      "back": "докладати мовних зусиль",
+      "example": "Pour progresser, il faut faire un effort linguistique chaque jour.",
+      "exampleTranslation": "Щоб прогресувати, потрібно щодня докладати зусиль у вивченні мови."
+    },
+    {
+      "id": "word-09",
+      "front": "Glaner les connaissances nécessaires",
+      "back": "здобувати необхідні знання",
+      "example": "Elle lit beaucoup pour glaner les connaissances nécessaires à son travail.",
+      "exampleTranslation": "Вона багато читає, щоб здобути знання, необхідні для роботи."
+    },
+    {
+      "id": "word-10",
+      "front": "Un investissement utile",
+      "back": "корисна інвестиція",
+      "example": "Apprendre une langue étrangère est un investissement utile pour l'avenir.",
+      "exampleTranslation": "Вивчення іноземної мови — це корисна інвестиція в майбутнє."
+    },
+    {
+      "id": "word-11",
+      "front": "Lu, parlé et écrit",
+      "back": "читання, усне мовлення та письмо",
+      "example": "Ce cours permet de travailler le français lu, parlé et écrit.",
+      "exampleTranslation": "Цей курс дозволяє працювати над читанням, усним мовленням і письмом французькою."
+    },
+    {
+      "id": "word-12",
+      "front": "Progresser (rapidement)",
+      "back": "прогресувати, швидко вдосконалюватися",
+      "example": "Grâce à la pratique quotidienne, elle progresse rapidement en français.",
+      "exampleTranslation": "Завдяки щоденній практиці вона швидко прогресує у французькій."
+    },
+    {
+      "id": "word-13",
+      "front": "Se débrouiller au quotidien",
+      "back": "давати собі раду в повсякденному житті",
+      "example": "Après six mois en France, il arrive à se débrouiller au quotidien.",
+      "exampleTranslation": "Після шести місяців у Франції він уже може давати собі раду в повсякденному житті."
+    },
+    {
+      "id": "word-14",
+      "front": "La spontanéité",
+      "back": "спонтанність, невимушеність",
+      "example": "La spontanéité est importante pour parler une langue naturellement.",
+      "exampleTranslation": "Спонтанність важлива для природного спілкування мовою."
+    },
+    {
+      "id": "word-15",
+      "front": "La traduction assistée par ordinateur",
+      "back": "автоматизований переклад за допомогою комп'ютера",
+      "example": "La traduction assistée par ordinateur facilite le travail des traducteurs.",
+      "exampleTranslation": "Автоматизований переклад полегшує роботу перекладачів."
+    },
+    {
+      "id": "word-16",
+      "front": "Avoir un sens identique",
+      "back": "мати однакове значення",
+      "example": "Ces deux mots ont un sens identique dans cette phrase.",
+      "exampleTranslation": "Ці два слова мають однакове значення в цьому реченні."
+    },
+    {
+      "id": "word-17",
+      "front": "Avoir un sens différent",
+      "back": "мати інше значення",
+      "example": "Ces expressions ont un sens différent selon le contexte.",
+      "exampleTranslation": "Ці вирази мають різне значення залежно від контексту."
+    },
+    {
+      "id": "word-18",
+      "front": "Un emprunt",
+      "back": "запозичення (слово з іншої мови)",
+      "example": "Le mot « week-end » est un emprunt à l'anglais.",
+      "exampleTranslation": "Слово «week-end» є запозиченням з англійської."
+    },
+    {
+      "id": "word-19",
+      "front": "Une équivalence",
+      "back": "відповідник, еквівалент",
+      "example": "Il est parfois difficile de trouver une équivalence exacte dans une autre langue.",
+      "exampleTranslation": "Іноді важко знайти точний відповідник в іншій мові."
+    },
+    {
+      "id": "word-20",
+      "front": "Une expression typique / idiomatique",
+      "back": "типова / ідіоматична фраза",
+      "example": "« Avoir le cœur sur la main » est une expression idiomatique française.",
+      "exampleTranslation": "«Мати серце на долоні» — це французький ідіоматичний вислів."
+    },
+    {
+      "id": "word-21",
+      "front": "Un faux ami",
+      "back": "хибний друг перекладача (слово, схоже за формою, але інше за значенням)",
+      "example": "Le mot français « actuellement » est un faux ami pour les Ukrainiens.",
+      "exampleTranslation": "Французьке слово «actuellement» є хибним другом для українців."
+    },
+    {
+      "id": "word-22",
+      "front": "Une langue imagée",
+      "back": "образна мова",
+      "example": "Le français est parfois une langue très imagée.",
+      "exampleTranslation": "Французька іноді є дуже образною мовою."
+    },
+    {
+      "id": "word-23",
+      "front": "Un mot-valise",
+      "back": "слово-портманто, складене з частин інших слів",
+      "example": "Le mot « courriel » est un mot-valise formé à partir de « courrier » et « électronique ».",
+      "exampleTranslation": "Слово «courriel» є складеним словом, утвореним від «courrier» та «électronique»."
+    },
+    {
+      "id": "word-24",
+      "front": "La richesse de la langue",
+      "back": "багатство мови",
+      "example": "La richesse de la langue française se manifeste dans son vocabulaire.",
+      "exampleTranslation": "Багатство французької мови проявляється в її лексиці."
+    },
+    {
+      "id": "word-25",
+      "front": "La communauté francophone",
+      "back": "франкомовна спільнота",
+      "example": "La communauté francophone est présente sur plusieurs continents.",
+      "exampleTranslation": "Франкомовна спільнота представлена на кількох континентах."
+    },
+    {
+      "id": "word-26",
+      "front": "Le Dictionnaire des francophones (DDF)",
+      "back": "Словник франкофонів",
+      "example": "Le Dictionnaire des francophones présente des mots utilisés dans différents pays francophones.",
+      "exampleTranslation": "Словник франкофонів представляє слова, які використовуються в різних франкомовних країнах."
+    },
+    {
+      "id": "word-27",
+      "front": "La francophonie",
+      "back": "франкофонія, франкомовний світ",
+      "example": "La francophonie rassemble des personnes qui parlent français dans le monde entier.",
+      "exampleTranslation": "Франкофонія об'єднує людей, які розмовляють французькою в усьому світі."
+    },
+    {
+      "id": "word-28",
+      "front": "L'Organisation internationale de la Francophonie (OIF)",
+      "back": "Міжнародна організація Франкофонії",
+      "example": "L'Organisation internationale de la Francophonie soutient la coopération entre ses membres.",
+      "exampleTranslation": "Міжнародна організація Франкофонії підтримує співпрацю між своїми членами."
+    },
+    {
+      "id": "word-29",
+      "front": "Le pays membre",
+      "back": "країна-член",
+      "example": "La Suisse est un pays membre de l'Organisation internationale de la Francophonie.",
+      "exampleTranslation": "Швейцарія є країною-членом Міжнародної організації Франкофонії."
+    },
+    {
+      "id": "word-30",
+      "front": "Promouvoir la langue française",
+      "back": "популяризувати французьку мову",
+      "example": "Cette association organise des événements pour promouvoir la langue française.",
+      "exampleTranslation": "Ця організація проводить заходи для популяризації французької мови."
+    },
+    {
+      "id": "word-31",
+      "front": "Aller à guindaille (Belgique)",
+      "back": "ходити на студентські вечірки",
+      "example": "Les étudiants aiment aller à guindaille après les examens.",
+      "exampleTranslation": "Студенти люблять ходити на вечірки після іспитів."
+    },
+    {
+      "id": "word-32",
+      "front": "Faire son nez (Belgique)",
+      "back": "зазнаватися, поводитися зарозуміло",
+      "example": "Depuis qu'il est célèbre, il fait un peu son nez.",
+      "exampleTranslation": "Відтоді як він став відомим, він трохи зазнається."
+    },
+    {
+      "id": "word-33",
+      "front": "Avoir deux bouches (Côte d'Ivoire)",
+      "back": "брехати, говорити неправду",
+      "example": "Il ne faut pas avoir deux bouches avec ses amis.",
+      "exampleTranslation": "Не потрібно брехати своїм друзям."
+    },
+    {
+      "id": "word-34",
+      "front": "Avoir la bouche sucrée (Côte d'Ivoire)",
+      "back": "бути красномовним, говорити приємні слова",
+      "example": "Il a la bouche sucrée et sait toujours faire des compliments.",
+      "exampleTranslation": "Він уміє красиво говорити й завжди знаходить компліменти."
+    },
+    {
+      "id": "word-35",
+      "front": "Poser sa candidature (Côte d'Ivoire)",
+      "back": "подавати кандидатуру, претендувати на посаду",
+      "example": "Elle va poser sa candidature pour ce poste.",
+      "exampleTranslation": "Вона збирається подати кандидатуру на цю посаду."
+    },
+    {
+      "id": "word-36",
+      "front": "S'ambiancer (Côte d'Ivoire)",
+      "back": "веселитися, запалювати, розважатися",
+      "example": "Tout le monde s'ambiance pendant cette fête.",
+      "exampleTranslation": "Усі веселяться під час цієї вечірки."
+    },
+    {
+      "id": "word-37",
+      "front": "Le clavardage (Québec)",
+      "back": "онлайн-спілкування в чаті",
+      "example": "Le clavardage permet de discuter avec des personnes à distance.",
+      "exampleTranslation": "Онлайн-чат дозволяє спілкуватися з людьми на відстані."
+    },
+    {
+      "id": "word-38",
+      "front": "Divulgâcher (Québec)",
+      "back": "розкривати сюжет, спойлерити",
+      "example": "Ne divulgâche pas la fin de cette série !",
+      "exampleTranslation": "Не спойлери кінцівку цього серіалу!"
+    },
+    {
+      "id": "word-39",
+      "front": "L'égoportrait (m.) (Québec)",
+      "back": "селфі, автопортрет",
+      "example": "Elle a pris un égoportrait devant le musée.",
+      "exampleTranslation": "Вона зробила селфі перед музеєм."
+    },
+    {
+      "id": "word-40",
+      "front": "Le magasinage (Québec)",
+      "back": "шопінг, похід по магазинах",
+      "example": "Nous allons faire du magasinage ce samedi.",
+      "exampleTranslation": "Цієї суботи ми підемо на шопінг."
+    },
+    {
+      "id": "word-41",
+      "front": "Placoter (Québec)",
+      "back": "базікати, теревенити",
+      "example": "Elles aiment placoter pendant leur pause déjeuner.",
+      "exampleTranslation": "Вони люблять теревенити під час обідньої перерви."
+    },
+    {
+      "id": "word-42",
+      "front": "Le pourriel (Québec)",
+      "back": "спам, небажана електронна пошта",
+      "example": "J'ai reçu beaucoup de pourriels dans ma boîte mail.",
+      "exampleTranslation": "Я отримала багато спаму на свою електронну пошту."
+    },
+    {
+      "id": "word-43",
+      "front": "Le changement (de vie)",
+      "back": "зміна (у житті)",
+      "example": "Déménager à l'étranger représente un grand changement de vie.",
+      "exampleTranslation": "Переїзд за кордон є великою зміною в житті."
+    },
+    {
+      "id": "word-44",
+      "front": "Le décalage horaire",
+      "back": "різниця в часі, джетлаг",
+      "example": "À cause du décalage horaire, je me réveille très tôt.",
+      "exampleTranslation": "Через різницю в часі я прокидаюся дуже рано."
+    },
+    {
+      "id": "word-45",
+      "front": "Déménager",
+      "back": "переїжджати",
+      "example": "Nous allons déménager dans un autre pays le mois prochain.",
+      "exampleTranslation": "Наступного місяця ми переїжджаємо в іншу країну."
+    },
+    {
+      "id": "word-46",
+      "front": "Être chamboulé(e) (fam.)",
+      "back": "бути емоційно приголомшеним, розгубленим",
+      "example": "Après son arrivée dans un nouveau pays, elle était complètement chamboulée.",
+      "exampleTranslation": "Після приїзду в нову країну вона була повністю розгублена."
+    },
+    {
+      "id": "word-47",
+      "front": "Être originaire de",
+      "back": "бути родом із",
+      "example": "Mon amie est originaire de Belgique, mais elle habite en France.",
+      "exampleTranslation": "Моя подруга родом із Бельгії, але живе у Франції."
+    },
+    {
+      "id": "word-48",
+      "front": "Laisser sa famille (derrière soi)",
+      "back": "залишати свою сім'ю (позаду)",
+      "example": "Il est difficile de laisser sa famille derrière soi quand on part vivre à l'étranger.",
+      "exampleTranslation": "Важко залишати свою сім'ю, коли їдеш жити за кордон."
+    },
+    {
+      "id": "word-49",
+      "front": "Redémarrer une nouvelle vie",
+      "back": "починати життя заново",
+      "example": "Elle a décidé de redémarrer une nouvelle vie au Canada.",
+      "exampleTranslation": "Вона вирішила почати життя заново в Канаді."
+    },
+    {
+      "id": "word-50",
+      "front": "Refaire son cercle d'amis",
+      "back": "заново формувати коло друзів",
+      "example": "Après son déménagement, il doit refaire son cercle d'amis.",
+      "exampleTranslation": "Після переїзду йому потрібно заново сформувати коло друзів."
+    },
+    {
+      "id": "word-51",
+      "front": "S'expatrier",
+      "back": "емігрувати, переїжджати жити за кордон",
+      "example": "De nombreux jeunes choisissent de s'expatrier pour travailler.",
+      "exampleTranslation": "Багато молодих людей вирішують переїхати за кордон заради роботи."
+    },
+    {
+      "id": "word-52",
+      "front": "S'imprégner de la culture",
+      "back": "перейматися культурою, глибоко занурюватися в культуру",
+      "example": "Pour apprendre une langue, il est important de s'imprégner de la culture du pays.",
+      "exampleTranslation": "Щоб вивчити мову, важливо зануритися в культуру країни."
+    },
+    {
+      "id": "word-53",
+      "front": "Les spécificités d'un territoire",
+      "back": "особливості певної території, регіону",
+      "example": "Chaque pays possède ses propres spécificités culturelles et linguistiques.",
+      "exampleTranslation": "Кожна країна має власні культурні та мовні особливості."
+    }
+  ]
+}
