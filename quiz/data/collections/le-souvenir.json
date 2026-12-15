@@ -1,0 +1,240 @@
+{
+  "id": "le-souvenir",
+  "title": "Le souvenir",
+  "level": "A2",
+  "description": "Les souvenirs, l’enfance et les cinq sens",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "souvenir-01",
+      "front": "L’album photos (m.)",
+      "back": "фотоальбом",
+      "example": "Je regarde mon album photos avec ma grand-mère.",
+      "exampleTranslation": "Я переглядаю свій фотоальбом із бабусею."
+    },
+    {
+      "id": "souvenir-02",
+      "front": "Oublier",
+      "back": "забувати",
+      "example": "J'oublie souvent les dates importantes.",
+      "exampleTranslation": "Я часто забуваю важливі дати."
+    },
+    {
+      "id": "souvenir-03",
+      "front": "Raconter un souvenir",
+      "back": "розповідати спогад",
+      "example": "Mon père aime raconter ses souvenirs d'enfance.",
+      "exampleTranslation": "Мій батько любить розповідати спогади зі свого дитинства."
+    },
+    {
+      "id": "souvenir-04",
+      "front": "Replonger dans son enfance",
+      "back": "знову поринути у своє дитинство",
+      "example": "Cette chanson me fait replonger dans mon enfance.",
+      "exampleTranslation": "Ця пісня знову занурює мене в моє дитинство."
+    },
+    {
+      "id": "souvenir-05",
+      "front": "Se rappeler",
+      "back": "пам'ятати, згадувати",
+      "example": "Je me rappelle notre première rencontre.",
+      "exampleTranslation": "Я пам'ятаю нашу першу зустріч."
+    },
+    {
+      "id": "souvenir-06",
+      "front": "Se souvenir",
+      "back": "пам'ятати, згадувати",
+      "example": "Je me souviens de mes premières vacances à Paris.",
+      "exampleTranslation": "Я пам'ятаю свою першу відпустку в Парижі."
+    },
+    {
+      "id": "souvenir-07",
+      "front": "D'adolescence",
+      "back": "підліткового віку",
+      "example": "J'ai beaucoup de souvenirs d'adolescence avec mes amis.",
+      "exampleTranslation": "У мене багато спогадів із підліткового віку, пов'язаних із друзями."
+    },
+    {
+      "id": "souvenir-08",
+      "front": "D'école",
+      "back": "зі школи, шкільний",
+      "example": "J'ai gardé de bons souvenirs d'école.",
+      "exampleTranslation": "У мене залишилися хороші спогади зі школи."
+    },
+    {
+      "id": "souvenir-09",
+      "front": "D'enfance",
+      "back": "дитинства",
+      "example": "Ma grand-mère me raconte souvent des histoires d'enfance.",
+      "exampleTranslation": "Моя бабуся часто розповідає мені історії з дитинства."
+    },
+    {
+      "id": "souvenir-10",
+      "front": "De famille",
+      "back": "сімейний, родинний",
+      "example": "Nous avons beaucoup de photos de famille.",
+      "exampleTranslation": "У нас багато сімейних фотографій."
+    },
+    {
+      "id": "souvenir-11",
+      "front": "De jeunesse",
+      "back": "юності",
+      "example": "Mon grand-père raconte souvent ses souvenirs de jeunesse.",
+      "exampleTranslation": "Мій дідусь часто розповідає спогади зі своєї юності."
+    },
+    {
+      "id": "souvenir-12",
+      "front": "De vacances",
+      "back": "канікул, відпустки",
+      "example": "J'ai de beaux souvenirs de vacances en Italie.",
+      "exampleTranslation": "У мене гарні спогади про відпустку в Італії."
+    },
+    {
+      "id": "souvenir-13",
+      "front": "Agréable",
+      "back": "приємний",
+      "example": "C'est un souvenir très agréable pour moi.",
+      "exampleTranslation": "Для мене це дуже приємний спогад."
+    },
+    {
+      "id": "souvenir-14",
+      "front": "Bon",
+      "back": "хороший",
+      "example": "J'ai un bon souvenir de mon premier voyage.",
+      "exampleTranslation": "У мене залишився хороший спогад про мою першу подорож."
+    },
+    {
+      "id": "souvenir-15",
+      "front": "Difficile",
+      "back": "важкий, складний",
+      "example": "C'était une période difficile de ma vie.",
+      "exampleTranslation": "Це був складний період мого життя."
+    },
+    {
+      "id": "souvenir-16",
+      "front": "Heureux",
+      "back": "щасливий",
+      "example": "C'est un souvenir heureux de mon enfance.",
+      "exampleTranslation": "Це щасливий спогад із мого дитинства."
+    },
+    {
+      "id": "souvenir-17",
+      "front": "Inoubliable",
+      "back": "незабутній",
+      "example": "Notre voyage à Paris était inoubliable.",
+      "exampleTranslation": "Наша подорож до Парижа була незабутньою."
+    },
+    {
+      "id": "souvenir-18",
+      "front": "Joyeux",
+      "back": "радісний, веселий",
+      "example": "C'était un moment joyeux passé en famille.",
+      "exampleTranslation": "Це був радісний момент, проведений із родиною."
+    },
+    {
+      "id": "souvenir-19",
+      "front": "Mauvais",
+      "back": "поганий",
+      "example": "J'ai un mauvais souvenir de cette école.",
+      "exampleTranslation": "У мене залишився поганий спогад про цю школу."
+    },
+    {
+      "id": "souvenir-20",
+      "front": "Triste",
+      "back": "сумний",
+      "example": "La fin de ce film me laisse un souvenir triste.",
+      "exampleTranslation": "Кінець цього фільму залишає в мене сумний спогад."
+    },
+    {
+      "id": "souvenir-21",
+      "front": "Le bruit",
+      "back": "шум, звук",
+      "example": "Le bruit des voitures me dérange quand je dors.",
+      "exampleTranslation": "Шум автомобілів заважає мені спати."
+    },
+    {
+      "id": "souvenir-22",
+      "front": "Le chant des oiseaux",
+      "back": "спів птахів",
+      "example": "J'aime écouter le chant des oiseaux le matin.",
+      "exampleTranslation": "Я люблю слухати спів птахів вранці."
+    },
+    {
+      "id": "souvenir-23",
+      "front": "Le goût",
+      "back": "смак",
+      "example": "Le goût de ce gâteau me rappelle mon enfance.",
+      "exampleTranslation": "Смак цього торта нагадує мені моє дитинство."
+    },
+    {
+      "id": "souvenir-24",
+      "front": "Goûter",
+      "back": "куштувати, пробувати на смак",
+      "example": "Je voudrais goûter ce plat traditionnel.",
+      "exampleTranslation": "Я хотіла б скуштувати цю традиційну страву."
+    },
+    {
+      "id": "souvenir-25",
+      "front": "L'odeur (f.)",
+      "back": "запах",
+      "example": "J'aime l'odeur du café le matin.",
+      "exampleTranslation": "Я люблю запах кави вранці."
+    },
+    {
+      "id": "souvenir-26",
+      "front": "Le parfum",
+      "back": "парфум, аромат",
+      "example": "Ce parfum me rappelle ma mère.",
+      "exampleTranslation": "Цей аромат нагадує мені мою маму."
+    },
+    {
+      "id": "souvenir-27",
+      "front": "Regarder",
+      "back": "дивитися, розглядати",
+      "example": "Nous aimons regarder les vieilles photos de famille.",
+      "exampleTranslation": "Ми любимо розглядати старі сімейні фотографії."
+    },
+    {
+      "id": "souvenir-28",
+      "front": "La saveur",
+      "back": "смак, присмак",
+      "example": "La saveur de ce plat est très originale.",
+      "exampleTranslation": "Смак цієї страви дуже незвичайний."
+    },
+    {
+      "id": "souvenir-29",
+      "front": "Sentir bon",
+      "back": "приємно пахнути",
+      "example": "Ces fleurs sentent très bon.",
+      "exampleTranslation": "Ці квіти дуже приємно пахнуть."
+    },
+    {
+      "id": "souvenir-30",
+      "front": "Sentir mauvais",
+      "back": "погано пахнути",
+      "example": "Mes chaussures sentent mauvais après le sport.",
+      "exampleTranslation": "Моє взуття погано пахне після занять спортом."
+    },
+    {
+      "id": "souvenir-31",
+      "front": "Tenir la main",
+      "back": "тримати за руку",
+      "example": "Il aime tenir la main de sa femme quand ils marchent.",
+      "exampleTranslation": "Він любить тримати дружину за руку, коли вони гуляють."
+    },
+    {
+      "id": "souvenir-32",
+      "front": "Voir",
+      "back": "бачити",
+      "example": "Je peux voir la mer depuis ma fenêtre.",
+      "exampleTranslation": "Я можу бачити море зі свого вікна."
+    },
+    {
+      "id": "souvenir-33",
+      "front": "La vue",
+      "back": "зір, краєвид",
+      "example": "La vue depuis cette montagne est magnifique.",
+      "exampleTranslation": "Краєвид із цієї гори неймовірний."
+    }
+  ]
+}
