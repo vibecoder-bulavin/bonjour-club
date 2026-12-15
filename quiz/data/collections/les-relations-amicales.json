@@ -1,0 +1,345 @@
+{
+  "id": "les-relations-amicales",
+  "title": "Les relations amicales",
+  "level": "B1",
+  "description": "Les liens d'amitié, les émotions et le soutien entre amis",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "relations-amicales-01",
+      "front": "L'ami(e)",
+      "back": "друг, подруга",
+      "example": "Mon amie est toujours là quand j'ai besoin d'aide.",
+      "exampleTranslation": "Моя подруга завжди поруч, коли мені потрібна допомога."
+    },
+    {
+      "id": "relations-amicales-02",
+      "front": "La bande de potes",
+      "back": "компанія друзів",
+      "example": "Je passe souvent mes week-ends avec ma bande de potes.",
+      "exampleTranslation": "Я часто проводжу вихідні зі своєю компанією друзів."
+    },
+    {
+      "id": "relations-amicales-03",
+      "front": "Le compagnon, la compagne",
+      "back": "товариш, супутник; близька людина",
+      "example": "Elle est venue à la fête avec son compagnon.",
+      "exampleTranslation": "Вона прийшла на вечірку зі своїм супутником."
+    },
+    {
+      "id": "relations-amicales-04",
+      "front": "L'entourage (m.)",
+      "back": "оточення, близькі люди",
+      "example": "Mon entourage me soutient dans les moments difficiles.",
+      "exampleTranslation": "Моє оточення підтримує мене у складні моменти."
+    },
+    {
+      "id": "relations-amicales-05",
+      "front": "Le/la meilleur(e) ami(e)",
+      "back": "найкращий друг / найкраща подруга",
+      "example": "Ma meilleure amie connaît tous mes secrets.",
+      "exampleTranslation": "Моя найкраща подруга знає всі мої секрети."
+    },
+    {
+      "id": "relations-amicales-06",
+      "front": "Le/la pote",
+      "back": "приятель, подруга (розмовне)",
+      "example": "Je vais au cinéma avec mes potes ce soir.",
+      "exampleTranslation": "Сьогодні ввечері я йду в кіно з приятелями."
+    },
+    {
+      "id": "relations-amicales-07",
+      "front": "Le/la proche",
+      "back": "близька людина",
+      "example": "Il est important de passer du temps avec ses proches.",
+      "exampleTranslation": "Важливо проводити час із близькими людьми."
+    },
+    {
+      "id": "relations-amicales-08",
+      "front": "Amical(e)",
+      "back": "дружній",
+      "example": "Nous avons une relation très amicale avec nos voisins.",
+      "exampleTranslation": "У нас дуже дружні стосунки із сусідами."
+    },
+    {
+      "id": "relations-amicales-09",
+      "front": "L'attraction pour quelqu'un (f.)",
+      "back": "потяг до когось",
+      "example": "Elle ressent une forte attraction pour son collègue.",
+      "exampleTranslation": "Вона відчуває сильний потяг до свого колеги."
+    },
+    {
+      "id": "relations-amicales-10",
+      "front": "Le chagrin",
+      "back": "смуток, душевний біль",
+      "example": "Après leur séparation, il a ressenti beaucoup de chagrin.",
+      "exampleTranslation": "Після їхнього розставання він відчував сильний душевний біль."
+    },
+    {
+      "id": "relations-amicales-11",
+      "front": "L'espoir (m.)",
+      "back": "надія",
+      "example": "Il garde l'espoir de retrouver son ami.",
+      "exampleTranslation": "Він зберігає надію знову зустріти свого друга."
+    },
+    {
+      "id": "relations-amicales-12",
+      "front": "Être intégré(e) (dans un groupe)",
+      "back": "бути прийнятим / інтегрованим у групу",
+      "example": "Elle se sent bien intégrée dans sa nouvelle classe.",
+      "exampleTranslation": "Вона почувається комфортно в новому класі, де її прийняли."
+    },
+    {
+      "id": "relations-amicales-13",
+      "front": "Être isolé(e)",
+      "back": "бути ізольованим, відокремленим",
+      "example": "Il est souvent isolé et ne parle pas beaucoup avec les autres.",
+      "exampleTranslation": "Він часто ізольований і мало спілкується з іншими."
+    },
+    {
+      "id": "relations-amicales-14",
+      "front": "Être mis(e) de côté",
+      "back": "бути відсунутим на другий план, залишатися осторонь",
+      "example": "Elle se sent mise de côté quand ses amis sortent sans elle.",
+      "exampleTranslation": "Вона почувається непотрібною, коли друзі гуляють без неї."
+    },
+    {
+      "id": "relations-amicales-15",
+      "front": "Être moqué(e)",
+      "back": "бути об'єктом насмішок",
+      "example": "Il était souvent moqué à l'école à cause de ses lunettes.",
+      "exampleTranslation": "У школі з нього часто насміхалися через окуляри."
+    },
+    {
+      "id": "relations-amicales-16",
+      "front": "L'isolement (m.)",
+      "back": "ізоляція, самотність",
+      "example": "L'isolement peut être difficile à vivre.",
+      "exampleTranslation": "Ізоляцію може бути важко переживати."
+    },
+    {
+      "id": "relations-amicales-17",
+      "front": "La joie",
+      "back": "радість",
+      "example": "Retrouver mes amis après les vacances me donne beaucoup de joie.",
+      "exampleTranslation": "Зустріч із друзями після канікул приносить мені багато радості."
+    },
+    {
+      "id": "relations-amicales-18",
+      "front": "La peine",
+      "back": "смуток, душевний біль",
+      "example": "Elle a beaucoup de peine après cette dispute.",
+      "exampleTranslation": "Вона дуже засмучена після цієї сварки."
+    },
+    {
+      "id": "relations-amicales-19",
+      "front": "Se moquer de quelqu'un",
+      "back": "насміхатися з когось",
+      "example": "Il ne faut pas se moquer des autres à cause de leurs différences.",
+      "exampleTranslation": "Не можна насміхатися з інших через їхні відмінності."
+    },
+    {
+      "id": "relations-amicales-20",
+      "front": "Se sentir seul(e)",
+      "back": "почуватися самотнім / самотньою",
+      "example": "Parfois, je me sens seule même quand je suis avec des gens.",
+      "exampleTranslation": "Іноді я почуваюся самотньою, навіть коли перебуваю серед людей."
+    },
+    {
+      "id": "relations-amicales-21",
+      "front": "Le souci",
+      "back": "турбота, хвилювання, проблема",
+      "example": "Si tu as un souci, tu peux toujours m'appeler.",
+      "exampleTranslation": "Якщо в тебе є проблема, ти завжди можеш мені зателефонувати."
+    },
+    {
+      "id": "relations-amicales-22",
+      "front": "Tendre",
+      "back": "ніжний, лагідний",
+      "example": "C'est une personne très tendre avec ses amis.",
+      "exampleTranslation": "Це дуже ніжна людина зі своїми друзями."
+    },
+    {
+      "id": "relations-amicales-23",
+      "front": "Avoir besoin de quelqu'un",
+      "back": "потребувати когось",
+      "example": "Elle a besoin de ses amis pendant cette période difficile.",
+      "exampleTranslation": "У цей складний період вона потребує своїх друзів."
+    },
+    {
+      "id": "relations-amicales-24",
+      "front": "L'écoute (f.)",
+      "back": "уважне слухання, вміння вислухати",
+      "example": "L'écoute est essentielle dans une relation amicale.",
+      "exampleTranslation": "Уміння вислухати є надзвичайно важливим у дружніх стосунках."
+    },
+    {
+      "id": "relations-amicales-25",
+      "front": "L'empathie (f.)",
+      "back": "емпатія, співпереживання",
+      "example": "L'empathie permet de mieux comprendre les sentiments des autres.",
+      "exampleTranslation": "Емпатія дозволяє краще розуміти почуття інших."
+    },
+    {
+      "id": "relations-amicales-26",
+      "front": "Épauler quelqu'un",
+      "back": "підтримувати когось, бути опорою",
+      "example": "Je serai toujours là pour t'épauler dans les moments difficiles.",
+      "exampleTranslation": "Я завжди буду поруч, щоб підтримати тебе у складні моменти."
+    },
+    {
+      "id": "relations-amicales-27",
+      "front": "Ouvrir ses bras",
+      "back": "розкрити обійми, прийняти когось",
+      "example": "Elle ouvre ses bras à son amie qui a besoin de réconfort.",
+      "exampleTranslation": "Вона розкриває обійми подрузі, яка потребує підтримки."
+    },
+    {
+      "id": "relations-amicales-28",
+      "front": "Partager",
+      "back": "ділитися",
+      "example": "Les vrais amis savent partager leurs joies et leurs peines.",
+      "exampleTranslation": "Справжні друзі вміють ділитися своїми радощами та смутком."
+    },
+    {
+      "id": "relations-amicales-29",
+      "front": "Réconforter",
+      "back": "втішати, підтримувати",
+      "example": "J'ai essayé de réconforter mon amie après sa mauvaise nouvelle.",
+      "exampleTranslation": "Я намагалася втішити подругу після поганої новини."
+    },
+    {
+      "id": "relations-amicales-30",
+      "front": "S'occuper de quelqu'un",
+      "back": "піклуватися про когось",
+      "example": "Elle s'occupe de sa grand-mère tous les week-ends.",
+      "exampleTranslation": "Вона піклується про свою бабусю кожних вихідних."
+    },
+    {
+      "id": "relations-amicales-31",
+      "front": "Tendre la main",
+      "back": "простягнути руку допомоги",
+      "example": "Il faut savoir tendre la main aux personnes qui en ont besoin.",
+      "exampleTranslation": "Потрібно вміти простягати руку допомоги тим, хто її потребує."
+    },
+    {
+      "id": "relations-amicales-32",
+      "front": "Briser la glace",
+      "back": "розтопити лід, подолати незручність під час знайомства",
+      "example": "Pour briser la glace, nous avons commencé à raconter des blagues.",
+      "exampleTranslation": "Щоб подолати незручність, ми почали розповідати жарти."
+    },
+    {
+      "id": "relations-amicales-33",
+      "front": "Décrocher son téléphone",
+      "back": "зняти слухавку, відповісти на дзвінок",
+      "example": "Elle décroche son téléphone dès que son amie l'appelle.",
+      "exampleTranslation": "Вона відповідає на дзвінок одразу, щойно їй телефонує подруга."
+    },
+    {
+      "id": "relations-amicales-34",
+      "front": "La différence de caractère",
+      "back": "різниця в характерах",
+      "example": "Malgré leurs différences de caractère, ils sont très bons amis.",
+      "exampleTranslation": "Попри різницю в характерах, вони дуже хороші друзі."
+    },
+    {
+      "id": "relations-amicales-35",
+      "front": "L'engagement (m.)",
+      "back": "відданість, зобов'язання",
+      "example": "L'engagement est important dans une amitié durable.",
+      "exampleTranslation": "Відданість важлива для тривалої дружби."
+    },
+    {
+      "id": "relations-amicales-36",
+      "front": "Être complémentaire",
+      "back": "доповнювати одне одного",
+      "example": "Nous sommes très différents, mais nous sommes complémentaires.",
+      "exampleTranslation": "Ми дуже різні, але доповнюємо одне одного."
+    },
+    {
+      "id": "relations-amicales-37",
+      "front": "Partager le quotidien",
+      "back": "ділити повсякденне життя",
+      "example": "Les amis qui partagent le quotidien se connaissent très bien.",
+      "exampleTranslation": "Друзі, які ділять повсякденне життя, дуже добре знають одне одного."
+    },
+    {
+      "id": "relations-amicales-38",
+      "front": "Partager des bons moments",
+      "back": "ділити приємні моменти, разом переживати радісні миті",
+      "example": "Nous aimons partager de bons moments autour d'un café.",
+      "exampleTranslation": "Ми любимо проводити приємні моменти разом за чашкою кави."
+    },
+    {
+      "id": "relations-amicales-39",
+      "front": "Passer du temps ensemble",
+      "back": "проводити час разом",
+      "example": "Nous essayons de passer du temps ensemble chaque semaine.",
+      "exampleTranslation": "Ми намагаємося проводити час разом щотижня."
+    },
+    {
+      "id": "relations-amicales-40",
+      "front": "Pouffer",
+      "back": "пирскати зі сміху, хихотіти",
+      "example": "Les filles pouffent de rire pendant le cours.",
+      "exampleTranslation": "Дівчата пирскають зі сміху під час уроку."
+    },
+    {
+      "id": "relations-amicales-41",
+      "front": "Le rapprochement",
+      "back": "зближення",
+      "example": "Le voyage a permis un rapprochement entre les deux amies.",
+      "exampleTranslation": "Подорож допомогла двом подругам зблизитися."
+    },
+    {
+      "id": "relations-amicales-42",
+      "front": "Rire des mêmes choses",
+      "back": "сміятися з однакових речей",
+      "example": "Nous sommes de bons amis parce que nous rions des mêmes choses.",
+      "exampleTranslation": "Ми хороші друзі, тому що нас смішать одні й ті самі речі."
+    },
+    {
+      "id": "relations-amicales-43",
+      "front": "Se faire des ami(e)s",
+      "back": "заводити друзів",
+      "example": "Il est parfois difficile de se faire des amis dans une nouvelle ville.",
+      "exampleTranslation": "Іноді важко заводити друзів у новому місті."
+    },
+    {
+      "id": "relations-amicales-44",
+      "front": "Se faire peur",
+      "back": "лякати одне одного",
+      "example": "Pendant le film d'horreur, nous aimons nous faire peur.",
+      "exampleTranslation": "Під час фільму жахів ми любимо лякати одне одного."
+    },
+    {
+      "id": "relations-amicales-45",
+      "front": "Se raconter des histoires",
+      "back": "розповідати одне одному історії",
+      "example": "Quand nous étions enfants, nous aimions nous raconter des histoires.",
+      "exampleTranslation": "Коли ми були дітьми, ми любили розповідати одне одному історії."
+    },
+    {
+      "id": "relations-amicales-46",
+      "front": "Sceller l'amitié",
+      "back": "скріпити дружбу",
+      "example": "Ce voyage a scellé leur amitié pour toujours.",
+      "exampleTranslation": "Ця подорож назавжди скріпила їхню дружбу."
+    },
+    {
+      "id": "relations-amicales-47",
+      "front": "La sincérité",
+      "back": "щирість",
+      "example": "La sincérité est indispensable dans une relation amicale.",
+      "exampleTranslation": "Щирість є необхідною у дружніх стосунках."
+    },
+    {
+      "id": "relations-amicales-48",
+      "front": "Le tabou",
+      "back": "табу, заборонена для обговорення тема",
+      "example": "Dans notre groupe d'amis, aucun sujet n'est tabou.",
+      "exampleTranslation": "У нашій компанії друзів немає заборонених тем для обговорення."
+    }
+  ]
+}
