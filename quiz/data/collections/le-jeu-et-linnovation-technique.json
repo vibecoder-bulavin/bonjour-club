@@ -1,0 +1,338 @@
+{
+  "id": "le-jeu-et-linnovation-technique",
+  "title": "Le jeu et l’innovation technique",
+  "level": "B1",
+  "description": "Le jeu, les nouvelles technologies, la réalité virtuelle, le changement et l’appréciation positive.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’équipe adverse (f.)",
+      "back": "команда суперників",
+      "example": "Notre équipe a gagné contre l'équipe adverse.",
+      "exampleTranslation": "Наша команда перемогла команду суперників."
+    },
+    {
+      "id": "word-02",
+      "front": "L’espace game (m.)",
+      "back": "квест-кімната, ескейп-рум",
+      "example": "Nous avons réservé un espace game pour fêter son anniversaire.",
+      "exampleTranslation": "Ми забронювали квест-кімнату, щоб відсвяткувати його день народження."
+    },
+    {
+      "id": "word-03",
+      "front": "Le jeu de société",
+      "back": "настільна гра",
+      "example": "Nous aimons jouer aux jeux de société en famille.",
+      "exampleTranslation": "Ми любимо грати в настільні ігри всією родиною."
+    },
+    {
+      "id": "word-04",
+      "front": "Le joueur, la joueuse",
+      "back": "гравець, гравчиня",
+      "example": "Ce joueur participe à plusieurs compétitions internationales.",
+      "exampleTranslation": "Цей гравець бере участь у кількох міжнародних змаганнях."
+    },
+    {
+      "id": "word-05",
+      "front": "Ludique",
+      "back": "ігровий, розважальний, навчальний через гру",
+      "example": "Cette activité propose une approche ludique de l'apprentissage.",
+      "exampleTranslation": "Ця діяльність пропонує ігровий підхід до навчання."
+    },
+    {
+      "id": "word-06",
+      "front": "Le point",
+      "back": "бал, очко",
+      "example": "Notre équipe a marqué trois points pendant le match.",
+      "exampleTranslation": "Наша команда набрала три очки під час матчу."
+    },
+    {
+      "id": "word-07",
+      "front": "La salle de jeux",
+      "back": "ігрова кімната, зал ігрових автоматів",
+      "example": "Les enfants passent beaucoup de temps dans la salle de jeux.",
+      "exampleTranslation": "Діти проводять багато часу в ігровій кімнаті."
+    },
+    {
+      "id": "word-08",
+      "front": "Tirer une carte",
+      "back": "витягнути картку",
+      "example": "Chaque joueur doit tirer une carte avant de commencer.",
+      "exampleTranslation": "Кожен гравець повинен витягнути картку перед початком гри."
+    },
+    {
+      "id": "word-09",
+      "front": "Tricher",
+      "back": "шахраювати, обманювати під час гри",
+      "example": "Il est interdit de tricher pendant les compétitions.",
+      "exampleTranslation": "Під час змагань заборонено шахраювати."
+    },
+    {
+      "id": "word-10",
+      "front": "À distance",
+      "back": "дистанційно, на відстані",
+      "example": "Nous pouvons participer à cette réunion à distance.",
+      "exampleTranslation": "Ми можемо взяти участь у цій зустрічі дистанційно."
+    },
+    {
+      "id": "word-11",
+      "front": "L’assistant virtuel (m.)",
+      "back": "віртуальний помічник",
+      "example": "J'utilise un assistant virtuel pour organiser mes tâches quotidiennes.",
+      "exampleTranslation": "Я використовую віртуального помічника для організації щоденних завдань."
+    },
+    {
+      "id": "word-12",
+      "front": "Diffuser",
+      "back": "транслювати, поширювати",
+      "example": "Cette chaîne va diffuser le match en direct.",
+      "exampleTranslation": "Цей канал транслюватиме матч наживо."
+    },
+    {
+      "id": "word-13",
+      "front": "L’enceinte (f.)",
+      "back": "колонка, акустична система",
+      "example": "J'ai acheté une enceinte sans fil pour écouter de la musique.",
+      "exampleTranslation": "Я купила бездротову колонку, щоб слухати музику."
+    },
+    {
+      "id": "word-14",
+      "front": "La haute résolution",
+      "back": "висока роздільна здатність",
+      "example": "Cette caméra permet d'enregistrer des vidéos en haute résolution.",
+      "exampleTranslation": "Ця камера дозволяє записувати відео у високій роздільній здатності."
+    },
+    {
+      "id": "word-15",
+      "front": "La plateforme",
+      "back": "платформа",
+      "example": "Cette plateforme propose des cours en ligne.",
+      "exampleTranslation": "Ця платформа пропонує онлайн-курси."
+    },
+    {
+      "id": "word-16",
+      "front": "La reconnaissance visuelle",
+      "back": "візуальне розпізнавання",
+      "example": "La reconnaissance visuelle permet d'identifier des objets sur une image.",
+      "exampleTranslation": "Візуальне розпізнавання дозволяє ідентифікувати об'єкти на зображенні."
+    },
+    {
+      "id": "word-17",
+      "front": "Le vidéoprojecteur",
+      "back": "відеопроєктор",
+      "example": "Nous utilisons un vidéoprojecteur pour présenter nos projets.",
+      "exampleTranslation": "Ми використовуємо відеопроєктор для презентації наших проєктів."
+    },
+    {
+      "id": "word-18",
+      "front": "L’avatar (m.)",
+      "back": "аватар",
+      "example": "J'ai créé un avatar pour jouer dans cet univers virtuel.",
+      "exampleTranslation": "Я створила аватар, щоб грати в цьому віртуальному світі."
+    },
+    {
+      "id": "word-19",
+      "front": "Le capteur",
+      "back": "датчик, сенсор",
+      "example": "Ce capteur détecte les mouvements du corps.",
+      "exampleTranslation": "Цей датчик виявляє рухи тіла."
+    },
+    {
+      "id": "word-20",
+      "front": "Le casque de réalité virtuelle",
+      "back": "шолом віртуальної реальності",
+      "example": "Il utilise un casque de réalité virtuelle pour jouer.",
+      "exampleTranslation": "Він використовує шолом віртуальної реальності для гри."
+    },
+    {
+      "id": "word-21",
+      "front": "La cryptomonnaie",
+      "back": "криптовалюта",
+      "example": "Certaines plateformes acceptent les paiements en cryptomonnaie.",
+      "exampleTranslation": "Деякі платформи приймають платежі в криптовалюті."
+    },
+    {
+      "id": "word-22",
+      "front": "Immersif, immersive",
+      "back": "імерсивний, захопливий, ефект повного занурення",
+      "example": "Cette expérience immersive donne l'impression de voyager dans le futur.",
+      "exampleTranslation": "Цей імерсивний досвід створює враження подорожі в майбутнє."
+    },
+    {
+      "id": "word-23",
+      "front": "Interactif, interactive",
+      "back": "інтерактивний",
+      "example": "Ce jeu interactif permet aux utilisateurs de participer directement.",
+      "exampleTranslation": "Ця інтерактивна гра дозволяє користувачам безпосередньо брати участь."
+    },
+    {
+      "id": "word-24",
+      "front": "La manette",
+      "back": "ігровий контролер, джойстик",
+      "example": "J'ai acheté une nouvelle manette pour ma console.",
+      "exampleTranslation": "Я купила новий контролер для своєї приставки."
+    },
+    {
+      "id": "word-25",
+      "front": "Le métavers",
+      "back": "метавсесвіт",
+      "example": "Le métavers permet de créer des expériences virtuelles partagées.",
+      "exampleTranslation": "Метавсесвіт дозволяє створювати спільні віртуальні досвіди."
+    },
+    {
+      "id": "word-26",
+      "front": "L’univers (m.)",
+      "back": "всесвіт, світ",
+      "example": "Chaque jeu vidéo possède son propre univers.",
+      "exampleTranslation": "Кожна відеогра має власний всесвіт."
+    },
+    {
+      "id": "word-27",
+      "front": "Créer",
+      "back": "створювати",
+      "example": "Cette entreprise souhaite créer une nouvelle application.",
+      "exampleTranslation": "Ця компанія прагне створити новий застосунок."
+    },
+    {
+      "id": "word-28",
+      "front": "La dynamique",
+      "back": "динаміка, розвиток",
+      "example": "La dynamique de ce projet est très positive.",
+      "exampleTranslation": "Динаміка цього проєкту дуже позитивна."
+    },
+    {
+      "id": "word-29",
+      "front": "Évoluer",
+      "back": "розвиватися, змінюватися",
+      "example": "Les technologies évoluent très rapidement.",
+      "exampleTranslation": "Технології розвиваються дуже швидко."
+    },
+    {
+      "id": "word-30",
+      "front": "Innover",
+      "back": "впроваджувати інновації, винаходити нове",
+      "example": "Les entreprises doivent innover pour rester compétitives.",
+      "exampleTranslation": "Компанії повинні впроваджувати інновації, щоб залишатися конкурентоспроможними."
+    },
+    {
+      "id": "word-31",
+      "front": "Lancer",
+      "back": "запускати",
+      "example": "La marque va lancer un nouveau produit le mois prochain.",
+      "exampleTranslation": "Бренд запустить новий продукт наступного місяця."
+    },
+    {
+      "id": "word-32",
+      "front": "S’achever",
+      "back": "завершуватися",
+      "example": "La conférence s'achèvera à dix-huit heures.",
+      "exampleTranslation": "Конференція завершиться о шостій вечора."
+    },
+    {
+      "id": "word-33",
+      "front": "Stagner",
+      "back": "застоюватися, не розвиватися",
+      "example": "Sans nouvelles idées, le projet risque de stagner.",
+      "exampleTranslation": "Без нових ідей проєкт ризикує зайти в глухий кут."
+    },
+    {
+      "id": "word-34",
+      "front": "S’accélérer",
+      "back": "прискорюватися",
+      "example": "Le développement de l'intelligence artificielle s'accélère.",
+      "exampleTranslation": "Розвиток штучного інтелекту прискорюється."
+    },
+    {
+      "id": "word-35",
+      "front": "Transformer",
+      "back": "перетворювати, змінювати",
+      "example": "Les nouvelles technologies transforment notre quotidien.",
+      "exampleTranslation": "Нові технології змінюють наше повсякденне життя."
+    },
+    {
+      "id": "word-36",
+      "front": "Addictif, addictive",
+      "back": "такий, що викликає залежність; дуже захопливий",
+      "example": "Ce jeu est tellement addictif que je peux y jouer pendant des heures.",
+      "exampleTranslation": "Ця гра настільки захоплива, що я можу грати в неї годинами."
+    },
+    {
+      "id": "word-37",
+      "front": "Amusant(e)",
+      "back": "кумедний, веселий, цікавий",
+      "example": "Nous avons passé une soirée très amusante.",
+      "exampleTranslation": "Ми провели дуже веселий вечір."
+    },
+    {
+      "id": "word-38",
+      "front": "Être bluffé(e)",
+      "back": "бути враженим, приголомшеним",
+      "example": "J'ai été bluffée par la qualité de cette animation.",
+      "exampleTranslation": "Я була вражена якістю цієї анімації."
+    },
+    {
+      "id": "word-39",
+      "front": "Convaincant(e)",
+      "back": "переконливий",
+      "example": "Son argumentation était très convaincante.",
+      "exampleTranslation": "Його аргументація була дуже переконливою."
+    },
+    {
+      "id": "word-40",
+      "front": "Émouvant(e)",
+      "back": "зворушливий",
+      "example": "La fin de ce film est vraiment émouvante.",
+      "exampleTranslation": "Кінець цього фільму справді зворушливий."
+    },
+    {
+      "id": "word-41",
+      "front": "Enchanteur, enchanteresse",
+      "back": "чарівний, казковий",
+      "example": "Le paysage était absolument enchanteur.",
+      "exampleTranslation": "Пейзаж був абсолютно чарівним."
+    },
+    {
+      "id": "word-42",
+      "front": "Extraordinaire",
+      "back": "надзвичайний, неймовірний",
+      "example": "Nous avons vécu une expérience extraordinaire.",
+      "exampleTranslation": "Ми пережили неймовірний досвід."
+    },
+    {
+      "id": "word-43",
+      "front": "Qui fait pleurer",
+      "back": "той, що змушує плакати",
+      "example": "C'est une histoire qui fait pleurer même les personnes les plus sensibles.",
+      "exampleTranslation": "Це історія, яка змушує плакати навіть найчутливіших людей."
+    },
+    {
+      "id": "word-44",
+      "front": "Immense = gigantesque",
+      "back": "величезний, гігантський",
+      "example": "Ils ont construit un immense centre de loisirs.",
+      "exampleTranslation": "Вони побудували величезний розважальний центр."
+    },
+    {
+      "id": "word-45",
+      "front": "Être impressionné(e)",
+      "back": "бути враженим",
+      "example": "Les visiteurs étaient impressionnés par les nouvelles technologies.",
+      "exampleTranslation": "Відвідувачі були вражені новими технологіями."
+    },
+    {
+      "id": "word-46",
+      "front": "Incroyable",
+      "back": "неймовірний, дивовижний",
+      "example": "Cette découverte est absolument incroyable.",
+      "exampleTranslation": "Це відкриття абсолютно неймовірне."
+    },
+    {
+      "id": "word-47",
+      "front": "Merveilleux, merveilleuse",
+      "back": "чудовий, прекрасний, дивовижний",
+      "example": "Nous avons passé des vacances merveilleuses.",
+      "exampleTranslation": "Ми провели чудову відпустку."
+    }
+  ]
+}
