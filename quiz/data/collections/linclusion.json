@@ -1,0 +1,394 @@
+{
+  "id": "linclusion",
+  "title": "L’inclusion",
+  "level": "B1",
+  "description": "Les différences, l’inclusion sociale, le handicap, la détermination et les attitudes négatives.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "La différence",
+      "back": "відмінність, різниця",
+      "example": "La différence entre les individus doit être respectée.",
+      "exampleTranslation": "Відмінності між людьми потрібно поважати."
+    },
+    {
+      "id": "word-02",
+      "front": "La discrimination",
+      "back": "дискримінація",
+      "example": "La discrimination au travail est interdite par la loi.",
+      "exampleTranslation": "Дискримінація на роботі заборонена законом."
+    },
+    {
+      "id": "word-03",
+      "front": "L'exclusion (f.)",
+      "back": "виключення, ізоляція",
+      "example": "L'exclusion sociale peut avoir des conséquences graves.",
+      "exampleTranslation": "Соціальна ізоляція може мати серйозні наслідки."
+    },
+    {
+      "id": "word-04",
+      "front": "Les inégalités (f.)",
+      "back": "нерівність",
+      "example": "Il faut lutter contre les inégalités sociales.",
+      "exampleTranslation": "Потрібно боротися із соціальною нерівністю."
+    },
+    {
+      "id": "word-05",
+      "front": "L'injustice (f.)",
+      "back": "несправедливість",
+      "example": "Il est important de dénoncer les injustices.",
+      "exampleTranslation": "Важливо викривати несправедливість."
+    },
+    {
+      "id": "word-06",
+      "front": "Le préjugé",
+      "back": "упередження",
+      "example": "Il ne faut pas juger les gens selon leurs préjugés.",
+      "exampleTranslation": "Не потрібно судити людей на основі упереджень."
+    },
+    {
+      "id": "word-07",
+      "front": "Le racisme",
+      "back": "расизм",
+      "example": "Le racisme n'a pas sa place dans notre société.",
+      "exampleTranslation": "Расизму немає місця в нашому суспільстві."
+    },
+    {
+      "id": "word-08",
+      "front": "La ségrégation",
+      "back": "сегрегація, розділення людей за певними ознаками",
+      "example": "La ségrégation raciale est une forme de discrimination.",
+      "exampleTranslation": "Расова сегрегація є формою дискримінації."
+    },
+    {
+      "id": "word-09",
+      "front": "Le sexisme",
+      "back": "сексизм",
+      "example": "Le sexisme reste un problème dans certains milieux professionnels.",
+      "exampleTranslation": "Сексизм залишається проблемою в деяких професійних середовищах."
+    },
+    {
+      "id": "word-10",
+      "front": "Contribuer à (la vie sociale)",
+      "back": "робити внесок у (суспільне життя)",
+      "example": "Chacun peut contribuer à la vie sociale de son quartier.",
+      "exampleTranslation": "Кожен може робити внесок у суспільне життя свого району."
+    },
+    {
+      "id": "word-11",
+      "front": "Défendre ses droits",
+      "back": "захищати свої права",
+      "example": "Tout le monde doit pouvoir défendre ses droits.",
+      "exampleTranslation": "Кожен повинен мати можливість захищати свої права."
+    },
+    {
+      "id": "word-12",
+      "front": "Établir des relations",
+      "back": "налагоджувати стосунки",
+      "example": "Il est parfois difficile d'établir des relations avec de nouvelles personnes.",
+      "exampleTranslation": "Іноді складно налагоджувати стосунки з новими людьми."
+    },
+    {
+      "id": "word-13",
+      "front": "Être unique",
+      "back": "бути унікальним",
+      "example": "Chaque personne est unique et mérite le respect.",
+      "exampleTranslation": "Кожна людина унікальна і заслуговує на повагу."
+    },
+    {
+      "id": "word-14",
+      "front": "L'inclusion (f.)",
+      "back": "інклюзія, залучення всіх до суспільного життя",
+      "example": "L'inclusion permet à chacun de participer à la vie sociale.",
+      "exampleTranslation": "Інклюзія дозволяє кожному брати участь у суспільному житті."
+    },
+    {
+      "id": "word-15",
+      "front": "L'intégration (f.)",
+      "back": "інтеграція, адаптація до суспільства",
+      "example": "L'intégration des étrangers demande du temps et des efforts.",
+      "exampleTranslation": "Інтеграція іноземців потребує часу та зусиль."
+    },
+    {
+      "id": "word-16",
+      "front": "Une personne à part entière",
+      "back": "повноцінний член суспільства",
+      "example": "Chaque individu doit être considéré comme une personne à part entière.",
+      "exampleTranslation": "Кожну людину потрібно сприймати як повноцінного члена суспільства."
+    },
+    {
+      "id": "word-17",
+      "front": "Réduire à des étiquettes, à des catégories",
+      "back": "зводити до ярликів, категорій",
+      "example": "Il ne faut pas réduire les gens à des étiquettes.",
+      "exampleTranslation": "Не потрібно навішувати на людей ярлики."
+    },
+    {
+      "id": "word-18",
+      "front": "S'adapter",
+      "back": "адаптуватися, пристосовуватися",
+      "example": "Il faut parfois apprendre à s'adapter à de nouvelles situations.",
+      "exampleTranslation": "Іноді потрібно навчитися адаптуватися до нових ситуацій."
+    },
+    {
+      "id": "word-19",
+      "front": "La société inclusive",
+      "back": "інклюзивне суспільство",
+      "example": "Une société inclusive respecte les différences de chacun.",
+      "exampleTranslation": "Інклюзивне суспільство поважає відмінності кожного."
+    },
+    {
+      "id": "word-20",
+      "front": "Le/la champion(ne) paralympique",
+      "back": "паралімпійський чемпіон / паралімпійська чемпіонка",
+      "example": "Cette championne paralympique inspire beaucoup de personnes.",
+      "exampleTranslation": "Ця паралімпійська чемпіонка надихає багатьох людей."
+    },
+    {
+      "id": "word-21",
+      "front": "Être limité(e) dans ses gestes",
+      "back": "мати обмеження в рухах",
+      "example": "Après son accident, il est limité dans ses gestes.",
+      "exampleTranslation": "Після аварії він має обмеження в рухах."
+    },
+    {
+      "id": "word-22",
+      "front": "Être sourd(e)",
+      "back": "бути глухим / глухою",
+      "example": "Elle est sourde depuis sa naissance.",
+      "exampleTranslation": "Вона глуха від народження."
+    },
+    {
+      "id": "word-23",
+      "front": "Le fauteuil roulant",
+      "back": "інвалідний візок",
+      "example": "Il utilise un fauteuil roulant pour se déplacer.",
+      "exampleTranslation": "Він використовує інвалідний візок для пересування."
+    },
+    {
+      "id": "word-24",
+      "front": "La langue des signes",
+      "back": "жестова мова",
+      "example": "La langue des signes permet aux personnes sourdes de communiquer.",
+      "exampleTranslation": "Жестова мова дозволяє людям із порушеннями слуху спілкуватися."
+    },
+    {
+      "id": "word-25",
+      "front": "Naître avec une malformation",
+      "back": "народитися з вадою розвитку",
+      "example": "Il est né avec une malformation cardiaque.",
+      "exampleTranslation": "Він народився з вадою розвитку серця."
+    },
+    {
+      "id": "word-26",
+      "front": "Une personne pas comme les autres",
+      "back": "людина, не схожа на інших",
+      "example": "Elle est une personne pas comme les autres, avec beaucoup de talent.",
+      "exampleTranslation": "Вона незвичайна людина з великим талантом."
+    },
+    {
+      "id": "word-27",
+      "front": "Se déplacer en fauteuil roulant",
+      "back": "пересуватися на інвалідному візку",
+      "example": "Il se déplace en fauteuil roulant depuis plusieurs années.",
+      "exampleTranslation": "Він пересувається на інвалідному візку вже кілька років."
+    },
+    {
+      "id": "word-28",
+      "front": "La surdité",
+      "back": "глухота, втрата слуху",
+      "example": "La surdité ne doit pas empêcher une personne de réaliser ses rêves.",
+      "exampleTranslation": "Глухота не повинна заважати людині здійснювати свої мрії."
+    },
+    {
+      "id": "word-29",
+      "front": "La trisomie 21",
+      "back": "трисомія 21, синдром Дауна",
+      "example": "Les personnes atteintes de trisomie 21 peuvent mener une vie riche et épanouissante.",
+      "exampleTranslation": "Люди із синдромом Дауна можуть вести насичене та повноцінне життя."
+    },
+    {
+      "id": "word-30",
+      "front": "Le courage",
+      "back": "сміливість, мужність",
+      "example": "Il faut beaucoup de courage pour défendre ses convictions.",
+      "exampleTranslation": "Потрібно багато сміливості, щоб відстоювати свої переконання."
+    },
+    {
+      "id": "word-31",
+      "front": "La détermination",
+      "back": "рішучість, цілеспрямованість",
+      "example": "Grâce à sa détermination, elle a réussi à atteindre son objectif.",
+      "exampleTranslation": "Завдяки своїй рішучості вона змогла досягти мети."
+    },
+    {
+      "id": "word-32",
+      "front": "Devenir quelqu'un de meilleur",
+      "back": "ставати кращою людиною",
+      "example": "Chaque expérience nous aide à devenir quelqu'un de meilleur.",
+      "exampleTranslation": "Кожен досвід допомагає нам ставати кращими людьми."
+    },
+    {
+      "id": "word-33",
+      "front": "Être fier / fière",
+      "back": "пишатися, бути гордим / гордою",
+      "example": "Je suis fière de mes progrès.",
+      "exampleTranslation": "Я пишаюся своїми досягненнями."
+    },
+    {
+      "id": "word-34",
+      "front": "N'avoir aucune limite",
+      "back": "не мати жодних обмежень",
+      "example": "Avec de la motivation, on peut avoir l'impression de n'avoir aucune limite.",
+      "exampleTranslation": "З мотивацією може здаватися, що для нас немає жодних обмежень."
+    },
+    {
+      "id": "word-35",
+      "front": "Oser",
+      "back": "наважуватися",
+      "example": "Il faut oser sortir de sa zone de confort.",
+      "exampleTranslation": "Потрібно наважуватися виходити із зони комфорту."
+    },
+    {
+      "id": "word-36",
+      "front": "S'imposer",
+      "back": "утверджуватися, заявляти про себе",
+      "example": "Elle a dû travailler dur pour s'imposer dans son domaine.",
+      "exampleTranslation": "Їй довелося багато працювати, щоб утвердитися у своїй сфері."
+    },
+    {
+      "id": "word-37",
+      "front": "Se lancer (dans le sport)",
+      "back": "почати займатися спортом, наважитися спробувати",
+      "example": "Il a décidé de se lancer dans le sport malgré ses difficultés.",
+      "exampleTranslation": "Він вирішив почати займатися спортом, незважаючи на труднощі."
+    },
+    {
+      "id": "word-38",
+      "front": "Se sentir plus fort(e)",
+      "back": "почуватися сильнішим / сильнішою",
+      "example": "Après cette expérience, elle se sent plus forte.",
+      "exampleTranslation": "Після цього досвіду вона почувається сильнішою."
+    },
+    {
+      "id": "word-39",
+      "front": "Trouver / prendre sa place",
+      "back": "знайти / зайняти своє місце",
+      "example": "Chacun mérite de trouver sa place dans la société.",
+      "exampleTranslation": "Кожен заслуговує знайти своє місце в суспільстві."
+    },
+    {
+      "id": "word-40",
+      "front": "Affaibli(e)",
+      "back": "ослаблений, ослаблена",
+      "example": "Après plusieurs semaines de maladie, il se sent encore affaibli.",
+      "exampleTranslation": "Після кількох тижнів хвороби він досі почувається ослабленим."
+    },
+    {
+      "id": "word-41",
+      "front": "L'agressivité (f.)",
+      "back": "агресивність",
+      "example": "L'agressivité ne résout jamais les problèmes.",
+      "exampleTranslation": "Агресивність ніколи не вирішує проблем."
+    },
+    {
+      "id": "word-42",
+      "front": "Amer / amère",
+      "back": "озлоблений, гіркий (про почуття або ставлення)",
+      "example": "Il est devenu amer après cette expérience injuste.",
+      "exampleTranslation": "Після цього несправедливого досвіду він став озлобленим."
+    },
+    {
+      "id": "word-43",
+      "front": "La bêtise",
+      "back": "дурість, безглуздий вчинок",
+      "example": "La bêtise de certaines remarques peut blesser les autres.",
+      "exampleTranslation": "Дурість деяких висловлювань може ранити інших."
+    },
+    {
+      "id": "word-44",
+      "front": "Blessé(e)",
+      "back": "ображений, скривджений; поранений",
+      "example": "Elle s'est sentie blessée par ses paroles.",
+      "exampleTranslation": "Вона відчула себе ображеною через його слова."
+    },
+    {
+      "id": "word-45",
+      "front": "Essuyer une remarque (soutenu)",
+      "back": "вислухати неприємне зауваження",
+      "example": "Elle a dû essuyer une remarque sexiste au travail.",
+      "exampleTranslation": "Їй довелося вислухати сексистське зауваження на роботі."
+    },
+    {
+      "id": "word-46",
+      "front": "Furieux / furieuse",
+      "back": "розлючений, розлючена",
+      "example": "Il était furieux après cette injustice.",
+      "exampleTranslation": "Він був розлючений через цю несправедливість."
+    },
+    {
+      "id": "word-47",
+      "front": "L'ignorance (f.)",
+      "back": "необізнаність, невігластво",
+      "example": "L'ignorance peut être à l'origine de nombreux préjugés.",
+      "exampleTranslation": "Необізнаність може бути причиною багатьох упереджень."
+    },
+    {
+      "id": "word-48",
+      "front": "La méchanceté",
+      "back": "злість, жорстокість, підлість",
+      "example": "La méchanceté gratuite peut détruire la confiance en soi.",
+      "exampleTranslation": "Безпричинна жорстокість може зруйнувати впевненість у собі."
+    },
+    {
+      "id": "word-49",
+      "front": "La moquerie",
+      "back": "насмішка, глузування",
+      "example": "Les moqueries peuvent avoir des conséquences sur la santé mentale.",
+      "exampleTranslation": "Насмішки можуть мати наслідки для психічного здоров'я."
+    },
+    {
+      "id": "word-50",
+      "front": "Ne pas se sentir légitime",
+      "back": "не відчувати, що маєш право на щось; не почуватися гідним",
+      "example": "Elle ne se sent pas légitime pour prendre la parole devant tout le monde.",
+      "exampleTranslation": "Вона не почувається достатньо впевненою, щоб виступати перед усіма."
+    },
+    {
+      "id": "word-51",
+      "front": "Une remarque inacceptable",
+      "back": "неприйнятне зауваження",
+      "example": "Ce commentaire est une remarque inacceptable.",
+      "exampleTranslation": "Цей коментар є неприйнятним зауваженням."
+    },
+    {
+      "id": "word-52",
+      "front": "Sexiste",
+      "back": "сексистський, сексистська",
+      "example": "Cette publicité contient des propos sexistes.",
+      "exampleTranslation": "Ця реклама містить сексистські висловлювання."
+    },
+    {
+      "id": "word-53",
+      "front": "Se prendre une remarque (fam.)",
+      "back": "отримати неприємне зауваження (розм.)",
+      "example": "Il s'est pris une remarque de son professeur.",
+      "exampleTranslation": "Він отримав зауваження від свого викладача."
+    },
+    {
+      "id": "word-54",
+      "front": "Souffrir",
+      "back": "страждати",
+      "example": "Certaines personnes souffrent du manque de respect des autres.",
+      "exampleTranslation": "Деякі люди страждають через неповагу з боку інших."
+    },
+    {
+      "id": "word-55",
+      "front": "Ça me crève le cœur",
+      "back": "це розриває мені серце, мені дуже боляче від цього",
+      "example": "Ça me crève le cœur de voir des enfants victimes de discrimination.",
+      "exampleTranslation": "Мені розриває серце бачити дітей, які стають жертвами дискримінації."
+    }
+  ]
+}
