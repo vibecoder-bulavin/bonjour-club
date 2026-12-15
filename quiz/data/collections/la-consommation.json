@@ -1,0 +1,247 @@
+{
+  "id": "la-consommation",
+  "title": "La consommation",
+  "level": "A2",
+  "description": "Les achats, l'argent, les consommateurs et les produits",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "consommation-01",
+      "front": "Acheter",
+      "back": "купувати",
+      "example": "Je voudrais acheter un nouvel ordinateur.",
+      "exampleTranslation": "Я хотіла б купити новий комп'ютер."
+    },
+    {
+      "id": "consommation-02",
+      "front": "L'argent (m.)",
+      "back": "гроші",
+      "example": "Je n'ai pas assez d'argent pour acheter cette voiture.",
+      "exampleTranslation": "У мене недостатньо грошей, щоб купити цю машину."
+    },
+    {
+      "id": "consommation-03",
+      "front": "Dépenser",
+      "back": "витрачати",
+      "example": "Elle dépense beaucoup d'argent en vêtements.",
+      "exampleTranslation": "Вона витрачає багато грошей на одяг."
+    },
+    {
+      "id": "consommation-04",
+      "front": "Donner",
+      "back": "давати",
+      "example": "Je peux te donner mon ancien téléphone.",
+      "exampleTranslation": "Я можу віддати тобі свій старий телефон."
+    },
+    {
+      "id": "consommation-05",
+      "front": "Économiser",
+      "back": "заощаджувати",
+      "example": "Nous économisons de l'argent pour acheter une maison.",
+      "exampleTranslation": "Ми заощаджуємо гроші, щоб купити будинок."
+    },
+    {
+      "id": "consommation-06",
+      "front": "Emprunter",
+      "back": "позичати (у когось)",
+      "example": "Je peux emprunter ton ordinateur pour travailler ?",
+      "exampleTranslation": "Я можу позичити твій комп'ютер для роботи?"
+    },
+    {
+      "id": "consommation-07",
+      "front": "Jeter",
+      "back": "викидати",
+      "example": "Ne jette pas cette bouteille, elle est encore utile.",
+      "exampleTranslation": "Не викидай цю пляшку, вона ще придатна."
+    },
+    {
+      "id": "consommation-08",
+      "front": "Louer",
+      "back": "орендувати, здавати в оренду",
+      "example": "Nous voulons louer un appartement près du centre.",
+      "exampleTranslation": "Ми хочемо орендувати квартиру неподалік від центру."
+    },
+    {
+      "id": "consommation-09",
+      "front": "Négocier",
+      "back": "домовлятися, торгуватися",
+      "example": "Je voudrais négocier le prix de cette voiture.",
+      "exampleTranslation": "Я хотіла б поторгуватися щодо ціни цієї машини."
+    },
+    {
+      "id": "consommation-10",
+      "front": "Partager",
+      "back": "ділитися",
+      "example": "Nous partageons les frais du voyage.",
+      "exampleTranslation": "Ми ділимо витрати на подорож."
+    },
+    {
+      "id": "consommation-11",
+      "front": "Payer",
+      "back": "платити, оплачувати",
+      "example": "Je préfère payer par carte bancaire.",
+      "exampleTranslation": "Я віддаю перевагу оплаті банківською карткою."
+    },
+    {
+      "id": "consommation-12",
+      "front": "Vendre",
+      "back": "продавати",
+      "example": "Il veut vendre son ancien vélo.",
+      "exampleTranslation": "Він хоче продати свій старий велосипед."
+    },
+    {
+      "id": "consommation-13",
+      "front": "Cher",
+      "back": "дорогий",
+      "example": "Cette montre est trop chère pour moi.",
+      "exampleTranslation": "Цей годинник занадто дорогий для мене."
+    },
+    {
+      "id": "consommation-14",
+      "front": "La couleur",
+      "back": "колір",
+      "example": "Quelle est ta couleur préférée ?",
+      "exampleTranslation": "Який твій улюблений колір?"
+    },
+    {
+      "id": "consommation-15",
+      "front": "Gratuit",
+      "back": "безкоштовний",
+      "example": "L'entrée au musée est gratuite aujourd'hui.",
+      "exampleTranslation": "Сьогодні вхід до музею безкоштовний."
+    },
+    {
+      "id": "consommation-16",
+      "front": "La marque",
+      "back": "бренд, торгова марка",
+      "example": "Quelle est la marque de ton téléphone ?",
+      "exampleTranslation": "Яка марка твого телефона?"
+    },
+    {
+      "id": "consommation-17",
+      "front": "Neuf / neuve",
+      "back": "новий (не був у використанні)",
+      "example": "J'ai acheté un ordinateur neuf.",
+      "exampleTranslation": "Я купила новий комп'ютер."
+    },
+    {
+      "id": "consommation-18",
+      "front": "D'occasion",
+      "back": "уживаний, не новий",
+      "example": "Il préfère acheter des meubles d'occasion.",
+      "exampleTranslation": "Він віддає перевагу купівлі вживаних меблів."
+    },
+    {
+      "id": "consommation-19",
+      "front": "Le prix",
+      "back": "ціна",
+      "example": "Le prix de cette robe est trop élevé.",
+      "exampleTranslation": "Ціна цієї сукні занадто висока."
+    },
+    {
+      "id": "consommation-20",
+      "front": "En promotion",
+      "back": "зі знижкою, за акційною ціною",
+      "example": "Ces chaussures sont en promotion cette semaine.",
+      "exampleTranslation": "Цього тижня це взуття продається зі знижкою."
+    },
+    {
+      "id": "consommation-21",
+      "front": "La taille",
+      "back": "розмір",
+      "example": "Je voudrais essayer cette robe en taille M.",
+      "exampleTranslation": "Я хотіла б приміряти цю сукню в розмірі M."
+    },
+    {
+      "id": "consommation-22",
+      "front": "L'acheteur, l'acheteuse",
+      "back": "покупець, покупчиня",
+      "example": "L'acheteur veut négocier le prix du produit.",
+      "exampleTranslation": "Покупець хоче поторгуватися щодо ціни товару."
+    },
+    {
+      "id": "consommation-23",
+      "front": "Le client, la cliente",
+      "back": "клієнт, клієнтка",
+      "example": "La cliente cherche une robe pour une soirée.",
+      "exampleTranslation": "Клієнтка шукає сукню для вечірки."
+    },
+    {
+      "id": "consommation-24",
+      "front": "Le consommateur, la consommatrice",
+      "back": "споживач, споживачка",
+      "example": "Le consommateur compare les prix avant d'acheter.",
+      "exampleTranslation": "Споживач порівнює ціни перед покупкою."
+    },
+    {
+      "id": "consommation-25",
+      "front": "Le particulier",
+      "back": "приватна особа",
+      "example": "Ce vendeur travaille avec des particuliers.",
+      "exampleTranslation": "Цей продавець працює з приватними особами."
+    },
+    {
+      "id": "consommation-26",
+      "front": "L'utilisateur, l'utilisatrice",
+      "back": "користувач, користувачка",
+      "example": "L'utilisatrice de cette application achète souvent en ligne.",
+      "exampleTranslation": "Користувачка цього застосунку часто купує онлайн."
+    },
+    {
+      "id": "consommation-27",
+      "front": "Le vendeur, la vendeuse",
+      "back": "продавець, продавчиня",
+      "example": "La vendeuse m'aide à choisir une paire de chaussures.",
+      "exampleTranslation": "Продавчиня допомагає мені вибрати пару взуття."
+    },
+    {
+      "id": "consommation-28",
+      "front": "L'alimentation (f.)",
+      "back": "продукти харчування, харчування",
+      "example": "Nous dépensons beaucoup d'argent pour l'alimentation.",
+      "exampleTranslation": "Ми витрачаємо багато грошей на продукти харчування."
+    },
+    {
+      "id": "consommation-29",
+      "front": "L'électroménager (m.)",
+      "back": "побутова техніка",
+      "example": "Nous devons acheter de nouveaux appareils d'électroménager.",
+      "exampleTranslation": "Нам потрібно купити нову побутову техніку."
+    },
+    {
+      "id": "consommation-30",
+      "front": "Le matériel de sport",
+      "back": "спортивне спорядження",
+      "example": "Il faut acheter du matériel de sport pour commencer le tennis.",
+      "exampleTranslation": "Потрібно купити спортивне спорядження, щоб почати займатися тенісом."
+    },
+    {
+      "id": "consommation-31",
+      "front": "Le meuble",
+      "back": "предмет меблів",
+      "example": "Nous cherchons un meuble pour ranger nos livres.",
+      "exampleTranslation": "Ми шукаємо предмет меблів для зберігання наших книг."
+    },
+    {
+      "id": "consommation-32",
+      "front": "Le multimédia",
+      "back": "мультимедійна техніка",
+      "example": "Ce magasin propose des produits multimédias.",
+      "exampleTranslation": "Цей магазин пропонує мультимедійну техніку."
+    },
+    {
+      "id": "consommation-33",
+      "front": "Le produit de beauté",
+      "back": "косметичний засіб",
+      "example": "Elle achète ses produits de beauté en pharmacie.",
+      "exampleTranslation": "Вона купує косметичні засоби в аптеці."
+    },
+    {
+      "id": "consommation-34",
+      "front": "Le vêtement",
+      "back": "одяг, предмет одягу",
+      "example": "J'achète rarement des vêtements en ligne.",
+      "exampleTranslation": "Я рідко купую одяг онлайн."
+    }
+  ]
+}
