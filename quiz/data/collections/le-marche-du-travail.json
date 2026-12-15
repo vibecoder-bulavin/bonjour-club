@@ -1,0 +1,303 @@
+{
+  "id": "le-marche-du-travail",
+  "title": "Le marché du travail",
+  "level": "B1",
+  "description": "Le monde professionnel, la recherche d’emploi, le recrutement et les compétences.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’activité professionnelle (f.)",
+      "back": "професійна діяльність",
+      "example": "Mon activité professionnelle me permet de développer mes compétences.",
+      "exampleTranslation": "Моя професійна діяльність дозволяє мені розвивати свої навички."
+    },
+    {
+      "id": "word-02",
+      "front": "La carrière",
+      "back": "кар'єра",
+      "example": "Elle souhaite faire carrière dans le domaine du marketing.",
+      "exampleTranslation": "Вона хоче побудувати кар'єру у сфері маркетингу."
+    },
+    {
+      "id": "word-03",
+      "front": "Le changement de carrière",
+      "back": "зміна кар'єри",
+      "example": "Après dix ans dans la finance, il envisage un changement de carrière.",
+      "exampleTranslation": "Після десяти років у фінансах він замислюється над зміною кар'єри."
+    },
+    {
+      "id": "word-04",
+      "front": "Le collaborateur, la collaboratrice",
+      "back": "співробітник, співробітниця",
+      "example": "Chaque collaborateur participe aux projets de l'entreprise.",
+      "exampleTranslation": "Кожен співробітник бере участь у проєктах компанії."
+    },
+    {
+      "id": "word-05",
+      "front": "Le/la collègue",
+      "back": "колега",
+      "example": "Je déjeune souvent avec mes collègues.",
+      "exampleTranslation": "Я часто обідаю зі своїми колегами."
+    },
+    {
+      "id": "word-06",
+      "front": "L’emploi (m.)",
+      "back": "робота, зайнятість",
+      "example": "Il cherche un emploi dans une entreprise internationale.",
+      "exampleTranslation": "Він шукає роботу в міжнародній компанії."
+    },
+    {
+      "id": "word-07",
+      "front": "L’entreprise (f.)",
+      "back": "підприємство, компанія",
+      "example": "Cette entreprise recrute de nouveaux employés.",
+      "exampleTranslation": "Ця компанія наймає нових працівників."
+    },
+    {
+      "id": "word-08",
+      "front": "Exercer un métier (reposant, de rêve...)",
+      "back": "працювати за професією (спокійною, омріяною тощо)",
+      "example": "Elle aimerait exercer un métier qui lui permet de voyager.",
+      "exampleTranslation": "Вона хотіла б працювати за професією, яка дозволяє їй подорожувати."
+    },
+    {
+      "id": "word-09",
+      "front": "L’expérience professionnelle (f.)",
+      "back": "професійний досвід",
+      "example": "J'ai déjà trois ans d'expérience professionnelle dans le commerce.",
+      "exampleTranslation": "Я вже маю три роки професійного досвіду в торгівлі."
+    },
+    {
+      "id": "word-10",
+      "front": "Faire partie d’un service",
+      "back": "бути частиною відділу",
+      "example": "Je fais partie du service marketing depuis deux ans.",
+      "exampleTranslation": "Я працюю у відділі маркетингу вже два роки."
+    },
+    {
+      "id": "word-11",
+      "front": "Le métier = la profession",
+      "back": "професія, фах",
+      "example": "Quel métier aimeriez-vous exercer dans le futur ?",
+      "exampleTranslation": "За якою професією ви хотіли б працювати в майбутньому?"
+    },
+    {
+      "id": "word-12",
+      "front": "La période d’essai (f.)",
+      "back": "випробувальний термін",
+      "example": "Ma période d'essai dure trois mois.",
+      "exampleTranslation": "Мій випробувальний термін триває три місяці."
+    },
+    {
+      "id": "word-13",
+      "front": "Le poste",
+      "back": "посада, робоче місце",
+      "example": "Elle vient d'obtenir un poste de responsable commerciale.",
+      "exampleTranslation": "Вона щойно отримала посаду керівниці відділу продажів."
+    },
+    {
+      "id": "word-14",
+      "front": "Se former en ligne = à distance",
+      "back": "навчатися онлайн, дистанційно",
+      "example": "Je préfère me former en ligne parce que je peux étudier à mon rythme.",
+      "exampleTranslation": "Я віддаю перевагу онлайн-навчанню, тому що можу навчатися у власному темпі."
+    },
+    {
+      "id": "word-15",
+      "front": "Travailler en équipe",
+      "back": "працювати в команді",
+      "example": "Pour réussir ce projet, nous devons travailler en équipe.",
+      "exampleTranslation": "Щоб успішно реалізувати цей проєкт, ми повинні працювати в команді."
+    },
+    {
+      "id": "word-16",
+      "front": "La candidature",
+      "back": "кандидатура, заявка на посаду",
+      "example": "Sa candidature a été acceptée par l'entreprise.",
+      "exampleTranslation": "Його кандидатуру схвалила компанія."
+    },
+    {
+      "id": "word-17",
+      "front": "Envoyer un CV",
+      "back": "надсилати резюме",
+      "example": "J'ai envoyé mon CV à plusieurs entreprises cette semaine.",
+      "exampleTranslation": "Цього тижня я надіслала своє резюме кільком компаніям."
+    },
+    {
+      "id": "word-18",
+      "front": "Être au chômage",
+      "back": "бути безробітним",
+      "example": "Depuis la fermeture de l'entreprise, il est au chômage.",
+      "exampleTranslation": "Після закриття компанії він залишився без роботи."
+    },
+    {
+      "id": "word-19",
+      "front": "Être candidat(e)",
+      "back": "бути кандидатом, претендувати на посаду",
+      "example": "Elle est candidate à un poste de directrice.",
+      "exampleTranslation": "Вона претендує на посаду директорки."
+    },
+    {
+      "id": "word-20",
+      "front": "Être intéressé(e) par un travail",
+      "back": "цікавитися роботою, бути зацікавленим у вакансії",
+      "example": "Je suis intéressée par ce travail parce qu'il correspond à mon expérience.",
+      "exampleTranslation": "Мене цікавить ця робота, тому що вона відповідає моєму досвіду."
+    },
+    {
+      "id": "word-21",
+      "front": "Explorer une piste",
+      "back": "розглядати можливий варіант, досліджувати напрям",
+      "example": "Je vais explorer une nouvelle piste pour trouver un emploi.",
+      "exampleTranslation": "Я розгляну новий варіант пошуку роботи."
+    },
+    {
+      "id": "word-22",
+      "front": "Faire un stage de découverte",
+      "back": "проходити ознайомче стажування",
+      "example": "Au lycée, j'ai fait un stage de découverte dans une agence de publicité.",
+      "exampleTranslation": "У ліцеї я проходила ознайомче стажування в рекламній агенції."
+    },
+    {
+      "id": "word-23",
+      "front": "Passer un entretien",
+      "back": "проходити співбесіду",
+      "example": "Demain, je vais passer un entretien dans une entreprise française.",
+      "exampleTranslation": "Завтра я проходитиму співбесіду у французькій компанії."
+    },
+    {
+      "id": "word-24",
+      "front": "Pôle Emploi",
+      "back": "державна служба зайнятості Франції",
+      "example": "Il s'est inscrit à Pôle Emploi pour trouver un nouveau travail.",
+      "exampleTranslation": "Він зареєструвався в державній службі зайнятості, щоб знайти нову роботу."
+    },
+    {
+      "id": "word-25",
+      "front": "Postuler à un emploi / un poste",
+      "back": "подавати заявку на роботу / посаду",
+      "example": "Elle souhaite postuler à un poste de graphiste.",
+      "exampleTranslation": "Вона хоче подати заявку на посаду графічної дизайнерки."
+    },
+    {
+      "id": "word-26",
+      "front": "Se renseigner",
+      "back": "дізнаватися, збирати інформацію",
+      "example": "Avant de postuler, je préfère me renseigner sur l'entreprise.",
+      "exampleTranslation": "Перш ніж подавати заявку, я волію дізнатися більше про компанію."
+    },
+    {
+      "id": "word-27",
+      "front": "Avoir un profil intéressant",
+      "back": "мати цікавий професійний профіль",
+      "example": "Ce candidat a un profil intéressant grâce à ses expériences internationales.",
+      "exampleTranslation": "Цей кандидат має цікавий професійний профіль завдяки своєму міжнародному досвіду."
+    },
+    {
+      "id": "word-28",
+      "front": "Le/la DRH (directeur/directrice des ressources humaines)",
+      "back": "директор / директорка з персоналу",
+      "example": "Le DRH organise les entretiens avec les nouveaux candidats.",
+      "exampleTranslation": "Директор з персоналу організовує співбесіди з новими кандидатами."
+    },
+    {
+      "id": "word-29",
+      "front": "Embaucher = recruter",
+      "back": "наймати на роботу",
+      "example": "Cette entreprise souhaite embaucher dix nouveaux employés.",
+      "exampleTranslation": "Ця компанія планує найняти десятьох нових працівників."
+    },
+    {
+      "id": "word-30",
+      "front": "La motivation",
+      "back": "мотивація",
+      "example": "La motivation est essentielle pour réussir dans son travail.",
+      "exampleTranslation": "Мотивація необхідна для успіху в роботі."
+    },
+    {
+      "id": "word-31",
+      "front": "La qualité",
+      "back": "якість, позитивна риса",
+      "example": "La patience est une qualité importante pour ce métier.",
+      "exampleTranslation": "Терпіння є важливою якістю для цієї професії."
+    },
+    {
+      "id": "word-32",
+      "front": "Le recruteur",
+      "back": "рекрутер, фахівець із найму",
+      "example": "Le recruteur m'a posé plusieurs questions sur mon expérience.",
+      "exampleTranslation": "Рекрутер поставив мені кілька запитань про мій досвід."
+    },
+    {
+      "id": "word-33",
+      "front": "La tenue adaptée",
+      "back": "відповідний одяг, доречний зовнішній вигляд",
+      "example": "Pour passer un entretien, il est important de choisir une tenue adaptée.",
+      "exampleTranslation": "Для проходження співбесіди важливо обрати відповідний одяг."
+    },
+    {
+      "id": "word-34",
+      "front": "L’ambition (f.)",
+      "back": "амбіційність, прагнення до успіху",
+      "example": "Son ambition est de devenir directrice d'une grande entreprise.",
+      "exampleTranslation": "Її амбіція полягає в тому, щоб стати директоркою великої компанії."
+    },
+    {
+      "id": "word-35",
+      "front": "Avoir des facilités (en langues étrangères)",
+      "back": "мати здібності, легко опановувати (іноземні мови)",
+      "example": "Elle a des facilités en langues étrangères et parle déjà quatre langues.",
+      "exampleTranslation": "Вона має здібності до іноземних мов і вже розмовляє чотирма мовами."
+    },
+    {
+      "id": "word-36",
+      "front": "Avoir le sens de l’initiative et de la créativité",
+      "back": "мати ініціативність і творчий підхід",
+      "example": "Dans ce métier, il faut avoir le sens de l'initiative et de la créativité.",
+      "exampleTranslation": "У цій професії потрібно бути ініціативним і творчо підходити до роботи."
+    },
+    {
+      "id": "word-37",
+      "front": "La capacité d’adaptation",
+      "back": "здатність адаптуватися",
+      "example": "La capacité d'adaptation est très importante dans un environnement professionnel qui change rapidement.",
+      "exampleTranslation": "Здатність адаптуватися дуже важлива в професійному середовищі, яке швидко змінюється."
+    },
+    {
+      "id": "word-38",
+      "front": "La curiosité",
+      "back": "допитливість, зацікавленість",
+      "example": "La curiosité permet de découvrir de nouvelles méthodes de travail.",
+      "exampleTranslation": "Допитливість дозволяє відкривати нові методи роботи."
+    },
+    {
+      "id": "word-39",
+      "front": "Être à l’écoute",
+      "back": "вміти слухати, бути уважним до інших",
+      "example": "Un bon manager doit être à l'écoute de son équipe.",
+      "exampleTranslation": "Хороший керівник повинен уважно слухати свою команду."
+    },
+    {
+      "id": "word-40",
+      "front": "Être compétent(e)",
+      "back": "бути компетентним",
+      "example": "Elle est très compétente dans son domaine.",
+      "exampleTranslation": "Вона дуже компетентна у своїй сфері."
+    },
+    {
+      "id": "word-41",
+      "front": "Être qualifié(e)",
+      "back": "мати відповідну кваліфікацію, бути кваліфікованим",
+      "example": "Nous recherchons une personne qualifiée pour ce poste.",
+      "exampleTranslation": "Ми шукаємо кваліфіковану людину на цю посаду."
+    },
+    {
+      "id": "word-42",
+      "front": "Faire preuve de (flexibilité, d’écoute)",
+      "back": "виявляти (гнучкість, уважність до інших)",
+      "example": "Un bon collaborateur doit faire preuve de flexibilité et d'écoute.",
+      "exampleTranslation": "Хороший співробітник повинен виявляти гнучкість і вміння слухати."
+    }
+  ]
+}
