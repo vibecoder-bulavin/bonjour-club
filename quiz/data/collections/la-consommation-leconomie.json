@@ -1,0 +1,394 @@
+{
+  "id": "la-consommation-leconomie",
+  "title": "La consommation, l’économie",
+  "level": "B1",
+  "description": "Les achats, les modes de consommation, les services et les échanges économiques.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Acheter",
+      "back": "купувати",
+      "example": "J'aime acheter des produits locaux au marché.",
+      "exampleTranslation": "Я люблю купувати місцеві продукти на ринку."
+    },
+    {
+      "id": "word-02",
+      "front": "Le bien",
+      "back": "товар, матеріальне благо",
+      "example": "Ce bien coûte très cher.",
+      "exampleTranslation": "Цей товар коштує дуже дорого."
+    },
+    {
+      "id": "word-03",
+      "front": "La commande",
+      "back": "замовлення",
+      "example": "Ma commande arrivera demain matin.",
+      "exampleTranslation": "Моє замовлення прибуде завтра вранці."
+    },
+    {
+      "id": "word-04",
+      "front": "Commander",
+      "back": "замовляти",
+      "example": "Nous allons commander une pizza pour le dîner.",
+      "exampleTranslation": "Ми замовимо піцу на вечерю."
+    },
+    {
+      "id": "word-05",
+      "front": "Dépenser",
+      "back": "витрачати (гроші)",
+      "example": "Je dépense beaucoup d'argent en vêtements.",
+      "exampleTranslation": "Я витрачаю багато грошей на одяг."
+    },
+    {
+      "id": "word-06",
+      "front": "La dépense",
+      "back": "витрата",
+      "example": "Les dépenses du mois sont plus élevées que prévu.",
+      "exampleTranslation": "Витрати за місяць вищі, ніж очікувалося."
+    },
+    {
+      "id": "word-07",
+      "front": "Payer",
+      "back": "платити, оплачувати",
+      "example": "Je préfère payer mes achats par carte bancaire.",
+      "exampleTranslation": "Я віддаю перевагу оплаті покупок банківською карткою."
+    },
+    {
+      "id": "word-08",
+      "front": "Le service",
+      "back": "послуга, сервіс",
+      "example": "Ce restaurant propose un excellent service.",
+      "exampleTranslation": "Цей ресторан пропонує чудовий сервіс."
+    },
+    {
+      "id": "word-09",
+      "front": "L’association caritative (f.)",
+      "back": "благодійна організація",
+      "example": "Elle travaille dans une association caritative qui aide les enfants.",
+      "exampleTranslation": "Вона працює в благодійній організації, яка допомагає дітям."
+    },
+    {
+      "id": "word-10",
+      "front": "L’auto-stop organisé (m.)",
+      "back": "організований автостоп",
+      "example": "L'auto-stop organisé permet de voyager gratuitement avec d'autres personnes.",
+      "exampleTranslation": "Організований автостоп дозволяє безкоштовно подорожувати з іншими людьми."
+    },
+    {
+      "id": "word-11",
+      "front": "Le cotransportage",
+      "back": "спільне перевезення товарів",
+      "example": "Le cotransportage permet de partager l'espace disponible dans un véhicule.",
+      "exampleTranslation": "Спільне перевезення товарів дозволяє використовувати вільне місце в транспортному засобі."
+    },
+    {
+      "id": "word-12",
+      "front": "Le covoiturage",
+      "back": "спільне використання автомобіля, спільна поїздка",
+      "example": "Nous faisons du covoiturage pour aller au travail.",
+      "exampleTranslation": "Ми їздимо на роботу разом в одному автомобілі."
+    },
+    {
+      "id": "word-13",
+      "front": "Faire une bonne action",
+      "back": "робити добру справу",
+      "example": "Aider une personne âgée à faire ses courses, c'est faire une bonne action.",
+      "exampleTranslation": "Допомогти літній людині зробити покупки означає зробити добру справу."
+    },
+    {
+      "id": "word-14",
+      "front": "Le geste solidaire",
+      "back": "жест солідарності, добрий вчинок",
+      "example": "Offrir des vêtements aux personnes dans le besoin est un geste solidaire.",
+      "exampleTranslation": "Подарувати одяг людям, які його потребують, це жест солідарності."
+    },
+    {
+      "id": "word-15",
+      "front": "L’initiative solidaire (f.)",
+      "back": "соціальна ініціатива, ініціатива взаємодопомоги",
+      "example": "Notre quartier organise une initiative solidaire pour aider les familles pauvres.",
+      "exampleTranslation": "Наш район організовує соціальну ініціативу для допомоги малозабезпеченим сім'ям."
+    },
+    {
+      "id": "word-16",
+      "front": "Offrir",
+      "back": "пропонувати, дарувати",
+      "example": "Cette entreprise offre des repas gratuits aux étudiants.",
+      "exampleTranslation": "Ця компанія пропонує студентам безкоштовні обіди."
+    },
+    {
+      "id": "word-17",
+      "front": "Partager les frais",
+      "back": "розділяти витрати",
+      "example": "Nous partageons les frais de location avec nos amis.",
+      "exampleTranslation": "Ми ділимо витрати на оренду з друзями."
+    },
+    {
+      "id": "word-18",
+      "front": "La société coopérative",
+      "back": "кооперативне товариство",
+      "example": "Cette société coopérative appartient à ses membres.",
+      "exampleTranslation": "Це кооперативне товариство належить його учасникам."
+    },
+    {
+      "id": "word-19",
+      "front": "À moindre coût",
+      "back": "за нижчою ціною, з меншими витратами",
+      "example": "Nous avons trouvé un appartement à moindre coût.",
+      "exampleTranslation": "Ми знайшли квартиру за нижчою ціною."
+    },
+    {
+      "id": "word-20",
+      "front": "Arrondir ses fins de mois",
+      "back": "покращувати своє фінансове становище, заробляти додаткові гроші",
+      "example": "Elle donne des cours particuliers pour arrondir ses fins de mois.",
+      "exampleTranslation": "Вона дає приватні уроки, щоб мати додатковий дохід."
+    },
+    {
+      "id": "word-21",
+      "front": "La carte bancaire",
+      "back": "банківська картка",
+      "example": "J'ai oublié ma carte bancaire à la maison.",
+      "exampleTranslation": "Я забула банківську картку вдома."
+    },
+    {
+      "id": "word-22",
+      "front": "La commission",
+      "back": "комісія",
+      "example": "La banque prend une commission pour ce transfert d'argent.",
+      "exampleTranslation": "Банк стягує комісію за цей грошовий переказ."
+    },
+    {
+      "id": "word-23",
+      "front": "Faire un paiement en ligne",
+      "back": "здійснювати онлайн-оплату",
+      "example": "Vous pouvez faire un paiement en ligne sur notre site Internet.",
+      "exampleTranslation": "Ви можете здійснити оплату онлайн на нашому сайті."
+    },
+    {
+      "id": "word-24",
+      "front": "Gratuitement",
+      "back": "безкоштовно",
+      "example": "Les enfants peuvent visiter ce musée gratuitement.",
+      "exampleTranslation": "Діти можуть відвідати цей музей безкоштовно."
+    },
+    {
+      "id": "word-25",
+      "front": "Payer en liquide = payer en espèces",
+      "back": "платити готівкою",
+      "example": "Je préfère payer en espèces dans les petits magasins.",
+      "exampleTranslation": "Я віддаю перевагу оплаті готівкою в маленьких магазинах."
+    },
+    {
+      "id": "word-26",
+      "front": "Payer par carte",
+      "back": "платити карткою",
+      "example": "Est-ce que je peux payer par carte ?",
+      "exampleTranslation": "Чи можу я оплатити карткою?"
+    },
+    {
+      "id": "word-27",
+      "front": "Payer par chèque",
+      "back": "платити чеком",
+      "example": "Il préfère payer son loyer par chèque.",
+      "exampleTranslation": "Він віддає перевагу оплаті оренди чеком."
+    },
+    {
+      "id": "word-28",
+      "front": "Le pouvoir d’achat",
+      "back": "купівельна спроможність",
+      "example": "L'augmentation des prix réduit le pouvoir d'achat des familles.",
+      "exampleTranslation": "Зростання цін знижує купівельну спроможність сімей."
+    },
+    {
+      "id": "word-29",
+      "front": "Le prix",
+      "back": "ціна",
+      "example": "Le prix de ce produit a augmenté cette année.",
+      "exampleTranslation": "Ціна цього товару зросла цього року."
+    },
+    {
+      "id": "word-30",
+      "front": "Le client, la cliente",
+      "back": "клієнт, клієнтка",
+      "example": "La cliente souhaite échanger son produit.",
+      "exampleTranslation": "Клієнтка хоче обміняти свій товар."
+    },
+    {
+      "id": "word-31",
+      "front": "Le commerçant, la commerçante",
+      "back": "торговець, продавець, власник магазину",
+      "example": "Le commerçant connaît tous ses clients.",
+      "exampleTranslation": "Продавець знає всіх своїх клієнтів."
+    },
+    {
+      "id": "word-32",
+      "front": "Le concurrent, la concurrente",
+      "back": "конкурент, конкурентка",
+      "example": "Cette entreprise est notre principale concurrente.",
+      "exampleTranslation": "Ця компанія є нашою головною конкуренткою."
+    },
+    {
+      "id": "word-33",
+      "front": "Le consommateur, la consommatrice",
+      "back": "споживач, споживачка",
+      "example": "Le consommateur doit connaître ses droits.",
+      "exampleTranslation": "Споживач повинен знати свої права."
+    },
+    {
+      "id": "word-34",
+      "front": "Le coursier-livreur",
+      "back": "кур'єр-доставник",
+      "example": "Le coursier-livreur a apporté ma commande en retard.",
+      "exampleTranslation": "Кур'єр доставив моє замовлення із запізненням."
+    },
+    {
+      "id": "word-35",
+      "front": "Le particulier",
+      "back": "приватна особа",
+      "example": "Cette voiture est vendue par un particulier.",
+      "exampleTranslation": "Цей автомобіль продає приватна особа."
+    },
+    {
+      "id": "word-36",
+      "front": "L’utilisateur, l’utilisatrice",
+      "back": "користувач, користувачка",
+      "example": "Les utilisateurs peuvent laisser un avis sur le site.",
+      "exampleTranslation": "Користувачі можуть залишити відгук на сайті."
+    },
+    {
+      "id": "word-37",
+      "front": "Le vendeur, la vendeuse",
+      "back": "продавець, продавчиня",
+      "example": "La vendeuse m'a aidé à choisir une robe.",
+      "exampleTranslation": "Продавчиня допомогла мені вибрати сукню."
+    },
+    {
+      "id": "word-38",
+      "front": "L’additif (m.)",
+      "back": "харчова добавка",
+      "example": "Ce produit ne contient aucun additif artificiel.",
+      "exampleTranslation": "Цей продукт не містить штучних добавок."
+    },
+    {
+      "id": "word-39",
+      "front": "L’allergène",
+      "back": "алерген",
+      "example": "Les allergènes sont indiqués sur l'emballage.",
+      "exampleTranslation": "Алергени зазначені на упаковці."
+    },
+    {
+      "id": "word-40",
+      "front": "La composition",
+      "back": "склад",
+      "example": "Je vérifie toujours la composition des produits alimentaires.",
+      "exampleTranslation": "Я завжди перевіряю склад харчових продуктів."
+    },
+    {
+      "id": "word-41",
+      "front": "La cosmétique",
+      "back": "косметика, косметична продукція",
+      "example": "Cette marque propose des produits de cosmétique naturelle.",
+      "exampleTranslation": "Цей бренд пропонує натуральну косметичну продукцію."
+    },
+    {
+      "id": "word-42",
+      "front": "L’ingrédient (m.)",
+      "back": "інгредієнт, складник",
+      "example": "Le sucre est un ingrédient de cette recette.",
+      "exampleTranslation": "Цукор є інгредієнтом цього рецепта."
+    },
+    {
+      "id": "word-43",
+      "front": "Un produit recommandé ≠ un produit à éviter",
+      "back": "рекомендований продукт ≠ продукт, якого слід уникати",
+      "example": "Ce produit est recommandé par les spécialistes, mais celui-ci est à éviter.",
+      "exampleTranslation": "Цей продукт рекомендований фахівцями, а цього слід уникати."
+    },
+    {
+      "id": "word-44",
+      "front": "Sain, saine",
+      "back": "корисний для здоров'я, здоровий",
+      "example": "Une alimentation saine est importante pour notre santé.",
+      "exampleTranslation": "Здорове харчування важливе для нашого здоров'я."
+    },
+    {
+      "id": "word-45",
+      "front": "La toxicité",
+      "back": "токсичність",
+      "example": "La toxicité de certains produits chimiques peut être dangereuse.",
+      "exampleTranslation": "Токсичність деяких хімічних речовин може бути небезпечною."
+    },
+    {
+      "id": "word-46",
+      "front": "L’expérience de consommation (f.)",
+      "back": "досвід споживання, досвід покупки",
+      "example": "Une bonne expérience de consommation encourage les clients à revenir.",
+      "exampleTranslation": "Хороший досвід покупки заохочує клієнтів повертатися."
+    },
+    {
+      "id": "word-47",
+      "front": "La fraude",
+      "back": "шахрайство, обман",
+      "example": "La fraude en ligne est un problème de plus en plus fréquent.",
+      "exampleTranslation": "Онлайн-шахрайство є дедалі поширенішою проблемою."
+    },
+    {
+      "id": "word-48",
+      "front": "Laisser un avis en ligne",
+      "back": "залишати відгук в інтернеті",
+      "example": "Après mon séjour à l'hôtel, j'ai laissé un avis en ligne.",
+      "exampleTranslation": "Після перебування в готелі я залишила відгук в інтернеті."
+    },
+    {
+      "id": "word-49",
+      "front": "Noter",
+      "back": "оцінювати, ставити оцінку",
+      "example": "Les clients peuvent noter le service après leur commande.",
+      "exampleTranslation": "Клієнти можуть оцінити сервіс після свого замовлення."
+    },
+    {
+      "id": "word-50",
+      "front": "Se méfier",
+      "back": "остерігатися, бути обережним",
+      "example": "Il faut se méfier des offres qui semblent trop belles pour être vraies.",
+      "exampleTranslation": "Варто остерігатися пропозицій, які здаються надто хорошими, щоб бути правдою."
+    },
+    {
+      "id": "word-51",
+      "front": "La qualité du service",
+      "back": "якість обслуговування",
+      "example": "La qualité du service est essentielle pour fidéliser les clients.",
+      "exampleTranslation": "Якість обслуговування є важливою для утримання клієнтів."
+    },
+    {
+      "id": "word-52",
+      "front": "Bon rapport qualité-prix",
+      "back": "хороше співвідношення ціни та якості",
+      "example": "Cet ordinateur offre un bon rapport qualité-prix.",
+      "exampleTranslation": "Цей комп'ютер має хороше співвідношення ціни та якості."
+    },
+    {
+      "id": "word-53",
+      "front": "Cinq étoiles",
+      "back": "п'ять зірок",
+      "example": "Cet hôtel a reçu cinq étoiles sur plusieurs plateformes.",
+      "exampleTranslation": "Цей готель отримав п'ять зірок на кількох платформах."
+    },
+    {
+      "id": "word-54",
+      "front": "Hôtel bien placé",
+      "back": "готель у зручному місці розташування",
+      "example": "Nous avons choisi un hôtel bien placé, près du centre-ville.",
+      "exampleTranslation": "Ми обрали готель у зручному місці, неподалік від центру міста."
+    },
+    {
+      "id": "word-55",
+      "front": "Vendeur au top",
+      "back": "чудовий продавець",
+      "example": "Le vendeur était au top : il était gentil et très professionnel.",
+      "exampleTranslation": "Продавець був чудовим: привітним і дуже професійним."
+    }
+  ]
+}
