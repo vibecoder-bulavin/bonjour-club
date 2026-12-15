@@ -1,0 +1,338 @@
+{
+  "id": "la-ville-et-la-vie-de-quartier",
+  "title": "La ville et la vie de quartier",
+  "level": "B1",
+  "description": "Les quartiers, les bâtiments, l'immobilier et la sécurité en ville.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L'arrêt de bus (m.)",
+      "back": "автобусна зупинка",
+      "example": "Je t'attends à l'arrêt de bus devant la mairie.",
+      "exampleTranslation": "Я чекаю на тебе на автобусній зупинці перед мерією."
+    },
+    {
+      "id": "word-02",
+      "front": "L'arrondissement (m.)",
+      "back": "адміністративний район міста, округ",
+      "example": "Paris est divisé en vingt arrondissements.",
+      "exampleTranslation": "Париж поділений на двадцять адміністративних районів."
+    },
+    {
+      "id": "word-03",
+      "front": "La banlieue",
+      "back": "передмістя",
+      "example": "Elle habite en banlieue, mais travaille au centre-ville.",
+      "exampleTranslation": "Вона живе в передмісті, але працює в центрі міста."
+    },
+    {
+      "id": "word-04",
+      "front": "Le carrefour",
+      "back": "перехрестя",
+      "example": "Tournez à gauche au prochain carrefour.",
+      "exampleTranslation": "Поверніть ліворуч на наступному перехресті."
+    },
+    {
+      "id": "word-05",
+      "front": "Le chantier naval",
+      "back": "суднобудівна верф",
+      "example": "Mon grand-père travaillait dans un chantier naval.",
+      "exampleTranslation": "Мій дідусь працював на суднобудівній верфі."
+    },
+    {
+      "id": "word-06",
+      "front": "La cité",
+      "back": "житловий масив, міський квартал",
+      "example": "Il a grandi dans une cité populaire près de Marseille.",
+      "exampleTranslation": "Він виріс у звичайному житловому масиві поблизу Марселя."
+    },
+    {
+      "id": "word-07",
+      "front": "Le commissariat",
+      "back": "поліцейський відділок",
+      "example": "Elle est allée au commissariat pour signaler le vol de son téléphone.",
+      "exampleTranslation": "Вона пішла до поліцейського відділку, щоб повідомити про крадіжку телефона."
+    },
+    {
+      "id": "word-08",
+      "front": "L'espace vert (m.)",
+      "back": "зелена зона, зелений простір",
+      "example": "Notre quartier possède plusieurs espaces verts.",
+      "exampleTranslation": "У нашому районі є кілька зелених зон."
+    },
+    {
+      "id": "word-09",
+      "front": "La gendarmerie",
+      "back": "жандармерія",
+      "example": "La gendarmerie se trouve à côté de la mairie.",
+      "exampleTranslation": "Жандармерія розташована поруч із мерією."
+    },
+    {
+      "id": "word-10",
+      "front": "La mairie",
+      "back": "мерія, міська адміністрація",
+      "example": "Je dois aller à la mairie pour demander un document.",
+      "exampleTranslation": "Мені потрібно піти до мерії, щоб попросити документ."
+    },
+    {
+      "id": "word-11",
+      "front": "La place",
+      "back": "площа",
+      "example": "Nous avons rendez-vous sur la place principale.",
+      "exampleTranslation": "Ми домовилися зустрітися на головній площі."
+    },
+    {
+      "id": "word-12",
+      "front": "Le quartier populaire",
+      "back": "робітничий район, район із невисоким рівнем доходів мешканців",
+      "example": "Ce quartier populaire est connu pour son ambiance animée.",
+      "exampleTranslation": "Цей робітничий район відомий своєю жвавою атмосферою."
+    },
+    {
+      "id": "word-13",
+      "front": "Le quartier bourgeois",
+      "back": "заможний район",
+      "example": "Elle habite dans un quartier bourgeois avec de belles maisons.",
+      "exampleTranslation": "Вона живе в заможному районі з красивими будинками."
+    },
+    {
+      "id": "word-14",
+      "front": "La ruelle",
+      "back": "вузька вуличка, провулок",
+      "example": "Nous avons découvert un petit café dans une ruelle ancienne.",
+      "exampleTranslation": "Ми знайшли маленьке кафе у старовинному провулку."
+    },
+    {
+      "id": "word-15",
+      "front": "Être classé(e) monument historique",
+      "back": "бути внесеним до реєстру історичних пам'яток",
+      "example": "Ce château est classé monument historique depuis 1980.",
+      "exampleTranslation": "Цей замок внесений до реєстру історичних пам'яток із 1980 року."
+    },
+    {
+      "id": "word-16",
+      "front": "Être un haut lieu",
+      "back": "бути важливим центром, визначним місцем",
+      "example": "Paris est un haut lieu de la culture et de la mode.",
+      "exampleTranslation": "Париж є важливим центром культури та моди."
+    },
+    {
+      "id": "word-17",
+      "front": "Se trouver à une encablure",
+      "back": "знаходитися зовсім поруч, за крок від",
+      "example": "La plage se trouve à une encablure de notre hôtel.",
+      "exampleTranslation": "Пляж знаходиться зовсім поруч із нашим готелем."
+    },
+    {
+      "id": "word-18",
+      "front": "L'architecture (f.)",
+      "back": "архітектура",
+      "example": "J'aime beaucoup l'architecture des bâtiments anciens.",
+      "exampleTranslation": "Мені дуже подобається архітектура старовинних будівель."
+    },
+    {
+      "id": "word-19",
+      "front": "La bâtisse",
+      "back": "будівля, споруда",
+      "example": "Cette vieille bâtisse a été transformée en restaurant.",
+      "exampleTranslation": "Цю стару будівлю перетворили на ресторан."
+    },
+    {
+      "id": "word-20",
+      "front": "La cathédrale",
+      "back": "кафедральний собор",
+      "example": "La cathédrale de cette ville attire beaucoup de touristes.",
+      "exampleTranslation": "Кафедральний собор цього міста приваблює багато туристів."
+    },
+    {
+      "id": "word-21",
+      "front": "Le château",
+      "back": "замок",
+      "example": "Nous avons visité un château médiéval pendant nos vacances.",
+      "exampleTranslation": "Під час відпустки ми відвідали середньовічний замок."
+    },
+    {
+      "id": "word-22",
+      "front": "La clôture",
+      "back": "огорожа, паркан",
+      "example": "Il faut réparer la clôture autour du jardin.",
+      "exampleTranslation": "Потрібно відремонтувати паркан навколо саду."
+    },
+    {
+      "id": "word-23",
+      "front": "L'édifice (m.)",
+      "back": "споруда, будівля",
+      "example": "Cet édifice impressionnant date du XIXe siècle.",
+      "exampleTranslation": "Ця вражаюча споруда датується XIX століттям."
+    },
+    {
+      "id": "word-24",
+      "front": "L'église (f.)",
+      "back": "церква",
+      "example": "L'église du village est très ancienne.",
+      "exampleTranslation": "Церква в селі дуже старовинна."
+    },
+    {
+      "id": "word-25",
+      "front": "L'entrée (f.)",
+      "back": "вхід",
+      "example": "L'entrée principale du bâtiment est fermée.",
+      "exampleTranslation": "Головний вхід до будівлі зачинений."
+    },
+    {
+      "id": "word-26",
+      "front": "Laissé(e) à l'abandon",
+      "back": "занедбаний, залишений напризволяще",
+      "example": "Cette maison est laissée à l'abandon depuis plusieurs années.",
+      "exampleTranslation": "Цей будинок занедбаний уже кілька років."
+    },
+    {
+      "id": "word-27",
+      "front": "La maison de pêcheur",
+      "back": "рибальський будинок",
+      "example": "Nous avons loué une petite maison de pêcheur au bord de la mer.",
+      "exampleTranslation": "Ми орендували маленький рибальський будинок на березі моря."
+    },
+    {
+      "id": "word-28",
+      "front": "Le / la citadin(e)",
+      "back": "міський житель, міська жителька",
+      "example": "Les citadins apprécient les espaces verts pour se détendre.",
+      "exampleTranslation": "Міські жителі цінують зелені зони для відпочинку."
+    },
+    {
+      "id": "word-29",
+      "front": "Le ménage",
+      "back": "домогосподарство, сім'я (люди, які живуть разом)",
+      "example": "Ce ménage dépense beaucoup d'argent pour le logement.",
+      "exampleTranslation": "Це домогосподарство витрачає багато грошей на житло."
+    },
+    {
+      "id": "word-30",
+      "front": "La population",
+      "back": "населення",
+      "example": "La population de cette ville augmente chaque année.",
+      "exampleTranslation": "Населення цього міста щороку зростає."
+    },
+    {
+      "id": "word-31",
+      "front": "Urbain / urbaine",
+      "back": "міський",
+      "example": "Les transports urbains sont très pratiques dans cette ville.",
+      "exampleTranslation": "Міський транспорт у цьому місті дуже зручний."
+    },
+    {
+      "id": "word-32",
+      "front": "Rural / rurale",
+      "back": "сільський",
+      "example": "Elle préfère vivre dans un environnement rural.",
+      "exampleTranslation": "Вона віддає перевагу життю в сільській місцевості."
+    },
+    {
+      "id": "word-33",
+      "front": "L'agent immobilier, l'agente immobilière",
+      "back": "агент із нерухомості, агентка з нерухомості",
+      "example": "Nous avons contacté un agent immobilier pour vendre notre appartement.",
+      "exampleTranslation": "Ми зв'язалися з агентом із нерухомості, щоб продати нашу квартиру."
+    },
+    {
+      "id": "word-34",
+      "front": "La construction",
+      "back": "будівництво, спорудження",
+      "example": "La construction d'un nouvel immeuble va commencer en septembre.",
+      "exampleTranslation": "Будівництво нового будинку розпочнеться у вересні."
+    },
+    {
+      "id": "word-35",
+      "front": "Le marché de l'immobilier",
+      "back": "ринок нерухомості",
+      "example": "Le marché de l'immobilier est très dynamique dans cette région.",
+      "exampleTranslation": "Ринок нерухомості в цьому регіоні дуже активний."
+    },
+    {
+      "id": "word-36",
+      "front": "Le prix de l'immobilier",
+      "back": "ціна на нерухомість",
+      "example": "Le prix de l'immobilier a beaucoup augmenté ces dernières années.",
+      "exampleTranslation": "Ціни на нерухомість значно зросли за останні роки."
+    },
+    {
+      "id": "word-37",
+      "front": "Le promoteur",
+      "back": "забудовник, девелопер",
+      "example": "Le promoteur prévoit de construire un nouveau quartier résidentiel.",
+      "exampleTranslation": "Забудовник планує побудувати новий житловий район."
+    },
+    {
+      "id": "word-38",
+      "front": "La spéculation",
+      "back": "спекуляція",
+      "example": "La spéculation immobilière peut faire augmenter les prix des logements.",
+      "exampleTranslation": "Спекуляції з нерухомістю можуть призводити до зростання цін на житло."
+    },
+    {
+      "id": "word-39",
+      "front": "Alerter",
+      "back": "повідомляти про небезпеку, бити на сполох",
+      "example": "Un voisin a alerté la police après avoir entendu des cris.",
+      "exampleTranslation": "Сусід повідомив поліцію, почувши крики."
+    },
+    {
+      "id": "word-40",
+      "front": "L'arrestation (f.)",
+      "back": "арешт, затримання",
+      "example": "L'arrestation du suspect a eu lieu hier soir.",
+      "exampleTranslation": "Затримання підозрюваного відбулося вчора ввечері."
+    },
+    {
+      "id": "word-41",
+      "front": "Le contrôle d'identité",
+      "back": "перевірка документів, встановлення особи",
+      "example": "La police a effectué un contrôle d'identité dans la rue.",
+      "exampleTranslation": "Поліція провела перевірку документів на вулиці."
+    },
+    {
+      "id": "word-42",
+      "front": "Déposer une plainte / porter plainte",
+      "back": "подавати скаргу, заяву до поліції",
+      "example": "Elle a décidé de porter plainte après le vol de son sac.",
+      "exampleTranslation": "Вона вирішила подати заяву до поліції після крадіжки сумки."
+    },
+    {
+      "id": "word-43",
+      "front": "Endommager",
+      "back": "пошкоджувати",
+      "example": "La tempête a endommagé plusieurs maisons du quartier.",
+      "exampleTranslation": "Буря пошкодила кілька будинків у районі."
+    },
+    {
+      "id": "word-44",
+      "front": "Entrer par effraction",
+      "back": "проникати зі зломом",
+      "example": "Des voleurs sont entrés par effraction dans cette maison.",
+      "exampleTranslation": "Злодії проникли до цього будинку зі зломом."
+    },
+    {
+      "id": "word-45",
+      "front": "La garde à vue",
+      "back": "затримання під вартою",
+      "example": "Le suspect a été placé en garde à vue.",
+      "exampleTranslation": "Підозрюваного помістили під варту."
+    },
+    {
+      "id": "word-46",
+      "front": "Intervenir",
+      "back": "втручатися, реагувати, прибувати на виклик",
+      "example": "Les policiers sont intervenus rapidement après l'appel.",
+      "exampleTranslation": "Поліцейські швидко відреагували після дзвінка."
+    },
+    {
+      "id": "word-47",
+      "front": "Le / la témoin",
+      "back": "свідок",
+      "example": "Le témoin a raconté à la police ce qu'il avait vu.",
+      "exampleTranslation": "Свідок розповів поліції, що він бачив."
+    }
+  ]
+}
