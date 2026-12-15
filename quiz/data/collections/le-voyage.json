@@ -1,0 +1,205 @@
+{
+  "id": "le-voyage",
+  "title": "Le voyage",
+  "level": "A2",
+  "description": "Les hébergements, les déplacements et les séjours",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "voyage-01",
+      "front": "L'auberge de jeunesse (f.)",
+      "back": "молодіжний хостел",
+      "example": "Pendant notre voyage, nous avons dormi dans une auberge de jeunesse.",
+      "exampleTranslation": "Під час нашої подорожі ми ночували в молодіжному хостелі."
+    },
+    {
+      "id": "voyage-02",
+      "front": "Le camping",
+      "back": "кемпінг, наметовий табір",
+      "example": "Nous allons passer nos vacances dans un camping près de la mer.",
+      "exampleTranslation": "Ми збираємося провести відпустку в кемпінгу біля моря."
+    },
+    {
+      "id": "voyage-03",
+      "front": "Chez l'habitant",
+      "back": "у місцевих жителів, у приватному помешканні",
+      "example": "Pendant notre séjour en France, nous avons logé chez l'habitant.",
+      "exampleTranslation": "Під час перебування у Франції ми жили в місцевих жителів."
+    },
+    {
+      "id": "voyage-04",
+      "front": "L'hôtel (m.)",
+      "back": "готель",
+      "example": "Nous avons réservé une chambre dans un hôtel au centre-ville.",
+      "exampleTranslation": "Ми забронювали номер у готелі в центрі міста."
+    },
+    {
+      "id": "voyage-05",
+      "front": "Passer la nuit (chez quelqu'un)",
+      "back": "ночувати (у когось)",
+      "example": "Je vais passer la nuit chez une amie après la fête.",
+      "exampleTranslation": "Я залишуся ночувати у подруги після вечірки."
+    },
+    {
+      "id": "voyage-06",
+      "front": "Le circuit",
+      "back": "туристичний маршрут, тур",
+      "example": "Nous avons choisi un circuit touristique de dix jours en Italie.",
+      "exampleTranslation": "Ми обрали десятиденний туристичний маршрут Італією."
+    },
+    {
+      "id": "voyage-07",
+      "front": "La croisière",
+      "back": "круїз",
+      "example": "Mes parents rêvent de faire une croisière en Méditerranée.",
+      "exampleTranslation": "Мої батьки мріють здійснити круїз Середземним морем."
+    },
+    {
+      "id": "voyage-08",
+      "front": "Le départ",
+      "back": "відправлення, виїзд",
+      "example": "Le départ du train est prévu à huit heures.",
+      "exampleTranslation": "Відправлення поїзда заплановане на восьму годину."
+    },
+    {
+      "id": "voyage-09",
+      "front": "L'arrivée (f.)",
+      "back": "прибуття",
+      "example": "Notre arrivée à Paris est prévue pour midi.",
+      "exampleTranslation": "Наше прибуття до Парижа заплановане на полудень."
+    },
+    {
+      "id": "voyage-10",
+      "front": "La destination",
+      "back": "пункт призначення, напрямок подорожі",
+      "example": "Notre destination finale est Barcelone.",
+      "exampleTranslation": "Нашим кінцевим пунктом призначення є Барселона."
+    },
+    {
+      "id": "voyage-11",
+      "front": "La direction",
+      "back": "напрямок",
+      "example": "Nous avons pris la direction de la montagne.",
+      "exampleTranslation": "Ми вирушили в напрямку гір."
+    },
+    {
+      "id": "voyage-12",
+      "front": "Faire le tour de France / du monde",
+      "back": "подорожувати Францією / здійснити навколосвітню подорож",
+      "example": "Ils veulent faire le tour du monde pendant un an.",
+      "exampleTranslation": "Вони хочуть здійснити навколосвітню подорож протягом року."
+    },
+    {
+      "id": "voyage-13",
+      "front": "L'itinéraire (m.)",
+      "back": "маршрут",
+      "example": "J'ai préparé un itinéraire pour visiter les principales villes du pays.",
+      "exampleTranslation": "Я підготувала маршрут для відвідування головних міст країни."
+    },
+    {
+      "id": "voyage-14",
+      "front": "Le/la touriste",
+      "back": "турист, туристка",
+      "example": "En été, cette ville accueille beaucoup de touristes.",
+      "exampleTranslation": "Влітку це місто приймає багато туристів."
+    },
+    {
+      "id": "voyage-15",
+      "front": "L'aéroport (m.)",
+      "back": "аеропорт",
+      "example": "Nous devons arriver à l'aéroport deux heures avant le vol.",
+      "exampleTranslation": "Ми повинні прибути в аеропорт за дві години до рейсу."
+    },
+    {
+      "id": "voyage-16",
+      "front": "Atterrir",
+      "back": "приземлятися",
+      "example": "L'avion va atterrir dans quelques minutes.",
+      "exampleTranslation": "Літак приземлиться за кілька хвилин."
+    },
+    {
+      "id": "voyage-17",
+      "front": "Décoller",
+      "back": "злітати",
+      "example": "Notre avion va décoller à dix heures du matin.",
+      "exampleTranslation": "Наш літак злетить о десятій ранку."
+    },
+    {
+      "id": "voyage-18",
+      "front": "Les bagages (m.)",
+      "back": "багаж",
+      "example": "J'ai préparé mes bagages la veille du départ.",
+      "exampleTranslation": "Я підготувала свій багаж напередодні від'їзду."
+    },
+    {
+      "id": "voyage-19",
+      "front": "Le billet",
+      "back": "квиток",
+      "example": "J'ai acheté un billet d'avion pour Bruxelles.",
+      "exampleTranslation": "Я купила квиток на літак до Брюсселя."
+    },
+    {
+      "id": "voyage-20",
+      "front": "La compagnie aérienne",
+      "back": "авіакомпанія",
+      "example": "Cette compagnie aérienne propose des vols à bas prix.",
+      "exampleTranslation": "Ця авіакомпанія пропонує дешеві авіарейси."
+    },
+    {
+      "id": "voyage-21",
+      "front": "Le vol (direct)",
+      "back": "(прямий) авіарейс",
+      "example": "Nous avons réservé un vol direct pour Tokyo.",
+      "exampleTranslation": "Ми забронювали прямий рейс до Токіо."
+    },
+    {
+      "id": "voyage-22",
+      "front": "La chambre double",
+      "back": "двомісний номер",
+      "example": "Nous avons réservé une chambre double avec vue sur la mer.",
+      "exampleTranslation": "Ми забронювали двомісний номер із видом на море."
+    },
+    {
+      "id": "voyage-23",
+      "front": "La chambre simple",
+      "back": "одномісний номер",
+      "example": "Je voudrais réserver une chambre simple pour deux nuits.",
+      "exampleTranslation": "Я хотіла б забронювати одномісний номер на дві ночі."
+    },
+    {
+      "id": "voyage-24",
+      "front": "Compris / incluse",
+      "back": "включений / включена у вартість",
+      "example": "Le petit déjeuner est compris dans le prix de la chambre.",
+      "exampleTranslation": "Сніданок включений у вартість номера."
+    },
+    {
+      "id": "voyage-25",
+      "front": "La demi-pension",
+      "back": "напівпансіон (сніданок та один основний прийом їжі)",
+      "example": "Nous avons choisi la demi-pension pour notre séjour à l'hôtel.",
+      "exampleTranslation": "Ми обрали напівпансіон на час перебування в готелі."
+    },
+    {
+      "id": "voyage-26",
+      "front": "La pension complète",
+      "back": "повний пансіон (усі основні прийоми їжі)",
+      "example": "La pension complète comprend le petit déjeuner, le déjeuner et le dîner.",
+      "exampleTranslation": "Повний пансіон включає сніданок, обід і вечерю."
+    },
+    {
+      "id": "voyage-27",
+      "front": "Le petit déjeuner",
+      "back": "сніданок",
+      "example": "Le petit déjeuner est servi de sept à dix heures.",
+      "exampleTranslation": "Сніданок подають із сьомої до десятої години."
+    },
+    {
+      "id": "voyage-28",
+      "front": "Le repas",
+      "back": "прийом їжі, трапеза",
+      "example": "Nous prenons tous nos repas à l'hôtel.",
+      "exampleTranslation": "Ми харчуємося під час усіх прийомів їжі в готелі."
+    }
+  ]
+}
