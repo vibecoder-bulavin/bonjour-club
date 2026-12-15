@@ -1,0 +1,359 @@
+{
+  "id": "le-corps-et-la-sante",
+  "title": "Le corps et la santé",
+  "level": "A2",
+  "description": "Le corps, la santé, le repos et le bien-être",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "corps-sante-01",
+      "front": "Le bras",
+      "back": "рука (від плеча до кисті)",
+      "example": "Je me suis fait mal au bras pendant le sport.",
+      "exampleTranslation": "Я пошкодила руку під час занять спортом."
+    },
+    {
+      "id": "corps-sante-02",
+      "front": "Le cerveau",
+      "back": "мозок",
+      "example": "Le cerveau contrôle toutes les fonctions du corps.",
+      "exampleTranslation": "Мозок контролює всі функції організму."
+    },
+    {
+      "id": "corps-sante-03",
+      "front": "La cheville",
+      "back": "щиколотка, гомілковостопний суглоб",
+      "example": "Elle s'est tordu la cheville en courant.",
+      "exampleTranslation": "Вона підвернула щиколотку під час бігу."
+    },
+    {
+      "id": "corps-sante-04",
+      "front": "La colonne vertébrale",
+      "back": "хребет",
+      "example": "Il faut garder le dos droit pour protéger la colonne vertébrale.",
+      "exampleTranslation": "Потрібно тримати спину рівно, щоб захистити хребет."
+    },
+    {
+      "id": "corps-sante-05",
+      "front": "Le cou",
+      "back": "шия",
+      "example": "J'ai mal au cou après une longue journée devant l'ordinateur.",
+      "exampleTranslation": "У мене болить шия після довгого дня за комп'ютером."
+    },
+    {
+      "id": "corps-sante-06",
+      "front": "La cuisse",
+      "back": "стегно",
+      "example": "Après la course, j'ai mal à la cuisse.",
+      "exampleTranslation": "Після бігу в мене болить стегно."
+    },
+    {
+      "id": "corps-sante-07",
+      "front": "Le dos",
+      "back": "спина",
+      "example": "Il a mal au dos depuis ce matin.",
+      "exampleTranslation": "У нього болить спина ще з самого ранку."
+    },
+    {
+      "id": "corps-sante-08",
+      "front": "L'épaule (f.)",
+      "back": "плече",
+      "example": "Mon épaule me fait mal quand je lève le bras.",
+      "exampleTranslation": "Моє плече болить, коли я піднімаю руку."
+    },
+    {
+      "id": "corps-sante-09",
+      "front": "Le genou",
+      "back": "коліно",
+      "example": "Elle s'est blessée au genou pendant le match.",
+      "exampleTranslation": "Вона травмувала коліно під час матчу."
+    },
+    {
+      "id": "corps-sante-10",
+      "front": "La jambe",
+      "back": "нога",
+      "example": "Il a une douleur dans la jambe gauche.",
+      "exampleTranslation": "У нього болить ліва нога."
+    },
+    {
+      "id": "corps-sante-11",
+      "front": "Le pied",
+      "back": "стопа, ступня",
+      "example": "J'ai mal au pied après avoir marché toute la journée.",
+      "exampleTranslation": "У мене болить стопа після цілого дня ходьби."
+    },
+    {
+      "id": "corps-sante-12",
+      "front": "La tête",
+      "back": "голова",
+      "example": "J'ai mal à la tête depuis ce matin.",
+      "exampleTranslation": "У мене болить голова ще з самого ранку."
+    },
+    {
+      "id": "corps-sante-13",
+      "front": "Le ventre",
+      "back": "живіт",
+      "example": "J'ai mal au ventre après le déjeuner.",
+      "exampleTranslation": "У мене болить живіт після обіду."
+    },
+    {
+      "id": "corps-sante-14",
+      "front": "Avoir mal",
+      "back": "відчувати біль, боліти",
+      "example": "J'ai mal au dos après avoir travaillé toute la journée.",
+      "exampleTranslation": "У мене болить спина після цілого дня роботи."
+    },
+    {
+      "id": "corps-sante-15",
+      "front": "La courbature",
+      "back": "біль у м'язах після фізичного навантаження",
+      "example": "Après ma première séance de sport, j'ai des courbatures.",
+      "exampleTranslation": "Після першого тренування в мене болять м'язи."
+    },
+    {
+      "id": "corps-sante-16",
+      "front": "Souffrir",
+      "back": "страждати, відчувати біль",
+      "example": "Il souffre de douleurs au dos depuis plusieurs jours.",
+      "exampleTranslation": "Він уже кілька днів страждає від болю в спині."
+    },
+    {
+      "id": "corps-sante-17",
+      "front": "Soulager",
+      "back": "полегшувати, знімати біль",
+      "example": "Ce médicament aide à soulager la douleur.",
+      "exampleTranslation": "Ці ліки допомагають полегшити біль."
+    },
+    {
+      "id": "corps-sante-18",
+      "front": "La tension",
+      "back": "напруження",
+      "example": "J'ai beaucoup de tension dans les épaules après le travail.",
+      "exampleTranslation": "Після роботи в мене сильне напруження в плечах."
+    },
+    {
+      "id": "corps-sante-19",
+      "front": "Adopter de bonnes habitudes",
+      "back": "формувати корисні звички",
+      "example": "Il est important d'adopter de bonnes habitudes pour rester en bonne santé.",
+      "exampleTranslation": "Важливо формувати корисні звички, щоб залишатися здоровим."
+    },
+    {
+      "id": "corps-sante-20",
+      "front": "Apaisé(e)",
+      "back": "заспокоєний, умиротворений",
+      "example": "Après une promenade, je me sens plus apaisée.",
+      "exampleTranslation": "Після прогулянки я почуваюся спокійніше."
+    },
+    {
+      "id": "corps-sante-21",
+      "front": "Être en pleine forme",
+      "back": "бути у чудовій формі",
+      "example": "Après les vacances, je suis en pleine forme.",
+      "exampleTranslation": "Після відпустки я в чудовій формі."
+    },
+    {
+      "id": "corps-sante-22",
+      "front": "Masser",
+      "back": "масажувати",
+      "example": "Elle aime masser ses épaules après le travail.",
+      "exampleTranslation": "Вона любить масажувати плечі після роботи."
+    },
+    {
+      "id": "corps-sante-23",
+      "front": "Récupérer",
+      "back": "відновлюватися",
+      "example": "Après une séance de sport, il faut bien récupérer.",
+      "exampleTranslation": "Після тренування потрібно добре відновитися."
+    },
+    {
+      "id": "corps-sante-24",
+      "front": "Se remettre",
+      "back": "одужувати, відновлюватися",
+      "example": "Elle a besoin de quelques jours pour se remettre de sa maladie.",
+      "exampleTranslation": "Їй потрібно кілька днів, щоб одужати після хвороби."
+    },
+    {
+      "id": "corps-sante-25",
+      "front": "Relâcher ses muscles",
+      "back": "розслабляти м'язи",
+      "example": "Il faut relâcher ses muscles après l'entraînement.",
+      "exampleTranslation": "Потрібно розслабляти м'язи після тренування."
+    },
+    {
+      "id": "corps-sante-26",
+      "front": "Relaxé(e)",
+      "back": "розслаблений",
+      "example": "Après le massage, je me sens complètement relaxée.",
+      "exampleTranslation": "Після масажу я почуваюся повністю розслабленою."
+    },
+    {
+      "id": "corps-sante-27",
+      "front": "Reposé(e)",
+      "back": "відпочилий",
+      "example": "Après huit heures de sommeil, je suis bien reposée.",
+      "exampleTranslation": "Після восьми годин сну я добре відпочила."
+    },
+    {
+      "id": "corps-sante-28",
+      "front": "Se sentir léger / légère",
+      "back": "почуватися легко",
+      "example": "Après une promenade, je me sens légère.",
+      "exampleTranslation": "Після прогулянки я почуваюся легко."
+    },
+    {
+      "id": "corps-sante-29",
+      "front": "La sérénité",
+      "back": "спокій, умиротворення",
+      "example": "La méditation m'apporte un sentiment de sérénité.",
+      "exampleTranslation": "Медитація дарує мені відчуття спокою."
+    },
+    {
+      "id": "corps-sante-30",
+      "front": "Tendu(e)",
+      "back": "напружений",
+      "example": "Avant un examen, je me sens souvent tendue.",
+      "exampleTranslation": "Перед іспитом я часто почуваюся напруженою."
+    },
+    {
+      "id": "corps-sante-31",
+      "front": "L'inquiétude (f.)",
+      "back": "занепокоєння, тривога",
+      "example": "L'inquiétude m'empêche parfois de dormir.",
+      "exampleTranslation": "Занепокоєння іноді заважає мені спати."
+    },
+    {
+      "id": "corps-sante-32",
+      "front": "Excité(e)",
+      "back": "схвильований, збуджений",
+      "example": "Les enfants sont très excités avant les vacances.",
+      "exampleTranslation": "Діти дуже схвильовані перед канікулами."
+    },
+    {
+      "id": "corps-sante-33",
+      "front": "Fatigué(e)",
+      "back": "втомлений",
+      "example": "Je suis fatiguée après une longue journée de travail.",
+      "exampleTranslation": "Я втомлена після довгого робочого дня."
+    },
+    {
+      "id": "corps-sante-34",
+      "front": "Être malade",
+      "back": "хворіти, бути хворим",
+      "example": "Je suis malade et je préfère rester à la maison.",
+      "exampleTranslation": "Я хворію і волію залишитися вдома."
+    },
+    {
+      "id": "corps-sante-35",
+      "front": "Le bâillement",
+      "back": "позіхання",
+      "example": "Le bâillement est souvent un signe de fatigue.",
+      "exampleTranslation": "Позіхання часто є ознакою втоми."
+    },
+    {
+      "id": "corps-sante-36",
+      "front": "La fatigue (physique)",
+      "back": "фізична втома",
+      "example": "Après une longue randonnée, je ressens une grande fatigue physique.",
+      "exampleTranslation": "Після довгого походу я відчуваю сильну фізичну втому."
+    },
+    {
+      "id": "corps-sante-37",
+      "front": "Manquer de sommeil",
+      "back": "недосипати, відчувати нестачу сну",
+      "example": "Je manque de sommeil quand je travaille trop tard.",
+      "exampleTranslation": "Я недосипаю, коли працюю занадто допізна."
+    },
+    {
+      "id": "corps-sante-38",
+      "front": "Le repos",
+      "back": "відпочинок",
+      "example": "Après une semaine difficile, j'ai besoin de repos.",
+      "exampleTranslation": "Після складного тижня мені потрібен відпочинок."
+    },
+    {
+      "id": "corps-sante-39",
+      "front": "La respiration",
+      "back": "дихання",
+      "example": "La respiration profonde aide à se détendre.",
+      "exampleTranslation": "Глибоке дихання допомагає розслабитися."
+    },
+    {
+      "id": "corps-sante-40",
+      "front": "Le rêve",
+      "back": "сон, сновидіння, мрія",
+      "example": "J'ai fait un rêve étrange cette nuit.",
+      "exampleTranslation": "Цієї ночі мені наснився дивний сон."
+    },
+    {
+      "id": "corps-sante-41",
+      "front": "Le réveil",
+      "back": "пробудження, будильник",
+      "example": "Mon réveil sonne à sept heures tous les matins.",
+      "exampleTranslation": "Мій будильник дзвонить о сьомій щоранку."
+    },
+    {
+      "id": "corps-sante-42",
+      "front": "Le rythme cardiaque",
+      "back": "серцевий ритм, частота серцевих скорочень",
+      "example": "Le rythme cardiaque augmente pendant le sport.",
+      "exampleTranslation": "Під час занять спортом частота серцевих скорочень збільшується."
+    },
+    {
+      "id": "corps-sante-43",
+      "front": "S'endormir",
+      "back": "засинати",
+      "example": "Je m'endors rapidement après une journée fatigante.",
+      "exampleTranslation": "Я швидко засинаю після виснажливого дня."
+    },
+    {
+      "id": "corps-sante-44",
+      "front": "Se réveiller",
+      "back": "прокидатися",
+      "example": "Je me réveille généralement à huit heures.",
+      "exampleTranslation": "Зазвичай я прокидаюся о восьмій."
+    },
+    {
+      "id": "corps-sante-45",
+      "front": "La sieste",
+      "back": "денний сон, сієста",
+      "example": "Je fais une petite sieste après le déjeuner.",
+      "exampleTranslation": "Я трохи сплю вдень після обіду."
+    },
+    {
+      "id": "corps-sante-46",
+      "front": "Allongé(e)",
+      "back": "лежачи, у горизонтальному положенні",
+      "example": "Elle préfère lire allongée sur le canapé.",
+      "exampleTranslation": "Вона воліє читати лежачи на дивані."
+    },
+    {
+      "id": "corps-sante-47",
+      "front": "Assis(e)",
+      "back": "сидячи",
+      "example": "Je reste assise devant l'ordinateur toute la journée.",
+      "exampleTranslation": "Я весь день сиджу перед комп'ютером."
+    },
+    {
+      "id": "corps-sante-48",
+      "front": "Debout",
+      "back": "стоячи",
+      "example": "Il travaille debout pendant plusieurs heures.",
+      "exampleTranslation": "Він працює стоячи кілька годин."
+    },
+    {
+      "id": "corps-sante-49",
+      "front": "S'étirer",
+      "back": "потягуватися, робити розтяжку",
+      "example": "Je m'étire chaque matin au réveil.",
+      "exampleTranslation": "Я потягуюся щоранку після пробудження."
+    },
+    {
+      "id": "corps-sante-50",
+      "front": "Se lever",
+      "back": "вставати, підніматися",
+      "example": "Je me lève tôt quand je travaille au bureau.",
+      "exampleTranslation": "Я рано встаю, коли працюю в офісі."
+    }
+  ]
+}
