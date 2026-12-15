@@ -1,0 +1,471 @@
+{
+  "id": "l-activite-physique-et-digitale",
+  "title": "L’activité physique et digitale",
+  "level": "B1",
+  "description": "L’activité physique, la compétition, le financement, l’évolution et le numérique.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’anti-stress (m.)",
+      "back": "засіб проти стресу, антистрес",
+      "example": "Le sport est un excellent anti-stress après une journée difficile.",
+      "exampleTranslation": "Спорт є чудовим засобом боротьби зі стресом після важкого дня."
+    },
+    {
+      "id": "word-02",
+      "front": "L’athlète (m./f.)",
+      "back": "спортсмен, атлет",
+      "example": "Cet athlète participe à des compétitions internationales.",
+      "exampleTranslation": "Цей спортсмен бере участь у міжнародних змаганнях."
+    },
+    {
+      "id": "word-03",
+      "front": "Le bénéfice = le bienfait = le gain",
+      "back": "користь, перевага, позитивний ефект",
+      "example": "La natation présente de nombreux bienfaits pour la santé.",
+      "exampleTranslation": "Плавання має багато переваг для здоров'я."
+    },
+    {
+      "id": "word-04",
+      "front": "La corde à sauter",
+      "back": "скакалка",
+      "example": "Elle utilise une corde à sauter pour améliorer son endurance.",
+      "exampleTranslation": "Вона використовує скакалку, щоб покращити свою витривалість."
+    },
+    {
+      "id": "word-05",
+      "front": "La course à pied",
+      "back": "біг",
+      "example": "La course à pied est devenue très populaire ces dernières années.",
+      "exampleTranslation": "Біг став дуже популярним останніми роками."
+    },
+    {
+      "id": "word-06",
+      "front": "La dépense physique",
+      "back": "фізичне навантаження, витрата фізичної енергії",
+      "example": "Une activité physique régulière augmente la dépense énergétique.",
+      "exampleTranslation": "Регулярна фізична активність збільшує витрату енергії."
+    },
+    {
+      "id": "word-07",
+      "front": "La détente",
+      "back": "відпочинок, розслаблення",
+      "example": "Pour moi, le yoga est un moment de détente.",
+      "exampleTranslation": "Для мене йога є моментом розслаблення."
+    },
+    {
+      "id": "word-08",
+      "front": "La discipline",
+      "back": "дисципліна",
+      "example": "La discipline est essentielle pour atteindre ses objectifs sportifs.",
+      "exampleTranslation": "Дисципліна необхідна для досягнення спортивних цілей."
+    },
+    {
+      "id": "word-09",
+      "front": "L’effort physique (m.)",
+      "back": "фізичне зусилля",
+      "example": "Cette randonnée demande un effort physique important.",
+      "exampleTranslation": "Цей похід вимагає значних фізичних зусиль."
+    },
+    {
+      "id": "word-10",
+      "front": "L’équipement (m.)",
+      "back": "обладнання, спорядження",
+      "example": "Il faut préparer son équipement avant de commencer l'entraînement.",
+      "exampleTranslation": "Потрібно підготувати спорядження перед початком тренування."
+    },
+    {
+      "id": "word-11",
+      "front": "L’infrastructure (f.)",
+      "back": "інфраструктура",
+      "example": "La ville investit dans les infrastructures sportives.",
+      "exampleTranslation": "Місто інвестує у спортивну інфраструктуру."
+    },
+    {
+      "id": "word-12",
+      "front": "Le maillot",
+      "back": "спортивна форма, футболка, майка",
+      "example": "Les joueurs portent un nouveau maillot cette saison.",
+      "exampleTranslation": "Гравці носять нову форму цього сезону."
+    },
+    {
+      "id": "word-13",
+      "front": "La natation",
+      "back": "плавання",
+      "example": "La natation permet de travailler plusieurs groupes musculaires.",
+      "exampleTranslation": "Плавання дозволяє тренувати кілька груп м'язів."
+    },
+    {
+      "id": "word-14",
+      "front": "Le pas",
+      "back": "крок",
+      "example": "Je fais environ dix mille pas par jour.",
+      "exampleTranslation": "Я проходжу приблизно десять тисяч кроків на день."
+    },
+    {
+      "id": "word-15",
+      "front": "La piste de course",
+      "back": "бігова доріжка, бігова траса",
+      "example": "Les athlètes s'entraînent sur la piste de course.",
+      "exampleTranslation": "Спортсмени тренуються на біговій доріжці."
+    },
+    {
+      "id": "word-16",
+      "front": "Pratiquer",
+      "back": "займатися, практикувати",
+      "example": "Elle pratique le tennis depuis son enfance.",
+      "exampleTranslation": "Вона займається тенісом із дитинства."
+    },
+    {
+      "id": "word-17",
+      "front": "S’entraîner",
+      "back": "тренуватися",
+      "example": "Je m'entraîne trois fois par semaine.",
+      "exampleTranslation": "Я тренуюся тричі на тиждень."
+    },
+    {
+      "id": "word-18",
+      "front": "Le sportif, la sportive",
+      "back": "спортсмен, спортсменка",
+      "example": "C'est une sportive très disciplinée.",
+      "exampleTranslation": "Вона дуже дисциплінована спортсменка."
+    },
+    {
+      "id": "word-19",
+      "front": "Le stade",
+      "back": "стадіон",
+      "example": "Des milliers de personnes sont venues au stade pour regarder le match.",
+      "exampleTranslation": "Тисячі людей прийшли на стадіон подивитися матч."
+    },
+    {
+      "id": "word-20",
+      "front": "Affronter",
+      "back": "протистояти, змагатися з кимось",
+      "example": "Notre équipe va affronter les champions de l'année dernière.",
+      "exampleTranslation": "Наша команда змагатиметься з чемпіонами минулого року."
+    },
+    {
+      "id": "word-21",
+      "front": "Le bon réflexe",
+      "back": "правильна реакція, корисна звичка",
+      "example": "Boire de l'eau après le sport est un bon réflexe.",
+      "exampleTranslation": "Пити воду після занять спортом є корисною звичкою."
+    },
+    {
+      "id": "word-22",
+      "front": "La capacité d’analyse",
+      "back": "аналітичні здібності",
+      "example": "La capacité d'analyse est importante dans les sports collectifs.",
+      "exampleTranslation": "Аналітичні здібності важливі в командних видах спорту."
+    },
+    {
+      "id": "word-23",
+      "front": "Le challenge",
+      "back": "виклик, складне завдання",
+      "example": "Participer à un marathon est un vrai challenge pour moi.",
+      "exampleTranslation": "Участь у марафоні є для мене справжнім викликом."
+    },
+    {
+      "id": "word-24",
+      "front": "Le dossard",
+      "back": "стартовий номер учасника змагань",
+      "example": "Chaque coureur doit porter un dossard pendant la course.",
+      "exampleTranslation": "Кожен бігун повинен мати стартовий номер під час забігу."
+    },
+    {
+      "id": "word-25",
+      "front": "L’équipe (f.)",
+      "back": "команда",
+      "example": "Notre équipe a remporté le championnat régional.",
+      "exampleTranslation": "Наша команда виграла регіональний чемпіонат."
+    },
+    {
+      "id": "word-26",
+      "front": "Les Jeux olympiques",
+      "back": "Олімпійські ігри",
+      "example": "Les Jeux olympiques réunissent des sportifs du monde entier.",
+      "exampleTranslation": "Олімпійські ігри об'єднують спортсменів з усього світу."
+    },
+    {
+      "id": "word-27",
+      "front": "Le joueur, la joueuse professionnel(le)",
+      "back": "професійний гравець, професійна гравчиня",
+      "example": "Cette joueuse professionnelle participe à de nombreux tournois.",
+      "exampleTranslation": "Ця професійна гравчиня бере участь у багатьох турнірах."
+    },
+    {
+      "id": "word-28",
+      "front": "La rencontre",
+      "back": "матч, зустріч, спортивне змагання",
+      "example": "La rencontre entre les deux équipes était très intense.",
+      "exampleTranslation": "Матч між двома командами був дуже напруженим."
+    },
+    {
+      "id": "word-29",
+      "front": "Se mesurer à",
+      "back": "змагатися з кимось, випробовувати свої сили проти когось",
+      "example": "Il aimerait se mesurer aux meilleurs joueurs du pays.",
+      "exampleTranslation": "Він хотів би позмагатися з найкращими гравцями країни."
+    },
+    {
+      "id": "word-30",
+      "front": "Le bon de réduction",
+      "back": "купон на знижку",
+      "example": "J'ai utilisé un bon de réduction pour acheter mon équipement sportif.",
+      "exampleTranslation": "Я використала купон на знижку, щоб придбати спортивне спорядження."
+    },
+    {
+      "id": "word-31",
+      "front": "La cagnotte",
+      "back": "спільна скарбничка, збір коштів",
+      "example": "Nous avons créé une cagnotte pour financer notre projet sportif.",
+      "exampleTranslation": "Ми створили спільний збір коштів для фінансування нашого спортивного проєкту."
+    },
+    {
+      "id": "word-32",
+      "front": "Cumuler",
+      "back": "накопичувати, поєднувати",
+      "example": "Il cumule plusieurs activités pour gagner plus d'argent.",
+      "exampleTranslation": "Він поєднує кілька видів діяльності, щоб заробляти більше грошей."
+    },
+    {
+      "id": "word-33",
+      "front": "Financer",
+      "back": "фінансувати",
+      "example": "Une entreprise locale a accepté de financer l'événement.",
+      "exampleTranslation": "Місцева компанія погодилася профінансувати захід."
+    },
+    {
+      "id": "word-34",
+      "front": "Lever des fonds",
+      "back": "збирати кошти, залучати фінансування",
+      "example": "L'association organise une course pour lever des fonds.",
+      "exampleTranslation": "Організація проводить забіг, щоб зібрати кошти."
+    },
+    {
+      "id": "word-35",
+      "front": "Le/la mécène",
+      "back": "меценат, меценатка",
+      "example": "Un mécène a financé la construction du centre sportif.",
+      "exampleTranslation": "Меценат профінансував будівництво спортивного центру."
+    },
+    {
+      "id": "word-36",
+      "front": "Reverser de l’argent",
+      "back": "перераховувати кошти, передавати гроші",
+      "example": "L'entreprise a décidé de reverser une partie de ses bénéfices à une association.",
+      "exampleTranslation": "Компанія вирішила перерахувати частину свого прибутку благодійній організації."
+    },
+    {
+      "id": "word-37",
+      "front": "Le soutien",
+      "back": "підтримка",
+      "example": "Les sportifs ont besoin du soutien de leurs supporters.",
+      "exampleTranslation": "Спортсменам потрібна підтримка їхніх уболівальників."
+    },
+    {
+      "id": "word-38",
+      "front": "Le sponsor",
+      "back": "спонсор",
+      "example": "Le sponsor principal finance une partie de la compétition.",
+      "exampleTranslation": "Головний спонсор фінансує частину змагання."
+    },
+    {
+      "id": "word-39",
+      "front": "L’amélioration (f.)",
+      "back": "покращення",
+      "example": "Nous avons remarqué une amélioration de ses performances.",
+      "exampleTranslation": "Ми помітили покращення його результатів."
+    },
+    {
+      "id": "word-40",
+      "front": "Améliorer",
+      "back": "покращувати",
+      "example": "Le sport permet d'améliorer sa condition physique.",
+      "exampleTranslation": "Спорт дозволяє покращити фізичну форму."
+    },
+    {
+      "id": "word-41",
+      "front": "Augmenter",
+      "back": "збільшуватися, підвищувати",
+      "example": "Le nombre de participants augmente chaque année.",
+      "exampleTranslation": "Кількість учасників збільшується щороку."
+    },
+    {
+      "id": "word-42",
+      "front": "La baisse = la hausse",
+      "back": "зниження = підвищення, зростання",
+      "example": "Cette année, nous avons constaté une baisse des inscriptions.",
+      "exampleTranslation": "Цього року ми спостерігали зниження кількості реєстрацій."
+    },
+    {
+      "id": "word-43",
+      "front": "Le développement",
+      "back": "розвиток",
+      "example": "Le développement du sport amateur est important pour la société.",
+      "exampleTranslation": "Розвиток аматорського спорту важливий для суспільства."
+    },
+    {
+      "id": "word-44",
+      "front": "Développer",
+      "back": "розвивати",
+      "example": "Cette association souhaite développer des activités sportives pour les enfants.",
+      "exampleTranslation": "Ця організація прагне розвивати спортивні заняття для дітей."
+    },
+    {
+      "id": "word-45",
+      "front": "Exploser",
+      "back": "різко зростати, стрімко збільшуватися",
+      "example": "Le nombre d'utilisateurs de cette application a explosé.",
+      "exampleTranslation": "Кількість користувачів цього застосунку різко зросла."
+    },
+    {
+      "id": "word-46",
+      "front": "Grandissant(e)",
+      "back": "зростаючий, дедалі більший",
+      "example": "On observe un intérêt grandissant pour les sports collectifs.",
+      "exampleTranslation": "Спостерігається дедалі більший інтерес до командних видів спорту."
+    },
+    {
+      "id": "word-47",
+      "front": "La répercussion",
+      "back": "наслідок, вплив",
+      "example": "Cette décision aura des répercussions sur toute l'équipe.",
+      "exampleTranslation": "Це рішення матиме наслідки для всієї команди."
+    },
+    {
+      "id": "word-48",
+      "front": "S’adapter à",
+      "back": "адаптуватися до",
+      "example": "Les sportifs doivent s'adapter aux nouvelles conditions d'entraînement.",
+      "exampleTranslation": "Спортсмени повинні адаптуватися до нових умов тренувань."
+    },
+    {
+      "id": "word-49",
+      "front": "Se tourner vers",
+      "back": "звертатися до, переходити до, обирати",
+      "example": "De plus en plus de jeunes se tournent vers les activités sportives en plein air.",
+      "exampleTranslation": "Дедалі більше молодих людей обирають заняття спортом на свіжому повітрі."
+    },
+    {
+      "id": "word-50",
+      "front": "La console",
+      "back": "ігрова приставка",
+      "example": "Mon frère a acheté une nouvelle console de jeux vidéo.",
+      "exampleTranslation": "Мій брат купив нову ігрову приставку."
+    },
+    {
+      "id": "word-51",
+      "front": "La digitalisation",
+      "back": "діджиталізація, цифровізація",
+      "example": "La digitalisation transforme le monde du travail.",
+      "exampleTranslation": "Цифровізація змінює світ праці."
+    },
+    {
+      "id": "word-52",
+      "front": "L’écran (m.)",
+      "back": "екран",
+      "example": "Je passe trop de temps devant mon écran.",
+      "exampleTranslation": "Я проводжу надто багато часу перед екраном."
+    },
+    {
+      "id": "word-53",
+      "front": "L’éditeur de jeux vidéo",
+      "back": "розробник / видавець відеоігор",
+      "example": "Cet éditeur de jeux vidéo est connu dans le monde entier.",
+      "exampleTranslation": "Цей видавець відеоігор відомий у всьому світі."
+    },
+    {
+      "id": "word-54",
+      "front": "En direct ≠ en différé",
+      "back": "у прямому ефірі ≠ у записі",
+      "example": "Je préfère regarder les compétitions en direct.",
+      "exampleTranslation": "Я віддаю перевагу перегляду змагань у прямому ефірі."
+    },
+    {
+      "id": "word-55",
+      "front": "L’e-sport (m.) = le sport électronique",
+      "back": "кіберспорт",
+      "example": "L'e-sport attire de plus en plus de spectateurs.",
+      "exampleTranslation": "Кіберспорт приваблює дедалі більше глядачів."
+    },
+    {
+      "id": "word-56",
+      "front": "Être accro aux jeux vidéo (fam.)",
+      "back": "бути залежним від відеоігор, захоплюватися відеоіграми (розмовне)",
+      "example": "Mon cousin est accro aux jeux vidéo depuis son adolescence.",
+      "exampleTranslation": "Мій двоюрідний брат захоплюється відеоіграми ще з підліткового віку."
+    },
+    {
+      "id": "word-57",
+      "front": "Être connecté(e) ≠ déconnecté(e)",
+      "back": "бути онлайн / підключеним ≠ бути офлайн / відключеним",
+      "example": "Il est toujours connecté à Internet, même pendant les vacances.",
+      "exampleTranslation": "Він завжди підключений до інтернету, навіть під час відпустки."
+    },
+    {
+      "id": "word-58",
+      "front": "L’événement virtuel (m.)",
+      "back": "віртуальний захід",
+      "example": "Nous avons participé à un événement virtuel consacré aux nouvelles technologies.",
+      "exampleTranslation": "Ми взяли участь у віртуальному заході, присвяченому новим технологіям."
+    },
+    {
+      "id": "word-59",
+      "front": "Le/la geek",
+      "back": "гік, людина, захоплена технологіями та цифровою культурою",
+      "example": "C'est un vrai geek : il connaît tous les nouveaux jeux vidéo.",
+      "exampleTranslation": "Він справжній гік: знає всі нові відеоігри."
+    },
+    {
+      "id": "word-60",
+      "front": "L’influenceur, l’influenceuse",
+      "back": "інфлюенсер, інфлюенсерка",
+      "example": "Cette influenceuse partage régulièrement des conseils sportifs.",
+      "exampleTranslation": "Ця інфлюенсерка регулярно ділиться спортивними порадами."
+    },
+    {
+      "id": "word-61",
+      "front": "L’informatique (f.)",
+      "back": "інформатика, комп'ютерні технології",
+      "example": "Elle travaille dans le domaine de l'informatique.",
+      "exampleTranslation": "Вона працює у сфері інформаційних технологій."
+    },
+    {
+      "id": "word-62",
+      "front": "Le jeu vidéo",
+      "back": "відеогра",
+      "example": "Ce jeu vidéo est devenu très populaire auprès des adolescents.",
+      "exampleTranslation": "Ця відеогра стала дуже популярною серед підлітків."
+    },
+    {
+      "id": "word-63",
+      "front": "Jouer en réseau",
+      "back": "грати онлайн, грати в мережі",
+      "example": "Mes amis aiment jouer en réseau le week-end.",
+      "exampleTranslation": "Мої друзі люблять грати онлайн на вихідних."
+    },
+    {
+      "id": "word-64",
+      "front": "Le logiciel",
+      "back": "програмне забезпечення, програма",
+      "example": "Ce logiciel permet de modifier des vidéos facilement.",
+      "exampleTranslation": "Ця програма дозволяє легко редагувати відео."
+    },
+    {
+      "id": "word-65",
+      "front": "Le streamer, la streameuse",
+      "back": "стример, стримерка",
+      "example": "Ce streamer diffuse ses parties de jeux vidéo tous les soirs.",
+      "exampleTranslation": "Цей стример транслює свої ігрові сесії щовечора."
+    },
+    {
+      "id": "word-66",
+      "front": "Le support",
+      "back": "носій, платформа, пристрій",
+      "example": "Ce jeu est disponible sur plusieurs supports numériques.",
+      "exampleTranslation": "Ця гра доступна на кількох цифрових платформах."
+    }
+  ]
+}
