@@ -1,0 +1,387 @@
+{
+  "id": "les-arts-le-theatre-le-cinema",
+  "title": "Les arts, le théâtre, le cinéma",
+  "level": "B1",
+  "description": "Le cinéma, le théâtre, les œuvres et les émotions artistiques",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "arts-theatre-cinema-01",
+      "front": "L'acteur, l'actrice",
+      "back": "актор, акторка",
+      "example": "Cet acteur joue dans un film très populaire.",
+      "exampleTranslation": "Цей актор грає в дуже популярному фільмі."
+    },
+    {
+      "id": "arts-theatre-cinema-02",
+      "front": "La bande-annonce",
+      "back": "трейлер, анонс фільму",
+      "example": "J'ai regardé la bande-annonce de ce nouveau film.",
+      "exampleTranslation": "Я подивилася трейлер цього нового фільму."
+    },
+    {
+      "id": "arts-theatre-cinema-03",
+      "front": "La caméra",
+      "back": "камера",
+      "example": "La caméra filme les acteurs pendant la scène.",
+      "exampleTranslation": "Камера знімає акторів під час сцени."
+    },
+    {
+      "id": "arts-theatre-cinema-04",
+      "front": "Le casting",
+      "back": "кастинг, добір акторів",
+      "example": "Le casting de cette série est vraiment excellent.",
+      "exampleTranslation": "Акторський склад цього серіалу справді чудовий."
+    },
+    {
+      "id": "arts-theatre-cinema-05",
+      "front": "Le / sur grand écran",
+      "back": "великий екран, на великому екрані",
+      "example": "Je préfère regarder les films sur grand écran.",
+      "exampleTranslation": "Я віддаю перевагу перегляду фільмів на великому екрані."
+    },
+    {
+      "id": "arts-theatre-cinema-06",
+      "front": "L'image (f.)",
+      "back": "зображення, кадр",
+      "example": "L'image de ce film est magnifique.",
+      "exampleTranslation": "Зображення в цьому фільмі чудове."
+    },
+    {
+      "id": "arts-theatre-cinema-07",
+      "front": "Monter",
+      "back": "монтувати",
+      "example": "Il faut plusieurs semaines pour monter un film.",
+      "exampleTranslation": "Щоб змонтувати фільм, потрібно кілька тижнів."
+    },
+    {
+      "id": "arts-theatre-cinema-08",
+      "front": "Le réalisateur, la réalisatrice",
+      "back": "режисер, режисерка",
+      "example": "La réalisatrice prépare son prochain film.",
+      "exampleTranslation": "Режисерка готує свій наступний фільм."
+    },
+    {
+      "id": "arts-theatre-cinema-09",
+      "front": "Le rôle principal",
+      "back": "головна роль",
+      "example": "Elle a obtenu le rôle principal dans cette comédie.",
+      "exampleTranslation": "Вона отримала головну роль у цій комедії."
+    },
+    {
+      "id": "arts-theatre-cinema-10",
+      "front": "Le second rôle",
+      "back": "другорядна роль",
+      "example": "Même dans un second rôle, cet acteur est excellent.",
+      "exampleTranslation": "Навіть у другорядній ролі цей актор чудовий."
+    },
+    {
+      "id": "arts-theatre-cinema-11",
+      "front": "La sortie",
+      "back": "вихід (фільму), прем'єра",
+      "example": "La sortie du film est prévue pour le mois de juin.",
+      "exampleTranslation": "Вихід фільму запланований на червень."
+    },
+    {
+      "id": "arts-theatre-cinema-12",
+      "front": "L'adaptation (f.)",
+      "back": "екранізація, адаптація",
+      "example": "Cette adaptation du roman est très réussie.",
+      "exampleTranslation": "Ця екранізація роману дуже вдала."
+    },
+    {
+      "id": "arts-theatre-cinema-13",
+      "front": "Le blockbuster",
+      "back": "блокбастер, високобюджетний популярний фільм",
+      "example": "Ce blockbuster a attiré des millions de spectateurs.",
+      "exampleTranslation": "Цей блокбастер зібрав мільйони глядачів."
+    },
+    {
+      "id": "arts-theatre-cinema-14",
+      "front": "Le documentaire",
+      "back": "документальний фільм",
+      "example": "Nous avons regardé un documentaire sur les animaux sauvages.",
+      "exampleTranslation": "Ми подивилися документальний фільм про диких тварин."
+    },
+    {
+      "id": "arts-theatre-cinema-15",
+      "front": "La fiction",
+      "back": "художній фільм, вигаданий сюжет",
+      "example": "Je préfère la fiction aux documentaires.",
+      "exampleTranslation": "Я віддаю перевагу художнім фільмам, а не документальним."
+    },
+    {
+      "id": "arts-theatre-cinema-16",
+      "front": "Le film à gros budget",
+      "back": "високобюджетний фільм",
+      "example": "Ce film à gros budget contient beaucoup d'effets spéciaux.",
+      "exampleTranslation": "Цей високобюджетний фільм містить багато спецефектів."
+    },
+    {
+      "id": "arts-theatre-cinema-17",
+      "front": "Le film d'auteur",
+      "back": "авторське кіно, авторський фільм",
+      "example": "Les films d'auteur présentent souvent une vision personnelle du réalisateur.",
+      "exampleTranslation": "Авторські фільми часто представляють особисте бачення режисера."
+    },
+    {
+      "id": "arts-theatre-cinema-18",
+      "front": "Le film grand public",
+      "back": "фільм для широкої аудиторії",
+      "example": "Cette comédie est un film grand public que toute la famille peut regarder.",
+      "exampleTranslation": "Ця комедія є фільмом для широкої аудиторії, який може дивитися вся родина."
+    },
+    {
+      "id": "arts-theatre-cinema-19",
+      "front": "Le remake",
+      "back": "римейк, перезнята версія фільму",
+      "example": "Le remake de ce film est sorti l'année dernière.",
+      "exampleTranslation": "Римейк цього фільму вийшов минулого року."
+    },
+    {
+      "id": "arts-theatre-cinema-20",
+      "front": "La suite",
+      "back": "продовження (фільму)",
+      "example": "Les fans attendent la suite de cette saga.",
+      "exampleTranslation": "Шанувальники чекають на продовження цієї кіноепопеї."
+    },
+    {
+      "id": "arts-theatre-cinema-21",
+      "front": "La superproduction",
+      "back": "масштабний високобюджетний фільм",
+      "example": "Cette superproduction a nécessité plusieurs années de travail.",
+      "exampleTranslation": "Створення цього масштабного фільму потребувало кількох років роботи."
+    },
+    {
+      "id": "arts-theatre-cinema-22",
+      "front": "L'épisode (m.)",
+      "back": "епізод, серія",
+      "example": "J'ai regardé le dernier épisode de cette série hier soir.",
+      "exampleTranslation": "Учора ввечері я подивилася останню серію цього серіалу."
+    },
+    {
+      "id": "arts-theatre-cinema-23",
+      "front": "Le flashback",
+      "back": "флешбек, спогад у сюжеті",
+      "example": "Le film commence par un flashback de l'enfance du personnage.",
+      "exampleTranslation": "Фільм починається зі спогаду про дитинство персонажа."
+    },
+    {
+      "id": "arts-theatre-cinema-24",
+      "front": "L'histoire (f.)",
+      "back": "історія, сюжет",
+      "example": "L'histoire de ce film est inspirée de faits réels.",
+      "exampleTranslation": "Історія цього фільму заснована на реальних подіях."
+    },
+    {
+      "id": "arts-theatre-cinema-25",
+      "front": "Le personnage",
+      "back": "персонаж",
+      "example": "Mon personnage préféré est très drôle.",
+      "exampleTranslation": "Мій улюблений персонаж дуже кумедний."
+    },
+    {
+      "id": "arts-theatre-cinema-26",
+      "front": "La saga",
+      "back": "кіносага, серія фільмів",
+      "example": "Cette saga fantastique compte déjà sept films.",
+      "exampleTranslation": "Ця фантастична кіносага вже налічує сім фільмів."
+    },
+    {
+      "id": "arts-theatre-cinema-27",
+      "front": "Traiter de",
+      "back": "розповідати про, висвітлювати тему",
+      "example": "Ce documentaire traite de la protection de l'environnement.",
+      "exampleTranslation": "Цей документальний фільм розповідає про захист довкілля."
+    },
+    {
+      "id": "arts-theatre-cinema-28",
+      "front": "Se dérouler",
+      "back": "відбуватися, розгортатися (про події)",
+      "example": "L'histoire se déroule dans un petit village français.",
+      "exampleTranslation": "Події розгортаються в маленькому французькому селі."
+    },
+    {
+      "id": "arts-theatre-cinema-29",
+      "front": "Le César",
+      "back": "премія «Сезар» (французька кінопремія)",
+      "example": "Ce réalisateur a reçu un César pour son dernier film.",
+      "exampleTranslation": "Цей режисер отримав премію «Сезар» за свій останній фільм."
+    },
+    {
+      "id": "arts-theatre-cinema-30",
+      "front": "L'hommage (m.)",
+      "back": "шана, вшанування",
+      "example": "Ce film est un hommage aux grands artistes du cinéma français.",
+      "exampleTranslation": "Цей фільм є вшануванням видатних митців французького кіно."
+    },
+    {
+      "id": "arts-theatre-cinema-31",
+      "front": "Le jury",
+      "back": "журі",
+      "example": "Le jury a choisi le meilleur film du festival.",
+      "exampleTranslation": "Журі обрало найкращий фільм фестивалю."
+    },
+    {
+      "id": "arts-theatre-cinema-32",
+      "front": "La récompense",
+      "back": "нагорода, винагорода",
+      "example": "L'actrice a reçu une récompense pour sa performance.",
+      "exampleTranslation": "Акторка отримала нагороду за свою гру."
+    },
+    {
+      "id": "arts-theatre-cinema-33",
+      "front": "La sélection officielle",
+      "back": "офіційна програма, офіційний відбір",
+      "example": "Ce film fait partie de la sélection officielle du festival de Cannes.",
+      "exampleTranslation": "Цей фільм входить до офіційної програми Каннського кінофестивалю."
+    },
+    {
+      "id": "arts-theatre-cinema-34",
+      "front": "L'auteur, l'autrice",
+      "back": "автор, авторка",
+      "example": "L'autrice de cette pièce est très connue en France.",
+      "exampleTranslation": "Авторка цієї п'єси дуже відома у Франції."
+    },
+    {
+      "id": "arts-theatre-cinema-35",
+      "front": "Le comédien, la comédienne",
+      "back": "актор театру, акторка театру",
+      "example": "Cette comédienne joue dans plusieurs pièces de théâtre.",
+      "exampleTranslation": "Ця акторка грає в кількох театральних виставах."
+    },
+    {
+      "id": "arts-theatre-cinema-36",
+      "front": "Le décor",
+      "back": "декорації, сценічне оформлення",
+      "example": "Le décor de cette pièce représente une maison ancienne.",
+      "exampleTranslation": "Декорації цієї вистави зображують старовинний будинок."
+    },
+    {
+      "id": "arts-theatre-cinema-37",
+      "front": "La performance",
+      "back": "виступ, виконання, гра",
+      "example": "La performance de cet acteur a impressionné le public.",
+      "exampleTranslation": "Гра цього актора вразила публіку."
+    },
+    {
+      "id": "arts-theatre-cinema-38",
+      "front": "La pièce",
+      "back": "театральна п'єса, вистава",
+      "example": "Nous allons voir une pièce de théâtre samedi soir.",
+      "exampleTranslation": "У суботу ввечері ми йдемо на театральну виставу."
+    },
+    {
+      "id": "arts-theatre-cinema-39",
+      "front": "La représentation",
+      "back": "вистава, театральне представлення",
+      "example": "La représentation commence à dix-neuf heures.",
+      "exampleTranslation": "Вистава починається о дев'ятнадцятій годині."
+    },
+    {
+      "id": "arts-theatre-cinema-40",
+      "front": "Le rideau",
+      "back": "завіса, театральна завіса",
+      "example": "Le rideau se lève et les acteurs commencent à jouer.",
+      "exampleTranslation": "Завіса піднімається, і актори починають грати."
+    },
+    {
+      "id": "arts-theatre-cinema-41",
+      "front": "Le spectateur, la spectatrice",
+      "back": "глядач, глядачка",
+      "example": "Les spectateurs ont applaudi les acteurs pendant plusieurs minutes.",
+      "exampleTranslation": "Глядачі аплодували акторам кілька хвилин."
+    },
+    {
+      "id": "arts-theatre-cinema-42",
+      "front": "Avoir un choc",
+      "back": "бути шокованим, зазнати потрясіння",
+      "example": "J'ai eu un choc en découvrant la fin du film.",
+      "exampleTranslation": "Я була шокована, коли дізналася кінцівку фільму."
+    },
+    {
+      "id": "arts-theatre-cinema-43",
+      "front": "Étincelant(e)",
+      "back": "блискучий, сяючий",
+      "example": "Les costumes des acteurs étaient étincelants.",
+      "exampleTranslation": "Костюми акторів були блискучими."
+    },
+    {
+      "id": "arts-theatre-cinema-44",
+      "front": "Étonnant(e)",
+      "back": "дивовижний, вражаючий",
+      "example": "La fin de cette histoire est vraiment étonnante.",
+      "exampleTranslation": "Кінцівка цієї історії справді дивовижна."
+    },
+    {
+      "id": "arts-theatre-cinema-45",
+      "front": "Faire marcher l'imagination",
+      "back": "розвивати уяву, змушувати фантазувати",
+      "example": "Les films fantastiques font marcher notre imagination.",
+      "exampleTranslation": "Фантастичні фільми розвивають нашу уяву."
+    },
+    {
+      "id": "arts-theatre-cinema-46",
+      "front": "L'imagination (f.)",
+      "back": "уява",
+      "example": "Les enfants ont beaucoup d'imagination.",
+      "exampleTranslation": "У дітей дуже багата уява."
+    },
+    {
+      "id": "arts-theatre-cinema-47",
+      "front": "Fascinant(e)",
+      "back": "захопливий, чарівний",
+      "example": "Ce documentaire sur l'espace est fascinant.",
+      "exampleTranslation": "Цей документальний фільм про космос захопливий."
+    },
+    {
+      "id": "arts-theatre-cinema-48",
+      "front": "Féerique",
+      "back": "казковий, чарівний",
+      "example": "Le décor de ce spectacle est absolument féerique.",
+      "exampleTranslation": "Декорації цієї вистави просто казкові."
+    },
+    {
+      "id": "arts-theatre-cinema-49",
+      "front": "Lumineux, lumineuse",
+      "back": "світлий, сяючий",
+      "example": "Les couleurs de ce film sont très lumineuses.",
+      "exampleTranslation": "Кольори цього фільму дуже яскраві."
+    },
+    {
+      "id": "arts-theatre-cinema-50",
+      "front": "Ressentir une émotion",
+      "back": "відчувати емоцію, переживати почуття",
+      "example": "En regardant ce film, j'ai ressenti une émotion très forte.",
+      "exampleTranslation": "Під час перегляду цього фільму я пережила дуже сильні емоції."
+    },
+    {
+      "id": "arts-theatre-cinema-51",
+      "front": "Rester interdit(e) / muet(te) / pétrifié(e)",
+      "back": "завмерти від здивування, оніміти, заціпеніти",
+      "example": "Je suis restée pétrifiée devant cette scène.",
+      "exampleTranslation": "Я заціпеніла перед цією сценою."
+    },
+    {
+      "id": "arts-theatre-cinema-52",
+      "front": "Saisissant(e)",
+      "back": "вражаючий, разючий",
+      "example": "La dernière scène du film est particulièrement saisissante.",
+      "exampleTranslation": "Остання сцена фільму особливо вражаюча."
+    },
+    {
+      "id": "arts-theatre-cinema-53",
+      "front": "Surprenant(e)",
+      "back": "несподіваний, дивовижний",
+      "example": "Le réalisateur a choisi une fin surprenante.",
+      "exampleTranslation": "Режисер обрав несподівану кінцівку."
+    },
+    {
+      "id": "arts-theatre-cinema-54",
+      "front": "Symboliser",
+      "back": "символізувати, уособлювати",
+      "example": "Dans ce film, la lumière symbolise l'espoir.",
+      "exampleTranslation": "У цьому фільмі світло символізує надію."
+    }
+  ]
+}
