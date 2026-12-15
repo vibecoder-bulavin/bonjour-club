@@ -1,0 +1,261 @@
+{
+  "id": "les-technologies-de-la-communication",
+  "title": "Les technologies de la communication",
+  "level": "A2",
+  "description": "Les outils numériques et les moyens de communication",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "communication-01",
+      "front": "L'appel (m.)",
+      "back": "дзвінок",
+      "example": "J'ai reçu un appel de ma mère ce matin.",
+      "exampleTranslation": "Сьогодні вранці я отримала дзвінок від мами."
+    },
+    {
+      "id": "communication-02",
+      "front": "La batterie",
+      "back": "батарея, акумулятор",
+      "example": "Mon téléphone n'a plus de batterie.",
+      "exampleTranslation": "У мого телефона більше немає заряду."
+    },
+    {
+      "id": "communication-03",
+      "front": "Le selfie",
+      "back": "селфі",
+      "example": "Nous avons pris un selfie devant la Tour Eiffel.",
+      "exampleTranslation": "Ми зробили селфі перед Ейфелевою вежею."
+    },
+    {
+      "id": "communication-04",
+      "front": "Le smartphone",
+      "back": "смартфон",
+      "example": "J'utilise mon smartphone pour travailler et communiquer.",
+      "exampleTranslation": "Я використовую свій смартфон для роботи та спілкування."
+    },
+    {
+      "id": "communication-05",
+      "front": "Le SMS / le texto",
+      "back": "SMS, текстове повідомлення",
+      "example": "Je t'ai envoyé un SMS hier soir.",
+      "exampleTranslation": "Я надіслала тобі SMS учора ввечері."
+    },
+    {
+      "id": "communication-06",
+      "front": "Le téléphone fixe",
+      "back": "стаціонарний телефон",
+      "example": "Mes grands-parents ont encore un téléphone fixe.",
+      "exampleTranslation": "У моїх бабусі й дідуся досі є стаціонарний телефон."
+    },
+    {
+      "id": "communication-07",
+      "front": "Le téléphone portable",
+      "back": "мобільний телефон",
+      "example": "J'ai oublié mon téléphone portable à la maison.",
+      "exampleTranslation": "Я забула мобільний телефон удома."
+    },
+    {
+      "id": "communication-08",
+      "front": "Contacter quelqu'un",
+      "back": "зв'язатися з кимось",
+      "example": "Je dois contacter le médecin demain.",
+      "exampleTranslation": "Мені потрібно зв'язатися з лікарем завтра."
+    },
+    {
+      "id": "communication-09",
+      "front": "Décrocher",
+      "back": "знімати слухавку",
+      "example": "Elle ne décroche jamais quand je l'appelle.",
+      "exampleTranslation": "Вона ніколи не бере слухавку, коли я їй телефоную."
+    },
+    {
+      "id": "communication-10",
+      "front": "Raccrocher",
+      "back": "класти слухавку",
+      "example": "Il a raccroché sans dire au revoir.",
+      "exampleTranslation": "Він поклав слухавку, не попрощавшись."
+    },
+    {
+      "id": "communication-11",
+      "front": "Éteindre",
+      "back": "вимикати",
+      "example": "N'oublie pas d'éteindre ton téléphone pendant le cours.",
+      "exampleTranslation": "Не забудь вимкнути телефон під час уроку."
+    },
+    {
+      "id": "communication-12",
+      "front": "Allumer",
+      "back": "вмикати",
+      "example": "Je dois allumer mon téléphone pour lire le message.",
+      "exampleTranslation": "Мені потрібно увімкнути телефон, щоб прочитати повідомлення."
+    },
+    {
+      "id": "communication-13",
+      "front": "Être joignable",
+      "back": "бути на зв'язку, бути доступним для зв'язку",
+      "example": "Je serai joignable toute la journée.",
+      "exampleTranslation": "Я буду на зв'язку протягом усього дня."
+    },
+    {
+      "id": "communication-14",
+      "front": "Répondre au téléphone",
+      "back": "відповідати на телефонний дзвінок",
+      "example": "Je ne peux pas répondre au téléphone maintenant.",
+      "exampleTranslation": "Я не можу зараз відповісти на телефонний дзвінок."
+    },
+    {
+      "id": "communication-15",
+      "front": "Téléphoner à quelqu'un",
+      "back": "телефонувати комусь",
+      "example": "Je vais téléphoner à ma sœur ce soir.",
+      "exampleTranslation": "Я зателефоную своїй сестрі сьогодні ввечері."
+    },
+    {
+      "id": "communication-16",
+      "front": "Appeler quelqu'un",
+      "back": "дзвонити комусь, телефонувати комусь",
+      "example": "Je vais appeler le restaurant pour réserver une table.",
+      "exampleTranslation": "Я зателефоную до ресторану, щоб забронювати столик."
+    },
+    {
+      "id": "communication-17",
+      "front": "Le clavier",
+      "back": "клавіатура",
+      "example": "Mon clavier ne fonctionne plus.",
+      "exampleTranslation": "Моя клавіатура більше не працює."
+    },
+    {
+      "id": "communication-18",
+      "front": "La clé USB",
+      "back": "USB-флешка",
+      "example": "J'ai enregistré mes documents sur une clé USB.",
+      "exampleTranslation": "Я зберегла свої документи на USB-флешці."
+    },
+    {
+      "id": "communication-19",
+      "front": "L'écran (m.)",
+      "back": "екран",
+      "example": "L'écran de mon ordinateur est très grand.",
+      "exampleTranslation": "Екран мого комп'ютера дуже великий."
+    },
+    {
+      "id": "communication-20",
+      "front": "L'imprimante (f.)",
+      "back": "принтер",
+      "example": "Je dois acheter une nouvelle imprimante.",
+      "exampleTranslation": "Мені потрібно купити новий принтер."
+    },
+    {
+      "id": "communication-21",
+      "front": "Imprimer",
+      "back": "друкувати",
+      "example": "Je vais imprimer ce document pour mon cours.",
+      "exampleTranslation": "Я роздрукую цей документ для свого уроку."
+    },
+    {
+      "id": "communication-22",
+      "front": "Le PC / l'ordinateur",
+      "back": "ПК, комп'ютер",
+      "example": "Mon ordinateur est trop lent.",
+      "exampleTranslation": "Мій комп'ютер занадто повільний."
+    },
+    {
+      "id": "communication-23",
+      "front": "La souris",
+      "back": "комп'ютерна мишка",
+      "example": "Ma souris sans fil n'a plus de batterie.",
+      "exampleTranslation": "У моєї бездротової мишки більше немає заряду."
+    },
+    {
+      "id": "communication-24",
+      "front": "L'application (f.)",
+      "back": "застосунок",
+      "example": "J'utilise une application pour apprendre le français.",
+      "exampleTranslation": "Я використовую застосунок для вивчення французької."
+    },
+    {
+      "id": "communication-25",
+      "front": "Se connecter",
+      "back": "підключатися, входити в систему",
+      "example": "Je dois me connecter à mon compte.",
+      "exampleTranslation": "Мені потрібно увійти у свій акаунт."
+    },
+    {
+      "id": "communication-26",
+      "front": "Se désabonner",
+      "back": "відписуватися",
+      "example": "Je veux me désabonner de cette newsletter.",
+      "exampleTranslation": "Я хочу відписатися від цієї розсилки."
+    },
+    {
+      "id": "communication-27",
+      "front": "En ligne",
+      "back": "онлайн, у мережі",
+      "example": "Je préfère faire mes achats en ligne.",
+      "exampleTranslation": "Я віддаю перевагу покупкам онлайн."
+    },
+    {
+      "id": "communication-28",
+      "front": "Envoyer un courriel",
+      "back": "надсилати електронний лист",
+      "example": "Je vais envoyer un courriel à mon professeur.",
+      "exampleTranslation": "Я надішлю електронного листа своєму викладачеві."
+    },
+    {
+      "id": "communication-29",
+      "front": "Faire une visio (conférence)",
+      "back": "проводити відеодзвінок, відеоконференцію",
+      "example": "Nous faisons une visioconférence avec notre équipe tous les lundis.",
+      "exampleTranslation": "Ми проводимо відеоконференцію з нашою командою щопонеділка."
+    },
+    {
+      "id": "communication-30",
+      "front": "Le mail / l'e-mail",
+      "back": "електронний лист",
+      "example": "J'ai reçu un mail de mon université.",
+      "exampleTranslation": "Я отримала електронного листа зі свого університету."
+    },
+    {
+      "id": "communication-31",
+      "front": "Le courriel",
+      "back": "електронний лист",
+      "example": "Veuillez m'envoyer un courriel avec les informations nécessaires.",
+      "exampleTranslation": "Будь ласка, надішліть мені електронного листа з необхідною інформацією."
+    },
+    {
+      "id": "communication-32",
+      "front": "Le réseau social",
+      "back": "соціальна мережа",
+      "example": "Instagram est un réseau social très populaire.",
+      "exampleTranslation": "Instagram — дуже популярна соціальна мережа."
+    },
+    {
+      "id": "communication-33",
+      "front": "Le site Internet",
+      "back": "вебсайт, інтернет-сайт",
+      "example": "Je consulte ce site Internet pour trouver des informations.",
+      "exampleTranslation": "Я переглядаю цей сайт, щоб знайти інформацію."
+    },
+    {
+      "id": "communication-34",
+      "front": "Télécharger un document",
+      "back": "завантажувати документ",
+      "example": "Je dois télécharger un document sur mon ordinateur.",
+      "exampleTranslation": "Мені потрібно завантажити документ на комп'ютер."
+    },
+    {
+      "id": "communication-35",
+      "front": "Télécharger une vidéo",
+      "back": "завантажувати відео",
+      "example": "Elle veut télécharger une vidéo pour la regarder plus tard.",
+      "exampleTranslation": "Вона хоче завантажити відео, щоб подивитися його пізніше."
+    },
+    {
+      "id": "communication-36",
+      "front": "Télécharger une photo",
+      "back": "завантажувати фотографію",
+      "example": "Je vais télécharger cette photo sur mon téléphone.",
+      "exampleTranslation": "Я завантажу цю фотографію на свій телефон."
+    }
+  ]
+}
