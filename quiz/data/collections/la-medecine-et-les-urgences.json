@@ -1,0 +1,247 @@
+{
+  "id": "la-medecine-et-les-urgences",
+  "title": "La médecine et les urgences",
+  "level": "A2",
+  "description": "Les problèmes de santé, les soins médicaux et les urgences",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "medecine-urgences-01",
+      "front": "L'allergie (f.)",
+      "back": "алергія",
+      "example": "J'ai une allergie aux chats, alors je ne peux pas les toucher.",
+      "exampleTranslation": "У мене алергія на котів, тому я не можу їх торкатися."
+    },
+    {
+      "id": "medecine-urgences-02",
+      "front": "L'anxiété (f.)",
+      "back": "тривожність",
+      "example": "L'anxiété peut rendre le sommeil difficile.",
+      "exampleTranslation": "Тривожність може ускладнювати сон."
+    },
+    {
+      "id": "medecine-urgences-03",
+      "front": "L'asthme (m.)",
+      "back": "астма",
+      "example": "Mon frère a de l'asthme et utilise un inhalateur.",
+      "exampleTranslation": "У мого брата астма, і він користується інгалятором."
+    },
+    {
+      "id": "medecine-urgences-04",
+      "front": "La fièvre",
+      "back": "температура, гарячка",
+      "example": "J'ai de la fièvre depuis hier soir.",
+      "exampleTranslation": "У мене температура ще з учорашнього вечора."
+    },
+    {
+      "id": "medecine-urgences-05",
+      "front": "L'indigestion (f.)",
+      "back": "нетравлення шлунка",
+      "example": "Après ce repas trop copieux, j'ai une indigestion.",
+      "exampleTranslation": "Після цього занадто ситного обіду в мене нетравлення шлунка."
+    },
+    {
+      "id": "medecine-urgences-06",
+      "front": "L'infection (f.)",
+      "back": "інфекція",
+      "example": "Le médecin pense que j'ai une infection.",
+      "exampleTranslation": "Лікар вважає, що в мене інфекція."
+    },
+    {
+      "id": "medecine-urgences-07",
+      "front": "L'insomnie (f.)",
+      "back": "безсоння",
+      "example": "À cause du stress, elle souffre d'insomnie.",
+      "exampleTranslation": "Через стрес вона страждає від безсоння."
+    },
+    {
+      "id": "medecine-urgences-08",
+      "front": "Le mal de gorge",
+      "back": "біль у горлі",
+      "example": "J'ai mal à la gorge quand j'avale.",
+      "exampleTranslation": "У мене болить горло, коли я ковтаю."
+    },
+    {
+      "id": "medecine-urgences-09",
+      "front": "La migraine",
+      "back": "мігрень",
+      "example": "Elle a une migraine et doit rester dans une pièce sombre.",
+      "exampleTranslation": "У неї мігрень, і їй потрібно залишатися в темній кімнаті."
+    },
+    {
+      "id": "medecine-urgences-10",
+      "front": "Le nez bouché",
+      "back": "закладений ніс",
+      "example": "Quand j'ai un rhume, j'ai souvent le nez bouché.",
+      "exampleTranslation": "Коли я застуджуюся, у мене часто закладений ніс."
+    },
+    {
+      "id": "medecine-urgences-11",
+      "front": "Le rhume",
+      "back": "застуда, нежить",
+      "example": "J'ai attrapé un rhume pendant mes vacances.",
+      "exampleTranslation": "Я застудилася під час відпустки."
+    },
+    {
+      "id": "medecine-urgences-12",
+      "front": "Le stress",
+      "back": "стрес",
+      "example": "Le stress au travail peut provoquer des problèmes de sommeil.",
+      "exampleTranslation": "Стрес на роботі може спричиняти проблеми зі сном."
+    },
+    {
+      "id": "medecine-urgences-13",
+      "front": "La toux",
+      "back": "кашель",
+      "example": "Sa toux ne passe pas depuis trois jours.",
+      "exampleTranslation": "Його кашель не минає вже три дні."
+    },
+    {
+      "id": "medecine-urgences-14",
+      "front": "L'antibiotique (m.)",
+      "back": "антибіотик",
+      "example": "Le médecin lui a prescrit un antibiotique pour traiter l'infection.",
+      "exampleTranslation": "Лікар призначив йому антибіотик для лікування інфекції."
+    },
+    {
+      "id": "medecine-urgences-15",
+      "front": "L'antiseptique (m.)",
+      "back": "антисептик",
+      "example": "Utilisez un antiseptique pour nettoyer cette petite blessure.",
+      "exampleTranslation": "Використайте антисептик, щоб обробити цю невелику рану."
+    },
+    {
+      "id": "medecine-urgences-16",
+      "front": "Calmer (une douleur)",
+      "back": "заспокоювати, полегшувати (біль)",
+      "example": "Ce médicament aide à calmer la douleur.",
+      "exampleTranslation": "Ці ліки допомагають полегшити біль."
+    },
+    {
+      "id": "medecine-urgences-17",
+      "front": "Consulter un médecin / une médecin",
+      "back": "звертатися до лікаря",
+      "example": "Si la douleur continue, vous devez consulter un médecin.",
+      "exampleTranslation": "Якщо біль не минає, вам потрібно звернутися до лікаря."
+    },
+    {
+      "id": "medecine-urgences-18",
+      "front": "Les gouttes (f.)",
+      "back": "краплі",
+      "example": "Le médecin m'a prescrit des gouttes pour les yeux.",
+      "exampleTranslation": "Лікар призначив мені краплі для очей."
+    },
+    {
+      "id": "medecine-urgences-19",
+      "front": "Le remède",
+      "back": "засіб, ліки",
+      "example": "Ma grand-mère connaît un remède traditionnel contre le rhume.",
+      "exampleTranslation": "Моя бабуся знає традиційний засіб від застуди."
+    },
+    {
+      "id": "medecine-urgences-20",
+      "front": "Le sirop",
+      "back": "сироп",
+      "example": "Je prends du sirop contre la toux.",
+      "exampleTranslation": "Я приймаю сироп від кашлю."
+    },
+    {
+      "id": "medecine-urgences-21",
+      "front": "Le traitement",
+      "back": "лікування, курс лікування",
+      "example": "Je dois suivre ce traitement pendant une semaine.",
+      "exampleTranslation": "Я маю проходити це лікування протягом тижня."
+    },
+    {
+      "id": "medecine-urgences-22",
+      "front": "Donner du tonus",
+      "back": "надавати бадьорості, тонізувати",
+      "example": "Une bonne nuit de sommeil donne du tonus pour toute la journée.",
+      "exampleTranslation": "Гарний нічний сон надає бадьорості на весь день."
+    },
+    {
+      "id": "medecine-urgences-23",
+      "front": "Être patraque",
+      "back": "погано почуватися, бути розбитим",
+      "example": "Je suis un peu patraque aujourd'hui, je préfère rester chez moi.",
+      "exampleTranslation": "Сьогодні я трохи розбита, тому волію залишитися вдома."
+    },
+    {
+      "id": "medecine-urgences-24",
+      "front": "Faire le plus grand bien",
+      "back": "дуже добре впливати, приносити велику користь",
+      "example": "Une promenade au grand air me fait le plus grand bien.",
+      "exampleTranslation": "Прогулянка на свіжому повітрі дуже добре на мене впливає."
+    },
+    {
+      "id": "medecine-urgences-25",
+      "front": "L'accident (m.)",
+      "back": "нещасний випадок, аварія",
+      "example": "Il y a eu un accident sur l'autoroute.",
+      "exampleTranslation": "На автомагістралі сталася аварія."
+    },
+    {
+      "id": "medecine-urgences-26",
+      "front": "L'ambulance (f.)",
+      "back": "швидка допомога, машина швидкої допомоги",
+      "example": "Une ambulance arrive pour transporter le patient à l'hôpital.",
+      "exampleTranslation": "Швидка допомога приїжджає, щоб доставити пацієнта до лікарні."
+    },
+    {
+      "id": "medecine-urgences-27",
+      "front": "L'ambulancier, l'ambulancière",
+      "back": "працівник швидкої допомоги",
+      "example": "L'ambulancière aide le patient à monter dans l'ambulance.",
+      "exampleTranslation": "Працівниця швидкої допомоги допомагає пацієнту сісти в машину."
+    },
+    {
+      "id": "medecine-urgences-28",
+      "front": "L'appel (m.)",
+      "back": "дзвінок, виклик",
+      "example": "J'ai passé un appel au numéro d'urgence.",
+      "exampleTranslation": "Я зателефонувала за номером екстреної допомоги."
+    },
+    {
+      "id": "medecine-urgences-29",
+      "front": "Le/la blessé(e)",
+      "back": "поранений / поранена, травмований / травмована",
+      "example": "Les blessés sont transportés à l'hôpital.",
+      "exampleTranslation": "Постраждалих доставляють до лікарні."
+    },
+    {
+      "id": "medecine-urgences-30",
+      "front": "Le numéro d'urgence",
+      "back": "номер екстреної допомоги",
+      "example": "En Europe, le numéro d'urgence est le 112.",
+      "exampleTranslation": "У Європі номер екстреної допомоги — 112."
+    },
+    {
+      "id": "medecine-urgences-31",
+      "front": "Le policier, la policière",
+      "back": "поліцейський, поліцейська",
+      "example": "La policière est arrivée rapidement sur les lieux de l'accident.",
+      "exampleTranslation": "Поліцейська швидко прибула на місце аварії."
+    },
+    {
+      "id": "medecine-urgences-32",
+      "front": "Le pompier, la pompière",
+      "back": "пожежник, пожежниця",
+      "example": "Les pompiers sont venus éteindre l'incendie.",
+      "exampleTranslation": "Пожежники приїхали загасити пожежу."
+    },
+    {
+      "id": "medecine-urgences-33",
+      "front": "Le SAMU",
+      "back": "служба екстреної медичної допомоги (у Франції)",
+      "example": "Nous avons appelé le SAMU pour obtenir une aide médicale urgente.",
+      "exampleTranslation": "Ми викликали SAMU, щоб отримати невідкладну медичну допомогу."
+    },
+    {
+      "id": "medecine-urgences-34",
+      "front": "La victime",
+      "back": "жертва, постраждалий / постраждала",
+      "example": "La victime de l'accident a été transportée à l'hôpital.",
+      "exampleTranslation": "Постраждалого в аварії доставили до лікарні."
+    }
+  ]
+}
