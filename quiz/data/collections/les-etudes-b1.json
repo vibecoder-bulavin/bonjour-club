@@ -1,0 +1,303 @@
+{
+  "id": "les-etudes-b1",
+  "title": "Les études",
+  "level": "B1",
+  "description": "Les études supérieures, les formations, les diplômes et les démarches universitaires.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Le / la candidat(e)",
+      "back": "кандидат, кандидатка",
+      "example": "Chaque candidat doit passer un entretien avant d'entrer à l'université.",
+      "exampleTranslation": "Кожен кандидат повинен пройти співбесіду перед вступом до університету."
+    },
+    {
+      "id": "word-02",
+      "front": "Le / la doctorant(e)",
+      "back": "докторант, докторантка",
+      "example": "La doctorante prépare une thèse en psychologie.",
+      "exampleTranslation": "Докторантка готує дисертацію з психології."
+    },
+    {
+      "id": "word-03",
+      "front": "L'enseignant(e)",
+      "back": "викладач, викладачка",
+      "example": "Notre enseignante explique très bien les sujets difficiles.",
+      "exampleTranslation": "Наша викладачка дуже добре пояснює складні теми."
+    },
+    {
+      "id": "word-04",
+      "front": "L'enseignant-chercheur, l'enseignante-chercheuse",
+      "back": "викладач-дослідник, викладачка-дослідниця",
+      "example": "L'enseignant-chercheur travaille à l'université et participe à des projets scientifiques.",
+      "exampleTranslation": "Викладач-дослідник працює в університеті та бере участь у наукових проєктах."
+    },
+    {
+      "id": "word-05",
+      "front": "L'étudiant(e)",
+      "back": "студент, студентка",
+      "example": "Les étudiants préparent leurs examens à la bibliothèque.",
+      "exampleTranslation": "Студенти готуються до іспитів у бібліотеці."
+    },
+    {
+      "id": "word-06",
+      "front": "Le tuteur, la tutrice",
+      "back": "наставник, наставниця, куратор",
+      "example": "Ma tutrice m'aide à organiser mon travail pendant mes études.",
+      "exampleTranslation": "Моя наставниця допомагає мені організовувати роботу під час навчання."
+    },
+    {
+      "id": "word-07",
+      "front": "L'universitaire",
+      "back": "представник академічного середовища, університетський викладач або науковець",
+      "example": "Cette universitaire participe à une conférence internationale.",
+      "exampleTranslation": "Ця науковиця бере участь у міжнародній конференції."
+    },
+    {
+      "id": "word-08",
+      "front": "Acquérir des connaissances / des compétences",
+      "back": "здобувати знання / навички",
+      "example": "Il est important d'acquérir de nouvelles compétences pendant ses études.",
+      "exampleTranslation": "Важливо здобувати нові навички під час навчання."
+    },
+    {
+      "id": "word-09",
+      "front": "Faire un stage",
+      "back": "проходити стажування",
+      "example": "Je vais faire un stage dans une entreprise internationale.",
+      "exampleTranslation": "Я проходитиму стажування в міжнародній компанії."
+    },
+    {
+      "id": "word-10",
+      "front": "La formation diplômante",
+      "back": "навчальна програма, що дає диплом",
+      "example": "Elle a choisi une formation diplômante en marketing.",
+      "exampleTranslation": "Вона обрала програму навчання з отриманням диплома з маркетингу."
+    },
+    {
+      "id": "word-11",
+      "front": "La formation en alternance",
+      "back": "дуальна освіта, навчання з чергуванням теорії та практики",
+      "example": "La formation en alternance permet de travailler et d'étudier en même temps.",
+      "exampleTranslation": "Дуальна освіта дозволяє одночасно працювати й навчатися."
+    },
+    {
+      "id": "word-12",
+      "front": "La formation initiale",
+      "back": "початкова професійна освіта, базове навчання",
+      "example": "Après le lycée, il a commencé une formation initiale en informatique.",
+      "exampleTranslation": "Після ліцею він розпочав базове навчання з інформатики."
+    },
+    {
+      "id": "word-13",
+      "front": "La formation pratique",
+      "back": "практичне навчання",
+      "example": "Cette formation pratique nous aide à développer nos compétences professionnelles.",
+      "exampleTranslation": "Це практичне навчання допомагає нам розвивати професійні навички."
+    },
+    {
+      "id": "word-14",
+      "front": "La formation théorique",
+      "back": "теоретичне навчання",
+      "example": "La formation théorique est complétée par des exercices pratiques.",
+      "exampleTranslation": "Теоретичне навчання доповнюється практичними вправами."
+    },
+    {
+      "id": "word-15",
+      "front": "L'insertion professionnelle (f.)",
+      "back": "професійна інтеграція, працевлаштування після навчання",
+      "example": "Les stages facilitent l'insertion professionnelle des jeunes diplômés.",
+      "exampleTranslation": "Стажування полегшують працевлаштування молодих випускників."
+    },
+    {
+      "id": "word-16",
+      "front": "Intégrer / suivre une formation",
+      "back": "вступати на навчальну програму / проходити навчання",
+      "example": "Elle souhaite suivre une formation en gestion de projet.",
+      "exampleTranslation": "Вона хоче пройти навчання з управління проєктами."
+    },
+    {
+      "id": "word-17",
+      "front": "Poursuivre des études (post-bac)",
+      "back": "продовжувати навчання після закінчення школи",
+      "example": "Après le bac, il souhaite poursuivre ses études à l'université.",
+      "exampleTranslation": "Після бакалаврату середньої освіти він хоче продовжити навчання в університеті."
+    },
+    {
+      "id": "word-18",
+      "front": "Se professionnaliser",
+      "back": "здобувати професійні навички, ставати професіоналом",
+      "example": "Cette expérience lui permet de se professionnaliser rapidement.",
+      "exampleTranslation": "Цей досвід дозволяє йому швидко розвиватися професійно."
+    },
+    {
+      "id": "word-19",
+      "front": "Le tutorat individuel",
+      "back": "індивідуальне наставництво",
+      "example": "Le tutorat individuel permet aux étudiants de recevoir une aide personnalisée.",
+      "exampleTranslation": "Індивідуальне наставництво дозволяє студентам отримувати персоналізовану допомогу."
+    },
+    {
+      "id": "word-20",
+      "front": "Le tutorat collectif",
+      "back": "групове наставництво",
+      "example": "Le tutorat collectif favorise les échanges entre les étudiants.",
+      "exampleTranslation": "Групове наставництво сприяє спілкуванню між студентами."
+    },
+    {
+      "id": "word-21",
+      "front": "Le BTS",
+      "back": "диплом про вищу технічну освіту (дворічна програма у Франції)",
+      "example": "Après le lycée, elle a choisi de préparer un BTS en communication.",
+      "exampleTranslation": "Після ліцею вона вирішила здобути диплом BTS зі спеціальності «Комунікація»."
+    },
+    {
+      "id": "word-22",
+      "front": "Le CAP",
+      "back": "сертифікат професійної кваліфікації",
+      "example": "Il prépare un CAP en cuisine pour devenir cuisinier.",
+      "exampleTranslation": "Він здобуває професійну кваліфікацію кухаря."
+    },
+    {
+      "id": "word-23",
+      "front": "L'école de commerce / d'ingénieurs",
+      "back": "бізнес-школа / інженерна школа",
+      "example": "Mon frère souhaite intégrer une école de commerce.",
+      "exampleTranslation": "Мій брат хоче вступити до бізнес-школи."
+    },
+    {
+      "id": "word-24",
+      "front": "La licence",
+      "back": "диплом бакалавра (у французькій системі)",
+      "example": "Elle prépare une licence en langues étrangères.",
+      "exampleTranslation": "Вона здобуває ступінь бакалавра з іноземних мов."
+    },
+    {
+      "id": "word-25",
+      "front": "Le master (bac +5)",
+      "back": "магістратура, ступінь магістра",
+      "example": "Après sa licence, il souhaite faire un master en droit.",
+      "exampleTranslation": "Після бакалаврату він хоче вступити до магістратури з права."
+    },
+    {
+      "id": "word-26",
+      "front": "La première / deuxième année",
+      "back": "перший / другий курс",
+      "example": "Je suis en deuxième année de psychologie.",
+      "exampleTranslation": "Я навчаюся на другому курсі психології."
+    },
+    {
+      "id": "word-27",
+      "front": "La rentrée",
+      "back": "початок навчального року",
+      "example": "La rentrée universitaire aura lieu en septembre.",
+      "exampleTranslation": "Початок навчального року в університеті відбудеться у вересні."
+    },
+    {
+      "id": "word-28",
+      "front": "Le semestre",
+      "back": "семестр",
+      "example": "Nous avons cinq examens à passer à la fin du semestre.",
+      "exampleTranslation": "Наприкінці семестру нам потрібно скласти п'ять іспитів."
+    },
+    {
+      "id": "word-29",
+      "front": "La thèse",
+      "back": "дисертація",
+      "example": "Elle travaille sur sa thèse depuis trois ans.",
+      "exampleTranslation": "Вона працює над своєю дисертацією вже три роки."
+    },
+    {
+      "id": "word-30",
+      "front": "La communication",
+      "back": "комунікація, зв'язки з громадськістю",
+      "example": "Elle étudie la communication dans une école spécialisée.",
+      "exampleTranslation": "Вона вивчає комунікацію у спеціалізованій школі."
+    },
+    {
+      "id": "word-31",
+      "front": "La gestion",
+      "back": "управління, менеджмент",
+      "example": "La gestion d'une entreprise demande beaucoup de compétences.",
+      "exampleTranslation": "Управління компанією потребує багатьох навичок."
+    },
+    {
+      "id": "word-32",
+      "front": "Les sciences de l'éducation",
+      "back": "педагогічні науки, науки про освіту",
+      "example": "Elle fait des études en sciences de l'éducation.",
+      "exampleTranslation": "Вона навчається за спеціальністю «Педагогічні науки»."
+    },
+    {
+      "id": "word-33",
+      "front": "STAPS (Sciences et Techniques des Activités Physiques et Sportives)",
+      "back": "науки й технології фізичної активності та спорту",
+      "example": "Il a choisi STAPS parce qu'il souhaite travailler dans le domaine du sport.",
+      "exampleTranslation": "Він обрав спеціальність STAPS, оскільки хоче працювати у сфері спорту."
+    },
+    {
+      "id": "word-34",
+      "front": "Candidater",
+      "back": "подавати заявку на вступ, кандидатувати",
+      "example": "Je vais candidater à trois universités cette année.",
+      "exampleTranslation": "Цього року я подаватиму заявки до трьох університетів."
+    },
+    {
+      "id": "word-35",
+      "front": "La candidature",
+      "back": "заявка, кандидатура",
+      "example": "Sa candidature a été acceptée par l'université.",
+      "exampleTranslation": "Його заявку прийняли в університеті."
+    },
+    {
+      "id": "word-36",
+      "front": "Écrire une lettre de motivation",
+      "back": "писати мотиваційний лист",
+      "example": "Pour entrer dans cette école, il faut écrire une lettre de motivation.",
+      "exampleTranslation": "Щоб вступити до цієї школи, потрібно написати мотиваційний лист."
+    },
+    {
+      "id": "word-37",
+      "front": "Passer un diplôme",
+      "back": "складати іспити для отримання диплома",
+      "example": "Elle va passer son diplôme de français en juin.",
+      "exampleTranslation": "У червні вона складатиме іспит для отримання диплома з французької мови."
+    },
+    {
+      "id": "word-38",
+      "front": "Passer une épreuve",
+      "back": "складати іспит, проходити випробування",
+      "example": "Les candidats doivent passer une épreuve orale et une épreuve écrite.",
+      "exampleTranslation": "Кандидати повинні скласти усний і письмовий іспити."
+    },
+    {
+      "id": "word-39",
+      "front": "Payer des frais de scolarité",
+      "back": "сплачувати плату за навчання",
+      "example": "Les étudiants étrangers doivent parfois payer des frais de scolarité plus élevés.",
+      "exampleTranslation": "Іноземним студентам іноді доводиться платити за навчання більше."
+    },
+    {
+      "id": "word-40",
+      "front": "Réussir un concours",
+      "back": "успішно скласти конкурсний іспит",
+      "example": "Elle a beaucoup travaillé pour réussir le concours d'entrée.",
+      "exampleTranslation": "Вона багато працювала, щоб успішно скласти вступний конкурсний іспит."
+    },
+    {
+      "id": "word-41",
+      "front": "Rater un concours",
+      "back": "провалити конкурсний іспит",
+      "example": "Il a raté le concours cette année, mais il va réessayer l'année prochaine.",
+      "exampleTranslation": "Цього року він провалив конкурсний іспит, але наступного року спробує знову."
+    },
+    {
+      "id": "word-42",
+      "front": "S'inscrire",
+      "back": "записуватися, реєструватися, вступати",
+      "example": "Je dois m'inscrire à l'université avant la fin du mois.",
+      "exampleTranslation": "Я повинен зареєструватися в університеті до кінця місяця."
+    }
+  ]
+}
