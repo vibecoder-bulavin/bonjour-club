@@ -1,0 +1,233 @@
+{
+  "id": "la-consommation-lenvironnement",
+  "title": "La consommation, l’environnement",
+  "level": "B1",
+  "description": "La consommation responsable, le réemploi et l’impact environnemental.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’alimentation (f.)",
+      "back": "харчування, продукти харчування",
+      "example": "L'alimentation bio devient de plus en plus populaire.",
+      "exampleTranslation": "Органічне харчування стає дедалі популярнішим."
+    },
+    {
+      "id": "word-02",
+      "front": "L’automobile (f.)",
+      "back": "автомобільна галузь, автомобільний транспорт",
+      "example": "Le secteur de l'automobile connaît de grands changements.",
+      "exampleTranslation": "Автомобільна галузь переживає великі зміни."
+    },
+    {
+      "id": "word-03",
+      "front": "L’habillement (m.)",
+      "back": "одяг, галузь виробництва одягу",
+      "example": "Le secteur de l'habillement produit beaucoup de déchets textiles.",
+      "exampleTranslation": "Галузь виробництва одягу створює багато текстильних відходів."
+    },
+    {
+      "id": "word-04",
+      "front": "Le mobilier",
+      "back": "меблі, меблева продукція",
+      "example": "Nous avons acheté du mobilier d'occasion pour notre appartement.",
+      "exampleTranslation": "Ми купили меблі з рук для нашої квартири."
+    },
+    {
+      "id": "word-05",
+      "front": "Le multimédia",
+      "back": "мультимедіа",
+      "example": "Le secteur du multimédia évolue très rapidement.",
+      "exampleTranslation": "Сфера мультимедіа розвивається дуже швидко."
+    },
+    {
+      "id": "word-06",
+      "front": "La téléphonie",
+      "back": "телефонія, мобільний зв'язок",
+      "example": "La téléphonie mobile facilite la communication entre les personnes.",
+      "exampleTranslation": "Мобільний зв'язок полегшує спілкування між людьми."
+    },
+    {
+      "id": "word-07",
+      "front": "Le transport",
+      "back": "транспорт, перевезення",
+      "example": "Le transport public est essentiel dans les grandes villes.",
+      "exampleTranslation": "Громадський транспорт є необхідним у великих містах."
+    },
+    {
+      "id": "word-08",
+      "front": "Acheter à prix d'occasion = acheter d'occasion",
+      "back": "купувати за ціною вживаного товару, купувати вживані речі",
+      "example": "J'achète souvent des vêtements d'occasion pour économiser de l'argent.",
+      "exampleTranslation": "Я часто купую вживаний одяг, щоб заощаджувати гроші."
+    },
+    {
+      "id": "word-09",
+      "front": "La consommation raisonnée / réfléchie / responsable / vertueuse",
+      "back": "розумне / обдумане / відповідальне / екологічне споживання",
+      "example": "La consommation responsable permet de protéger l'environnement.",
+      "exampleTranslation": "Відповідальне споживання дозволяє захищати довкілля."
+    },
+    {
+      "id": "word-10",
+      "front": "Le modèle circulaire",
+      "back": "циркулярна модель, модель замкнутого циклу",
+      "example": "Le modèle circulaire encourage la réutilisation des matériaux.",
+      "exampleTranslation": "Циркулярна модель заохочує повторне використання матеріалів."
+    },
+    {
+      "id": "word-11",
+      "front": "Le produit d'occasion",
+      "back": "вживаний товар",
+      "example": "Ce produit d'occasion est en très bon état.",
+      "exampleTranslation": "Цей вживаний товар у дуже хорошому стані."
+    },
+    {
+      "id": "word-12",
+      "front": "Le produit reconditionné",
+      "back": "відновлений товар",
+      "example": "J'ai acheté un téléphone reconditionné avec une garantie d'un an.",
+      "exampleTranslation": "Я купила відновлений телефон із гарантією на один рік."
+    },
+    {
+      "id": "word-13",
+      "front": "Prolonger la durée de vie",
+      "back": "продовжувати термін служби",
+      "example": "Réparer ses appareils permet de prolonger leur durée de vie.",
+      "exampleTranslation": "Ремонт пристроїв дозволяє продовжити термін їхньої служби."
+    },
+    {
+      "id": "word-14",
+      "front": "Redonner vie à un objet",
+      "back": "дати речі друге життя",
+      "example": "Elle transforme de vieux meubles pour leur redonner vie.",
+      "exampleTranslation": "Вона переробляє старі меблі, щоб дати їм друге життя."
+    },
+    {
+      "id": "word-15",
+      "front": "Réemployer = réutiliser",
+      "back": "повторно використовувати",
+      "example": "Il est préférable de réemployer les objets plutôt que de les jeter.",
+      "exampleTranslation": "Краще повторно використовувати речі, ніж викидати їх."
+    },
+    {
+      "id": "word-16",
+      "front": "Revendre",
+      "back": "перепродавати",
+      "example": "Je vais revendre mon ancien ordinateur sur Internet.",
+      "exampleTranslation": "Я збираюся перепродати свій старий комп'ютер в інтернеті."
+    },
+    {
+      "id": "word-17",
+      "front": "La seconde main",
+      "back": "вторинний ринок, вживані речі",
+      "example": "La seconde main est une alternative économique à l'achat de produits neufs.",
+      "exampleTranslation": "Вторинний ринок є економічною альтернативою купівлі нових товарів."
+    },
+    {
+      "id": "word-18",
+      "front": "Diminuer / réduire son impact (sur l'écosystème, les ressources naturelles, le climat)",
+      "back": "зменшувати свій вплив (на екосистему, природні ресурси, клімат)",
+      "example": "Nous devons réduire notre impact sur l'environnement.",
+      "exampleTranslation": "Ми повинні зменшувати свій вплив на довкілля."
+    },
+    {
+      "id": "word-19",
+      "front": "Faire le tri dans les logiciels",
+      "back": "впорядковувати програмне забезпечення, видаляти непотрібні програми",
+      "example": "Je fais régulièrement le tri dans les logiciels de mon ordinateur.",
+      "exampleTranslation": "Я регулярно впорядковую програми на своєму комп'ютері."
+    },
+    {
+      "id": "word-20",
+      "front": "Freiner son empreinte carbone",
+      "back": "зменшувати свій вуглецевий слід",
+      "example": "Prendre le vélo plutôt que la voiture permet de freiner son empreinte carbone.",
+      "exampleTranslation": "Використання велосипеда замість автомобіля допомагає зменшити вуглецевий слід."
+    },
+    {
+      "id": "word-21",
+      "front": "Nettoyer ses données numériques",
+      "back": "очищати свої цифрові дані",
+      "example": "Il est important de nettoyer ses données numériques pour libérer de l'espace.",
+      "exampleTranslation": "Важливо очищати цифрові дані, щоб звільнити місце."
+    },
+    {
+      "id": "word-22",
+      "front": "Utiliser l’énergie hydraulique",
+      "back": "використовувати гідроенергію",
+      "example": "Certains pays utilisent l'énergie hydraulique pour produire de l'électricité.",
+      "exampleTranslation": "Деякі країни використовують гідроенергію для виробництва електроенергії."
+    },
+    {
+      "id": "word-23",
+      "front": "Donner un coup de balai",
+      "back": "підмітати, наводити лад (буквально й переносно)",
+      "example": "Il faut donner un coup de balai dans le garage avant de ranger les affaires.",
+      "exampleTranslation": "Потрібно підмести в гаражі перед тим, як розкладати речі."
+    },
+    {
+      "id": "word-24",
+      "front": "Faire un ménage de printemps",
+      "back": "робити генеральне весняне прибирання",
+      "example": "Chaque année, nous faisons un grand ménage de printemps dans notre appartement.",
+      "exampleTranslation": "Щороку ми робимо генеральне весняне прибирання у квартирі."
+    },
+    {
+      "id": "word-25",
+      "front": "Les déchets électroniques",
+      "back": "електронні відходи",
+      "example": "Les vieux téléphones et ordinateurs sont des déchets électroniques.",
+      "exampleTranslation": "Старі телефони та комп'ютери є електронними відходами."
+    },
+    {
+      "id": "word-26",
+      "front": "Le dioxyde de carbone = le CO₂",
+      "back": "вуглекислий газ",
+      "example": "Les voitures produisent du dioxyde de carbone lorsqu'elles fonctionnent.",
+      "exampleTranslation": "Автомобілі виробляють вуглекислий газ під час роботи."
+    },
+    {
+      "id": "word-27",
+      "front": "Émettre des gaz à effet de serre",
+      "back": "викидати парникові гази",
+      "example": "Les industries émettent beaucoup de gaz à effet de serre.",
+      "exampleTranslation": "Промислові підприємства викидають багато парникових газів."
+    },
+    {
+      "id": "word-28",
+      "front": "Les émissions de gaz à effet de serre",
+      "back": "викиди парникових газів",
+      "example": "Les émissions de gaz à effet de serre contribuent au réchauffement climatique.",
+      "exampleTranslation": "Викиди парникових газів сприяють глобальному потеплінню."
+    },
+    {
+      "id": "word-29",
+      "front": "Les énergies polluantes",
+      "back": "забруднювальні джерела енергії",
+      "example": "Les énergies polluantes ont des conséquences négatives sur l'environnement.",
+      "exampleTranslation": "Забруднювальні джерела енергії мають негативні наслідки для довкілля."
+    },
+    {
+      "id": "word-30",
+      "front": "La pollution invisible",
+      "back": "невидиме забруднення",
+      "example": "La pollution invisible liée aux activités numériques est souvent sous-estimée.",
+      "exampleTranslation": "Невидиме забруднення, пов'язане з цифровою діяльністю, часто недооцінюють."
+    },
+    {
+      "id": "word-31",
+      "front": "Les recherches énergivores",
+      "back": "енергоємні пошукові запити",
+      "example": "Les recherches énergivores sur Internet consomment de l'énergie.",
+      "exampleTranslation": "Енергоємні пошукові запити в інтернеті споживають енергію."
+    },
+    {
+      "id": "word-32",
+      "front": "La surconsommation numérique",
+      "back": "надмірне цифрове споживання",
+      "example": "La surconsommation numérique augmente notre consommation d'énergie.",
+      "exampleTranslation": "Надмірне цифрове споживання збільшує наше використання енергії."
+    }
+  ]
+}
