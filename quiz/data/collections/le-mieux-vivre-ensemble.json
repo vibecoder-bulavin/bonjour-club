@@ -1,0 +1,268 @@
+{
+  "id": "le-mieux-vivre-ensemble",
+  "title": "Le mieux-vivre ensemble",
+  "level": "B1",
+  "description": "Les relations sociales, l'entraide, le volontariat et l'engagement",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "mieux-vivre-ensemble-01",
+      "front": "Bavarder",
+      "back": "базікати, невимушено розмовляти",
+      "example": "J'aime bavarder avec mes amis autour d'un café.",
+      "exampleTranslation": "Я люблю невимушено розмовляти з друзями за кавою."
+    },
+    {
+      "id": "mieux-vivre-ensemble-02",
+      "front": "Blablater",
+      "back": "теревенити, багато говорити (розмовне)",
+      "example": "Nous avons blablaté pendant deux heures au téléphone.",
+      "exampleTranslation": "Ми теревенили телефоном дві години."
+    },
+    {
+      "id": "mieux-vivre-ensemble-03",
+      "front": "Chaleureux / chaleureuse",
+      "back": "привітний, теплий, сердечний",
+      "example": "Nos voisins sont très chaleureux avec les nouveaux habitants.",
+      "exampleTranslation": "Наші сусіди дуже привітні до нових мешканців."
+    },
+    {
+      "id": "mieux-vivre-ensemble-04",
+      "front": "Convivial(e)",
+      "back": "дружній, приємний для спілкування",
+      "example": "C'est un endroit convivial où tout le monde se sent bien.",
+      "exampleTranslation": "Це дружнє місце, де кожен почувається комфортно."
+    },
+    {
+      "id": "mieux-vivre-ensemble-05",
+      "front": "(Re)créer du lien",
+      "back": "(відновлювати) зв'язки, налагоджувати стосунки",
+      "example": "Cette activité permet de recréer du lien entre les générations.",
+      "exampleTranslation": "Ця діяльність дозволяє відновити зв'язки між поколіннями."
+    },
+    {
+      "id": "mieux-vivre-ensemble-06",
+      "front": "Déshumanisé(e)",
+      "back": "знеособлений, позбавлений людяності",
+      "example": "Dans une grande ville, les relations peuvent parfois sembler déshumanisées.",
+      "exampleTranslation": "У великому місті стосунки іноді можуть здаватися знеособленими."
+    },
+    {
+      "id": "mieux-vivre-ensemble-07",
+      "front": "Échanger des nouvelles",
+      "back": "обмінюватися новинами",
+      "example": "Nous nous retrouvons chaque semaine pour échanger des nouvelles.",
+      "exampleTranslation": "Ми зустрічаємося щотижня, щоб обмінятися новинами."
+    },
+    {
+      "id": "mieux-vivre-ensemble-08",
+      "front": "Faire connaissance",
+      "back": "знайомитися",
+      "example": "J'aimerais faire connaissance avec mes nouveaux collègues.",
+      "exampleTranslation": "Я хотіла б познайомитися з новими колегами."
+    },
+    {
+      "id": "mieux-vivre-ensemble-09",
+      "front": "Mettre en relation",
+      "back": "встановлювати зв'язок між людьми, знайомити",
+      "example": "Cette association met en relation des bénévoles et des personnes âgées.",
+      "exampleTranslation": "Ця організація знайомить волонтерів із літніми людьми."
+    },
+    {
+      "id": "mieux-vivre-ensemble-10",
+      "front": "Papoter",
+      "back": "базікати, теревенити (розмовне)",
+      "example": "Les filles aiment papoter après les cours.",
+      "exampleTranslation": "Дівчата люблять теревенити після занять."
+    },
+    {
+      "id": "mieux-vivre-ensemble-11",
+      "front": "Se retrouver",
+      "back": "зустрічатися, збиратися разом",
+      "example": "Nous aimons nous retrouver le dimanche chez nos amis.",
+      "exampleTranslation": "Ми любимо збиратися в неділю у друзів."
+    },
+    {
+      "id": "mieux-vivre-ensemble-12",
+      "front": "Sympathiser",
+      "back": "потоваришувати, знайти спільну мову",
+      "example": "Elle a sympathisé avec une fille pendant son voyage.",
+      "exampleTranslation": "Під час подорожі вона потоваришувала з однією дівчиною."
+    },
+    {
+      "id": "mieux-vivre-ensemble-13",
+      "front": "Avoir besoin de compagnie",
+      "back": "потребувати товариства, компанії",
+      "example": "Après son déménagement, il avait besoin de compagnie.",
+      "exampleTranslation": "Після переїзду він потребував товариства."
+    },
+    {
+      "id": "mieux-vivre-ensemble-14",
+      "front": "Avoir le moral au plus bas",
+      "back": "бути в дуже пригніченому настрої",
+      "example": "Depuis qu'elle a perdu son travail, elle a le moral au plus bas.",
+      "exampleTranslation": "Відтоді як вона втратила роботу, вона перебуває у дуже пригніченому стані."
+    },
+    {
+      "id": "mieux-vivre-ensemble-15",
+      "front": "N'avoir personne à qui parler",
+      "back": "не мати нікого, з ким можна поговорити",
+      "example": "Quand je suis triste, je n'aime pas n'avoir personne à qui parler.",
+      "exampleTranslation": "Коли мені сумно, мені не подобається, що немає нікого, з ким можна поговорити."
+    },
+    {
+      "id": "mieux-vivre-ensemble-16",
+      "front": "Peser sur le moral",
+      "back": "пригнічувати, негативно впливати на моральний стан",
+      "example": "Le manque de contacts sociaux peut peser sur le moral.",
+      "exampleTranslation": "Брак соціальних контактів може негативно впливати на моральний стан."
+    },
+    {
+      "id": "mieux-vivre-ensemble-17",
+      "front": "Se trouver dans l'embarras / la peine",
+      "back": "опинитися в скрутному становищі / переживати горе",
+      "example": "Elle se trouve dans l'embarras et ne sait pas comment résoudre ce problème.",
+      "exampleTranslation": "Вона опинилася у скрутному становищі й не знає, як розв'язати цю проблему."
+    },
+    {
+      "id": "mieux-vivre-ensemble-18",
+      "front": "Tenir compagnie",
+      "back": "складати компанію, бути поруч",
+      "example": "Je vais tenir compagnie à ma grand-mère cet après-midi.",
+      "exampleTranslation": "Сьогодні після обіду я складу компанію своїй бабусі."
+    },
+    {
+      "id": "mieux-vivre-ensemble-19",
+      "front": "L'aidant, l'aidante",
+      "back": "людина, яка доглядає та допомагає іншій людині",
+      "example": "L'aidante accompagne sa mère âgée au quotidien.",
+      "exampleTranslation": "Жінка, яка доглядає за матір'ю, допомагає їй щодня."
+    },
+    {
+      "id": "mieux-vivre-ensemble-20",
+      "front": "Aider",
+      "back": "допомагати",
+      "example": "Nous devons aider les personnes qui en ont besoin.",
+      "exampleTranslation": "Ми повинні допомагати людям, які цього потребують."
+    },
+    {
+      "id": "mieux-vivre-ensemble-21",
+      "front": "Avoir du temps à donner",
+      "back": "мати вільний час, щоб допомагати іншим",
+      "example": "J'aimerais faire du bénévolat parce que j'ai du temps à donner.",
+      "exampleTranslation": "Я хотіла б займатися волонтерством, оскільки маю вільний час, щоб допомагати іншим."
+    },
+    {
+      "id": "mieux-vivre-ensemble-22",
+      "front": "Faire quelque chose pour quelqu'un",
+      "back": "робити щось для когось",
+      "example": "Elle aime faire quelque chose pour les personnes de son quartier.",
+      "exampleTranslation": "Вона любить робити щось для мешканців свого району."
+    },
+    {
+      "id": "mieux-vivre-ensemble-23",
+      "front": "Prendre soin de quelqu'un",
+      "back": "піклуватися про когось",
+      "example": "Il prend soin de son père qui est malade.",
+      "exampleTranslation": "Він піклується про свого хворого батька."
+    },
+    {
+      "id": "mieux-vivre-ensemble-24",
+      "front": "Répondre à un besoin",
+      "back": "задовольняти потребу",
+      "example": "Cette association répond aux besoins des familles en difficulté.",
+      "exampleTranslation": "Ця організація задовольняє потреби сімей, які опинилися у скрутному становищі."
+    },
+    {
+      "id": "mieux-vivre-ensemble-25",
+      "front": "Répondre présent(e)",
+      "back": "відгукуватися, бути готовим допомогти",
+      "example": "Mes amis répondent toujours présents quand j'ai besoin d'aide.",
+      "exampleTranslation": "Мої друзі завжди відгукуються, коли мені потрібна допомога."
+    },
+    {
+      "id": "mieux-vivre-ensemble-26",
+      "front": "Soulager",
+      "back": "полегшувати, приносити полегшення",
+      "example": "Parler avec quelqu'un peut soulager la peine.",
+      "exampleTranslation": "Розмова з кимось може полегшити душевний біль."
+    },
+    {
+      "id": "mieux-vivre-ensemble-27",
+      "front": "Le/la volontaire",
+      "back": "волонтер, волонтерка",
+      "example": "Les volontaires distribuent des repas aux personnes sans-abri.",
+      "exampleTranslation": "Волонтери роздають їжу бездомним людям."
+    },
+    {
+      "id": "mieux-vivre-ensemble-28",
+      "front": "Le volontariat",
+      "back": "волонтерство, добровільна діяльність",
+      "example": "Le volontariat permet d'aider les autres et de créer des liens.",
+      "exampleTranslation": "Волонтерство дозволяє допомагати іншим і налагоджувати зв'язки."
+    },
+    {
+      "id": "mieux-vivre-ensemble-29",
+      "front": "Le déclic",
+      "back": "поштовх, переломний момент, усвідомлення",
+      "example": "Son voyage a été le déclic qui l'a poussée à changer de vie.",
+      "exampleTranslation": "Її подорож стала поштовхом, який спонукав її змінити життя."
+    },
+    {
+      "id": "mieux-vivre-ensemble-30",
+      "front": "Dédié(e) à",
+      "back": "присвячений / присвячена чомусь",
+      "example": "Cette association est dédiée à la protection des animaux.",
+      "exampleTranslation": "Ця організація присвячена захисту тварин."
+    },
+    {
+      "id": "mieux-vivre-ensemble-31",
+      "front": "Le féminisme",
+      "back": "фемінізм",
+      "example": "Le féminisme défend l'égalité entre les femmes et les hommes.",
+      "exampleTranslation": "Фемінізм відстоює рівність між жінками та чоловіками."
+    },
+    {
+      "id": "mieux-vivre-ensemble-32",
+      "front": "Féministe",
+      "back": "феміністичний; фемініст / феміністка",
+      "example": "Elle participe à un mouvement féministe.",
+      "exampleTranslation": "Вона бере участь у феміністичному русі."
+    },
+    {
+      "id": "mieux-vivre-ensemble-33",
+      "front": "L'inspiration (f.)",
+      "back": "натхнення",
+      "example": "Cette femme est une véritable source d'inspiration pour les jeunes.",
+      "exampleTranslation": "Ця жінка є справжнім джерелом натхнення для молоді."
+    },
+    {
+      "id": "mieux-vivre-ensemble-34",
+      "front": "Lutter pour / contre",
+      "back": "боротися за / проти",
+      "example": "Cette organisation lutte contre les discriminations.",
+      "exampleTranslation": "Ця організація бореться проти дискримінації."
+    },
+    {
+      "id": "mieux-vivre-ensemble-35",
+      "front": "(Re)mettre du sens",
+      "back": "(повернути) сенс, надати сенсу",
+      "example": "Le bénévolat peut remettre du sens dans notre quotidien.",
+      "exampleTranslation": "Волонтерство може повернути сенс у наше повсякденне життя."
+    },
+    {
+      "id": "mieux-vivre-ensemble-36",
+      "front": "La mise en action",
+      "back": "перехід до дій, втілення в дію",
+      "example": "La mise en action est une étape importante pour réaliser un projet.",
+      "exampleTranslation": "Перехід до дій є важливим етапом реалізації проєкту."
+    },
+    {
+      "id": "mieux-vivre-ensemble-37",
+      "front": "La réflexion",
+      "back": "роздуми, осмислення",
+      "example": "Avant de prendre une décision, il faut prendre le temps de la réflexion.",
+      "exampleTranslation": "Перед ухваленням рішення потрібно приділити час роздумам."
+    }
+  ]
+}
