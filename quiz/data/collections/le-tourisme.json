@@ -1,0 +1,142 @@
+{
+  "id": "le-tourisme",
+  "title": "Le tourisme",
+  "level": "A2",
+  "description": "Les visites, les guides, les sites touristiques et les formes de tourisme",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "tourisme-01",
+      "front": "L'audioguide (m.)",
+      "back": "аудіогід",
+      "example": "Nous avons utilisé un audioguide pour découvrir l'histoire du château.",
+      "exampleTranslation": "Ми скористалися аудіогідом, щоб дізнатися історію замку."
+    },
+    {
+      "id": "tourisme-02",
+      "front": "La brochure touristique",
+      "back": "туристична брошура",
+      "example": "J'ai trouvé une brochure touristique avec les attractions principales de la ville.",
+      "exampleTranslation": "Я знайшла туристичну брошуру з головними пам'ятками міста."
+    },
+    {
+      "id": "tourisme-03",
+      "front": "Le bus touristique",
+      "back": "туристичний автобус",
+      "example": "Nous avons fait le tour de Paris dans un bus touristique.",
+      "exampleTranslation": "Ми оглянули Париж на туристичному автобусі."
+    },
+    {
+      "id": "tourisme-04",
+      "front": "L'excursion (f.)",
+      "back": "екскурсія, поїздка",
+      "example": "Demain, nous allons faire une excursion dans les montagnes.",
+      "exampleTranslation": "Завтра ми вирушаємо на екскурсію в гори."
+    },
+    {
+      "id": "tourisme-05",
+      "front": "Le/la guide",
+      "back": "гід, гідеса",
+      "example": "Notre guide nous explique l'histoire de chaque monument.",
+      "exampleTranslation": "Наш гід розповідає нам історію кожної пам'ятки."
+    },
+    {
+      "id": "tourisme-06",
+      "front": "L'histoire (f.)",
+      "back": "історія",
+      "example": "Le guide raconte l'histoire de cette ancienne ville.",
+      "exampleTranslation": "Гід розповідає історію цього старовинного міста."
+    },
+    {
+      "id": "tourisme-07",
+      "front": "Les informations pratiques (f.)",
+      "back": "практична інформація",
+      "example": "Vous trouverez les informations pratiques sur le site du musée.",
+      "exampleTranslation": "Ви знайдете практичну інформацію на сайті музею."
+    },
+    {
+      "id": "tourisme-08",
+      "front": "L'office de tourisme (m.)",
+      "back": "туристичний інформаційний центр",
+      "example": "Nous sommes allés à l'office de tourisme pour demander un plan de la ville.",
+      "exampleTranslation": "Ми пішли до туристичного інформаційного центру, щоб попросити карту міста."
+    },
+    {
+      "id": "tourisme-09",
+      "front": "La visite guidée",
+      "back": "екскурсія з гідом",
+      "example": "Nous avons réservé une visite guidée du musée.",
+      "exampleTranslation": "Ми забронювали екскурсію музеєм із гідом."
+    },
+    {
+      "id": "tourisme-10",
+      "front": "La cascade",
+      "back": "водоспад",
+      "example": "Cette cascade attire beaucoup de touristes en été.",
+      "exampleTranslation": "Цей водоспад приваблює багато туристів улітку."
+    },
+    {
+      "id": "tourisme-11",
+      "front": "La falaise",
+      "back": "скеля, урвище",
+      "example": "Depuis la falaise, on peut admirer une vue magnifique sur la mer.",
+      "exampleTranslation": "Зі скелі можна помилуватися неймовірним видом на море."
+    },
+    {
+      "id": "tourisme-12",
+      "front": "La fontaine",
+      "back": "фонтан",
+      "example": "Nous nous sommes retrouvés devant la fontaine principale de la place.",
+      "exampleTranslation": "Ми зустрілися біля головного фонтану на площі."
+    },
+    {
+      "id": "tourisme-13",
+      "front": "La grotte",
+      "back": "печера",
+      "example": "Les touristes visitent une grotte située dans la montagne.",
+      "exampleTranslation": "Туристи відвідують печеру, розташовану в горах."
+    },
+    {
+      "id": "tourisme-14",
+      "front": "Le pont",
+      "back": "міст",
+      "example": "Ce pont historique traverse la rivière.",
+      "exampleTranslation": "Цей історичний міст перетинає річку."
+    },
+    {
+      "id": "tourisme-15",
+      "front": "Les ruines (f.)",
+      "back": "руїни",
+      "example": "Nous avons visité les ruines d'un ancien château.",
+      "exampleTranslation": "Ми відвідали руїни старовинного замку."
+    },
+    {
+      "id": "tourisme-16",
+      "front": "Le volcan",
+      "back": "вулкан",
+      "example": "Ce volcan est encore actif aujourd'hui.",
+      "exampleTranslation": "Цей вулкан досі активний."
+    },
+    {
+      "id": "tourisme-17",
+      "front": "Le tourisme de proximité / local",
+      "back": "близький / місцевий туризм",
+      "example": "Le tourisme local permet de découvrir les villes de sa région.",
+      "exampleTranslation": "Місцевий туризм дозволяє відкривати для себе міста свого регіону."
+    },
+    {
+      "id": "tourisme-18",
+      "front": "Le tourisme lent / le slow tourisme",
+      "back": "повільний туризм",
+      "example": "Le slow tourisme permet de voyager sans se presser et de profiter du paysage.",
+      "exampleTranslation": "Повільний туризм дозволяє подорожувати без поспіху та насолоджуватися краєвидами."
+    },
+    {
+      "id": "tourisme-19",
+      "front": "Le tourisme durable / responsable",
+      "back": "сталий / відповідальний туризм",
+      "example": "Le tourisme responsable respecte la nature et les traditions locales.",
+      "exampleTranslation": "Відповідальний туризм поважає природу та місцеві традиції."
+    }
+  ]
+}
