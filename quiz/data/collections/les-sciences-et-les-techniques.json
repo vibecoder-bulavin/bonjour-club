@@ -1,0 +1,268 @@
+{
+  "id": "les-sciences-et-les-techniques",
+  "title": "Les sciences et les techniques",
+  "level": "A2",
+  "description": "Les sciences, les innovations et les technologies",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "sciences-01",
+      "front": "Le chercheur, la chercheuse",
+      "back": "дослідник, дослідниця",
+      "example": "Cette chercheuse travaille dans un laboratoire scientifique.",
+      "exampleTranslation": "Ця дослідниця працює в науковій лабораторії."
+    },
+    {
+      "id": "sciences-02",
+      "front": "La découverte",
+      "back": "відкриття",
+      "example": "Cette découverte peut changer le monde.",
+      "exampleTranslation": "Це відкриття може змінити світ."
+    },
+    {
+      "id": "sciences-03",
+      "front": "L'énergie solaire (f.)",
+      "back": "сонячна енергія",
+      "example": "Cette maison utilise l'énergie solaire pour produire de l'électricité.",
+      "exampleTranslation": "Цей будинок використовує сонячну енергію для виробництва електроенергії."
+    },
+    {
+      "id": "sciences-04",
+      "front": "L'évolution (f.)",
+      "back": "розвиток, еволюція",
+      "example": "L'évolution des technologies est très rapide.",
+      "exampleTranslation": "Розвиток технологій відбувається дуже швидко."
+    },
+    {
+      "id": "sciences-05",
+      "front": "Fabriquer",
+      "back": "виготовляти, виробляти",
+      "example": "Cette entreprise fabrique des robots.",
+      "exampleTranslation": "Ця компанія виготовляє роботів."
+    },
+    {
+      "id": "sciences-06",
+      "front": "L'innovation (f.)",
+      "back": "інновація",
+      "example": "Cette innovation facilite notre vie quotidienne.",
+      "exampleTranslation": "Ця інновація полегшує наше повсякденне життя."
+    },
+    {
+      "id": "sciences-07",
+      "front": "Inventer",
+      "back": "винаходити",
+      "example": "Les scientifiques veulent inventer une nouvelle machine.",
+      "exampleTranslation": "Науковці хочуть винайти нову машину."
+    },
+    {
+      "id": "sciences-08",
+      "front": "L'inventeur, l'inventrice",
+      "back": "винахідник, винахідниця",
+      "example": "Cet inventeur a créé un robot intelligent.",
+      "exampleTranslation": "Цей винахідник створив розумного робота."
+    },
+    {
+      "id": "sciences-09",
+      "front": "L'invention (f.)",
+      "back": "винахід",
+      "example": "L'invention d'Internet a changé notre façon de communiquer.",
+      "exampleTranslation": "Винахід інтернету змінив спосіб нашого спілкування."
+    },
+    {
+      "id": "sciences-10",
+      "front": "La nouveauté",
+      "back": "новинка",
+      "example": "Ce téléphone est la dernière nouveauté technologique.",
+      "exampleTranslation": "Цей телефон є останньою технологічною новинкою."
+    },
+    {
+      "id": "sciences-11",
+      "front": "La technologie",
+      "back": "технологія",
+      "example": "La technologie joue un rôle important dans notre vie.",
+      "exampleTranslation": "Технології відіграють важливу роль у нашому житті."
+    },
+    {
+      "id": "sciences-12",
+      "front": "L'appareil (m.)",
+      "back": "пристрій, прилад",
+      "example": "Cet appareil permet de mesurer la température.",
+      "exampleTranslation": "Цей пристрій дозволяє вимірювати температуру."
+    },
+    {
+      "id": "sciences-13",
+      "front": "Le moteur",
+      "back": "двигун",
+      "example": "Le moteur de cette voiture est très puissant.",
+      "exampleTranslation": "Двигун цього автомобіля дуже потужний."
+    },
+    {
+      "id": "sciences-14",
+      "front": "La navette",
+      "back": "шатл, космічний корабель",
+      "example": "La navette spatiale transporte des astronautes dans l'espace.",
+      "exampleTranslation": "Космічний шатл перевозить астронавтів у космос."
+    },
+    {
+      "id": "sciences-15",
+      "front": "Le robot",
+      "back": "робот",
+      "example": "Ce robot peut nettoyer toute la maison.",
+      "exampleTranslation": "Цей робот може прибрати весь будинок."
+    },
+    {
+      "id": "sciences-16",
+      "front": "Être en panne",
+      "back": "бути несправним, зламатися",
+      "example": "Mon ordinateur est en panne depuis ce matin.",
+      "exampleTranslation": "Мій комп'ютер не працює ще з самого ранку."
+    },
+    {
+      "id": "sciences-17",
+      "front": "Tomber en panne",
+      "back": "ламатися, виходити з ладу",
+      "example": "Notre voiture est tombée en panne sur la route.",
+      "exampleTranslation": "Наша машина зламалася прямо на дорозі."
+    },
+    {
+      "id": "sciences-18",
+      "front": "Fonctionner",
+      "back": "працювати, функціонувати",
+      "example": "Cette machine fonctionne très bien.",
+      "exampleTranslation": "Ця машина працює дуже добре."
+    },
+    {
+      "id": "sciences-19",
+      "front": "Marcher bien / mal",
+      "back": "добре / погано працювати",
+      "example": "Mon téléphone marche mal depuis hier.",
+      "exampleTranslation": "Мій телефон погано працює ще з учорашнього дня."
+    },
+    {
+      "id": "sciences-20",
+      "front": "Automatique",
+      "back": "автоматичний",
+      "example": "Cette porte est automatique.",
+      "exampleTranslation": "Ці двері автоматичні."
+    },
+    {
+      "id": "sciences-21",
+      "front": "Autonome",
+      "back": "автономний, самостійний",
+      "example": "Ce robot est autonome et peut travailler sans aide.",
+      "exampleTranslation": "Цей робот автономний і може працювати без допомоги."
+    },
+    {
+      "id": "sciences-22",
+      "front": "Électrique",
+      "back": "електричний",
+      "example": "Nous avons acheté une voiture électrique.",
+      "exampleTranslation": "Ми купили електричний автомобіль."
+    },
+    {
+      "id": "sciences-23",
+      "front": "Futuriste",
+      "back": "футуристичний",
+      "example": "Cet appartement a un design futuriste.",
+      "exampleTranslation": "Ця квартира має футуристичний дизайн."
+    },
+    {
+      "id": "sciences-24",
+      "front": "Indispensable",
+      "back": "незамінний, необхідний",
+      "example": "Internet est devenu indispensable dans notre vie.",
+      "exampleTranslation": "Інтернет став незамінним у нашому житті."
+    },
+    {
+      "id": "sciences-25",
+      "front": "Pratique",
+      "back": "практичний, зручний",
+      "example": "Cette application est très pratique pour apprendre les langues.",
+      "exampleTranslation": "Цей застосунок дуже зручний для вивчення мов."
+    },
+    {
+      "id": "sciences-26",
+      "front": "Robotisé(e)",
+      "back": "роботизований",
+      "example": "Dans cette usine, le travail est entièrement robotisé.",
+      "exampleTranslation": "На цьому заводі робота повністю роботизована."
+    },
+    {
+      "id": "sciences-27",
+      "front": "Utile",
+      "back": "корисний",
+      "example": "Un GPS est très utile quand on voyage.",
+      "exampleTranslation": "GPS дуже корисний під час подорожей."
+    },
+    {
+      "id": "sciences-28",
+      "front": "Inutile",
+      "back": "непотрібний, марний",
+      "example": "Cet appareil est inutile, il ne fonctionne pas.",
+      "exampleTranslation": "Цей пристрій непотрібний, він не працює."
+    },
+    {
+      "id": "sciences-29",
+      "front": "Le GPS",
+      "back": "GPS, навігаційна система",
+      "example": "J'utilise le GPS pour trouver une nouvelle adresse.",
+      "exampleTranslation": "Я використовую GPS, щоб знайти нову адресу."
+    },
+    {
+      "id": "sciences-30",
+      "front": "L'hologramme (m.)",
+      "back": "голограма",
+      "example": "On peut voir un hologramme en trois dimensions.",
+      "exampleTranslation": "Можна побачити тривимірну голограму."
+    },
+    {
+      "id": "sciences-31",
+      "front": "L'imprimante 3D (f.)",
+      "back": "3D-принтер",
+      "example": "Cette imprimante 3D peut fabriquer des objets en plastique.",
+      "exampleTranslation": "Цей 3D-принтер може виготовляти пластикові предмети."
+    },
+    {
+      "id": "sciences-32",
+      "front": "L'intelligence artificielle (f.)",
+      "back": "штучний інтелект",
+      "example": "L'intelligence artificielle aide les médecins à analyser des images.",
+      "exampleTranslation": "Штучний інтелект допомагає лікарям аналізувати зображення."
+    },
+    {
+      "id": "sciences-33",
+      "front": "Le logiciel",
+      "back": "програмне забезпечення",
+      "example": "J'utilise un logiciel pour modifier mes photos.",
+      "exampleTranslation": "Я використовую програмне забезпечення для редагування фотографій."
+    },
+    {
+      "id": "sciences-34",
+      "front": "La reconnaissance faciale",
+      "back": "розпізнавання обличчя",
+      "example": "Mon téléphone utilise la reconnaissance faciale pour se déverrouiller.",
+      "exampleTranslation": "Мій телефон використовує розпізнавання обличчя для розблокування."
+    },
+    {
+      "id": "sciences-35",
+      "front": "La tablette",
+      "back": "планшет",
+      "example": "Ma sœur utilise sa tablette pour regarder des films.",
+      "exampleTranslation": "Моя сестра використовує планшет, щоб дивитися фільми."
+    },
+    {
+      "id": "sciences-36",
+      "front": "La soucoupe volante",
+      "back": "літаюча тарілка",
+      "example": "Dans ce film, une soucoupe volante arrive sur Terre.",
+      "exampleTranslation": "У цьому фільмі літаюча тарілка прибуває на Землю."
+    },
+    {
+      "id": "sciences-37",
+      "front": "La téléportation",
+      "back": "телепортація",
+      "example": "La téléportation est encore impossible dans la vie réelle.",
+      "exampleTranslation": "Телепортація досі неможлива в реальному житті."
+    }
+  ]
+}
