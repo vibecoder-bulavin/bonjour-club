@@ -1,0 +1,331 @@
+{
+  "id": "la-realisation-personnelle",
+  "title": "La réalisation personnelle",
+  "level": "B1",
+  "description": "La réussite, l’épanouissement personnel, la réflexion et le développement de soi.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Le succès",
+      "back": "успіх",
+      "example": "Ce roman arrive en tête des ventes depuis plusieurs semaines.",
+      "exampleTranslation": "Цей роман уже кілька тижнів очолює рейтинги продажів."
+    },
+    {
+      "id": "word-02",
+      "front": "Arriver en tête des ventes",
+      "back": "очолювати рейтинги продажів",
+      "example": "Ce roman arrive en tête des ventes depuis plusieurs semaines.",
+      "exampleTranslation": "Цей роман уже кілька тижнів очолює рейтинги продажів."
+    },
+    {
+      "id": "word-03",
+      "front": "Battre les records de vente",
+      "back": "бити рекорди продажів",
+      "example": "Ce film a battu tous les records de vente.",
+      "exampleTranslation": "Цей фільм побив усі рекорди продажів."
+    },
+    {
+      "id": "word-04",
+      "front": "Cartonner (fam.)",
+      "back": "мати шалений успіх, бути хітом",
+      "example": "Son nouveau livre cartonne auprès des jeunes.",
+      "exampleTranslation": "Його нова книга має шалений успіх серед молоді."
+    },
+    {
+      "id": "word-05",
+      "front": "Être suivi(e) par des milliers de personnes",
+      "back": "мати тисячі підписників",
+      "example": "Cette influenceuse est suivie par des milliers de personnes.",
+      "exampleTranslation": "На цю інфлюенсерку підписані тисячі людей."
+    },
+    {
+      "id": "word-06",
+      "front": "Un public conquis",
+      "back": "публіка, яка залишилася в захваті",
+      "example": "Le chanteur a quitté la scène devant un public conquis.",
+      "exampleTranslation": "Співак залишив сцену перед публікою, яка була в захваті."
+    },
+    {
+      "id": "word-07",
+      "front": "Jouer à guichets fermés",
+      "back": "виступати при повному аншлагу",
+      "example": "Cette compagnie joue toujours à guichets fermés.",
+      "exampleTranslation": "Ця трупа завжди виступає при повному аншлагу."
+    },
+    {
+      "id": "word-08",
+      "front": "Enflammer les théâtres",
+      "back": "запалювати публіку в театрах",
+      "example": "Cette actrice sait enflammer les théâtres.",
+      "exampleTranslation": "Ця акторка вміє запалювати театральну публіку."
+    },
+    {
+      "id": "word-09",
+      "front": "Faire un carton plein",
+      "back": "мати величезний успіх",
+      "example": "Le spectacle a fait un carton plein auprès du public.",
+      "exampleTranslation": "Вистава мала величезний успіх у публіки."
+    },
+    {
+      "id": "word-10",
+      "front": "Le dessinateur, la dessinatrice",
+      "back": "художник, художниця; ілюстратор(ка)",
+      "example": "Le dessinateur travaille sur une nouvelle bande dessinée.",
+      "exampleTranslation": "Художник працює над новим коміксом."
+    },
+    {
+      "id": "word-11",
+      "front": "Le/la journaliste",
+      "back": "журналіст(ка)",
+      "example": "La journaliste prépare un reportage sur la culture française.",
+      "exampleTranslation": "Журналістка готує репортаж про французьку культуру."
+    },
+    {
+      "id": "word-12",
+      "front": "Le metteur en scène, la metteuse en scène",
+      "back": "режисер(ка) театральної постановки",
+      "example": "La metteuse en scène prépare une nouvelle pièce.",
+      "exampleTranslation": "Режисерка готує нову виставу."
+    },
+    {
+      "id": "word-13",
+      "front": "Le/la photographe",
+      "back": "фотограф(ка)",
+      "example": "Le photographe expose ses œuvres dans une galerie.",
+      "exampleTranslation": "Фотограф виставляє свої роботи в галереї."
+    },
+    {
+      "id": "word-14",
+      "front": "Le romancier, la romancière",
+      "back": "письменник, письменниця (автор(ка) романів)",
+      "example": "Cette romancière vient de publier son troisième livre.",
+      "exampleTranslation": "Ця письменниця щойно опублікувала свою третю книгу."
+    },
+    {
+      "id": "word-15",
+      "front": "Captivant(e)",
+      "back": "захопливий, захоплива",
+      "example": "C'est un documentaire vraiment captivant.",
+      "exampleTranslation": "Це справді захопливий документальний фільм."
+    },
+    {
+      "id": "word-16",
+      "front": "Dingue (fam.)",
+      "back": "божевільний; шалений (розм.)",
+      "example": "Je suis dingue de cette série !",
+      "exampleTranslation": "Я просто шаленію від цього серіалу!"
+    },
+    {
+      "id": "word-17",
+      "front": "Émouvant(e)",
+      "back": "зворушливий, зворушлива",
+      "example": "La fin de ce film est très émouvante.",
+      "exampleTranslation": "Кінець цього фільму дуже зворушливий."
+    },
+    {
+      "id": "word-18",
+      "front": "Enthousiasmant(e)",
+      "back": "надзвичайно цікавий, захопливий",
+      "example": "C'est un projet enthousiasmant pour toute l'équipe.",
+      "exampleTranslation": "Це надзвичайно цікавий проєкт для всієї команди."
+    },
+    {
+      "id": "word-19",
+      "front": "Inoubliable",
+      "back": "незабутній",
+      "example": "Nous avons passé une soirée inoubliable.",
+      "exampleTranslation": "Ми провели незабутній вечір."
+    },
+    {
+      "id": "word-20",
+      "front": "Intime",
+      "back": "особистий, інтимний, душевний",
+      "example": "Ce livre raconte une histoire très intime.",
+      "exampleTranslation": "Ця книга розповідає дуже особисту історію."
+    },
+    {
+      "id": "word-21",
+      "front": "Magique",
+      "back": "чарівний, магічний",
+      "example": "C'était une expérience vraiment magique.",
+      "exampleTranslation": "Це був справді чарівний досвід."
+    },
+    {
+      "id": "word-22",
+      "front": "Vivant(e)",
+      "back": "живий; жвавий, динамічний",
+      "example": "La représentation était très vivante.",
+      "exampleTranslation": "Вистава була дуже жвавою."
+    },
+    {
+      "id": "word-23",
+      "front": "Devenir adepte de",
+      "back": "захопитися чимось, стати прихильником чогось",
+      "example": "Je suis devenue adepte de la méditation.",
+      "exampleTranslation": "Я захопилася медитацією."
+    },
+    {
+      "id": "word-24",
+      "front": "Dire non à",
+      "back": "говорити «ні» чомусь, відмовлятися від чогось",
+      "example": "Il faut apprendre à dire non aux choses qui nous épuisent.",
+      "exampleTranslation": "Потрібно навчитися говорити «ні» речам, які нас виснажують."
+    },
+    {
+      "id": "word-25",
+      "front": "La méditation",
+      "back": "медитація",
+      "example": "La méditation m'aide à réduire mon stress.",
+      "exampleTranslation": "Медитація допомагає мені зменшити мій стрес."
+    },
+    {
+      "id": "word-26",
+      "front": "La réflexion personnelle",
+      "back": "особисті роздуми, самоаналіз",
+      "example": "La réflexion personnelle permet de mieux comprendre ses émotions.",
+      "exampleTranslation": "Самоаналіз дозволяє краще розуміти свої емоції."
+    },
+    {
+      "id": "word-27",
+      "front": "Se rendre compte de",
+      "back": "усвідомлювати, розуміти",
+      "example": "Je me suis rendu compte de mes erreurs.",
+      "exampleTranslation": "Я усвідомив свої помилки."
+    },
+    {
+      "id": "word-28",
+      "front": "Se sentir prêt(e) à",
+      "back": "почуватися готовим до чогось",
+      "example": "Elle se sent prête à changer de vie.",
+      "exampleTranslation": "Вона почувається готовою змінити життя."
+    },
+    {
+      "id": "word-29",
+      "front": "Se transformer",
+      "back": "змінюватися, трансформуватися",
+      "example": "Cette expérience l'a aidé à se transformer.",
+      "exampleTranslation": "Цей досвід допоміг йому змінитися."
+    },
+    {
+      "id": "word-30",
+      "front": "Suivre des conseils",
+      "back": "дотримуватися порад",
+      "example": "Il est important de suivre les conseils d'un spécialiste.",
+      "exampleTranslation": "Важливо дотримуватися порад спеціаліста."
+    },
+    {
+      "id": "word-31",
+      "front": "L'embarras (m.)",
+      "back": "збентеження, ніяковість",
+      "example": "Il a répondu avec embarras à cette question.",
+      "exampleTranslation": "Він відповів на це запитання зі збентеженням."
+    },
+    {
+      "id": "word-32",
+      "front": "Isolé(e)",
+      "back": "ізольований, самотній",
+      "example": "Elle se sent isolée depuis son déménagement.",
+      "exampleTranslation": "Вона почувається самотньою після переїзду."
+    },
+    {
+      "id": "word-33",
+      "front": "La morosité",
+      "back": "пригніченість, похмурий настрій",
+      "example": "La morosité de l'hiver influence parfois notre humeur.",
+      "exampleTranslation": "Зимова пригніченість іноді впливає на наш настрій."
+    },
+    {
+      "id": "word-34",
+      "front": "Souffrir de",
+      "back": "страждати від",
+      "example": "Il souffre d'un manque de confiance en lui.",
+      "exampleTranslation": "Він страждає від нестачі впевненості в собі."
+    },
+    {
+      "id": "word-35",
+      "front": "Encourager",
+      "back": "заохочувати, підтримувати",
+      "example": "Mes amis m'encouragent à poursuivre mes projets.",
+      "exampleTranslation": "Мої друзі підтримують мене в реалізації моїх проєктів."
+    },
+    {
+      "id": "word-36",
+      "front": "Montrer la voie",
+      "back": "показувати шлях, спрямовувати",
+      "example": "Un bon professeur sait montrer la voie à ses élèves.",
+      "exampleTranslation": "Хороший викладач вміє спрямовувати своїх учнів."
+    },
+    {
+      "id": "word-37",
+      "front": "Transmettre une pensée",
+      "back": "передавати думку, ідею",
+      "example": "L'artiste cherche à transmettre une pensée à travers ses œuvres.",
+      "exampleTranslation": "Митець прагне передати певну ідею через свої роботи."
+    },
+    {
+      "id": "word-38",
+      "front": "Recommander",
+      "back": "рекомендувати, радити",
+      "example": "Je recommande ce livre à tous mes amis.",
+      "exampleTranslation": "Я рекомендую цю книгу всім своїм друзям."
+    },
+    {
+      "id": "word-39",
+      "front": "Le/la psychologue",
+      "back": "психолог(иня)",
+      "example": "Elle consulte un psychologue une fois par mois.",
+      "exampleTranslation": "Вона відвідує психолога раз на місяць."
+    },
+    {
+      "id": "word-40",
+      "front": "La psychologie",
+      "back": "психологія",
+      "example": "La psychologie étudie le comportement humain.",
+      "exampleTranslation": "Психологія вивчає поведінку людини."
+    },
+    {
+      "id": "word-41",
+      "front": "Avoir le sourire",
+      "back": "усміхатися, мати усмішку на обличчі",
+      "example": "Elle a toujours le sourire malgré les difficultés.",
+      "exampleTranslation": "Вона завжди усміхається, незважаючи на труднощі."
+    },
+    {
+      "id": "word-42",
+      "front": "Passer au-dessus de",
+      "back": "долати, не зациклюватися на чомусь",
+      "example": "Il faut apprendre à passer au-dessus de ses échecs.",
+      "exampleTranslation": "Потрібно навчитися долати свої невдачі."
+    },
+    {
+      "id": "word-43",
+      "front": "Se comprendre",
+      "back": "розуміти себе, розуміти одне одного",
+      "example": "Il faut parfois prendre du temps pour se comprendre.",
+      "exampleTranslation": "Іноді потрібно виділити час, щоб зрозуміти себе."
+    },
+    {
+      "id": "word-44",
+      "front": "S'épanouir",
+      "back": "розквітати, розвиватися, реалізовувати себе",
+      "example": "Elle s'épanouit dans son nouveau travail.",
+      "exampleTranslation": "Вона розкриває себе на новій роботі."
+    },
+    {
+      "id": "word-45",
+      "front": "Se retrouver",
+      "back": "знову знайти себе, відновити внутрішню рівновагу",
+      "example": "Après une période difficile, il a réussi à se retrouver.",
+      "exampleTranslation": "Після складного періоду йому вдалося знову знайти себе."
+    },
+    {
+      "id": "word-46",
+      "front": "Surmonter",
+      "back": "долати, переборювати",
+      "example": "Elle a réussi à surmonter ses peurs.",
+      "exampleTranslation": "Їй вдалося подолати свої страхи."
+    }
+  ]
+}
