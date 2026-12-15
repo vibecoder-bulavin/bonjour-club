@@ -1,0 +1,324 @@
+{
+  "id": "le-vivre-ensemble",
+  "title": "Le vivre-ensemble",
+  "level": "B1",
+  "description": "Les règles de vie en société, les relations et le respect de l'environnement",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "vivre-ensemble-01",
+      "front": "Appliquer",
+      "back": "дотримуватися, застосовувати",
+      "example": "Il faut appliquer les règles de politesse dans toutes les situations.",
+      "exampleTranslation": "Потрібно дотримуватися правил ввічливості в усіх ситуаціях."
+    },
+    {
+      "id": "vivre-ensemble-02",
+      "front": "L'autorisation (f.)",
+      "back": "дозвіл",
+      "example": "Vous devez demander une autorisation avant d'entrer.",
+      "exampleTranslation": "Ви повинні попросити дозвіл перед входом."
+    },
+    {
+      "id": "vivre-ensemble-03",
+      "front": "Avertir d'un retard",
+      "back": "попереджати про запізнення",
+      "example": "Je vais avertir mon professeur de mon retard.",
+      "exampleTranslation": "Я попереджу викладача про своє запізнення."
+    },
+    {
+      "id": "vivre-ensemble-04",
+      "front": "Les bonnes manières (f.)",
+      "back": "хороші манери",
+      "example": "Les bonnes manières sont importantes dans la vie quotidienne.",
+      "exampleTranslation": "Хороші манери важливі в повсякденному житті."
+    },
+    {
+      "id": "vivre-ensemble-05",
+      "front": "La familiarité",
+      "back": "фамільярність, надмірна невимушеність у спілкуванні",
+      "example": "Il faut éviter la familiarité avec les personnes que l'on ne connaît pas bien.",
+      "exampleTranslation": "Слід уникати фамільярності з людьми, яких ми погано знаємо."
+    },
+    {
+      "id": "vivre-ensemble-06",
+      "front": "Gentiment",
+      "back": "люб'язно, доброзичливо",
+      "example": "Elle répond toujours gentiment aux questions de ses collègues.",
+      "exampleTranslation": "Вона завжди люб'язно відповідає на запитання колег."
+    },
+    {
+      "id": "vivre-ensemble-07",
+      "front": "La marque de respect",
+      "back": "знак поваги",
+      "example": "Dire bonjour est une marque de respect.",
+      "exampleTranslation": "Вітатися — це знак поваги."
+    },
+    {
+      "id": "vivre-ensemble-08",
+      "front": "Poli(e)",
+      "back": "ввічливий, ввічлива",
+      "example": "Un bon voisin est toujours poli avec les autres.",
+      "exampleTranslation": "Хороший сусід завжди ввічливий з іншими."
+    },
+    {
+      "id": "vivre-ensemble-09",
+      "front": "La règle de conduite",
+      "back": "правило поведінки",
+      "example": "Chaque école possède ses propres règles de conduite.",
+      "exampleTranslation": "Кожна школа має власні правила поведінки."
+    },
+    {
+      "id": "vivre-ensemble-10",
+      "front": "Le savoir-vivre",
+      "back": "правила хорошого тону, культура поведінки",
+      "example": "Le savoir-vivre est essentiel pour vivre en société.",
+      "exampleTranslation": "Культура поведінки необхідна для життя в суспільстві."
+    },
+    {
+      "id": "vivre-ensemble-11",
+      "front": "Bafouer",
+      "back": "зневажати, нехтувати",
+      "example": "Il ne faut pas bafouer les droits des autres.",
+      "exampleTranslation": "Не можна нехтувати правами інших."
+    },
+    {
+      "id": "vivre-ensemble-12",
+      "front": "Respecter",
+      "back": "поважати, дотримуватися",
+      "example": "Nous devons respecter les opinions de chacun.",
+      "exampleTranslation": "Ми повинні поважати думку кожного."
+    },
+    {
+      "id": "vivre-ensemble-13",
+      "front": "Céder sa place",
+      "back": "поступатися місцем",
+      "example": "Dans le bus, il faut céder sa place aux personnes âgées.",
+      "exampleTranslation": "В автобусі потрібно поступатися місцем літнім людям."
+    },
+    {
+      "id": "vivre-ensemble-14",
+      "front": "Refuser de donner sa place",
+      "back": "відмовлятися поступитися місцем",
+      "example": "Il a refusé de donner sa place à une femme enceinte.",
+      "exampleTranslation": "Він відмовився поступитися місцем вагітній жінці."
+    },
+    {
+      "id": "vivre-ensemble-15",
+      "front": "Jeter (des déchets)",
+      "back": "викидати (сміття)",
+      "example": "Il est interdit de jeter des déchets dans la rue.",
+      "exampleTranslation": "Заборонено викидати сміття на вулиці."
+    },
+    {
+      "id": "vivre-ensemble-16",
+      "front": "Se montrer indifférent(e)",
+      "back": "виявляти байдужість",
+      "example": "Il ne faut pas se montrer indifférent face aux problèmes des autres.",
+      "exampleTranslation": "Не слід бути байдужим до проблем інших."
+    },
+    {
+      "id": "vivre-ensemble-17",
+      "front": "Diverger",
+      "back": "розходитися в думках, не погоджуватися",
+      "example": "Nos opinions divergent sur cette question.",
+      "exampleTranslation": "Наші думки щодо цього питання розходяться."
+    },
+    {
+      "id": "vivre-ensemble-18",
+      "front": "L'interlocuteur, l'interlocutrice",
+      "back": "співрозмовник, співрозмовниця",
+      "example": "Il faut écouter son interlocuteur sans l'interrompre.",
+      "exampleTranslation": "Потрібно слухати співрозмовника, не перебиваючи його."
+    },
+    {
+      "id": "vivre-ensemble-19",
+      "front": "Lancer une conversation",
+      "back": "розпочинати розмову",
+      "example": "Elle a lancé une conversation avec son nouveau collègue.",
+      "exampleTranslation": "Вона розпочала розмову зі своїм новим колегою."
+    },
+    {
+      "id": "vivre-ensemble-20",
+      "front": "Rentrer / entrer en interaction",
+      "back": "вступати у взаємодію",
+      "example": "Les élèves apprennent à entrer en interaction avec les autres.",
+      "exampleTranslation": "Учні вчаться взаємодіяти з іншими."
+    },
+    {
+      "id": "vivre-ensemble-21",
+      "front": "Répondre",
+      "back": "відповідати",
+      "example": "Il est important de répondre poliment aux questions.",
+      "exampleTranslation": "Важливо ввічливо відповідати на запитання."
+    },
+    {
+      "id": "vivre-ensemble-22",
+      "front": "Se dire des choses",
+      "back": "говорити одне одному різні речі",
+      "example": "Nous nous sommes dit des choses importantes pendant cette discussion.",
+      "exampleTranslation": "Під час цієї розмови ми сказали одне одному важливі речі."
+    },
+    {
+      "id": "vivre-ensemble-23",
+      "front": "L'acte (m.)",
+      "back": "вчинок, дія",
+      "example": "Un petit acte de gentillesse peut changer la journée de quelqu'un.",
+      "exampleTranslation": "Маленький добрий вчинок може змінити чийсь день."
+    },
+    {
+      "id": "vivre-ensemble-24",
+      "front": "Comprendre dès le plus jeune âge",
+      "back": "розуміти змалечку",
+      "example": "Les enfants doivent comprendre dès le plus jeune âge l'importance du respect.",
+      "exampleTranslation": "Діти повинні змалечку розуміти важливість поваги."
+    },
+    {
+      "id": "vivre-ensemble-25",
+      "front": "Construire",
+      "back": "будувати, створювати",
+      "example": "Nous devons construire une société plus solidaire.",
+      "exampleTranslation": "Ми повинні побудувати більш згуртоване суспільство."
+    },
+    {
+      "id": "vivre-ensemble-26",
+      "front": "Éduquer",
+      "back": "виховувати, навчати",
+      "example": "Les parents doivent éduquer leurs enfants dans le respect des autres.",
+      "exampleTranslation": "Батьки повинні виховувати дітей у повазі до інших."
+    },
+    {
+      "id": "vivre-ensemble-27",
+      "front": "Enseigner",
+      "back": "викладати, навчати",
+      "example": "Cette école enseigne aux enfants les valeurs citoyennes.",
+      "exampleTranslation": "Ця школа навчає дітей громадянських цінностей."
+    },
+    {
+      "id": "vivre-ensemble-28",
+      "front": "Faire partie de",
+      "back": "бути частиною, належати до",
+      "example": "Elle fait partie d'une association écologique.",
+      "exampleTranslation": "Вона є частиною екологічної організації."
+    },
+    {
+      "id": "vivre-ensemble-29",
+      "front": "Sensibiliser",
+      "back": "привертати увагу, підвищувати обізнаність",
+      "example": "Cette campagne vise à sensibiliser les jeunes à la protection de la nature.",
+      "exampleTranslation": "Ця кампанія має на меті підвищити обізнаність молоді щодо захисту природи."
+    },
+    {
+      "id": "vivre-ensemble-30",
+      "front": "La valeur",
+      "back": "цінність",
+      "example": "Le respect et la solidarité sont des valeurs importantes.",
+      "exampleTranslation": "Повага та солідарність є важливими цінностями."
+    },
+    {
+      "id": "vivre-ensemble-31",
+      "front": "L'ADN (m.)",
+      "back": "ДНК",
+      "example": "L'ADN contient les informations génétiques d'un être vivant.",
+      "exampleTranslation": "ДНК містить генетичну інформацію живого організму."
+    },
+    {
+      "id": "vivre-ensemble-32",
+      "front": "La biologie",
+      "back": "біологія",
+      "example": "Elle étudie la biologie pour mieux comprendre les êtres vivants.",
+      "exampleTranslation": "Вона вивчає біологію, щоб краще розуміти живі організми."
+    },
+    {
+      "id": "vivre-ensemble-33",
+      "front": "Détruire",
+      "back": "руйнувати, знищувати",
+      "example": "La pollution peut détruire les habitats naturels.",
+      "exampleTranslation": "Забруднення може знищувати природні середовища існування."
+    },
+    {
+      "id": "vivre-ensemble-34",
+      "front": "L'écologie (f.)",
+      "back": "екологія",
+      "example": "L'écologie nous aide à comprendre les problèmes environnementaux.",
+      "exampleTranslation": "Екологія допомагає нам розуміти проблеми довкілля."
+    },
+    {
+      "id": "vivre-ensemble-35",
+      "front": "L'écosystème (m.)",
+      "back": "екосистема",
+      "example": "Chaque écosystème possède son propre équilibre naturel.",
+      "exampleTranslation": "Кожна екосистема має власну природну рівновагу."
+    },
+    {
+      "id": "vivre-ensemble-36",
+      "front": "L'environnement (m.)",
+      "back": "навколишнє середовище, довкілля",
+      "example": "Nous devons protéger l'environnement contre la pollution.",
+      "exampleTranslation": "Ми повинні захищати довкілля від забруднення."
+    },
+    {
+      "id": "vivre-ensemble-37",
+      "front": "L'espace naturel (m.)",
+      "back": "природна територія, природний простір",
+      "example": "Cette région possède de nombreux espaces naturels protégés.",
+      "exampleTranslation": "У цьому регіоні є багато природних територій, що охороняються."
+    },
+    {
+      "id": "vivre-ensemble-38",
+      "front": "Explorer",
+      "back": "досліджувати",
+      "example": "Les scientifiques explorent les fonds marins.",
+      "exampleTranslation": "Науковці досліджують морське дно."
+    },
+    {
+      "id": "vivre-ensemble-39",
+      "front": "Les fossiles (m.)",
+      "back": "скам'янілості",
+      "example": "Les chercheurs étudient les fossiles pour comprendre l'histoire de la Terre.",
+      "exampleTranslation": "Дослідники вивчають скам'янілості, щоб зрозуміти історію Землі."
+    },
+    {
+      "id": "vivre-ensemble-40",
+      "front": "La géographie",
+      "back": "географія",
+      "example": "La géographie permet de mieux connaître les pays et les continents.",
+      "exampleTranslation": "Географія дозволяє краще пізнавати країни та континенти."
+    },
+    {
+      "id": "vivre-ensemble-41",
+      "front": "Le monde animal",
+      "back": "тваринний світ",
+      "example": "Le monde animal est très riche et diversifié.",
+      "exampleTranslation": "Тваринний світ дуже багатий і різноманітний."
+    },
+    {
+      "id": "vivre-ensemble-42",
+      "front": "L'observation (f.)",
+      "back": "спостереження",
+      "example": "L'observation des animaux demande beaucoup de patience.",
+      "exampleTranslation": "Спостереження за тваринами потребує великого терпіння."
+    },
+    {
+      "id": "vivre-ensemble-43",
+      "front": "Les plantes (f.)",
+      "back": "рослини",
+      "example": "Certaines plantes ont besoin de beaucoup de lumière pour grandir.",
+      "exampleTranslation": "Деяким рослинам потрібно багато світла, щоб рости."
+    },
+    {
+      "id": "vivre-ensemble-44",
+      "front": "Protéger",
+      "back": "захищати",
+      "example": "Nous devons protéger les espèces menacées.",
+      "exampleTranslation": "Ми повинні захищати види, що перебувають під загрозою зникнення."
+    },
+    {
+      "id": "vivre-ensemble-45",
+      "front": "Les sciences de la vie (f.)",
+      "back": "науки про життя, біологічні науки",
+      "example": "Les sciences de la vie étudient les organismes vivants.",
+      "exampleTranslation": "Науки про життя вивчають живі організми."
+    }
+  ]
+}
