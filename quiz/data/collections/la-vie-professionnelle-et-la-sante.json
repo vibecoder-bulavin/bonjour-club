@@ -1,0 +1,366 @@
+{
+  "id": "la-vie-professionnelle-et-la-sante",
+  "title": "La vie professionnelle et la santé",
+  "level": "B1",
+  "description": "Les lieux et les tâches de travail, la santé mentale et l’équilibre professionnel.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "La boîte (fam.) = l’entreprise",
+      "back": "компанія, підприємство (розмовне)",
+      "example": "Je travaille dans une petite boîte spécialisée dans le marketing.",
+      "exampleTranslation": "Я працюю в невеликій компанії, що спеціалізується на маркетингу."
+    },
+    {
+      "id": "word-02",
+      "front": "La boutique",
+      "back": "магазин, крамниця",
+      "example": "Elle travaille dans une boutique de vêtements au centre-ville.",
+      "exampleTranslation": "Вона працює в магазині одягу в центрі міста."
+    },
+    {
+      "id": "word-03",
+      "front": "Le bureau",
+      "back": "офіс, кабінет",
+      "example": "Je préfère travailler au bureau parce que j'aime rencontrer mes collègues.",
+      "exampleTranslation": "Я віддаю перевагу роботі в офісі, тому що люблю зустрічатися з колегами."
+    },
+    {
+      "id": "word-04",
+      "front": "Le domicile",
+      "back": "місце проживання, дім",
+      "example": "De plus en plus de personnes travaillent à leur domicile.",
+      "exampleTranslation": "Дедалі більше людей працюють удома."
+    },
+    {
+      "id": "word-05",
+      "front": "Le local",
+      "back": "приміщення, робоче приміщення",
+      "example": "L'entreprise cherche un local plus grand pour accueillir ses employés.",
+      "exampleTranslation": "Компанія шукає більше приміщення, щоб розмістити своїх працівників."
+    },
+    {
+      "id": "word-06",
+      "front": "Le télétravail",
+      "back": "дистанційна робота",
+      "example": "Le télétravail permet de mieux organiser sa journée.",
+      "exampleTranslation": "Дистанційна робота дозволяє краще організовувати свій день."
+    },
+    {
+      "id": "word-07",
+      "front": "Concevoir une campagne de com'",
+      "back": "розробляти рекламну кампанію",
+      "example": "Nous devons concevoir une campagne de communication pour ce nouveau produit.",
+      "exampleTranslation": "Ми повинні розробити рекламну кампанію для цього нового продукту."
+    },
+    {
+      "id": "word-08",
+      "front": "Conquérir un marché, le monde",
+      "back": "завойовувати ринок, світ",
+      "example": "Cette marque souhaite conquérir le marché européen.",
+      "exampleTranslation": "Цей бренд прагне завоювати європейський ринок."
+    },
+    {
+      "id": "word-09",
+      "front": "Décider dans un cadre collectif",
+      "back": "ухвалювати рішення колективно",
+      "example": "Dans notre entreprise, nous préférons décider dans un cadre collectif.",
+      "exampleTranslation": "У нашій компанії ми віддаємо перевагу колективному ухваленню рішень."
+    },
+    {
+      "id": "word-10",
+      "front": "Fournir un accompagnement, un suivi",
+      "back": "забезпечувати супровід, підтримку та контроль",
+      "example": "L'entreprise fournit un accompagnement aux nouveaux employés.",
+      "exampleTranslation": "Компанія забезпечує супровід нових працівників."
+    },
+    {
+      "id": "word-11",
+      "front": "La gestion de projet",
+      "back": "управління проєктом",
+      "example": "La gestion de projet demande de bonnes compétences organisationnelles.",
+      "exampleTranslation": "Управління проєктом вимагає хороших організаційних навичок."
+    },
+    {
+      "id": "word-12",
+      "front": "Le leadership",
+      "back": "лідерство",
+      "example": "Le leadership est une qualité importante pour un manager.",
+      "exampleTranslation": "Лідерство є важливою якістю для менеджера."
+    },
+    {
+      "id": "word-13",
+      "front": "Participer au développement (local, économique)",
+      "back": "брати участь у розвитку (місцевому, економічному)",
+      "example": "Cette association participe au développement économique de la région.",
+      "exampleTranslation": "Ця організація бере участь в економічному розвитку регіону."
+    },
+    {
+      "id": "word-14",
+      "front": "Piloter une action",
+      "back": "керувати заходом, координувати діяльність",
+      "example": "Elle est responsable de piloter une nouvelle action commerciale.",
+      "exampleTranslation": "Вона відповідає за координацію нового комерційного заходу."
+    },
+    {
+      "id": "word-15",
+      "front": "S’appuyer sur un réseau",
+      "back": "спиратися на мережу контактів",
+      "example": "Pour développer son activité, il faut savoir s'appuyer sur un réseau professionnel.",
+      "exampleTranslation": "Щоб розвивати свою діяльність, потрібно вміти спиратися на мережу професійних контактів."
+    },
+    {
+      "id": "word-16",
+      "front": "Se concentrer sur un projet",
+      "back": "зосереджуватися на проєкті",
+      "example": "Je préfère me concentrer sur un seul projet à la fois.",
+      "exampleTranslation": "Я віддаю перевагу тому, щоб зосереджуватися лише на одному проєкті за раз."
+    },
+    {
+      "id": "word-17",
+      "front": "Traiter des informations",
+      "back": "опрацьовувати інформацію",
+      "example": "Les employés doivent traiter beaucoup d'informations chaque jour.",
+      "exampleTranslation": "Працівники повинні щодня опрацьовувати багато інформації."
+    },
+    {
+      "id": "word-18",
+      "front": "Le travail de terrain",
+      "back": "польова робота, практична робота на місці",
+      "example": "Le travail de terrain permet de mieux comprendre les besoins des clients.",
+      "exampleTranslation": "Практична робота на місці дозволяє краще зрозуміти потреби клієнтів."
+    },
+    {
+      "id": "word-19",
+      "front": "La baisse",
+      "back": "зниження, спад",
+      "example": "J'ai remarqué une baisse de ma concentration ces derniers jours.",
+      "exampleTranslation": "Останніми днями я помітила зниження своєї концентрації."
+    },
+    {
+      "id": "word-20",
+      "front": "Le manque de concentration",
+      "back": "брак концентрації",
+      "example": "Le manque de concentration peut réduire la qualité du travail.",
+      "exampleTranslation": "Брак концентрації може знизити якість роботи."
+    },
+    {
+      "id": "word-21",
+      "front": "La charge de travail",
+      "back": "робоче навантаження",
+      "example": "Ma charge de travail est devenue trop importante.",
+      "exampleTranslation": "Моє робоче навантаження стало надто великим."
+    },
+    {
+      "id": "word-22",
+      "front": "La contrainte professionnelle",
+      "back": "професійне обмеження, робоча вимога",
+      "example": "Les contraintes professionnelles peuvent avoir un impact sur la vie personnelle.",
+      "exampleTranslation": "Професійні обмеження можуть впливати на особисте життя."
+    },
+    {
+      "id": "word-23",
+      "front": "Diminuer l’efficacité",
+      "back": "знижувати ефективність",
+      "example": "Le manque de sommeil peut diminuer l'efficacité au travail.",
+      "exampleTranslation": "Нестача сну може знижувати ефективність на роботі."
+    },
+    {
+      "id": "word-24",
+      "front": "Être (tout le temps) joignable",
+      "back": "бути (постійно) доступним для зв'язку",
+      "example": "Certains employés sont obligés d'être joignables tout le temps.",
+      "exampleTranslation": "Деякі працівники змушені бути постійно доступними для зв'язку."
+    },
+    {
+      "id": "word-25",
+      "front": "Être sursollicité(e)",
+      "back": "бути перевантаженим запитами та вимогами",
+      "example": "Les salariés sont parfois sursollicités par leurs responsables.",
+      "exampleTranslation": "Працівники іноді отримують надто багато запитів від керівників."
+    },
+    {
+      "id": "word-26",
+      "front": "Générer du stress",
+      "back": "спричиняти стрес",
+      "example": "Une charge de travail excessive peut générer du stress.",
+      "exampleTranslation": "Надмірне робоче навантаження може спричиняти стрес."
+    },
+    {
+      "id": "word-27",
+      "front": "Pouvoir difficilement faire face (à une situation)",
+      "back": "насилу справлятися (із ситуацією)",
+      "example": "Elle ne peut plus faire face à toutes ses responsabilités.",
+      "exampleTranslation": "Вона більше не може впоратися з усіма своїми обов'язками."
+    },
+    {
+      "id": "word-28",
+      "front": "La ressource mentale disponible",
+      "back": "наявний психологічний ресурс",
+      "example": "Après une longue journée de travail, je n'ai presque plus de ressources mentales disponibles.",
+      "exampleTranslation": "Після довгого робочого дня в мене майже не залишається психологічних ресурсів."
+    },
+    {
+      "id": "word-29",
+      "front": "Travailler sans discontinuer",
+      "back": "працювати безперервно",
+      "example": "Il travaille sans discontinuer depuis ce matin.",
+      "exampleTranslation": "Він працює безперервно від самого ранку."
+    },
+    {
+      "id": "word-30",
+      "front": "Le volume d’informations",
+      "back": "обсяг інформації",
+      "example": "Le volume d'informations à traiter est parfois difficile à gérer.",
+      "exampleTranslation": "Обсяг інформації, яку потрібно опрацювати, іноді важко контролювати."
+    },
+    {
+      "id": "word-31",
+      "front": "Le burn-out",
+      "back": "професійне вигорання",
+      "example": "Le burn-out peut être lié à une surcharge de travail prolongée.",
+      "exampleTranslation": "Професійне вигорання може бути пов'язане з тривалим надмірним робочим навантаженням."
+    },
+    {
+      "id": "word-32",
+      "front": "La dépression",
+      "back": "депресія",
+      "example": "La dépression peut avoir des conséquences importantes sur la vie quotidienne.",
+      "exampleTranslation": "Депресія може мати значні наслідки для повсякденного життя."
+    },
+    {
+      "id": "word-33",
+      "front": "La fatigue",
+      "back": "втома",
+      "example": "La fatigue accumulée peut affecter notre concentration.",
+      "exampleTranslation": "Накопичена втома може впливати на нашу концентрацію."
+    },
+    {
+      "id": "word-34",
+      "front": "La pression",
+      "back": "тиск, напруження",
+      "example": "Les employés ressentent souvent une forte pression avant les grandes échéances.",
+      "exampleTranslation": "Працівники часто відчувають сильний тиск перед важливими дедлайнами."
+    },
+    {
+      "id": "word-35",
+      "front": "Le stress",
+      "back": "стрес",
+      "example": "Il est important d'apprendre à gérer le stress professionnel.",
+      "exampleTranslation": "Важливо навчитися справлятися з професійним стресом."
+    },
+    {
+      "id": "word-36",
+      "front": "Conserver un équilibre",
+      "back": "зберігати баланс",
+      "example": "Il est essentiel de conserver un équilibre entre le travail et la vie personnelle.",
+      "exampleTranslation": "Важливо зберігати баланс між роботою та особистим життям."
+    },
+    {
+      "id": "word-37",
+      "front": "Le droit à la déconnexion",
+      "back": "право на відключення від робочих комунікацій",
+      "example": "Le droit à la déconnexion permet aux employés de ne pas répondre aux messages professionnels pendant leur temps libre.",
+      "exampleTranslation": "Право на відключення дозволяє працівникам не відповідати на робочі повідомлення у вільний час."
+    },
+    {
+      "id": "word-38",
+      "front": "Être précautionneux, précautionneuse",
+      "back": "бути обережним, передбачливим",
+      "example": "Il faut être précautionneux lorsqu'on organise son emploi du temps.",
+      "exampleTranslation": "Потрібно бути обережним, коли організовуєш свій розклад."
+    },
+    {
+      "id": "word-39",
+      "front": "Faire des pauses régulières",
+      "back": "робити регулярні перерви",
+      "example": "Pour rester concentré, je préfère faire des pauses régulières.",
+      "exampleTranslation": "Щоб залишатися зосередженим, я віддаю перевагу регулярним перервам."
+    },
+    {
+      "id": "word-40",
+      "front": "Faire un exercice de respiration",
+      "back": "виконувати дихальну вправу",
+      "example": "Quand je suis stressée, je fais un exercice de respiration.",
+      "exampleTranslation": "Коли я відчуваю стрес, я виконую дихальну вправу."
+    },
+    {
+      "id": "word-41",
+      "front": "Le moment de détente",
+      "back": "момент відпочинку, розслаблення",
+      "example": "La lecture est mon moment de détente préféré.",
+      "exampleTranslation": "Читання є моїм улюбленим моментом відпочинку."
+    },
+    {
+      "id": "word-42",
+      "front": "Prendre du recul",
+      "back": "дистанціюватися від ситуації, поглянути на неї збоку",
+      "example": "Avant de prendre une décision, il vaut mieux prendre du recul.",
+      "exampleTranslation": "Перш ніж ухвалювати рішення, краще подивитися на ситуацію збоку."
+    },
+    {
+      "id": "word-43",
+      "front": "Recalibrer ses journées",
+      "back": "переглядати та коригувати свій розпорядок дня",
+      "example": "Je dois recalibrer mes journées pour avoir plus de temps libre.",
+      "exampleTranslation": "Мені потрібно скоригувати свій розпорядок дня, щоб мати більше вільного часу."
+    },
+    {
+      "id": "word-44",
+      "front": "S’accorder un petit break",
+      "back": "дозволити собі невелику перерву",
+      "example": "Après deux heures de travail, je m'accorde un petit break.",
+      "exampleTranslation": "Після двох годин роботи я дозволяю собі невелику перерву."
+    },
+    {
+      "id": "word-45",
+      "front": "Se déconnecter",
+      "back": "відключатися, відволікатися від роботи",
+      "example": "Le soir, j'essaie de me déconnecter complètement du travail.",
+      "exampleTranslation": "Увечері я намагаюся повністю відключитися від роботи."
+    },
+    {
+      "id": "word-46",
+      "front": "Se récompenser",
+      "back": "винагороджувати себе",
+      "example": "Après avoir terminé un projet difficile, j'aime me récompenser.",
+      "exampleTranslation": "Після завершення складного проєкту я люблю винагороджувати себе."
+    },
+    {
+      "id": "word-47",
+      "front": "Se régénérer",
+      "back": "відновлювати сили",
+      "example": "Un week-end dans la nature permet de se régénérer.",
+      "exampleTranslation": "Вихідні на природі дозволяють відновити сили."
+    },
+    {
+      "id": "word-48",
+      "front": "Se ressourcer",
+      "back": "відновлювати внутрішні ресурси, набиратися сил",
+      "example": "J'aime passer du temps au bord de la mer pour me ressourcer.",
+      "exampleTranslation": "Я люблю проводити час біля моря, щоб відновити сили."
+    },
+    {
+      "id": "word-49",
+      "front": "Trouver le rythme idéal",
+      "back": "знайти ідеальний ритм",
+      "example": "Chacun doit trouver le rythme idéal pour travailler efficacement.",
+      "exampleTranslation": "Кожен повинен знайти ідеальний ритм для ефективної роботи."
+    },
+    {
+      "id": "word-50",
+      "front": "Le vagabondage mental",
+      "back": "блукання думок, вільне плине думок",
+      "example": "Le vagabondage mental peut parfois stimuler la créativité.",
+      "exampleTranslation": "Вільне блукання думок іноді може стимулювати творчість."
+    },
+    {
+      "id": "word-51",
+      "front": "Ça fait un bien fou !",
+      "back": "Це неймовірно допомагає! / Це приносить величезне полегшення!",
+      "example": "Une promenade au bord de la mer après une journée difficile, ça fait un bien fou !",
+      "exampleTranslation": "Прогулянка біля моря після важкого дня приносить неймовірне полегшення!"
+    }
+  ]
+}
