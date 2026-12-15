@@ -1,0 +1,254 @@
+{
+  "id": "la-geographie-et-lenvironnement",
+  "title": "La géographie et l'environnement",
+  "level": "A2",
+  "description": "La géographie, les milieux naturels et la protection de l'environnement",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "geographie-environnement-01",
+      "front": "L'archipel (m.)",
+      "back": "архіпелаг",
+      "example": "Nous avons visité un archipel composé de plusieurs petites îles.",
+      "exampleTranslation": "Ми відвідали архіпелаг, що складається з кількох невеликих островів."
+    },
+    {
+      "id": "geographie-environnement-02",
+      "front": "Le désert",
+      "back": "пустеля",
+      "example": "Le Sahara est le plus grand désert chaud du monde.",
+      "exampleTranslation": "Сахара — найбільша спекотна пустеля у світі."
+    },
+    {
+      "id": "geographie-environnement-03",
+      "front": "La forêt (tropicale)",
+      "back": "(тропічний) ліс",
+      "example": "De nombreux animaux vivent dans la forêt tropicale.",
+      "exampleTranslation": "У тропічному лісі живе багато тварин."
+    },
+    {
+      "id": "geographie-environnement-04",
+      "front": "L'île (f.)",
+      "back": "острів",
+      "example": "Nous passons nos vacances sur une petite île.",
+      "exampleTranslation": "Ми проводимо відпустку на маленькому острові."
+    },
+    {
+      "id": "geographie-environnement-05",
+      "front": "Le lagon",
+      "back": "лагуна",
+      "example": "L'eau du lagon est turquoise et très claire.",
+      "exampleTranslation": "Вода в лагуні бірюзова та дуже прозора."
+    },
+    {
+      "id": "geographie-environnement-06",
+      "front": "Le milieu naturel",
+      "back": "природне середовище",
+      "example": "Il est important de protéger le milieu naturel des animaux.",
+      "exampleTranslation": "Важливо захищати природне середовище тварин."
+    },
+    {
+      "id": "geographie-environnement-07",
+      "front": "La nature",
+      "back": "природа",
+      "example": "J'aime passer mon temps libre dans la nature.",
+      "exampleTranslation": "Я люблю проводити вільний час на природі."
+    },
+    {
+      "id": "geographie-environnement-08",
+      "front": "L'océan (m.)",
+      "back": "океан",
+      "example": "L'océan Atlantique sépare l'Europe de l'Amérique.",
+      "exampleTranslation": "Атлантичний океан відділяє Європу від Америки."
+    },
+    {
+      "id": "geographie-environnement-09",
+      "front": "Le parc naturel",
+      "back": "природний парк",
+      "example": "Nous avons fait une randonnée dans un parc naturel.",
+      "exampleTranslation": "Ми вирушили в похід природним парком."
+    },
+    {
+      "id": "geographie-environnement-10",
+      "front": "La planète",
+      "back": "планета",
+      "example": "Nous devons faire des efforts pour protéger notre planète.",
+      "exampleTranslation": "Ми повинні докладати зусиль, щоб захистити нашу планету."
+    },
+    {
+      "id": "geographie-environnement-11",
+      "front": "La rivière",
+      "back": "річка",
+      "example": "Les enfants jouent près de la rivière.",
+      "exampleTranslation": "Діти граються біля річки."
+    },
+    {
+      "id": "geographie-environnement-12",
+      "front": "Le site naturel",
+      "back": "природна пам'ятка, природна територія",
+      "example": "Ce site naturel attire des milliers de visiteurs chaque année.",
+      "exampleTranslation": "Ця природна територія щороку приваблює тисячі відвідувачів."
+    },
+    {
+      "id": "geographie-environnement-13",
+      "front": "La biodiversité",
+      "back": "біорізноманіття",
+      "example": "La biodiversité est essentielle à l'équilibre de notre planète.",
+      "exampleTranslation": "Біорізноманіття необхідне для рівноваги нашої планети."
+    },
+    {
+      "id": "geographie-environnement-14",
+      "front": "L'écologie (f.)",
+      "back": "екологія",
+      "example": "Elle étudie l'écologie à l'université.",
+      "exampleTranslation": "Вона вивчає екологію в університеті."
+    },
+    {
+      "id": "geographie-environnement-15",
+      "front": "Écologique",
+      "back": "екологічний",
+      "example": "Nous préférons utiliser des produits écologiques.",
+      "exampleTranslation": "Ми віддаємо перевагу використанню екологічних продуктів."
+    },
+    {
+      "id": "geographie-environnement-16",
+      "front": "L'espèce protégée (f.)",
+      "back": "вид, що перебуває під охороною",
+      "example": "Le panda est une espèce protégée.",
+      "exampleTranslation": "Панда є видом, що перебуває під охороною."
+    },
+    {
+      "id": "geographie-environnement-17",
+      "front": "Se mobiliser",
+      "back": "об'єднуватися, активно діяти",
+      "example": "Les habitants se mobilisent pour nettoyer la plage.",
+      "exampleTranslation": "Мешканці об'єднуються, щоб прибрати пляж."
+    },
+    {
+      "id": "geographie-environnement-18",
+      "front": "Préserver (la biodiversité)",
+      "back": "зберігати, оберігати (біорізноманіття)",
+      "example": "Nous devons préserver la biodiversité de cette région.",
+      "exampleTranslation": "Ми повинні зберігати біорізноманіття цього регіону."
+    },
+    {
+      "id": "geographie-environnement-19",
+      "front": "Protéger (l'environnement)",
+      "back": "захищати (довкілля)",
+      "example": "Il est important de protéger l'environnement.",
+      "exampleTranslation": "Важливо захищати довкілля."
+    },
+    {
+      "id": "geographie-environnement-20",
+      "front": "Recycler",
+      "back": "переробляти, здавати на переробку",
+      "example": "Nous recyclons le papier, le verre et le plastique.",
+      "exampleTranslation": "Ми здаємо папір, скло та пластик на переробку."
+    },
+    {
+      "id": "geographie-environnement-21",
+      "front": "Sauver (la planète)",
+      "back": "рятувати (планету)",
+      "example": "Chacun peut faire quelque chose pour sauver la planète.",
+      "exampleTranslation": "Кожен може щось зробити, щоб урятувати планету."
+    },
+    {
+      "id": "geographie-environnement-22",
+      "front": "Trier",
+      "back": "сортувати",
+      "example": "À la maison, nous trions les déchets dans différentes poubelles.",
+      "exampleTranslation": "Удома ми сортуємо відходи в різні смітники."
+    },
+    {
+      "id": "geographie-environnement-23",
+      "front": "Valoriser (la biodiversité)",
+      "back": "підвищувати цінність, підтримувати (біорізноманіття)",
+      "example": "Ce projet cherche à valoriser la biodiversité locale.",
+      "exampleTranslation": "Цей проєкт прагне підтримувати місцеве біорізноманіття."
+    },
+    {
+      "id": "geographie-environnement-24",
+      "front": "Le changement climatique",
+      "back": "зміна клімату",
+      "example": "Le changement climatique provoque des températures extrêmes.",
+      "exampleTranslation": "Зміна клімату спричиняє екстремальні температури."
+    },
+    {
+      "id": "geographie-environnement-25",
+      "front": "Le déchet",
+      "back": "відходи, сміття",
+      "example": "Il ne faut pas jeter ses déchets dans la nature.",
+      "exampleTranslation": "Не можна викидати сміття на природі."
+    },
+    {
+      "id": "geographie-environnement-26",
+      "front": "La destruction",
+      "back": "руйнування, знищення",
+      "example": "La destruction des forêts menace de nombreuses espèces animales.",
+      "exampleTranslation": "Знищення лісів загрожує багатьом видам тварин."
+    },
+    {
+      "id": "geographie-environnement-27",
+      "front": "Disparaître",
+      "back": "зникати",
+      "example": "Certaines espèces animales risquent de disparaître.",
+      "exampleTranslation": "Деякі види тварин ризикують зникнути."
+    },
+    {
+      "id": "geographie-environnement-28",
+      "front": "Être en danger",
+      "back": "бути під загрозою, у небезпеці",
+      "example": "Les océans sont en danger à cause de la pollution.",
+      "exampleTranslation": "Океани перебувають під загрозою через забруднення."
+    },
+    {
+      "id": "geographie-environnement-29",
+      "front": "Le gaspillage",
+      "back": "марнотратство, марнування",
+      "example": "Le gaspillage alimentaire est un problème important.",
+      "exampleTranslation": "Марнування продуктів харчування є серйозною проблемою."
+    },
+    {
+      "id": "geographie-environnement-30",
+      "front": "Les pesticides (m.)",
+      "back": "пестициди",
+      "example": "Les pesticides peuvent polluer les sols et l'eau.",
+      "exampleTranslation": "Пестициди можуть забруднювати ґрунт і воду."
+    },
+    {
+      "id": "geographie-environnement-31",
+      "front": "Le plastique",
+      "back": "пластик",
+      "example": "Le plastique met beaucoup de temps à se dégrader dans la nature.",
+      "exampleTranslation": "Пластику потрібно багато часу, щоб розкладатися в природі."
+    },
+    {
+      "id": "geographie-environnement-32",
+      "front": "Polluant(e)",
+      "back": "забруднювальний, шкідливий для довкілля",
+      "example": "Les voitures anciennes peuvent être très polluantes.",
+      "exampleTranslation": "Старі автомобілі можуть сильно забруднювати довкілля."
+    },
+    {
+      "id": "geographie-environnement-33",
+      "front": "La poubelle",
+      "back": "смітник, відро для сміття",
+      "example": "Mets cette bouteille dans la poubelle de recyclage.",
+      "exampleTranslation": "Поклади цю пляшку у смітник для переробки."
+    },
+    {
+      "id": "geographie-environnement-34",
+      "front": "Le recyclage",
+      "back": "переробка відходів",
+      "example": "Le recyclage permet de réduire la quantité de déchets.",
+      "exampleTranslation": "Переробка дозволяє зменшити кількість відходів."
+    },
+    {
+      "id": "geographie-environnement-35",
+      "front": "La surexploitation des ressources",
+      "back": "надмірна експлуатація ресурсів",
+      "example": "La surexploitation des ressources naturelles menace l'environnement.",
+      "exampleTranslation": "Надмірна експлуатація природних ресурсів загрожує довкіллю."
+    }
+  ]
+}
