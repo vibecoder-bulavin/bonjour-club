@@ -1,0 +1,268 @@
+{
+  "id": "se-mettre-en-scene",
+  "title": "Se mettre en scène",
+  "level": "B1",
+  "description": "L’image de soi, le regard des autres, la confiance en soi et la création artistique.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Cacher = masquer une imperfection",
+      "back": "приховувати недолік, маскувати недосконалість",
+      "example": "Elle essaie de cacher ses imperfections avec du maquillage.",
+      "exampleTranslation": "Вона намагається приховати свої недоліки за допомогою макіяжу."
+    },
+    {
+      "id": "word-02",
+      "front": "Camoufler",
+      "back": "маскувати, приховувати",
+      "example": "Il porte des vêtements larges pour camoufler sa silhouette.",
+      "exampleTranslation": "Він носить вільний одяг, щоб приховати свою фігуру."
+    },
+    {
+      "id": "word-03",
+      "front": "Dénaturer",
+      "back": "спотворювати, змінювати природний вигляд",
+      "example": "Les filtres peuvent dénaturer l'apparence d'une personne.",
+      "exampleTranslation": "Фільтри можуть спотворювати зовнішність людини."
+    },
+    {
+      "id": "word-04",
+      "front": "Le filtre",
+      "back": "фільтр",
+      "example": "Elle utilise un filtre pour modifier ses photos.",
+      "exampleTranslation": "Вона використовує фільтр, щоб змінити свої фотографії."
+    },
+    {
+      "id": "word-05",
+      "front": "Jouer un rôle",
+      "back": "грати роль, удавати когось",
+      "example": "Sur les réseaux sociaux, certaines personnes jouent un rôle pour impressionner les autres.",
+      "exampleTranslation": "У соціальних мережах деякі люди грають роль, щоб справити враження на інших."
+    },
+    {
+      "id": "word-06",
+      "front": "Lisser",
+      "back": "згладжувати, вирівнювати",
+      "example": "Cette application permet de lisser la peau sur les photos.",
+      "exampleTranslation": "Цей застосунок дозволяє згладжувати шкіру на фотографіях."
+    },
+    {
+      "id": "word-07",
+      "front": "Montrer une vie de rêve",
+      "back": "демонструвати життя мрії, ідеальне життя",
+      "example": "Certains influenceurs aiment montrer une vie de rêve sur Instagram.",
+      "exampleTranslation": "Деякі інфлюенсери люблять демонструвати ідеальне життя в Instagram."
+    },
+    {
+      "id": "word-08",
+      "front": "Se montrer au mieux",
+      "back": "показувати себе з найкращого боку",
+      "example": "Elle fait toujours attention à se montrer au mieux devant les autres.",
+      "exampleTranslation": "Вона завжди намагається показати себе з найкращого боку перед іншими."
+    },
+    {
+      "id": "word-09",
+      "front": "Tricher",
+      "back": "обманювати, шахраювати",
+      "example": "Utiliser des photos retouchées pour tromper les autres, c'est une façon de tricher.",
+      "exampleTranslation": "Використовувати відредаговані фотографії, щоб обманювати інших, означає шахраювати."
+    },
+    {
+      "id": "word-10",
+      "front": "L’approbation (f.)",
+      "back": "схвалення",
+      "example": "Elle cherche constamment l'approbation de ses amis.",
+      "exampleTranslation": "Вона постійно шукає схвалення своїх друзів."
+    },
+    {
+      "id": "word-11",
+      "front": "Le complexe",
+      "back": "комплекс, невпевненість у собі",
+      "example": "Il a un complexe à cause de sa taille.",
+      "exampleTranslation": "Він має комплекс через свій зріст."
+    },
+    {
+      "id": "word-12",
+      "front": "Être validé(e)",
+      "back": "отримувати схвалення, бути прийнятим",
+      "example": "Sur les réseaux sociaux, beaucoup de personnes veulent être validées par les autres.",
+      "exampleTranslation": "У соціальних мережах багато людей хочуть отримувати схвалення інших."
+    },
+    {
+      "id": "word-13",
+      "front": "L’imaginaire collectif (m.)",
+      "back": "колективна уява, спільні уявлення",
+      "example": "Les films influencent souvent l'imaginaire collectif.",
+      "exampleTranslation": "Фільми часто впливають на колективні уявлення."
+    },
+    {
+      "id": "word-14",
+      "front": "Mettre dans des cases",
+      "back": "навішувати ярлики, заганяти в рамки",
+      "example": "Il ne faut pas mettre les gens dans des cases.",
+      "exampleTranslation": "Не варто заганяти людей у рамки."
+    },
+    {
+      "id": "word-15",
+      "front": "Se comparer",
+      "back": "порівнювати себе з іншими",
+      "example": "Il est inutile de se comparer constamment aux autres.",
+      "exampleTranslation": "Немає сенсу постійно порівнювати себе з іншими."
+    },
+    {
+      "id": "word-16",
+      "front": "Le stéréotype",
+      "back": "стереотип",
+      "example": "Les médias contribuent parfois à renforcer certains stéréotypes.",
+      "exampleTranslation": "ЗМІ іноді сприяють посиленню певних стереотипів."
+    },
+    {
+      "id": "word-17",
+      "front": "L’authenticité (f.)",
+      "back": "автентичність, щирість, справжність",
+      "example": "L'authenticité est une qualité importante dans les relations humaines.",
+      "exampleTranslation": "Щирість є важливою якістю в людських стосунках."
+    },
+    {
+      "id": "word-18",
+      "front": "Être décomplexé(e)",
+      "back": "бути розкутим, не мати комплексів",
+      "example": "Elle est très décomplexée et assume pleinement son apparence.",
+      "exampleTranslation": "Вона дуже розкута й повністю приймає свою зовнішність."
+    },
+    {
+      "id": "word-19",
+      "front": "Se réconcilier avec ses origines",
+      "back": "примиритися зі своїм походженням, прийняти своє коріння",
+      "example": "Il a appris à se réconcilier avec ses origines culturelles.",
+      "exampleTranslation": "Він навчився приймати своє культурне походження."
+    },
+    {
+      "id": "word-20",
+      "front": "Vivre sa vie",
+      "back": "жити власним життям",
+      "example": "Il faut arrêter de vouloir plaire à tout le monde et vivre sa vie.",
+      "exampleTranslation": "Потрібно перестати намагатися подобатися всім і жити власним життям."
+    },
+    {
+      "id": "word-21",
+      "front": "(S’)affirmer",
+      "back": "самостверджуватися, відстоювати себе",
+      "example": "Elle a appris à s'affirmer au travail.",
+      "exampleTranslation": "Вона навчилася відстоювати себе на роботі."
+    },
+    {
+      "id": "word-22",
+      "front": "Être fier, fière de soi",
+      "back": "пишатися собою",
+      "example": "Tu peux être fier de toi après tous ces efforts.",
+      "exampleTranslation": "Ти можеш пишатися собою після всіх цих зусиль."
+    },
+    {
+      "id": "word-23",
+      "front": "L’estime personnelle (f.)",
+      "back": "самооцінка, самоповага",
+      "example": "Une bonne estime personnelle aide à prendre des décisions.",
+      "exampleTranslation": "Здорова самооцінка допомагає ухвалювати рішення."
+    },
+    {
+      "id": "word-24",
+      "front": "S’assumer",
+      "back": "приймати себе, бути собою",
+      "example": "Elle assume ses différences et ne cherche pas à les cacher.",
+      "exampleTranslation": "Вона приймає свої особливості й не намагається їх приховувати."
+    },
+    {
+      "id": "word-25",
+      "front": "Se mettre en valeur",
+      "back": "підкреслювати свої переваги, вигідно себе презентувати",
+      "example": "Cette couleur permet de se mettre en valeur.",
+      "exampleTranslation": "Цей колір дозволяє підкреслити свої переваги."
+    },
+    {
+      "id": "word-26",
+      "front": "Se rassurer",
+      "back": "заспокоювати себе, знаходити впевненість",
+      "example": "Il essaie de se rassurer avant son entretien d'embauche.",
+      "exampleTranslation": "Він намагається заспокоїти себе перед співбесідою."
+    },
+    {
+      "id": "word-27",
+      "front": "S’exposer",
+      "back": "виставляти себе напоказ, публічно демонструвати себе",
+      "example": "Certaines personnes n'aiment pas s'exposer sur les réseaux sociaux.",
+      "exampleTranslation": "Деякі люди не люблять виставляти себе напоказ у соціальних мережах."
+    },
+    {
+      "id": "word-28",
+      "front": "À la main",
+      "back": "вручну",
+      "example": "Cette décoration a été réalisée entièrement à la main.",
+      "exampleTranslation": "Ця прикраса була повністю виготовлена вручну."
+    },
+    {
+      "id": "word-29",
+      "front": "L’autoportrait (m.)",
+      "back": "автопортрет",
+      "example": "L'artiste a réalisé un autoportrait très expressif.",
+      "exampleTranslation": "Художник створив дуже виразний автопортрет."
+    },
+    {
+      "id": "word-30",
+      "front": "La composition",
+      "back": "композиція",
+      "example": "La composition de cette photographie est particulièrement intéressante.",
+      "exampleTranslation": "Композиція цієї фотографії особливо цікава."
+    },
+    {
+      "id": "word-31",
+      "front": "L’élan (artistique) (m.)",
+      "back": "творчий порив, мистецьке натхнення",
+      "example": "Cet artiste a retrouvé son élan créatif après plusieurs années de silence.",
+      "exampleTranslation": "Цей митець знову відчув творчий порив після кількох років мовчання."
+    },
+    {
+      "id": "word-32",
+      "front": "L’esthétique (f.)",
+      "back": "естетика, естетичний вигляд",
+      "example": "J'aime beaucoup l'esthétique de cette œuvre.",
+      "exampleTranslation": "Мені дуже подобається естетика цього твору."
+    },
+    {
+      "id": "word-33",
+      "front": "Expérimenter",
+      "back": "експериментувати",
+      "example": "Les artistes aiment expérimenter avec différentes techniques.",
+      "exampleTranslation": "Митці люблять експериментувати з різними техніками."
+    },
+    {
+      "id": "word-34",
+      "front": "Magnifier",
+      "back": "звеличувати, підкреслювати красу, робити ще прекраснішим",
+      "example": "La lumière naturelle permet de magnifier les couleurs.",
+      "exampleTranslation": "Природне світло дозволяє підкреслити красу кольорів."
+    },
+    {
+      "id": "word-35",
+      "front": "Retravailler l’image",
+      "back": "доопрацьовувати, редагувати зображення",
+      "example": "Le photographe doit retravailler l'image avant de la publier.",
+      "exampleTranslation": "Фотограф повинен доопрацювати зображення перед публікацією."
+    },
+    {
+      "id": "word-36",
+      "front": "S’exprimer",
+      "back": "виражати себе, висловлюватися",
+      "example": "L'art permet de s'exprimer librement.",
+      "exampleTranslation": "Мистецтво дозволяє вільно виражати себе."
+    },
+    {
+      "id": "word-37",
+      "front": "S’inspirer",
+      "back": "надихатися",
+      "example": "Elle aime s'inspirer de la nature pour créer ses œuvres.",
+      "exampleTranslation": "Вона любить надихатися природою, щоб створювати свої роботи."
+    }
+  ]
+}
