@@ -8,207 +8,296 @@
     {
       "id": "word-01",
       "front": "avoir un coup de foudre",
-      "back": "закохатися з першого погляду"
+      "back": "закохатися з першого погляду",
+      "example": "J'ai eu un coup de foudre pour lui quand je l'ai rencontré.",
+      "exampleTranslation": "Я закохалася в нього з першого погляду, коли зустріла його."
     },
     {
       "id": "word-02",
       "front": "avoir un enfant",
-      "back": "мати дитину"
+      "back": "мати дитину",
+      "example": "Ils veulent avoir un enfant l'année prochaine.",
+      "exampleTranslation": "Вони хочуть мати дитину наступного року."
     },
     {
       "id": "word-03",
       "front": "déménager",
-      "back": "переїжджати"
+      "back": "переїжджати",
+      "example": "Nous allons déménager dans un nouvel appartement.",
+      "exampleTranslation": "Ми збираємося переїхати в нову квартиру."
     },
     {
       "id": "word-04",
       "front": "être célibataire",
-      "back": "бути неодруженим / незаміжньою"
+      "back": "бути неодруженим / незаміжньою",
+      "example": "Elle est célibataire depuis deux ans.",
+      "exampleTranslation": "Вона незаміжня вже два роки."
     },
     {
       "id": "word-05",
       "front": "être en couple",
-      "back": "бути у стосунках"
+      "back": "бути у стосунках",
+      "example": "Mon frère est en couple depuis trois ans.",
+      "exampleTranslation": "Мій брат перебуває у стосунках уже три роки."
     },
     {
       "id": "word-06",
       "front": "faire connaissance",
-      "back": "знайомитися"
+      "back": "знайомитися",
+      "example": "Nous avons fait connaissance à l'université.",
+      "exampleTranslation": "Ми познайомилися в університеті."
     },
     {
       "id": "word-07",
       "front": "grandir",
-      "back": "дорослішати, рости"
+      "back": "дорослішати, рости",
+      "example": "Les enfants grandissent très vite.",
+      "exampleTranslation": "Діти дуже швидко ростуть."
     },
     {
       "id": "word-08",
       "front": "naître",
-      "back": "народжуватися"
+      "back": "народжуватися",
+      "example": "Je suis née en Ukraine.",
+      "exampleTranslation": "Я народилася в Україні."
     },
     {
       "id": "word-09",
-      "front": "rencontrer quelqu’un",
-      "back": "зустрічати когось"
+      "front": "rencontrer quelqu'un",
+      "back": "зустрічати когось",
+      "example": "J'ai rencontré mon meilleur ami au lycée.",
+      "exampleTranslation": "Я зустріла свого найкращого друга в ліцеї."
     },
     {
       "id": "word-10",
       "front": "se rencontrer",
-      "back": "знайомитися одне з одним"
+      "back": "знайомитися одне з одним",
+      "example": "Nous nous sommes rencontrés pendant un voyage.",
+      "exampleTranslation": "Ми познайомилися під час подорожі."
     },
     {
       "id": "word-11",
       "front": "se faire des ami(e)s",
-      "back": "заводити друзів"
+      "back": "заводити друзів",
+      "example": "Il est facile de se faire des amis à l'université.",
+      "exampleTranslation": "В університеті легко заводити друзів."
     },
     {
       "id": "word-12",
-      "front": "se marier (avec quelqu’un)",
-      "back": "одружуватися"
+      "front": "se marier (avec quelqu'un)",
+      "back": "одружуватися",
+      "example": "Elle va se marier avec son fiancé en juin.",
+      "exampleTranslation": "Вона збирається одружитися зі своїм нареченим у червні."
     },
     {
       "id": "word-13",
-      "front": "se séparer (de quelqu’un)",
-      "back": "розлучатися"
+      "front": "se séparer (de quelqu'un)",
+      "back": "розлучатися",
+      "example": "Ils ont décidé de se séparer après cinq ans de mariage.",
+      "exampleTranslation": "Вони вирішили розлучитися після п'яти років шлюбу."
     },
     {
       "id": "word-14",
-      "front": "s’installer",
-      "back": "оселятися"
+      "front": "s'installer",
+      "back": "оселятися",
+      "example": "Nous voulons nous installer à Bruxelles.",
+      "exampleTranslation": "Ми хочемо оселитися в Брюсселі."
     },
     {
       "id": "word-15",
-      "front": "tomber amoureux / amoureuse",
-      "back": "закохуватися"
+      "front": "tomber amoureux / amoureuse (de quelqu'un)",
+      "back": "закохуватися",
+      "example": "Il est tombé amoureux de sa collègue.",
+      "exampleTranslation": "Він закохався у свою колегу."
     },
     {
       "id": "word-16",
       "front": "le/la célibataire",
-      "back": "неодружена / незаміжня людина"
+      "back": "неодружена / незаміжня людина",
+      "example": "Mon cousin est un célibataire heureux.",
+      "exampleTranslation": "Мій двоюрідний брат — щасливий неодружений чоловік."
     },
     {
       "id": "word-17",
       "front": "le conjoint, la conjointe",
-      "back": "чоловік, дружина"
+      "back": "чоловік, дружина",
+      "example": "Elle voyage souvent avec son conjoint.",
+      "exampleTranslation": "Вона часто подорожує зі своїм чоловіком."
     },
     {
       "id": "word-18",
       "front": "le couple",
-      "back": "пара"
+      "back": "пара",
+      "example": "Ce couple habite dans une petite maison.",
+      "exampleTranslation": "Ця пара живе в маленькому будинку."
     },
     {
       "id": "word-19",
-      "front": "l’enfant",
-      "back": "дитина"
+      "front": "l'enfant (m., f.)",
+      "back": "дитина",
+      "example": "Leur enfant va à l'école primaire.",
+      "exampleTranslation": "Їхня дитина ходить до початкової школи."
     },
     {
       "id": "word-20",
       "front": "la femme",
-      "back": "жінка"
+      "back": "жінка",
+      "example": "Cette femme travaille dans une entreprise internationale.",
+      "exampleTranslation": "Ця жінка працює в міжнародній компанії."
     },
     {
       "id": "word-21",
       "front": "le mari",
-      "back": "чоловік"
+      "back": "чоловік",
+      "example": "Son mari prépare le dîner tous les soirs.",
+      "exampleTranslation": "Її чоловік готує вечерю щовечора."
     },
     {
       "id": "word-22",
       "front": "le/la meilleur(e) ami(e)",
-      "back": "найкращий друг / найкраща подруга"
+      "back": "найкращий друг / найкраща подруга",
+      "example": "Ma meilleure amie habite à Paris.",
+      "exampleTranslation": "Моя найкраща подруга живе в Парижі."
     },
     {
       "id": "word-23",
       "front": "la rencontre",
-      "back": "зустріч, знайомство"
+      "back": "зустріч, знайомство",
+      "example": "Notre première rencontre était très spéciale.",
+      "exampleTranslation": "Наша перша зустріч була особливою."
     },
     {
       "id": "word-24",
       "front": "la vie de famille",
-      "back": "сімейне життя"
+      "back": "сімейне життя",
+      "example": "La vie de famille est importante pour moi.",
+      "exampleTranslation": "Сімейне життя важливе для мене."
     },
     {
       "id": "word-25",
       "front": "chercher du travail",
-      "back": "шукати роботу"
+      "back": "шукати роботу",
+      "example": "Après ses études, il commence à chercher du travail.",
+      "exampleTranslation": "Після навчання він починає шукати роботу."
     },
     {
       "id": "word-26",
       "front": "devenir trader",
-      "back": "ставати трейдером"
+      "back": "ставати трейдером",
+      "example": "Il veut devenir trader dans une grande entreprise.",
+      "exampleTranslation": "Він хоче стати трейдером у великій компанії."
     },
     {
       "id": "word-27",
       "front": "devenir écrivain(e)",
-      "back": "ставати письменником / письменницею"
+      "back": "ставати письменником / письменницею",
+      "example": "Depuis son enfance, elle rêve de devenir écrivaine.",
+      "exampleTranslation": "З дитинства вона мріє стати письменницею."
     },
     {
       "id": "word-28",
       "front": "devenir humoriste",
-      "back": "ставати гумористом / гумористкою"
+      "back": "ставати гумористом / гумористкою",
+      "example": "Il aimerait devenir humoriste et faire rire les gens.",
+      "exampleTranslation": "Він хотів би стати гумористом і смішити людей."
     },
     {
       "id": "word-29",
-      "front": "faire / finir ses études",
-      "back": "навчатися / закінчувати навчання"
+      "front": "faire ses études",
+      "back": "навчатися, здобувати освіту",
+      "example": "Elle fait ses études à l'université de Lyon.",
+      "exampleTranslation": "Вона навчається в університеті Ліона."
     },
     {
       "id": "word-30",
-      "front": "faire un séjour Erasmus",
-      "back": "брати участь у програмі Erasmus"
+      "front": "finir ses études",
+      "back": "закінчувати навчання",
+      "example": "Je vais finir mes études cette année.",
+      "exampleTranslation": "Я закінчу навчання цього року."
     },
     {
       "id": "word-31",
-      "front": "partir en Erasmus",
-      "back": "їхати за програмою Erasmus"
+      "front": "faire un séjour Erasmus",
+      "back": "брати участь у програмі Erasmus",
+      "example": "Ma sœur va faire un séjour Erasmus en Belgique.",
+      "exampleTranslation": "Моя сестра братиме участь у програмі Erasmus у Бельгії."
     },
     {
       "id": "word-32",
-      "front": "faire un stage",
-      "back": "проходити стажування"
+      "front": "partir en Erasmus",
+      "back": "їхати за програмою Erasmus",
+      "example": "Ils vont partir en Erasmus au printemps.",
+      "exampleTranslation": "Вони поїдуть за програмою Erasmus навесні."
     },
     {
       "id": "word-33",
-      "front": "obtenir un diplôme",
-      "back": "отримати диплом"
+      "front": "faire un stage",
+      "back": "проходити стажування",
+      "example": "Je fais un stage dans une agence de publicité.",
+      "exampleTranslation": "Я проходжу стажування в рекламній агенції."
     },
     {
       "id": "word-34",
-      "front": "travailler dans une entreprise",
-      "back": "працювати в компанії"
+      "front": "obtenir un diplôme",
+      "back": "отримати диплом",
+      "example": "Elle a obtenu son diplôme de médecine.",
+      "exampleTranslation": "Вона отримала диплом лікаря."
     },
     {
       "id": "word-35",
-      "front": "l’acteur, l’actrice",
-      "back": "актор, акторка"
+      "front": "travailler dans une entreprise",
+      "back": "працювати в компанії",
+      "example": "Mon père travaille dans une entreprise française.",
+      "exampleTranslation": "Мій батько працює в французькій компанії."
     },
     {
       "id": "word-36",
-      "front": "le chanteur, la chanteuse",
-      "back": "співак, співачка"
+      "front": "l'acteur, l'actrice",
+      "back": "актор, акторка",
+      "example": "Cet acteur joue dans une série très populaire.",
+      "exampleTranslation": "Цей актор грає в дуже популярному серіалі."
     },
     {
       "id": "word-37",
-      "front": "le compositeur, la compositrice",
-      "back": "композитор, композиторка"
+      "front": "le chanteur, la chanteuse",
+      "back": "співак, співачка",
+      "example": "Cette chanteuse donne un concert à Paris ce soir.",
+      "exampleTranslation": "Ця співачка сьогодні ввечері дає концерт у Парижі."
     },
     {
       "id": "word-38",
-      "front": "l’écrivain(e)",
-      "back": "письменник, письменниця"
+      "front": "le compositeur, la compositrice",
+      "back": "композитор, композиторка",
+      "example": "Cette compositrice écrit de la musique pour des films.",
+      "exampleTranslation": "Ця композиторка пише музику для фільмів."
     },
     {
       "id": "word-39",
-      "front": "l’interprète",
-      "back": "виконавець, виконавиця"
+      "front": "l'écrivain(e)",
+      "back": "письменник, письменниця",
+      "example": "Cet écrivain a publié trois romans.",
+      "exampleTranslation": "Цей письменник опублікував три романи."
     },
     {
       "id": "word-40",
-      "front": "le/la musicien(ne)",
-      "back": "музикант, музикантка"
+      "front": "l'interprète",
+      "back": "виконавець, виконавиця",
+      "example": "L'interprète chante sur une grande scène.",
+      "exampleTranslation": "Виконавиця співає на великій сцені."
     },
     {
       "id": "word-41",
+      "front": "le/la musicien(ne)",
+      "back": "музикант, музикантка",
+      "example": "Mon ami est musicien et joue de la guitare.",
+      "exampleTranslation": "Мій друг музикант і грає на гітарі."
+    },
+    {
+      "id": "word-42",
       "front": "le/la scénariste",
-      "back": "сценарист, сценаристка"
+      "back": "сценарист, сценаристка",
+      "example": "Elle travaille comme scénariste pour une série télévisée.",
+      "exampleTranslation": "Вона працює сценаристкою над телевізійним серіалом."
     }
   ]
 }
