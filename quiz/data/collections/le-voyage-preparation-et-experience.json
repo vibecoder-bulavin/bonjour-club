@@ -1,0 +1,282 @@
+{
+  "id": "le-voyage-preparation-et-experience",
+  "title": "Le voyage : préparation et expérience",
+  "level": "B1",
+  "description": "Préparer un voyage, partir à l'aventure et raconter ses expériences.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Acheter le matériel",
+      "back": "купувати необхідне спорядження",
+      "example": "Avant de partir en randonnée, il faut acheter le matériel nécessaire.",
+      "exampleTranslation": "Перед походом потрібно купити необхідне спорядження."
+    },
+    {
+      "id": "word-02",
+      "front": "Arrêter son choix",
+      "back": "остаточно визначитися з вибором",
+      "example": "Nous avons arrêté notre choix sur l'Italie pour les vacances.",
+      "exampleTranslation": "Ми остаточно обрали Італію для відпустки."
+    },
+    {
+      "id": "word-03",
+      "front": "Choisir la destination",
+      "back": "обирати місце призначення",
+      "example": "Nous devons choisir la destination de notre prochain voyage.",
+      "exampleTranslation": "Нам потрібно обрати місце призначення наступної подорожі."
+    },
+    {
+      "id": "word-04",
+      "front": "L'équipement (m.)",
+      "back": "спорядження, обладнання",
+      "example": "L'équipement pour ce trek coûte assez cher.",
+      "exampleTranslation": "Спорядження для цього походу коштує досить дорого."
+    },
+    {
+      "id": "word-05",
+      "front": "La tente",
+      "back": "намет",
+      "example": "Nous avons acheté une tente pour camper en montagne.",
+      "exampleTranslation": "Ми купили намет, щоб розбити табір у горах."
+    },
+    {
+      "id": "word-06",
+      "front": "Le duvet",
+      "back": "спальний мішок",
+      "example": "Il fait froid la nuit, alors prends ton duvet.",
+      "exampleTranslation": "Уночі холодно, тому візьми свій спальний мішок."
+    },
+    {
+      "id": "word-07",
+      "front": "Le matelas",
+      "back": "матрац",
+      "example": "J'ai besoin d'un matelas confortable pour dormir sous la tente.",
+      "exampleTranslation": "Мені потрібен зручний матрац, щоб спати в наметі."
+    },
+    {
+      "id": "word-08",
+      "front": "Établir l'itinéraire",
+      "back": "складати маршрут",
+      "example": "Nous devons établir l'itinéraire avant de partir.",
+      "exampleTranslation": "Нам потрібно скласти маршрут перед від'їздом."
+    },
+    {
+      "id": "word-09",
+      "front": "Mettre de l'argent de côté",
+      "back": "відкладати гроші",
+      "example": "Je mets de l'argent de côté pour voyager cet été.",
+      "exampleTranslation": "Я відкладаю гроші, щоб подорожувати цього літа."
+    },
+    {
+      "id": "word-10",
+      "front": "Opter pour",
+      "back": "обирати, віддавати перевагу",
+      "example": "Nous avons opté pour un hôtel près de la plage.",
+      "exampleTranslation": "Ми обрали готель біля пляжу."
+    },
+    {
+      "id": "word-11",
+      "front": "Prendre / réserver un hôtel",
+      "back": "бронювати готель",
+      "example": "Il vaut mieux réserver un hôtel à l'avance.",
+      "exampleTranslation": "Краще забронювати готель заздалегідь."
+    },
+    {
+      "id": "word-12",
+      "front": "Une pension",
+      "back": "пансіон, гостьовий будинок",
+      "example": "Nous avons passé une semaine dans une petite pension familiale.",
+      "exampleTranslation": "Ми провели тиждень у невеликому сімейному пансіоні."
+    },
+    {
+      "id": "word-13",
+      "front": "Privilégier",
+      "back": "віддавати перевагу, надавати перевагу",
+      "example": "Je privilégie les transports en commun pendant mes voyages.",
+      "exampleTranslation": "Під час подорожей я віддаю перевагу громадському транспорту."
+    },
+    {
+      "id": "word-14",
+      "front": "Être sur les chemins",
+      "back": "бути в дорозі, мандрувати",
+      "example": "Depuis trois mois, ils sont sur les chemins à travers l'Europe.",
+      "exampleTranslation": "Уже три місяці вони мандрують Європою."
+    },
+    {
+      "id": "word-15",
+      "front": "Faire le tour d'une ville ou d'un pays",
+      "back": "об'їздити місто або країну",
+      "example": "Nous voulons faire le tour de la Belgique en voiture.",
+      "exampleTranslation": "Ми хочемо об'їздити Бельгію на автомобілі."
+    },
+    {
+      "id": "word-16",
+      "front": "Faire un bivouac / bivouaquer",
+      "back": "ночувати просто неба, організовувати привал із ночівлею",
+      "example": "Nous allons faire un bivouac près du lac.",
+      "exampleTranslation": "Ми збираємося переночувати просто неба біля озера."
+    },
+    {
+      "id": "word-17",
+      "front": "Faire un circuit",
+      "back": "здійснювати маршрутну подорож, подорожувати за маршрутом",
+      "example": "Nous avons fait un circuit de dix jours dans le sud de la France.",
+      "exampleTranslation": "Ми здійснили десятиденну подорож півднем Франції."
+    },
+    {
+      "id": "word-18",
+      "front": "Faire un périple",
+      "back": "здійснювати тривалу подорож",
+      "example": "Ils ont fait un long périple à travers l'Asie.",
+      "exampleTranslation": "Вони здійснили довгу подорож Азією."
+    },
+    {
+      "id": "word-19",
+      "front": "Parcourir",
+      "back": "долати відстань, подорожувати територією",
+      "example": "Nous avons parcouru 500 kilomètres en deux jours.",
+      "exampleTranslation": "Ми подолали 500 кілометрів за два дні."
+    },
+    {
+      "id": "word-20",
+      "front": "Partir / être sur les routes",
+      "back": "вирушати в дорогу / бути в дорозі",
+      "example": "Ils sont partis sur les routes sans savoir où ils allaient dormir.",
+      "exampleTranslation": "Вони вирушили в дорогу, не знаючи, де ночуватимуть."
+    },
+    {
+      "id": "word-21",
+      "front": "Prendre un chemin de traverse",
+      "back": "обирати обхідний шлях, їхати другорядною дорогою",
+      "example": "Nous avons pris un chemin de traverse pour éviter les embouteillages.",
+      "exampleTranslation": "Ми обрали обхідний шлях, щоб уникнути заторів."
+    },
+    {
+      "id": "word-22",
+      "front": "Traverser une ville, un pays",
+      "back": "перетинати місто, країну",
+      "example": "Nous avons traversé le pays en train.",
+      "exampleTranslation": "Ми перетнули країну потягом."
+    },
+    {
+      "id": "word-23",
+      "front": "Demander l'hospitalité",
+      "back": "просити гостинності, просити прихистку",
+      "example": "Pendant son voyage, il a demandé l'hospitalité à une famille locale.",
+      "exampleTranslation": "Під час подорожі він попросив прихистку в місцевої родини."
+    },
+    {
+      "id": "word-24",
+      "front": "Le dépaysement",
+      "back": "зміна обстановки, незвичне оточення, відчуття перебування в іншій культурі",
+      "example": "Voyager en Asie nous a permis de vivre un vrai dépaysement.",
+      "exampleTranslation": "Подорож Азією дозволила нам повністю змінити обстановку."
+    },
+    {
+      "id": "word-25",
+      "front": "La manière de se comporter",
+      "back": "манера поведінки, спосіб поводитися",
+      "example": "La manière de se comporter varie selon les cultures.",
+      "exampleTranslation": "Манера поведінки відрізняється залежно від культури."
+    },
+    {
+      "id": "word-26",
+      "front": "Être marqué(e) par",
+      "back": "бути враженим, залишити глибокий слід",
+      "example": "J'ai été marqué par mon voyage au Japon.",
+      "exampleTranslation": "Мене глибоко вразила моя подорож до Японії."
+    },
+    {
+      "id": "word-27",
+      "front": "Le moment d'exception",
+      "back": "особливий, винятковий момент",
+      "example": "Notre rencontre avec les habitants a été un moment d'exception.",
+      "exampleTranslation": "Наша зустріч із місцевими жителями стала особливим моментом."
+    },
+    {
+      "id": "word-28",
+      "front": "Réjouissant(e)",
+      "back": "радісний, приємний, такий, що тішить",
+      "example": "C'était une nouvelle réjouissante après plusieurs semaines d'attente.",
+      "exampleTranslation": "Це була радісна новина після кількох тижнів очікування."
+    },
+    {
+      "id": "word-29",
+      "front": "Se souvenir",
+      "back": "пам'ятати, згадувати",
+      "example": "Je me souviens toujours de mon premier voyage à Paris.",
+      "exampleTranslation": "Я досі пам'ятаю свою першу подорож до Парижа."
+    },
+    {
+      "id": "word-30",
+      "front": "Le souvenir de voyage",
+      "back": "спогад про подорож",
+      "example": "J'ai acheté quelques souvenirs de voyage pour mes amis.",
+      "exampleTranslation": "Я купив кілька сувенірів із подорожі для друзів."
+    },
+    {
+      "id": "word-31",
+      "front": "Vivre une aventure",
+      "back": "переживати пригоду",
+      "example": "Nous voulons vivre une aventure inoubliable pendant nos vacances.",
+      "exampleTranslation": "Ми хочемо пережити незабутню пригоду під час відпустки."
+    },
+    {
+      "id": "word-32",
+      "front": "Attraper le virus du voyage",
+      "back": "захопитися подорожами, заразитися жагою до мандрів",
+      "example": "Après son premier séjour en Italie, elle a attrapé le virus du voyage.",
+      "exampleTranslation": "Після першої поїздки до Італії вона захопилася подорожами."
+    },
+    {
+      "id": "word-33",
+      "front": "C'est chouette !",
+      "back": "це чудово!",
+      "example": "Tu pars en vacances demain ? C'est chouette !",
+      "exampleTranslation": "Ти завтра їдеш у відпустку? Це чудово!"
+    },
+    {
+      "id": "word-34",
+      "front": "Donner le goût de voyager",
+      "back": "прищеплювати любов до подорожей",
+      "example": "Mes parents m'ont donné le goût de voyager dès mon enfance.",
+      "exampleTranslation": "Батьки прищепили мені любов до подорожей ще в дитинстві."
+    },
+    {
+      "id": "word-35",
+      "front": "À couper le souffle",
+      "back": "захопливий, приголомшливий, такий, що перехоплює подих",
+      "example": "La vue depuis cette montagne est à couper le souffle.",
+      "exampleTranslation": "Вид із цієї гори просто захоплює подих."
+    },
+    {
+      "id": "word-36",
+      "front": "Être un(e) accro de voyages",
+      "back": "бути залежним від подорожей, обожнювати подорожувати",
+      "example": "Elle est accro de voyages et visite un nouveau pays chaque année.",
+      "exampleTranslation": "Вона обожнює подорожувати й щороку відвідує нову країну."
+    },
+    {
+      "id": "word-37",
+      "front": "Roulez jeunesse !",
+      "back": "уперед, молодість! / рушаймо!",
+      "example": "Les valises sont prêtes, roulez jeunesse !",
+      "exampleTranslation": "Валізи готові, рушаймо!"
+    },
+    {
+      "id": "word-38",
+      "front": "Tomber amoureux / amoureuse d'un lieu, d'une activité",
+      "back": "закохатися в певне місце або заняття",
+      "example": "Je suis tombée amoureuse de cette petite ville au bord de la mer.",
+      "exampleTranslation": "Я закохалася в це маленьке містечко на березі моря."
+    },
+    {
+      "id": "word-39",
+      "front": "Voir du pays",
+      "back": "побачити світ, побувати в різних країнах",
+      "example": "Il a beaucoup voyagé et a eu l'occasion de voir du pays.",
+      "exampleTranslation": "Він багато подорожував і мав нагоду побачити світ."
+    }
+  ]
+}
