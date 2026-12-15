@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Особиста навчальна сторінка учениці Bonjour Club.">
+<title>Bonjour Club · Простір Дарії</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#061685;--sky:#D0E6FD;--coral:#FCAB4F;--lemon:#FFF184;--blush:#FBEAE7;--ink:#17204B;--muted:#68718e;--line:#e4e9f4;--paper:#fbfcff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Montserrat,Arial,sans-serif}
+.top{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1120px)/2))}
+.brand{display:flex;align-items:center;gap:10px;color:var(--blue);font-weight:900;text-decoration:none}.mark{width:35px;height:35px;border-radius:11px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:21px}
+.top-note{font-size:11px;color:var(--muted);font-weight:700}
+main{max-width:1120px;margin:auto;padding:36px 22px 76px}
+.welcome{display:grid;grid-template-columns:1.5fr .7fr;gap:18px;align-items:stretch}
+.hero{background:var(--blue);color:white;border-radius:25px;padding:clamp(26px,4vw,46px);position:relative;overflow:hidden}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--lemon);font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-1.5px;margin:12px 0}
+.hero p{color:#e0e7ff;max-width:520px;margin:0}
+.hero:after{content:"B";position:absolute;right:5%;bottom:-65px;color:#fff;opacity:.09;font-size:230px;font-weight:900}
+.level-card,.progress-card,.panel,.topic,.library-card{background:#fff;border:1px solid var(--line);border-radius:21px}
+.level-card{padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.level-top{display:flex;align-items:center;justify-content:space-between}
+.level-pill{background:var(--sky);color:var(--blue);font-size:12px;font-weight:900;padding:7px 12px;border-radius:99px}
+.label{font-size:11px;color:var(--muted);font-weight:700}
+.level-number{font-size:52px;line-height:1;color:var(--blue);font-weight:900;margin:18px 0 4px}
+.progress-card{margin-top:18px;padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.progress-card h2,.section-title h2{margin:0;color:var(--blue);font-size:20px;font-weight:900}
+.progress-card p,.section-title p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.progress-number{font-size:28px;font-weight:900;color:var(--blue)}
+.track{height:9px;border-radius:99px;background:#edf1fa;overflow:hidden;margin-top:14px;grid-column:1/-1}
+.track span{display:block;width:38%;height:100%;background:var(--coral);border-radius:99px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 22px}
+.nav button{border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--blue);padding:11px 17px;font:800 13px Montserrat;cursor:pointer}
+.nav button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.view{display:none}.view.active{display:block}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:24px 0 16px}
+.section-title .hint{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.topic{overflow:hidden}
+.topic-art{height:100px;padding:16px;display:flex;justify-content:space-between;align-items:flex-start}
+.topic-art.blue{background:var(--sky)}.topic-art.peach{background:var(--blush)}.topic-art.yellow{background:var(--lemon)}
+.topic-symbol{font-size:45px;font-weight:900;color:var(--blue);line-height:1}
+.topic-content{padding:18px}
+.topic-meta{font-size:10px;letter-spacing:1px;color:var(--blue);font-weight:900;text-transform:uppercase}
+.topic h3{margin:5px 0;color:var(--blue);font-size:19px;font-weight:900}
+.topic p{font-size:12px;color:var(--muted);margin:0}
+.topic-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:17px}
+.status{font-size:10px;font-weight:800;background:#f2f5fc;color:var(--blue);padding:6px 9px;border-radius:99px}
+.action{display:inline-block;text-decoration:none;border:0;border-radius:99px;padding:10px 15px;background:var(--blue);color:#fff;font:800 12px Montserrat;cursor:pointer}
+.action.light{background:#fff;border:1px solid var(--line);color:var(--blue)}
+.panel{padding:22px}
+.word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.word{padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.word strong{display:block;color:var(--blue);font-size:13px}.word span{font-size:12px;color:var(--muted)}
+.achievement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.achievement{padding:20px;border:1px solid var(--line);border-radius:17px;background:#fff;text-align:center}
+.achievement b{display:block;font-size:27px;color:var(--blue)}.achievement span{font-size:11px;color:var(--muted)}
+.library-card{padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px}
+.library-card h3{margin:0;color:var(--blue);font-size:16px}.library-card p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.demo-note{margin-top:26px;padding:13px 16px;background:#fff8e4;border:1px solid #f3e5a5;border-radius:14px;color:#66551a;font-size:11px}
+footer{text-align:center;color:var(--muted);font-size:11px;margin-top:42px}
+@media(max-width:700px){.welcome{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.progress-card{padding:18px}.achievement-grid{grid-template-columns:1fr}.word-list{grid-template-columns:1fr}.top-note{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><span class="mark">B</span> BONJOUR CLUB</a><span class="top-note">ESPACE PERSONNEL · FRANÇAIS AVEC VLADA</span></header>
+<main>
+<section class="welcome">
+ <div class="hero"><div class="eyebrow">TON ESPACE D’APPRENTISSAGE</div><h1>Привіт, Даріє!</h1><p>Тут зібрано твої теми, слова для повторення та результати. Навчайся у власному темпі 💙</p></div>
+ <aside class="level-card"><div class="level-top"><span class="label">ТВІЙ РІВЕНЬ</span><span class="level-pill">A2</span></div><div><div class="level-number">A2</div><div class="label">Élémentaire · Початковий</div></div><div class="label">Крок за кроком до впевненої французької</div></aside>
+</section>
+<section class="progress-card"><div><h2>Твій прогрес</h2><p>Слова, вправи та тести в одному місці</p></div><div class="progress-number">38%</div><div class="track"><span></span></div></section>
+<nav class="nav" aria-label="Розділи особистої сторінки">
+ <button class="active" data-view="learning">Моє навчання</button><button data-view="library">Бібліотека</button><button data-view="review">Повторення</button><button data-view="achievements">Мої досягнення</button>
+</nav>
+<section class="view active" id="learning">
+ <div class="section-title"><div><h2>Мої теми</h2><p>Теми, які ти зараз вивчаєш</p></div><span class="hint">2 активні колекції</span></div>
+ <div class="grid">
+  <article class="topic"><div class="topic-art blue"><span class="topic-meta">A2 · VOCABULAIRE</span><span class="topic-symbol">✳</span></div><div class="topic-content"><h3>L’apparence physique</h3><p>Зовнішність · 10 слів</p><div class="topic-foot"><span class="status">Від викладача</span><a class="action" href="/quiz/?collection=apparence-physique&tab=cards">Відкрити тему</a></div></div></article>
+  <article class="topic"><div class="topic-art peach"><span class="topic-meta">A2 · VOCABULAIRE</span><span class="topic-symbol">✦</span></div><div class="topic-content"><h3>Les traits de caractère</h3><p>Риси характеру · колекція</p><div class="topic-foot"><span class="status">Обрано самостійно</span><a class="action" href="/quiz/?collection=traits-de-caractere&tab=cards">Відкрити тему</a></div></div></article>
+ </div>
+ <div class="demo-note">Це демонстраційна сторінка. Прогрес і статуси тут прикладові, вони поки не зберігаються між пристроями.</div>
+</section>
+<section class="view" id="library">
+ <div class="section-title"><div><h2>Бібліотека</h2><p>Обирай додаткові теми для самостійного вивчення</p></div></div>
+ <article class="library-card"><div><h3>Les traits de caractère</h3><p>A2 · Риси характеру</p></div><a class="action" href="/quiz/?collection=traits-de-caractere&tab=cards">Переглянути</a></article>
+ <article class="library-card"><div><h3>L’apparence physique</h3><p>A2 · Зовнішність</p></div><a class="action" href="/quiz/?collection=apparence-physique&tab=cards">Переглянути</a></article>
+ <p class="demo-note">У прототипі показані лише приклади колекцій. Повний каталог бібліотеки підключимо окремо.</p>
+</section>
+<section class="view" id="review">
+ <div class="section-title"><div><h2>Повторення</h2><p>Слова, до яких варто повернутися</p></div></div>
+ <div class="panel"><p style="margin:0;color:var(--muted);font-size:13px">Тут з’являтимуться слова, які потребують повторення після карток і вправ.</p><div class="word-list">
+  <div class="word"><strong>Les cheveux bouclés</strong><span>Кучеряве волосся</span></div>
+  <div class="word"><strong>Avoir des taches de rousseur</strong><span>Мати веснянки</span></div>
+  <div class="word"><strong>Être de taille moyenne</strong><span>Мати середній зріст</span></div>
+  <div class="word"><strong>Porter des lunettes</strong><span>Носити окуляри</span></div>
+ </div></div>
+ <div class="demo-note">Список слів наведено для демонстрації. Автоматичне формування повторення ще не підключене.</div>
+</section>
+<section class="view" id="achievements">
+ <div class="section-title"><div><h2>Мої досягнення</h2><p>Маленькі кроки теж ведуть до великого результату</p></div></div>
+ <div class="achievement-grid"><div class="achievement"><b>10</b><span>слів у колекції</span></div><div class="achievement"><b>2</b><span>навчальні теми</span></div><div class="achievement"><b>38%</b><span>демо-прогрес</span></div></div>
+ <div class="demo-note">Показники демонстраційні. Реальні досягнення рахуватимуться після підключення збереження результатів.</div>
+</section>
+<footer>FRANÇAIS AVEC VLADA · BONJOUR CLUB</footer>
+</main>
+<script>
+document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('[data-view]').forEach(item=>item.classList.toggle('active',item===button));
+ document.querySelectorAll('.view').forEach(view=>view.classList.toggle('active',view.id===button.dataset.view));
+}));
+</script>
+</body>
+</html>
