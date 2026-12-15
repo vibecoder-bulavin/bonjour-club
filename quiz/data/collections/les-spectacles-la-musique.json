@@ -1,0 +1,296 @@
+{
+  "id": "les-spectacles-la-musique",
+  "title": "Les spectacles, la musique",
+  "level": "B1",
+  "description": "Les spectacles, les arts de la scène et les genres musicaux",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "spectacles-musique-01",
+      "front": "Les applaudissements (m.)",
+      "back": "оплески",
+      "example": "Les applaudissements du public ont duré plusieurs minutes.",
+      "exampleTranslation": "Оплески публіки тривали кілька хвилин."
+    },
+    {
+      "id": "spectacles-musique-02",
+      "front": "La compagnie",
+      "back": "театральна трупа, компанія",
+      "example": "Cette compagnie présente un nouveau spectacle à Paris.",
+      "exampleTranslation": "Ця театральна трупа представляє нову виставу в Парижі."
+    },
+    {
+      "id": "spectacles-musique-03",
+      "front": "Les coulisses (f.)",
+      "back": "лаштунки, закулісся",
+      "example": "Les artistes attendent leur entrée sur scène dans les coulisses.",
+      "exampleTranslation": "Артисти чекають свого виходу на сцену за лаштунками."
+    },
+    {
+      "id": "spectacles-musique-04",
+      "front": "L'éclairage (m.)",
+      "back": "освітлення",
+      "example": "L'éclairage de la scène crée une ambiance magique.",
+      "exampleTranslation": "Освітлення сцени створює чарівну атмосферу."
+    },
+    {
+      "id": "spectacles-musique-05",
+      "front": "La mise en scène",
+      "back": "постановка, режисура",
+      "example": "La mise en scène de cette pièce est originale.",
+      "exampleTranslation": "Постановка цієї п'єси оригінальна."
+    },
+    {
+      "id": "spectacles-musique-06",
+      "front": "Le premier / dernier rang",
+      "back": "перший / останній ряд",
+      "example": "Nous avons acheté des billets au premier rang.",
+      "exampleTranslation": "Ми купили квитки в першому ряду."
+    },
+    {
+      "id": "spectacles-musique-07",
+      "front": "Le public",
+      "back": "публіка, глядачі",
+      "example": "Le public a beaucoup aimé le spectacle.",
+      "exampleTranslation": "Публіці дуже сподобалася вистава."
+    },
+    {
+      "id": "spectacles-musique-08",
+      "front": "La scène",
+      "back": "сцена",
+      "example": "Le chanteur est monté sur scène à vingt heures.",
+      "exampleTranslation": "Співак вийшов на сцену о двадцятій годині."
+    },
+    {
+      "id": "spectacles-musique-09",
+      "front": "Les sifflets (m.)",
+      "back": "свист, свистки",
+      "example": "Les sifflets du public ont interrompu le spectacle.",
+      "exampleTranslation": "Свист публіки перервав виставу."
+    },
+    {
+      "id": "spectacles-musique-10",
+      "front": "La troupe",
+      "back": "трупа, колектив артистів",
+      "example": "Cette troupe de théâtre voyage dans toute la France.",
+      "exampleTranslation": "Ця театральна трупа подорожує всією Францією."
+    },
+    {
+      "id": "spectacles-musique-11",
+      "front": "L'acrobate (m.)",
+      "back": "акробат, акробатка",
+      "example": "L'acrobate réalise des figures impressionnantes sous le chapiteau.",
+      "exampleTranslation": "Акробат виконує вражаючі трюки під цирковим куполом."
+    },
+    {
+      "id": "spectacles-musique-12",
+      "front": "Le chapiteau",
+      "back": "цирковий намет, шатро",
+      "example": "Le cirque installe son chapiteau près du centre-ville.",
+      "exampleTranslation": "Цирк встановлює свій намет неподалік від центру міста."
+    },
+    {
+      "id": "spectacles-musique-13",
+      "front": "Le clown",
+      "back": "клоун",
+      "example": "Le clown fait rire les enfants pendant le spectacle.",
+      "exampleTranslation": "Клоун смішить дітей під час вистави."
+    },
+    {
+      "id": "spectacles-musique-14",
+      "front": "Le jongleur, la jongleuse",
+      "back": "жонглер, жонглерка",
+      "example": "La jongleuse lance cinq balles en même temps.",
+      "exampleTranslation": "Жонглерка одночасно підкидає п'ять м'ячів."
+    },
+    {
+      "id": "spectacles-musique-15",
+      "front": "Le numéro",
+      "back": "номер, виступ",
+      "example": "Le numéro de magie a impressionné tous les spectateurs.",
+      "exampleTranslation": "Фокус із магією вразив усіх глядачів."
+    },
+    {
+      "id": "spectacles-musique-16",
+      "front": "En piste !",
+      "back": "На арену!",
+      "example": "Le présentateur annonce : « En piste, les artistes ! »",
+      "exampleTranslation": "Ведучий оголошує: «Артисти, на арену!»"
+    },
+    {
+      "id": "spectacles-musique-17",
+      "front": "Faire rire petits et grands",
+      "back": "смішити і дітей, і дорослих",
+      "example": "Ce spectacle humoristique fait rire petits et grands.",
+      "exampleTranslation": "Ця гумористична вистава смішить і дітей, і дорослих."
+    },
+    {
+      "id": "spectacles-musique-18",
+      "front": "Mener une vie de bohème",
+      "back": "вести богемний спосіб життя",
+      "example": "Cet artiste préfère mener une vie de bohème et voyager librement.",
+      "exampleTranslation": "Цей артист віддає перевагу богемному способу життя та вільним подорожам."
+    },
+    {
+      "id": "spectacles-musique-19",
+      "front": "Le freestyle",
+      "back": "фристайл, імпровізаційний стиль",
+      "example": "Il pratique le freestyle depuis plusieurs années.",
+      "exampleTranslation": "Він займається фристайлом уже кілька років."
+    },
+    {
+      "id": "spectacles-musique-20",
+      "front": "Le jazz",
+      "back": "джаз",
+      "example": "Mon père adore écouter du jazz le soir.",
+      "exampleTranslation": "Мій батько обожнює слухати джаз увечері."
+    },
+    {
+      "id": "spectacles-musique-21",
+      "front": "La musique classique",
+      "back": "класична музика",
+      "example": "J'écoute de la musique classique pour me détendre.",
+      "exampleTranslation": "Я слухаю класичну музику, щоб розслабитися."
+    },
+    {
+      "id": "spectacles-musique-22",
+      "front": "La musique électronique",
+      "back": "електронна музика",
+      "example": "La musique électronique est très populaire dans les festivals.",
+      "exampleTranslation": "Електронна музика дуже популярна на фестивалях."
+    },
+    {
+      "id": "spectacles-musique-23",
+      "front": "La pop musique",
+      "back": "попмузика",
+      "example": "Elle écoute de la pop musique tous les jours.",
+      "exampleTranslation": "Вона слухає попмузику щодня."
+    },
+    {
+      "id": "spectacles-musique-24",
+      "front": "Le rap",
+      "back": "реп",
+      "example": "Le rappeur écrit des textes sur sa vie et ses expériences.",
+      "exampleTranslation": "Репер пише тексти про своє життя та досвід."
+    },
+    {
+      "id": "spectacles-musique-25",
+      "front": "Le rock",
+      "back": "рок",
+      "example": "Nous allons à un concert de rock samedi soir.",
+      "exampleTranslation": "У суботу ввечері ми йдемо на рок-концерт."
+    },
+    {
+      "id": "spectacles-musique-26",
+      "front": "La variété",
+      "back": "естрадна музика",
+      "example": "Ma mère préfère écouter de la variété française.",
+      "exampleTranslation": "Моя мама віддає перевагу французькій естрадній музиці."
+    },
+    {
+      "id": "spectacles-musique-27",
+      "front": "L'album (m.)",
+      "back": "альбом",
+      "example": "Son nouvel album contient douze chansons.",
+      "exampleTranslation": "Його новий альбом містить дванадцять пісень."
+    },
+    {
+      "id": "spectacles-musique-28",
+      "front": "Le compositeur, la compositrice",
+      "back": "композитор, композиторка",
+      "example": "Cette compositrice crée de magnifiques mélodies.",
+      "exampleTranslation": "Ця композиторка створює чудові мелодії."
+    },
+    {
+      "id": "spectacles-musique-29",
+      "front": "Le disque d'or",
+      "back": "золотий диск",
+      "example": "Le chanteur a reçu un disque d'or pour son dernier album.",
+      "exampleTranslation": "Співак отримав золотий диск за свій останній альбом."
+    },
+    {
+      "id": "spectacles-musique-30",
+      "front": "Le duo",
+      "back": "дует",
+      "example": "Ce duo chante ensemble depuis dix ans.",
+      "exampleTranslation": "Цей дует співає разом уже десять років."
+    },
+    {
+      "id": "spectacles-musique-31",
+      "front": "Le groupe",
+      "back": "музичний гурт, група",
+      "example": "Mon groupe préféré donne un concert à Bruxelles.",
+      "exampleTranslation": "Мій улюблений гурт дає концерт у Брюсселі."
+    },
+    {
+      "id": "spectacles-musique-32",
+      "front": "La mélodie",
+      "back": "мелодія",
+      "example": "Cette mélodie reste dans ma tête toute la journée.",
+      "exampleTranslation": "Ця мелодія залишається в мене в голові цілий день."
+    },
+    {
+      "id": "spectacles-musique-33",
+      "front": "Le rythme",
+      "back": "ритм",
+      "example": "J'aime cette chanson parce que son rythme est entraînant.",
+      "exampleTranslation": "Мені подобається ця пісня, тому що в неї запальний ритм."
+    },
+    {
+      "id": "spectacles-musique-34",
+      "front": "Le single",
+      "back": "сингл",
+      "example": "Le groupe vient de sortir un nouveau single.",
+      "exampleTranslation": "Гурт щойно випустив новий сингл."
+    },
+    {
+      "id": "spectacles-musique-35",
+      "front": "Le texte",
+      "back": "текст",
+      "example": "Le texte de cette chanson parle d'amour et de liberté.",
+      "exampleTranslation": "Текст цієї пісні розповідає про кохання та свободу."
+    },
+    {
+      "id": "spectacles-musique-36",
+      "front": "Les paroles (f.)",
+      "back": "слова пісні",
+      "example": "Je connais toutes les paroles de cette chanson.",
+      "exampleTranslation": "Я знаю всі слова цієї пісні."
+    },
+    {
+      "id": "spectacles-musique-37",
+      "front": "Le tube",
+      "back": "хіт",
+      "example": "Cette chanson est devenue un tube pendant l'été.",
+      "exampleTranslation": "Ця пісня стала хітом улітку."
+    },
+    {
+      "id": "spectacles-musique-38",
+      "front": "Être au sommet",
+      "back": "бути на вершині успіху",
+      "example": "Après plusieurs années de travail, ce groupe est au sommet de sa carrière.",
+      "exampleTranslation": "Після кількох років роботи цей гурт перебуває на вершині своєї кар'єри."
+    },
+    {
+      "id": "spectacles-musique-39",
+      "front": "Être reconnu(e) pour",
+      "back": "бути відомим / визнаним завдяки чомусь",
+      "example": "Cette chanteuse est reconnue pour sa voix exceptionnelle.",
+      "exampleTranslation": "Ця співачка відома завдяки своєму винятковому голосу."
+    },
+    {
+      "id": "spectacles-musique-40",
+      "front": "Être révélé(e) au grand public",
+      "back": "стати відомим широкій публіці",
+      "example": "Cet acteur a été révélé au grand public grâce à une série télévisée.",
+      "exampleTranslation": "Цей актор став відомим широкій публіці завдяки телесеріалу."
+    },
+    {
+      "id": "spectacles-musique-41",
+      "front": "Être une (super) star",
+      "back": "бути (супер)зіркою",
+      "example": "Cette artiste est une super star dans le monde de la musique.",
+      "exampleTranslation": "Ця артистка є суперзіркою у світі музики."
+    }
+  ]
+}
