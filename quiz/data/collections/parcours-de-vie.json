@@ -1,0 +1,214 @@
+{
+  "id": "parcours-de-vie",
+  "title": "Parcours de vie",
+  "level": "A2",
+  "description": "Les étapes de la vie, les relations, les études et les parcours professionnels.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "avoir un coup de foudre",
+      "back": "закохатися з першого погляду"
+    },
+    {
+      "id": "word-02",
+      "front": "avoir un enfant",
+      "back": "мати дитину"
+    },
+    {
+      "id": "word-03",
+      "front": "déménager",
+      "back": "переїжджати"
+    },
+    {
+      "id": "word-04",
+      "front": "être célibataire",
+      "back": "бути неодруженим / незаміжньою"
+    },
+    {
+      "id": "word-05",
+      "front": "être en couple",
+      "back": "бути у стосунках"
+    },
+    {
+      "id": "word-06",
+      "front": "faire connaissance",
+      "back": "знайомитися"
+    },
+    {
+      "id": "word-07",
+      "front": "grandir",
+      "back": "дорослішати, рости"
+    },
+    {
+      "id": "word-08",
+      "front": "naître",
+      "back": "народжуватися"
+    },
+    {
+      "id": "word-09",
+      "front": "rencontrer quelqu’un",
+      "back": "зустрічати когось"
+    },
+    {
+      "id": "word-10",
+      "front": "se rencontrer",
+      "back": "знайомитися одне з одним"
+    },
+    {
+      "id": "word-11",
+      "front": "se faire des ami(e)s",
+      "back": "заводити друзів"
+    },
+    {
+      "id": "word-12",
+      "front": "se marier (avec quelqu’un)",
+      "back": "одружуватися"
+    },
+    {
+      "id": "word-13",
+      "front": "se séparer (de quelqu’un)",
+      "back": "розлучатися"
+    },
+    {
+      "id": "word-14",
+      "front": "s’installer",
+      "back": "оселятися"
+    },
+    {
+      "id": "word-15",
+      "front": "tomber amoureux / amoureuse",
+      "back": "закохуватися"
+    },
+    {
+      "id": "word-16",
+      "front": "le/la célibataire",
+      "back": "неодружена / незаміжня людина"
+    },
+    {
+      "id": "word-17",
+      "front": "le conjoint, la conjointe",
+      "back": "чоловік, дружина"
+    },
+    {
+      "id": "word-18",
+      "front": "le couple",
+      "back": "пара"
+    },
+    {
+      "id": "word-19",
+      "front": "l’enfant",
+      "back": "дитина"
+    },
+    {
+      "id": "word-20",
+      "front": "la femme",
+      "back": "жінка"
+    },
+    {
+      "id": "word-21",
+      "front": "le mari",
+      "back": "чоловік"
+    },
+    {
+      "id": "word-22",
+      "front": "le/la meilleur(e) ami(e)",
+      "back": "найкращий друг / найкраща подруга"
+    },
+    {
+      "id": "word-23",
+      "front": "la rencontre",
+      "back": "зустріч, знайомство"
+    },
+    {
+      "id": "word-24",
+      "front": "la vie de famille",
+      "back": "сімейне життя"
+    },
+    {
+      "id": "word-25",
+      "front": "chercher du travail",
+      "back": "шукати роботу"
+    },
+    {
+      "id": "word-26",
+      "front": "devenir trader",
+      "back": "ставати трейдером"
+    },
+    {
+      "id": "word-27",
+      "front": "devenir écrivain(e)",
+      "back": "ставати письменником / письменницею"
+    },
+    {
+      "id": "word-28",
+      "front": "devenir humoriste",
+      "back": "ставати гумористом / гумористкою"
+    },
+    {
+      "id": "word-29",
+      "front": "faire / finir ses études",
+      "back": "навчатися / закінчувати навчання"
+    },
+    {
+      "id": "word-30",
+      "front": "faire un séjour Erasmus",
+      "back": "брати участь у програмі Erasmus"
+    },
+    {
+      "id": "word-31",
+      "front": "partir en Erasmus",
+      "back": "їхати за програмою Erasmus"
+    },
+    {
+      "id": "word-32",
+      "front": "faire un stage",
+      "back": "проходити стажування"
+    },
+    {
+      "id": "word-33",
+      "front": "obtenir un diplôme",
+      "back": "отримати диплом"
+    },
+    {
+      "id": "word-34",
+      "front": "travailler dans une entreprise",
+      "back": "працювати в компанії"
+    },
+    {
+      "id": "word-35",
+      "front": "l’acteur, l’actrice",
+      "back": "актор, акторка"
+    },
+    {
+      "id": "word-36",
+      "front": "le chanteur, la chanteuse",
+      "back": "співак, співачка"
+    },
+    {
+      "id": "word-37",
+      "front": "le compositeur, la compositrice",
+      "back": "композитор, композиторка"
+    },
+    {
+      "id": "word-38",
+      "front": "l’écrivain(e)",
+      "back": "письменник, письменниця"
+    },
+    {
+      "id": "word-39",
+      "front": "l’interprète",
+      "back": "виконавець, виконавиця"
+    },
+    {
+      "id": "word-40",
+      "front": "le/la musicien(ne)",
+      "back": "музикант, музикантка"
+    },
+    {
+      "id": "word-41",
+      "front": "le/la scénariste",
+      "back": "сценарист, сценаристка"
+    }
+  ]
+}
