@@ -1,0 +1,310 @@
+{
+  "id": "le-mobilier-et-le-cadre-de-vie",
+  "title": "Le mobilier et le cadre de vie",
+  "level": "A2",
+  "description": "Les meubles, les équipements et le cadre de vie",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "mobilier-01",
+      "front": "Le bureau",
+      "back": "письмовий стіл, робочий стіл",
+      "example": "Je travaille à mon bureau tous les matins.",
+      "exampleTranslation": "Я працюю за своїм письмовим столом щоранку."
+    },
+    {
+      "id": "mobilier-02",
+      "front": "Le canapé / le sofa / le divan",
+      "back": "диван",
+      "example": "Nous regardons un film sur le canapé.",
+      "exampleTranslation": "Ми дивимося фільм на дивані."
+    },
+    {
+      "id": "mobilier-03",
+      "front": "Le canapé-lit",
+      "back": "диван-ліжко",
+      "example": "Dans mon studio, j'ai un canapé-lit pour gagner de la place.",
+      "exampleTranslation": "У моїй квартирі-студії є диван-ліжко, щоб заощадити місце."
+    },
+    {
+      "id": "mobilier-04",
+      "front": "La chaise",
+      "back": "стілець",
+      "example": "Il y a quatre chaises autour de la table.",
+      "exampleTranslation": "Навколо столу є чотири стільці."
+    },
+    {
+      "id": "mobilier-05",
+      "front": "L'étagère (f.)",
+      "back": "полиця, стелаж",
+      "example": "Mes livres sont sur l'étagère.",
+      "exampleTranslation": "Мої книги стоять на полиці."
+    },
+    {
+      "id": "mobilier-06",
+      "front": "Le lit (une place / deux places)",
+      "back": "односпальне / двоспальне ліжко",
+      "example": "Nous avons un lit deux places dans notre chambre.",
+      "exampleTranslation": "У нашій спальні є двоспальне ліжко."
+    },
+    {
+      "id": "mobilier-07",
+      "front": "Le placard",
+      "back": "шафа, вбудована шафа",
+      "example": "Je range mes vêtements dans le placard.",
+      "exampleTranslation": "Я зберігаю свій одяг у шафі."
+    },
+    {
+      "id": "mobilier-08",
+      "front": "Les rangements (m.)",
+      "back": "місця для зберігання, системи зберігання",
+      "example": "Cet appartement offre beaucoup de rangements.",
+      "exampleTranslation": "У цій квартирі багато місць для зберігання речей."
+    },
+    {
+      "id": "mobilier-09",
+      "front": "La table",
+      "back": "стіл",
+      "example": "Nous prenons le petit-déjeuner à la table de la cuisine.",
+      "exampleTranslation": "Ми снідаємо за кухонним столом."
+    },
+    {
+      "id": "mobilier-10",
+      "front": "La table basse",
+      "back": "журнальний столик",
+      "example": "Il y a des magazines sur la table basse.",
+      "exampleTranslation": "На журнальному столику лежать журнали."
+    },
+    {
+      "id": "mobilier-11",
+      "front": "La table de chevet",
+      "back": "приліжкова тумбочка",
+      "example": "Je pose mon téléphone sur la table de chevet.",
+      "exampleTranslation": "Я кладу телефон на приліжкову тумбочку."
+    },
+    {
+      "id": "mobilier-12",
+      "front": "Le tabouret",
+      "back": "табурет",
+      "example": "Elle s'assoit sur un tabouret dans la cuisine.",
+      "exampleTranslation": "Вона сідає на табурет на кухні."
+    },
+    {
+      "id": "mobilier-13",
+      "front": "Le téléviseur / la télé",
+      "back": "телевізор",
+      "example": "Nous avons acheté un nouveau téléviseur.",
+      "exampleTranslation": "Ми купили новий телевізор."
+    },
+    {
+      "id": "mobilier-14",
+      "front": "Le cadre (photo)",
+      "back": "рамка для фотографії",
+      "example": "J'ai mis une photo de famille dans un cadre.",
+      "exampleTranslation": "Я вставила сімейну фотографію в рамку."
+    },
+    {
+      "id": "mobilier-15",
+      "front": "Le coussin",
+      "back": "декоративна подушка",
+      "example": "Ce coussin est très confortable.",
+      "exampleTranslation": "Ця декоративна подушка дуже зручна."
+    },
+    {
+      "id": "mobilier-16",
+      "front": "L'horloge (f.)",
+      "back": "настінний годинник",
+      "example": "L'horloge dans le salon est très ancienne.",
+      "exampleTranslation": "Годинник у вітальні дуже старий."
+    },
+    {
+      "id": "mobilier-17",
+      "front": "La lampe",
+      "back": "лампа",
+      "example": "J'allume la lampe pour lire le soir.",
+      "exampleTranslation": "Я вмикаю лампу, щоб читати ввечері."
+    },
+    {
+      "id": "mobilier-18",
+      "front": "La plante",
+      "back": "рослина",
+      "example": "Nous avons beaucoup de plantes dans notre appartement.",
+      "exampleTranslation": "У нашій квартирі багато рослин."
+    },
+    {
+      "id": "mobilier-19",
+      "front": "Le rideau",
+      "back": "штора",
+      "example": "Je ferme les rideaux avant de dormir.",
+      "exampleTranslation": "Я закриваю штори перед сном."
+    },
+    {
+      "id": "mobilier-20",
+      "front": "Les appareils électroménagers (m.)",
+      "back": "побутова техніка",
+      "example": "Nous devons acheter de nouveaux appareils électroménagers.",
+      "exampleTranslation": "Нам потрібно купити нову побутову техніку."
+    },
+    {
+      "id": "mobilier-21",
+      "front": "La couette",
+      "back": "ковдра",
+      "example": "En hiver, je dors avec une couette chaude.",
+      "exampleTranslation": "Взимку я сплю з теплою ковдрою."
+    },
+    {
+      "id": "mobilier-22",
+      "front": "La douche",
+      "back": "душ",
+      "example": "Je prends une douche tous les matins.",
+      "exampleTranslation": "Я приймаю душ щоранку."
+    },
+    {
+      "id": "mobilier-23",
+      "front": "L'évier (m.)",
+      "back": "кухонна раковина",
+      "example": "Il y a beaucoup de vaisselle dans l'évier.",
+      "exampleTranslation": "У кухонній раковині багато посуду."
+    },
+    {
+      "id": "mobilier-24",
+      "front": "Le four",
+      "back": "духовка",
+      "example": "Je prépare un gâteau dans le four.",
+      "exampleTranslation": "Я готую пиріг у духовці."
+    },
+    {
+      "id": "mobilier-25",
+      "front": "Le lavabo",
+      "back": "умивальник",
+      "example": "Je me lave les mains dans le lavabo.",
+      "exampleTranslation": "Я мию руки в умивальнику."
+    },
+    {
+      "id": "mobilier-26",
+      "front": "Le lave-linge / la machine à laver",
+      "back": "пральна машина",
+      "example": "Le lave-linge est dans la salle de bain.",
+      "exampleTranslation": "Пральна машина знаходиться у ванній кімнаті."
+    },
+    {
+      "id": "mobilier-27",
+      "front": "Le lave-vaisselle",
+      "back": "посудомийна машина",
+      "example": "Nous utilisons le lave-vaisselle après le dîner.",
+      "exampleTranslation": "Ми користуємося посудомийною машиною після вечері."
+    },
+    {
+      "id": "mobilier-28",
+      "front": "La machine à café",
+      "back": "кавоварка",
+      "example": "Ma machine à café prépare un délicieux cappuccino.",
+      "exampleTranslation": "Моя кавоварка готує смачний капучино."
+    },
+    {
+      "id": "mobilier-29",
+      "front": "Le réfrigérateur / le frigo",
+      "back": "холодильник",
+      "example": "Il y a du lait et des légumes dans le réfrigérateur.",
+      "exampleTranslation": "У холодильнику є молоко та овочі."
+    },
+    {
+      "id": "mobilier-30",
+      "front": "L'avenue (f.)",
+      "back": "проспект",
+      "example": "Il y a beaucoup de magasins sur cette avenue.",
+      "exampleTranslation": "На цьому проспекті багато магазинів."
+    },
+    {
+      "id": "mobilier-31",
+      "front": "Le bâtiment",
+      "back": "будівля",
+      "example": "Ce bâtiment est très moderne.",
+      "exampleTranslation": "Ця будівля дуже сучасна."
+    },
+    {
+      "id": "mobilier-32",
+      "front": "Les bureaux (m.)",
+      "back": "офіси, офісні приміщення",
+      "example": "Les bureaux de cette entreprise sont au centre-ville.",
+      "exampleTranslation": "Офіси цієї компанії розташовані в центрі міста."
+    },
+    {
+      "id": "mobilier-33",
+      "front": "Les espaces verts (m.)",
+      "back": "зелені зони, зелені насадження",
+      "example": "Notre quartier possède plusieurs espaces verts.",
+      "exampleTranslation": "У нашому районі є кілька зелених зон."
+    },
+    {
+      "id": "mobilier-34",
+      "front": "Le magasin",
+      "back": "магазин",
+      "example": "Je vais au magasin pour acheter du pain.",
+      "exampleTranslation": "Я йду до магазину, щоб купити хліб."
+    },
+    {
+      "id": "mobilier-35",
+      "front": "La rue",
+      "back": "вулиця",
+      "example": "Notre appartement se trouve dans une rue calme.",
+      "exampleTranslation": "Наша квартира розташована на тихій вулиці."
+    },
+    {
+      "id": "mobilier-36",
+      "front": "Ancien(ne)",
+      "back": "старий, давній",
+      "example": "C'est un ancien bâtiment du centre-ville.",
+      "exampleTranslation": "Це стара будівля в центрі міста."
+    },
+    {
+      "id": "mobilier-37",
+      "front": "Animé(e)",
+      "back": "жвавий, людний",
+      "example": "J'aime habiter dans un quartier animé.",
+      "exampleTranslation": "Я люблю жити в жвавому районі."
+    },
+    {
+      "id": "mobilier-38",
+      "front": "Chic",
+      "back": "шикарний, елегантний",
+      "example": "C'est un quartier chic avec de beaux restaurants.",
+      "exampleTranslation": "Це шикарний район із гарними ресторанами."
+    },
+    {
+      "id": "mobilier-39",
+      "front": "Commerçant(e)",
+      "back": "торговий, комерційний",
+      "example": "Cette rue est très commerçante : il y a beaucoup de boutiques.",
+      "exampleTranslation": "Ця вулиця дуже торговельна: тут багато магазинів."
+    },
+    {
+      "id": "mobilier-40",
+      "front": "Historique",
+      "back": "історичний",
+      "example": "Nous habitons dans un quartier historique.",
+      "exampleTranslation": "Ми живемо в історичному районі."
+    },
+    {
+      "id": "mobilier-41",
+      "front": "Populaire",
+      "back": "популярний",
+      "example": "Ce quartier est très populaire auprès des étudiants.",
+      "exampleTranslation": "Цей район дуже популярний серед студентів."
+    },
+    {
+      "id": "mobilier-42",
+      "front": "Tranquille",
+      "back": "спокійний, тихий",
+      "example": "Je préfère vivre dans un quartier tranquille.",
+      "exampleTranslation": "Я віддаю перевагу життю в спокійному районі."
+    },
+    {
+      "id": "mobilier-43",
+      "front": "Vivant(e)",
+      "back": "жвавий, активний",
+      "example": "C'est un quartier vivant avec beaucoup de cafés.",
+      "exampleTranslation": "Це жвавий район із великою кількістю кав'ярень."
+    }
+  ]
+}
