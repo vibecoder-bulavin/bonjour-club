@@ -1,0 +1,219 @@
+{
+  "id": "les-paysages-et-la-meteo",
+  "title": "Les paysages et la météo",
+  "level": "A2",
+  "description": "Les paysages, les lieux naturels et la météo",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "paysages-01",
+      "front": "À marée basse",
+      "back": "під час відпливу",
+      "example": "À marée basse, on peut marcher sur le sable.",
+      "exampleTranslation": "Під час відпливу можна ходити по піску."
+    },
+    {
+      "id": "paysages-02",
+      "front": "À marée haute",
+      "back": "під час припливу",
+      "example": "À marée haute, la plage est presque sous l'eau.",
+      "exampleTranslation": "Під час припливу пляж майже повністю під водою."
+    },
+    {
+      "id": "paysages-03",
+      "front": "La barrière de corail",
+      "back": "кораловий риф",
+      "example": "Nous faisons de la plongée près de la barrière de corail.",
+      "exampleTranslation": "Ми займаємося дайвінгом біля коралового рифу."
+    },
+    {
+      "id": "paysages-04",
+      "front": "La côte",
+      "back": "узбережжя",
+      "example": "Nous habitons près de la côte méditerranéenne.",
+      "exampleTranslation": "Ми живемо поблизу середземноморського узбережжя."
+    },
+    {
+      "id": "paysages-05",
+      "front": "La dune",
+      "back": "дюна",
+      "example": "Les enfants jouent sur une grande dune de sable.",
+      "exampleTranslation": "Діти граються на великій піщаній дюні."
+    },
+    {
+      "id": "paysages-06",
+      "front": "L'île (f.)",
+      "back": "острів",
+      "example": "Nous passons nos vacances sur une petite île.",
+      "exampleTranslation": "Ми проводимо відпустку на маленькому острові."
+    },
+    {
+      "id": "paysages-07",
+      "front": "La mouette",
+      "back": "чайка",
+      "example": "Une mouette vole au-dessus de la mer.",
+      "exampleTranslation": "Чайка летить над морем."
+    },
+    {
+      "id": "paysages-08",
+      "front": "La plage",
+      "back": "пляж",
+      "example": "En été, nous allons à la plage tous les jours.",
+      "exampleTranslation": "Влітку ми ходимо на пляж щодня."
+    },
+    {
+      "id": "paysages-09",
+      "front": "Le port",
+      "back": "порт",
+      "example": "Les bateaux sont dans le port.",
+      "exampleTranslation": "Човни знаходяться в порту."
+    },
+    {
+      "id": "paysages-10",
+      "front": "Le sable",
+      "back": "пісок",
+      "example": "Les enfants construisent un château avec du sable.",
+      "exampleTranslation": "Діти будують замок із піску."
+    },
+    {
+      "id": "paysages-11",
+      "front": "Le champ",
+      "back": "поле",
+      "example": "Les agriculteurs travaillent dans les champs.",
+      "exampleTranslation": "Фермери працюють у полях."
+    },
+    {
+      "id": "paysages-12",
+      "front": "La ferme",
+      "back": "ферма",
+      "example": "Mes grands-parents ont une ferme à la campagne.",
+      "exampleTranslation": "У моїх бабусі й дідуся є ферма в сільській місцевості."
+    },
+    {
+      "id": "paysages-13",
+      "front": "La prairie",
+      "back": "луг",
+      "example": "Les vaches mangent de l'herbe dans la prairie.",
+      "exampleTranslation": "Корови їдять траву на лузі."
+    },
+    {
+      "id": "paysages-14",
+      "front": "Le chalet",
+      "back": "шале, гірський будиночок",
+      "example": "Nous louons un chalet dans les Alpes en hiver.",
+      "exampleTranslation": "Взимку ми орендуємо гірський будиночок в Альпах."
+    },
+    {
+      "id": "paysages-15",
+      "front": "Le lac",
+      "back": "озеро",
+      "example": "Nous faisons du kayak sur le lac.",
+      "exampleTranslation": "Ми катаємося на каяку по озеру."
+    },
+    {
+      "id": "paysages-16",
+      "front": "Le sommet",
+      "back": "вершина",
+      "example": "Les randonneurs arrivent au sommet de la montagne.",
+      "exampleTranslation": "Туристи-пішоходи дістаються вершини гори."
+    },
+    {
+      "id": "paysages-17",
+      "front": "La canicule",
+      "back": "аномальна спека",
+      "example": "Pendant la canicule, il vaut mieux rester à la maison.",
+      "exampleTranslation": "Під час аномальної спеки краще залишатися вдома."
+    },
+    {
+      "id": "paysages-18",
+      "front": "La chaleur",
+      "back": "спека, тепло",
+      "example": "Je ne supporte pas la chaleur en été.",
+      "exampleTranslation": "Я не переношу літню спеку."
+    },
+    {
+      "id": "paysages-19",
+      "front": "La fraîcheur",
+      "back": "прохолода, свіжість",
+      "example": "J'aime la fraîcheur du matin en été.",
+      "exampleTranslation": "Я люблю ранкову прохолоду влітку."
+    },
+    {
+      "id": "paysages-20",
+      "front": "Le ciel (bleu, gris)",
+      "back": "небо (блакитне, сіре)",
+      "example": "Aujourd'hui, le ciel est gris et nuageux.",
+      "exampleTranslation": "Сьогодні небо сіре й хмарне."
+    },
+    {
+      "id": "paysages-21",
+      "front": "Le climat",
+      "back": "клімат",
+      "example": "Le climat de cette région est doux.",
+      "exampleTranslation": "Клімат цього регіону м'який."
+    },
+    {
+      "id": "paysages-22",
+      "front": "L'orage (m.)",
+      "back": "гроза",
+      "example": "Il y a un orage ce soir, alors reste à la maison.",
+      "exampleTranslation": "Сьогодні ввечері буде гроза, тому залишайся вдома."
+    },
+    {
+      "id": "paysages-23",
+      "front": "La pluie",
+      "back": "дощ",
+      "example": "J'aime écouter la pluie quand je suis chez moi.",
+      "exampleTranslation": "Я люблю слухати дощ, коли перебуваю вдома."
+    },
+    {
+      "id": "paysages-24",
+      "front": "Le soleil",
+      "back": "сонце",
+      "example": "Le soleil brille aujourd'hui.",
+      "exampleTranslation": "Сьогодні світить сонце."
+    },
+    {
+      "id": "paysages-25",
+      "front": "La température (les degrés)",
+      "back": "температура (градуси)",
+      "example": "La température est de vingt-cinq degrés aujourd'hui.",
+      "exampleTranslation": "Сьогодні температура становить двадцять п'ять градусів."
+    },
+    {
+      "id": "paysages-26",
+      "front": "Le temps",
+      "back": "погода",
+      "example": "Quel temps fait-il aujourd'hui ?",
+      "exampleTranslation": "Яка сьогодні погода?"
+    },
+    {
+      "id": "paysages-27",
+      "front": "Un temps humide",
+      "back": "волога погода",
+      "example": "En automne, il fait souvent un temps humide.",
+      "exampleTranslation": "Восени часто буває волога погода."
+    },
+    {
+      "id": "paysages-28",
+      "front": "Un temps sec",
+      "back": "суха погода",
+      "example": "En été, il fait souvent un temps sec dans cette région.",
+      "exampleTranslation": "Влітку в цьому регіоні часто буває суха погода."
+    },
+    {
+      "id": "paysages-29",
+      "front": "Un temps gris",
+      "back": "похмура погода",
+      "example": "Je n'aime pas sortir quand il fait un temps gris.",
+      "exampleTranslation": "Я не люблю виходити на вулицю, коли погода похмура."
+    },
+    {
+      "id": "paysages-30",
+      "front": "Le vent",
+      "back": "вітер",
+      "example": "Le vent souffle très fort aujourd'hui.",
+      "exampleTranslation": "Сьогодні дуже сильно дме вітер."
+    }
+  ]
+}
