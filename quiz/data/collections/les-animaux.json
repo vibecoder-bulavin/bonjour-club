@@ -1,0 +1,219 @@
+{
+  "id": "les-animaux",
+  "title": "Les animaux",
+  "level": "A2",
+  "description": "Les animaux domestiques, sauvages et les oiseaux",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "animaux-01",
+      "front": "Le chat",
+      "back": "кіт",
+      "example": "Mon chat dort toute la journée sur le canapé.",
+      "exampleTranslation": "Мій кіт спить цілий день на дивані."
+    },
+    {
+      "id": "animaux-02",
+      "front": "Le cheval, les chevaux",
+      "back": "кінь, коні",
+      "example": "Les chevaux courent dans un grand champ.",
+      "exampleTranslation": "Коні бігають великим полем."
+    },
+    {
+      "id": "animaux-03",
+      "front": "La chèvre",
+      "back": "коза",
+      "example": "La chèvre mange de l'herbe dans le jardin.",
+      "exampleTranslation": "Коза їсть траву в саду."
+    },
+    {
+      "id": "animaux-04",
+      "front": "Le chien",
+      "back": "собака",
+      "example": "Notre chien aime jouer avec les enfants.",
+      "exampleTranslation": "Наш собака любить гратися з дітьми."
+    },
+    {
+      "id": "animaux-05",
+      "front": "Le lapin",
+      "back": "кролик",
+      "example": "Le lapin mange des carottes.",
+      "exampleTranslation": "Кролик їсть моркву."
+    },
+    {
+      "id": "animaux-06",
+      "front": "Le mouton",
+      "back": "вівця",
+      "example": "Le mouton donne de la laine.",
+      "exampleTranslation": "Вівця дає вовну."
+    },
+    {
+      "id": "animaux-07",
+      "front": "Le poisson",
+      "back": "риба",
+      "example": "Nous avons un poisson rouge dans un aquarium.",
+      "exampleTranslation": "У нас є золота рибка в акваріумі."
+    },
+    {
+      "id": "animaux-08",
+      "front": "La vache",
+      "back": "корова",
+      "example": "La vache donne du lait.",
+      "exampleTranslation": "Корова дає молоко."
+    },
+    {
+      "id": "animaux-09",
+      "front": "L'abeille (f.)",
+      "back": "бджола",
+      "example": "L'abeille vole de fleur en fleur.",
+      "exampleTranslation": "Бджола літає з квітки на квітку."
+    },
+    {
+      "id": "animaux-10",
+      "front": "L'araignée (f.)",
+      "back": "павук",
+      "example": "L'araignée construit sa toile dans un coin du jardin.",
+      "exampleTranslation": "Павук плете павутину в кутку саду."
+    },
+    {
+      "id": "animaux-11",
+      "front": "Le caméléon",
+      "back": "хамелеон",
+      "example": "Le caméléon peut changer de couleur.",
+      "exampleTranslation": "Хамелеон може змінювати колір."
+    },
+    {
+      "id": "animaux-12",
+      "front": "L'escargot (m.)",
+      "back": "равлик",
+      "example": "Après la pluie, un escargot traverse le chemin.",
+      "exampleTranslation": "Після дощу равлик переповзає доріжку."
+    },
+    {
+      "id": "animaux-13",
+      "front": "La libellule",
+      "back": "бабка",
+      "example": "Une libellule vole au-dessus de l'eau.",
+      "exampleTranslation": "Бабка літає над водою."
+    },
+    {
+      "id": "animaux-14",
+      "front": "Le serpent",
+      "back": "змія",
+      "example": "Le serpent se cache dans les hautes herbes.",
+      "exampleTranslation": "Змія ховається у високій траві."
+    },
+    {
+      "id": "animaux-15",
+      "front": "La tortue",
+      "back": "черепаха",
+      "example": "La tortue avance très lentement.",
+      "exampleTranslation": "Черепаха рухається дуже повільно."
+    },
+    {
+      "id": "animaux-16",
+      "front": "Le dauphin",
+      "back": "дельфін",
+      "example": "Les dauphins nagent et sautent dans la mer.",
+      "exampleTranslation": "Дельфіни плавають і стрибають у морі."
+    },
+    {
+      "id": "animaux-17",
+      "front": "L'hippopotame (m.)",
+      "back": "бегемот, гіпопотам",
+      "example": "L'hippopotame passe beaucoup de temps dans l'eau.",
+      "exampleTranslation": "Бегемот проводить багато часу у воді."
+    },
+    {
+      "id": "animaux-18",
+      "front": "La panthère",
+      "back": "пантера",
+      "example": "La panthère chasse principalement la nuit.",
+      "exampleTranslation": "Пантера полює переважно вночі."
+    },
+    {
+      "id": "animaux-19",
+      "front": "Le rat",
+      "back": "щур",
+      "example": "Le rat cherche de la nourriture dans la rue.",
+      "exampleTranslation": "Щур шукає їжу на вулиці."
+    },
+    {
+      "id": "animaux-20",
+      "front": "Le singe",
+      "back": "мавпа",
+      "example": "Le singe grimpe facilement aux arbres.",
+      "exampleTranslation": "Мавпа легко лазить по деревах."
+    },
+    {
+      "id": "animaux-21",
+      "front": "Le tigre",
+      "back": "тигр",
+      "example": "Le tigre est un grand félin qui vit en Asie.",
+      "exampleTranslation": "Тигр — велика хижа кішка, яка живе в Азії."
+    },
+    {
+      "id": "animaux-22",
+      "front": "L'aigle (m.)",
+      "back": "орел",
+      "example": "L'aigle vole très haut dans le ciel.",
+      "exampleTranslation": "Орел літає дуже високо в небі."
+    },
+    {
+      "id": "animaux-23",
+      "front": "Le canard",
+      "back": "качка",
+      "example": "Les canards nagent dans l'étang.",
+      "exampleTranslation": "Качки плавають у ставку."
+    },
+    {
+      "id": "animaux-24",
+      "front": "Le canari",
+      "back": "канарка",
+      "example": "Le canari chante dans sa cage.",
+      "exampleTranslation": "Канарка співає у своїй клітці."
+    },
+    {
+      "id": "animaux-25",
+      "front": "La chouette",
+      "back": "сова",
+      "example": "La chouette chasse pendant la nuit.",
+      "exampleTranslation": "Сова полює вночі."
+    },
+    {
+      "id": "animaux-26",
+      "front": "Le coq",
+      "back": "півень",
+      "example": "Le coq chante tôt le matin.",
+      "exampleTranslation": "Півень співає рано-вранці."
+    },
+    {
+      "id": "animaux-27",
+      "front": "La poule",
+      "back": "курка",
+      "example": "La poule pond des œufs chaque jour.",
+      "exampleTranslation": "Курка несе яйця щодня."
+    },
+    {
+      "id": "animaux-28",
+      "front": "Les oiseaux",
+      "back": "птахи",
+      "example": "Les oiseaux construisent leurs nids dans les arbres.",
+      "exampleTranslation": "Птахи будують свої гнізда на деревах."
+    },
+    {
+      "id": "animaux-29",
+      "front": "Les animaux domestiques / de compagnie",
+      "back": "свійські тварини / домашні улюбленці",
+      "example": "Les animaux de compagnie ont besoin d'attention et de soins.",
+      "exampleTranslation": "Домашні улюбленці потребують уваги та догляду."
+    },
+    {
+      "id": "animaux-30",
+      "front": "Les animaux sauvages",
+      "back": "дикі тварини",
+      "example": "Les animaux sauvages vivent dans leur milieu naturel.",
+      "exampleTranslation": "Дикі тварини живуть у своєму природному середовищі."
+    }
+  ]
+}
