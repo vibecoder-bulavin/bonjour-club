@@ -1,0 +1,401 @@
+{
+  "id": "le-logement-et-la-location",
+  "title": "Le logement et la location",
+  "level": "A2",
+  "description": "Le logement, les pièces, la location et la vie en colocation",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "logement-01",
+      "front": "L'appartement (m.)",
+      "back": "квартира",
+      "example": "Je cherche un appartement près du centre-ville.",
+      "exampleTranslation": "Я шукаю квартиру неподалік від центру міста."
+    },
+    {
+      "id": "logement-02",
+      "front": "Le foyer",
+      "back": "гуртожиток, житловий заклад",
+      "example": "Mon frère habite dans un foyer pour étudiants.",
+      "exampleTranslation": "Мій брат живе в студентському гуртожитку."
+    },
+    {
+      "id": "logement-03",
+      "front": "La résidence universitaire",
+      "back": "студентський гуртожиток",
+      "example": "Elle habite dans une résidence universitaire à Lyon.",
+      "exampleTranslation": "Вона живе у студентському гуртожитку в Ліоні."
+    },
+    {
+      "id": "logement-04",
+      "front": "L'immeuble (m.)",
+      "back": "багатоквартирний будинок",
+      "example": "Nous habitons dans un immeuble de cinq étages.",
+      "exampleTranslation": "Ми живемо в п'ятиповерховому будинку."
+    },
+    {
+      "id": "logement-05",
+      "front": "La maison",
+      "back": "будинок",
+      "example": "Mes parents ont acheté une maison à la campagne.",
+      "exampleTranslation": "Мої батьки купили будинок за містом."
+    },
+    {
+      "id": "logement-06",
+      "front": "Le studio",
+      "back": "квартира-студія",
+      "example": "Il loue un petit studio près de son travail.",
+      "exampleTranslation": "Він орендує маленьку квартиру-студію біля роботи."
+    },
+    {
+      "id": "logement-07",
+      "front": "Le T1 / T2",
+      "back": "квартира з однією / двома основними кімнатами",
+      "example": "Nous cherchons un T2 avec une chambre séparée.",
+      "exampleTranslation": "Ми шукаємо квартиру з однією окремою спальнею."
+    },
+    {
+      "id": "logement-08",
+      "front": "Le F1 / F2",
+      "back": "квартира з однією / двома основними кімнатами",
+      "example": "Elle habite dans un F2 avec son conjoint.",
+      "exampleTranslation": "Вона живе у двокімнатній квартирі зі своїм чоловіком."
+    },
+    {
+      "id": "logement-09",
+      "front": "Le balcon",
+      "back": "балкон",
+      "example": "J'aime prendre mon café sur le balcon.",
+      "exampleTranslation": "Я люблю пити каву на балконі."
+    },
+    {
+      "id": "logement-10",
+      "front": "La buanderie",
+      "back": "пральня, приміщення для прання",
+      "example": "La machine à laver se trouve dans la buanderie.",
+      "exampleTranslation": "Пральна машина знаходиться в пральні."
+    },
+    {
+      "id": "logement-11",
+      "front": "Le bureau",
+      "back": "кабінет, робоча кімната",
+      "example": "Je travaille dans mon bureau à la maison.",
+      "exampleTranslation": "Я працюю у своєму домашньому кабінеті."
+    },
+    {
+      "id": "logement-12",
+      "front": "La chambre",
+      "back": "спальня, кімната",
+      "example": "Ma chambre est petite, mais très confortable.",
+      "exampleTranslation": "Моя спальня маленька, але дуже затишна."
+    },
+    {
+      "id": "logement-13",
+      "front": "Le couloir",
+      "back": "коридор",
+      "example": "Il y a un grand miroir dans le couloir.",
+      "exampleTranslation": "У коридорі є велике дзеркало."
+    },
+    {
+      "id": "logement-14",
+      "front": "La cuisine",
+      "back": "кухня",
+      "example": "Nous préparons le dîner dans la cuisine.",
+      "exampleTranslation": "Ми готуємо вечерю на кухні."
+    },
+    {
+      "id": "logement-15",
+      "front": "La salle à manger",
+      "back": "їдальня",
+      "example": "Toute la famille mange ensemble dans la salle à manger.",
+      "exampleTranslation": "Уся родина їсть разом в їдальні."
+    },
+    {
+      "id": "logement-16",
+      "front": "La salle d'eau / la salle de bain",
+      "back": "ванна кімната",
+      "example": "La salle de bain est juste à côté de la chambre.",
+      "exampleTranslation": "Ванна кімната знаходиться прямо біля спальні."
+    },
+    {
+      "id": "logement-17",
+      "front": "Le salon / le séjour",
+      "back": "вітальня",
+      "example": "Nous regardons des films dans le salon.",
+      "exampleTranslation": "Ми дивимося фільми у вітальні."
+    },
+    {
+      "id": "logement-18",
+      "front": "La véranda",
+      "back": "веранда, засклена тераса",
+      "example": "Nous prenons le petit-déjeuner dans la véranda.",
+      "exampleTranslation": "Ми снідаємо на веранді."
+    },
+    {
+      "id": "logement-19",
+      "front": "L'ascenseur (m.)",
+      "back": "ліфт",
+      "example": "Je prends l'ascenseur pour monter au sixième étage.",
+      "exampleTranslation": "Я користуюся ліфтом, щоб піднятися на шостий поверх."
+    },
+    {
+      "id": "logement-20",
+      "front": "La cave / le sous-sol",
+      "back": "підвал",
+      "example": "Nous gardons les vieux meubles dans la cave.",
+      "exampleTranslation": "Ми зберігаємо старі меблі в підвалі."
+    },
+    {
+      "id": "logement-21",
+      "front": "L'étage (m.)",
+      "back": "поверх",
+      "example": "Mon appartement est au troisième étage.",
+      "exampleTranslation": "Моя квартира на третьому поверсі."
+    },
+    {
+      "id": "logement-22",
+      "front": "Le garage",
+      "back": "гараж",
+      "example": "Notre voiture est dans le garage.",
+      "exampleTranslation": "Наша машина знаходиться в гаражі."
+    },
+    {
+      "id": "logement-23",
+      "front": "Le grenier",
+      "back": "горище",
+      "example": "Il y a beaucoup de vieilles affaires dans le grenier.",
+      "exampleTranslation": "На горищі багато старих речей."
+    },
+    {
+      "id": "logement-24",
+      "front": "Le jardin",
+      "back": "сад",
+      "example": "Les enfants jouent dans le jardin.",
+      "exampleTranslation": "Діти граються в саду."
+    },
+    {
+      "id": "logement-25",
+      "front": "Le local à vélos",
+      "back": "приміщення для зберігання велосипедів",
+      "example": "Les vélos sont dans le local à vélos de l'immeuble.",
+      "exampleTranslation": "Велосипеди знаходяться у спеціальному приміщенні будинку."
+    },
+    {
+      "id": "logement-26",
+      "front": "Le rez-de-chaussée",
+      "back": "перший поверх (на рівні землі)",
+      "example": "Nous habitons au rez-de-chaussée.",
+      "exampleTranslation": "Ми живемо на першому поверсі."
+    },
+    {
+      "id": "logement-27",
+      "front": "Ancien(ne)",
+      "back": "старий, давній",
+      "example": "Cet appartement est ancien, mais il est très joli.",
+      "exampleTranslation": "Ця квартира стара, але дуже гарна."
+    },
+    {
+      "id": "logement-28",
+      "front": "Neuf / neuve",
+      "back": "новий",
+      "example": "Nous cherchons un appartement neuf.",
+      "exampleTranslation": "Ми шукаємо нову квартиру."
+    },
+    {
+      "id": "logement-29",
+      "front": "Calme",
+      "back": "тихий, спокійний",
+      "example": "Je préfère habiter dans un quartier calme.",
+      "exampleTranslation": "Я віддаю перевагу життю в тихому районі."
+    },
+    {
+      "id": "logement-30",
+      "front": "Bruyant(e)",
+      "back": "шумний",
+      "example": "Cet immeuble est trop bruyant la nuit.",
+      "exampleTranslation": "У цьому будинку занадто шумно вночі."
+    },
+    {
+      "id": "logement-31",
+      "front": "Clair(e)",
+      "back": "світлий",
+      "example": "Je voudrais louer un appartement clair avec de grandes fenêtres.",
+      "exampleTranslation": "Я хотіла б орендувати світлу квартиру з великими вікнами."
+    },
+    {
+      "id": "logement-32",
+      "front": "Sombre",
+      "back": "темний",
+      "example": "Cette chambre est trop sombre pendant la journée.",
+      "exampleTranslation": "Ця кімната занадто темна вдень."
+    },
+    {
+      "id": "logement-33",
+      "front": "Confortable",
+      "back": "комфортний, зручний",
+      "example": "Notre nouvel appartement est très confortable.",
+      "exampleTranslation": "Наша нова квартира дуже комфортна."
+    },
+    {
+      "id": "logement-34",
+      "front": "Disponible",
+      "back": "вільний, доступний",
+      "example": "L'appartement est disponible à partir du mois de janvier.",
+      "exampleTranslation": "Квартира вільна з січня."
+    },
+    {
+      "id": "logement-35",
+      "front": "Équipé(e)",
+      "back": "обладнаний",
+      "example": "La cuisine est entièrement équipée.",
+      "exampleTranslation": "Кухня повністю обладнана."
+    },
+    {
+      "id": "logement-36",
+      "front": "Le mètre carré (m²)",
+      "back": "квадратний метр",
+      "example": "Cet appartement fait 60 mètres carrés.",
+      "exampleTranslation": "Площа цієї квартири становить 60 квадратних метрів."
+    },
+    {
+      "id": "logement-37",
+      "front": "Meublé(e)",
+      "back": "мебльований",
+      "example": "Je cherche un appartement meublé près de l'université.",
+      "exampleTranslation": "Я шукаю мебльовану квартиру біля університету."
+    },
+    {
+      "id": "logement-38",
+      "front": "Rénové(e)",
+      "back": "відремонтований, оновлений",
+      "example": "La salle de bain a été rénovée récemment.",
+      "exampleTranslation": "Ванну кімнату нещодавно відремонтували."
+    },
+    {
+      "id": "logement-39",
+      "front": "La superficie",
+      "back": "площа",
+      "example": "Quelle est la superficie de cet appartement ?",
+      "exampleTranslation": "Яка площа цієї квартири?"
+    },
+    {
+      "id": "logement-40",
+      "front": "L'abonnement à Internet (m.)",
+      "back": "абонплата за інтернет",
+      "example": "L'abonnement à Internet coûte 25 euros par mois.",
+      "exampleTranslation": "Абонплата за інтернет коштує 25 євро на місяць."
+    },
+    {
+      "id": "logement-41",
+      "front": "L'assurance (f.)",
+      "back": "страхування, страховка",
+      "example": "L'assurance habitation est obligatoire pour les locataires.",
+      "exampleTranslation": "Страхування житла є обов'язковим для орендарів."
+    },
+    {
+      "id": "logement-42",
+      "front": "Les charges (f.)",
+      "back": "комунальні та додаткові платежі",
+      "example": "Le loyer est de 500 euros, charges comprises.",
+      "exampleTranslation": "Оренда становить 500 євро з урахуванням додаткових платежів."
+    },
+    {
+      "id": "logement-43",
+      "front": "Le chauffage",
+      "back": "опалення",
+      "example": "Le chauffage ne fonctionne pas dans notre appartement.",
+      "exampleTranslation": "Опалення в нашій квартирі не працює."
+    },
+    {
+      "id": "logement-44",
+      "front": "L'eau (f.)",
+      "back": "вода",
+      "example": "L'eau est comprise dans les charges.",
+      "exampleTranslation": "Вода включена в комунальні платежі."
+    },
+    {
+      "id": "logement-45",
+      "front": "L'électricité (f.)",
+      "back": "електроенергія",
+      "example": "Nous payons l'électricité tous les mois.",
+      "exampleTranslation": "Ми платимо за електроенергію щомісяця."
+    },
+    {
+      "id": "logement-46",
+      "front": "Le gaz",
+      "back": "газ",
+      "example": "La cuisine fonctionne au gaz.",
+      "exampleTranslation": "Плита працює на газу."
+    },
+    {
+      "id": "logement-47",
+      "front": "Le loyer",
+      "back": "орендна плата",
+      "example": "Le loyer de cet appartement est de 700 euros par mois.",
+      "exampleTranslation": "Орендна плата за цю квартиру становить 700 євро на місяць."
+    },
+    {
+      "id": "logement-48",
+      "front": "Le ménage",
+      "back": "прибирання",
+      "example": "Nous faisons le ménage tous les samedis.",
+      "exampleTranslation": "Ми прибираємо щосуботи."
+    },
+    {
+      "id": "logement-49",
+      "front": "La cohabitation",
+      "back": "спільне проживання",
+      "example": "La cohabitation avec des amis peut être amusante.",
+      "exampleTranslation": "Спільне проживання з друзями може бути веселим."
+    },
+    {
+      "id": "logement-50",
+      "front": "Le/la colocataire",
+      "back": "сусід / сусідка по квартирі",
+      "example": "Mon colocataire travaille dans une banque.",
+      "exampleTranslation": "Мій сусід по квартирі працює в банку."
+    },
+    {
+      "id": "logement-51",
+      "front": "La colocation",
+      "back": "спільна оренда житла",
+      "example": "La colocation permet de partager les frais du logement.",
+      "exampleTranslation": "Спільна оренда дозволяє розділити витрати на житло."
+    },
+    {
+      "id": "logement-52",
+      "front": "Le/la locataire",
+      "back": "орендар / орендарка",
+      "example": "Le locataire paie son loyer chaque mois.",
+      "exampleTranslation": "Орендар сплачує оренду щомісяця."
+    },
+    {
+      "id": "logement-53",
+      "front": "Le/la propriétaire",
+      "back": "власник / власниця",
+      "example": "Le propriétaire veut vendre son appartement.",
+      "exampleTranslation": "Власник хоче продати свою квартиру."
+    },
+    {
+      "id": "logement-54",
+      "front": "Vivre seul(e)",
+      "back": "жити самому / самій",
+      "example": "Elle préfère vivre seule dans un petit appartement.",
+      "exampleTranslation": "Вона надає перевагу життю самій у маленькій квартирі."
+    },
+    {
+      "id": "logement-55",
+      "front": "Vivre en couple",
+      "back": "жити парою",
+      "example": "Ils vivent en couple depuis cinq ans.",
+      "exampleTranslation": "Вони живуть разом як пара вже п'ять років."
+    },
+    {
+      "id": "logement-56",
+      "front": "Vivre en colocation",
+      "back": "жити з сусідами по квартирі",
+      "example": "Je vis en colocation avec deux étudiants.",
+      "exampleTranslation": "Я живу в одній квартирі з двома студентами."
+    }
+  ]
+}
