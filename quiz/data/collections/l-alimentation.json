@@ -1,0 +1,268 @@
+{
+  "id": "l-alimentation",
+  "title": "L’alimentation",
+  "level": "B1",
+  "description": "Les aliments, les cuisines du monde, les habitudes alimentaires et la solidarité.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "Les fèves (f.)",
+      "back": "боби",
+      "example": "Les fèves sont souvent utilisées dans la cuisine méditerranéenne.",
+      "exampleTranslation": "Боби часто використовують у середземноморській кухні."
+    },
+    {
+      "id": "word-02",
+      "front": "Les haricots (m.)",
+      "back": "квасоля",
+      "example": "Je préfère les haricots rouges dans les salades.",
+      "exampleTranslation": "Я віддаю перевагу червоній квасолі в салатах."
+    },
+    {
+      "id": "word-03",
+      "front": "Les lentilles (f.)",
+      "back": "сочевиця",
+      "example": "Ma grand-mère prépare une soupe aux lentilles.",
+      "exampleTranslation": "Моя бабуся готує суп із сочевиці."
+    },
+    {
+      "id": "word-04",
+      "front": "Les pois (m.)",
+      "back": "горох",
+      "example": "Les pois sont riches en protéines végétales.",
+      "exampleTranslation": "Горох багатий на рослинний білок."
+    },
+    {
+      "id": "word-05",
+      "front": "Le soja",
+      "back": "соя",
+      "example": "Le soja est utilisé pour fabriquer plusieurs produits alimentaires.",
+      "exampleTranslation": "Сою використовують для виробництва різних харчових продуктів."
+    },
+    {
+      "id": "word-06",
+      "front": "L'aubergine africaine (f.)",
+      "back": "африканський баклажан",
+      "example": "L'aubergine africaine est utilisée dans certains plats traditionnels.",
+      "exampleTranslation": "Африканський баклажан використовують у деяких традиційних стравах."
+    },
+    {
+      "id": "word-07",
+      "front": "Le mafé",
+      "back": "мафе, африканська страва з арахісовим соусом",
+      "example": "Au Sénégal, on prépare souvent le mafé avec du poulet.",
+      "exampleTranslation": "У Сенегалі мафе часто готують із куркою."
+    },
+    {
+      "id": "word-08",
+      "front": "Le colombo de poulet",
+      "back": "курка коломбо (страва з карибськими спеціями)",
+      "example": "Nous avons mangé un délicieux colombo de poulet en Martinique.",
+      "exampleTranslation": "Ми їли смачну курку коломбо на Мартиніці."
+    },
+    {
+      "id": "word-09",
+      "front": "La cuisine créole sénégalaise",
+      "back": "сенегальська креольська кухня",
+      "example": "La cuisine créole sénégalaise utilise beaucoup d'épices.",
+      "exampleTranslation": "У сенегальській креольській кухні використовують багато спецій."
+    },
+    {
+      "id": "word-10",
+      "front": "Le gombo",
+      "back": "бамія",
+      "example": "Le gombo est un légume très apprécié dans plusieurs pays africains.",
+      "exampleTranslation": "Бамія є дуже популярним овочем у багатьох африканських країнах."
+    },
+    {
+      "id": "word-11",
+      "front": "La tortilla",
+      "back": "тортилья, іспанський омлет",
+      "example": "La tortilla espagnole est préparée avec des pommes de terre et des œufs.",
+      "exampleTranslation": "Іспанську тортилью готують із картоплі та яєць."
+    },
+    {
+      "id": "word-12",
+      "front": "La thiéboudienne",
+      "back": "т'єбудьєн, сенегальська страва з рисом і рибою",
+      "example": "La thiéboudienne est un plat traditionnel du Sénégal.",
+      "exampleTranslation": "Т'єбудьєн є традиційною стравою Сенегалу."
+    },
+    {
+      "id": "word-13",
+      "front": "Le tofu",
+      "back": "тофу",
+      "example": "Le tofu peut remplacer la viande dans certains plats.",
+      "exampleTranslation": "Тофу може замінювати м'ясо в деяких стравах."
+    },
+    {
+      "id": "word-14",
+      "front": "Le yassa",
+      "back": "ясса, африканська страва з маринованою цибулею",
+      "example": "Le poulet yassa est un plat populaire au Sénégal.",
+      "exampleTranslation": "Курка ясса є популярною стравою в Сенегалі."
+    },
+    {
+      "id": "word-15",
+      "front": "Accommoder les restes",
+      "back": "використовувати залишки їжі для приготування нової страви",
+      "example": "On peut accommoder les restes pour éviter de jeter la nourriture.",
+      "exampleTranslation": "Можна використати залишки їжі для приготування нової страви, щоб не викидати продукти."
+    },
+    {
+      "id": "word-16",
+      "front": "Commander",
+      "back": "замовляти",
+      "example": "Nous allons commander une pizza pour le dîner.",
+      "exampleTranslation": "Ми замовимо піцу на вечерю."
+    },
+    {
+      "id": "word-17",
+      "front": "Confectionner un plat",
+      "back": "готувати страву",
+      "example": "Elle aime confectionner des plats originaux pour ses invités.",
+      "exampleTranslation": "Вона любить готувати оригінальні страви для своїх гостей."
+    },
+    {
+      "id": "word-18",
+      "front": "Congeler / décongeler",
+      "back": "заморожувати / розморожувати",
+      "example": "Je préfère congeler les légumes pour les utiliser plus tard.",
+      "exampleTranslation": "Я віддаю перевагу заморожуванню овочів, щоб використати їх пізніше."
+    },
+    {
+      "id": "word-19",
+      "front": "Découvrir de nouvelles saveurs",
+      "back": "відкривати нові смаки",
+      "example": "Voyager permet de découvrir de nouvelles saveurs.",
+      "exampleTranslation": "Подорожі дозволяють відкривати нові смаки."
+    },
+    {
+      "id": "word-20",
+      "front": "Déguster",
+      "back": "куштувати, дегустувати",
+      "example": "Nous avons dégusté plusieurs fromages français.",
+      "exampleTranslation": "Ми скуштували кілька французьких сирів."
+    },
+    {
+      "id": "word-21",
+      "front": "Emporter",
+      "back": "брати із собою, замовляти їжу на виніс",
+      "example": "Je voudrais emporter ce plat, s'il vous plaît.",
+      "exampleTranslation": "Я хотіла б взяти цю страву із собою, будь ласка."
+    },
+    {
+      "id": "word-22",
+      "front": "Le lunch et le souper (Québec)",
+      "back": "обід і вечеря",
+      "example": "Au Québec, le lunch correspond au repas de midi et le souper au repas du soir.",
+      "exampleTranslation": "У Квебеку lunch означає обід, а souper — вечерю."
+    },
+    {
+      "id": "word-23",
+      "front": "Préparer d'avance",
+      "back": "готувати заздалегідь",
+      "example": "Je prépare mes repas d'avance pour gagner du temps.",
+      "exampleTranslation": "Я готую їжу заздалегідь, щоб заощадити час."
+    },
+    {
+      "id": "word-24",
+      "front": "Se faire livrer un repas",
+      "back": "замовляти доставку їжі",
+      "example": "Ce soir, nous allons nous faire livrer un repas.",
+      "exampleTranslation": "Сьогодні ввечері ми замовимо доставку їжі."
+    },
+    {
+      "id": "word-25",
+      "front": "La street food",
+      "back": "вулична їжа",
+      "example": "La street food est très populaire dans cette ville.",
+      "exampleTranslation": "Вулична їжа дуже популярна в цьому місті."
+    },
+    {
+      "id": "word-26",
+      "front": "L'aliment naturel (m.)",
+      "back": "натуральний продукт харчування",
+      "example": "Je préfère acheter des aliments naturels au marché.",
+      "exampleTranslation": "Я віддаю перевагу купівлі натуральних продуктів на ринку."
+    },
+    {
+      "id": "word-27",
+      "front": "Consommer moins de viande",
+      "back": "споживати менше м'яса",
+      "example": "Certaines personnes choisissent de consommer moins de viande pour protéger l'environnement.",
+      "exampleTranslation": "Деякі люди вирішують споживати менше м'яса, щоб захистити довкілля."
+    },
+    {
+      "id": "word-28",
+      "front": "Diversifier son alimentation",
+      "back": "урізноманітнювати свій раціон",
+      "example": "Il est important de diversifier son alimentation.",
+      "exampleTranslation": "Важливо урізноманітнювати свій раціон."
+    },
+    {
+      "id": "word-29",
+      "front": "Éviter / lutter contre le gaspillage",
+      "back": "уникати / боротися з марнуванням продуктів",
+      "example": "Nous devons lutter contre le gaspillage alimentaire.",
+      "exampleTranslation": "Ми повинні боротися з марнуванням їжі."
+    },
+    {
+      "id": "word-30",
+      "front": "Les fruits et légumes de saison",
+      "back": "сезонні фрукти та овочі",
+      "example": "J'achète des fruits et légumes de saison au marché.",
+      "exampleTranslation": "Я купую сезонні фрукти та овочі на ринку."
+    },
+    {
+      "id": "word-31",
+      "front": "Les produits locaux",
+      "back": "місцеві продукти",
+      "example": "Consommer des produits locaux aide les producteurs de la région.",
+      "exampleTranslation": "Споживання місцевих продуктів допомагає виробникам регіону."
+    },
+    {
+      "id": "word-32",
+      "front": "Le repas équilibré / déséquilibré",
+      "back": "збалансований / незбалансований прийом їжі",
+      "example": "Un repas équilibré contient différents groupes d'aliments.",
+      "exampleTranslation": "Збалансований прийом їжі містить різні групи продуктів."
+    },
+    {
+      "id": "word-33",
+      "front": "La banque alimentaire",
+      "back": "продовольчий банк",
+      "example": "La banque alimentaire distribue des produits aux familles en difficulté.",
+      "exampleTranslation": "Продовольчий банк роздає продукти сім'ям, які опинилися у скрутному становищі."
+    },
+    {
+      "id": "word-34",
+      "front": "Donner un coup de main",
+      "back": "допомагати, підставляти плече",
+      "example": "Les bénévoles viennent donner un coup de main à la banque alimentaire.",
+      "exampleTranslation": "Волонтери приходять допомогти продовольчому банку."
+    },
+    {
+      "id": "word-35",
+      "front": "Être en difficulté alimentaire",
+      "back": "мати труднощі із забезпеченням харчуванням",
+      "example": "Certaines familles sont en difficulté alimentaire.",
+      "exampleTranslation": "Деякі сім'ї мають труднощі із забезпеченням харчуванням."
+    },
+    {
+      "id": "word-36",
+      "front": "Le restaurant à but non lucratif",
+      "back": "некомерційний ресторан",
+      "example": "Ce restaurant à but non lucratif propose des repas à prix réduits.",
+      "exampleTranslation": "Цей некомерційний ресторан пропонує страви за зниженими цінами."
+    },
+    {
+      "id": "word-37",
+      "front": "Le restaurant solidaire",
+      "back": "соціальний ресторан, ресторан взаємодопомоги",
+      "example": "Le restaurant solidaire accueille les personnes qui ont peu de moyens.",
+      "exampleTranslation": "Соціальний ресторан приймає людей, які мають обмежені фінансові можливості."
+    }
+  ]
+}
