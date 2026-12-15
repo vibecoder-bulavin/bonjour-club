@@ -1,0 +1,261 @@
+{
+  "id": "l-info-la-presse-la-tele",
+  "title": "L'info, la presse, la télé",
+  "level": "A2",
+  "description": "L'information, les médias, la presse et la télévision",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "info-presse-tele-01",
+      "front": "La diffusion en direct / en streaming",
+      "back": "пряма трансляція / трансляція в режимі стримінгу",
+      "example": "Je regarde la diffusion en direct du concert sur Internet.",
+      "exampleTranslation": "Я дивлюся пряму трансляцію концерту в інтернеті."
+    },
+    {
+      "id": "info-presse-tele-02",
+      "front": "Le documentaire",
+      "back": "документальний фільм",
+      "example": "Nous avons regardé un documentaire sur la nature.",
+      "exampleTranslation": "Ми подивилися документальний фільм про природу."
+    },
+    {
+      "id": "info-presse-tele-03",
+      "front": "L'enquête (f.) / le reportage",
+      "back": "розслідування / репортаж",
+      "example": "Cette journaliste prépare une enquête sur la pollution.",
+      "exampleTranslation": "Ця журналістка готує розслідування про забруднення."
+    },
+    {
+      "id": "info-presse-tele-04",
+      "front": "Le journalisme numérique",
+      "back": "цифрова журналістика",
+      "example": "Le journalisme numérique se développe très rapidement.",
+      "exampleTranslation": "Цифрова журналістика розвивається дуже швидко."
+    },
+    {
+      "id": "info-presse-tele-05",
+      "front": "Le/la journaliste",
+      "back": "журналіст, журналістка",
+      "example": "Cette journaliste travaille pour une chaîne internationale.",
+      "exampleTranslation": "Ця журналістка працює на міжнародному телеканалі."
+    },
+    {
+      "id": "info-presse-tele-06",
+      "front": "Les médias",
+      "back": "засоби масової інформації, медіа",
+      "example": "Les médias parlent beaucoup de cette nouvelle.",
+      "exampleTranslation": "Медіа багато говорять про цю новину."
+    },
+    {
+      "id": "info-presse-tele-07",
+      "front": "La plateforme",
+      "back": "платформа",
+      "example": "Je regarde des vidéos sur une plateforme en ligne.",
+      "exampleTranslation": "Я дивлюся відео на онлайн-платформі."
+    },
+    {
+      "id": "info-presse-tele-08",
+      "front": "Le(s) point(s) de vue",
+      "back": "точка зору, погляд",
+      "example": "Les journalistes présentent différents points de vue sur ce sujet.",
+      "exampleTranslation": "Журналісти представляють різні погляди на цю тему."
+    },
+    {
+      "id": "info-presse-tele-09",
+      "front": "Publier un article",
+      "back": "публікувати статтю",
+      "example": "Elle va publier un article dans un magazine.",
+      "exampleTranslation": "Вона збирається опублікувати статтю в журналі."
+    },
+    {
+      "id": "info-presse-tele-10",
+      "front": "La revue de presse",
+      "back": "огляд преси",
+      "example": "Chaque matin, nous écoutons une revue de presse à la radio.",
+      "exampleTranslation": "Щоранку ми слухаємо огляд преси по радіо."
+    },
+    {
+      "id": "info-presse-tele-11",
+      "front": "L'abonnement (à) (m.)",
+      "back": "підписка (на)",
+      "example": "J'ai un abonnement à un journal numérique.",
+      "exampleTranslation": "У мене є підписка на цифрову газету."
+    },
+    {
+      "id": "info-presse-tele-12",
+      "front": "Être au courant (de)",
+      "back": "бути в курсі",
+      "example": "Je veux être au courant des dernières nouvelles.",
+      "exampleTranslation": "Я хочу бути в курсі останніх новин."
+    },
+    {
+      "id": "info-presse-tele-13",
+      "front": "Regarder les nouvelles / les informations (f.)",
+      "back": "дивитися новини",
+      "example": "Mes parents regardent les informations tous les soirs.",
+      "exampleTranslation": "Мої батьки дивляться новини щовечора."
+    },
+    {
+      "id": "info-presse-tele-14",
+      "front": "S'abonner (à un média)",
+      "back": "підписуватися (на медіа)",
+      "example": "Je me suis abonnée à un journal international.",
+      "exampleTranslation": "Я підписалася на міжнародне видання."
+    },
+    {
+      "id": "info-presse-tele-15",
+      "front": "Suivre l'actualité",
+      "back": "стежити за актуальними подіями",
+      "example": "Il aime suivre l'actualité politique.",
+      "exampleTranslation": "Він любить стежити за політичними подіями."
+    },
+    {
+      "id": "info-presse-tele-16",
+      "front": "L'article (m.)",
+      "back": "стаття",
+      "example": "J'ai lu un article intéressant sur l'environnement.",
+      "exampleTranslation": "Я прочитала цікаву статтю про довкілля."
+    },
+    {
+      "id": "info-presse-tele-17",
+      "front": "Le dessinateur, la dessinatrice",
+      "back": "художник-ілюстратор, художниця-ілюстраторка",
+      "example": "Cette dessinatrice crée des illustrations pour un magazine.",
+      "exampleTranslation": "Ця художниця створює ілюстрації для журналу."
+    },
+    {
+      "id": "info-presse-tele-18",
+      "front": "Le journal",
+      "back": "газета",
+      "example": "Mon grand-père lit le journal chaque matin.",
+      "exampleTranslation": "Мій дідусь читає газету щоранку."
+    },
+    {
+      "id": "info-presse-tele-19",
+      "front": "Le magazine / la revue",
+      "back": "журнал",
+      "example": "Elle achète un magazine de mode tous les mois.",
+      "exampleTranslation": "Вона купує журнал про моду щомісяця."
+    },
+    {
+      "id": "info-presse-tele-20",
+      "front": "Le numéro",
+      "back": "номер (видання)",
+      "example": "J'ai acheté le dernier numéro de ce magazine.",
+      "exampleTranslation": "Я купила останній номер цього журналу."
+    },
+    {
+      "id": "info-presse-tele-21",
+      "front": "La presse en ligne",
+      "back": "онлайн-преса",
+      "example": "Je préfère lire la presse en ligne sur mon téléphone.",
+      "exampleTranslation": "Я віддаю перевагу читанню онлайн-преси на телефоні."
+    },
+    {
+      "id": "info-presse-tele-22",
+      "front": "La presse papier",
+      "back": "друкована преса",
+      "example": "Mon père préfère la presse papier aux journaux numériques.",
+      "exampleTranslation": "Мій батько віддає перевагу друкованій пресі, а не цифровим газетам."
+    },
+    {
+      "id": "info-presse-tele-23",
+      "front": "Le titre",
+      "back": "заголовок",
+      "example": "Le titre de cet article est très intéressant.",
+      "exampleTranslation": "Заголовок цієї статті дуже цікавий."
+    },
+    {
+      "id": "info-presse-tele-24",
+      "front": "La chaîne",
+      "back": "телеканал",
+      "example": "Cette chaîne diffuse des informations internationales.",
+      "exampleTranslation": "Цей телеканал транслює міжнародні новини."
+    },
+    {
+      "id": "info-presse-tele-25",
+      "front": "Le direct",
+      "back": "прямий ефір",
+      "example": "Le match est diffusé en direct à la télévision.",
+      "exampleTranslation": "Матч транслюють у прямому ефірі по телевізору."
+    },
+    {
+      "id": "info-presse-tele-26",
+      "front": "L'émission (f.)",
+      "back": "передача, телепрограма",
+      "example": "Mon émission préférée passe le vendredi soir.",
+      "exampleTranslation": "Моя улюблена передача виходить у п'ятницю ввечері."
+    },
+    {
+      "id": "info-presse-tele-27",
+      "front": "Le journal télévisé (visé) / le JT",
+      "back": "телевізійний випуск новин",
+      "example": "Nous regardons le journal télévisé à vingt heures.",
+      "exampleTranslation": "Ми дивимося телевізійний випуск новин о двадцятій годині."
+    },
+    {
+      "id": "info-presse-tele-28",
+      "front": "Le téléviseur / la télé(vision)",
+      "back": "телевізор, телебачення",
+      "example": "Nous avons acheté un nouveau téléviseur pour le salon.",
+      "exampleTranslation": "Ми купили новий телевізор для вітальні."
+    },
+    {
+      "id": "info-presse-tele-29",
+      "front": "L'actualité internationale / nationale / régionale",
+      "back": "міжнародні / національні / регіональні новини",
+      "example": "Je suis l'actualité internationale pour comprendre ce qui se passe dans le monde.",
+      "exampleTranslation": "Я стежу за міжнародними новинами, щоб розуміти, що відбувається у світі."
+    },
+    {
+      "id": "info-presse-tele-30",
+      "front": "La culture",
+      "back": "культура",
+      "example": "Cette émission parle de la culture française.",
+      "exampleTranslation": "Ця передача розповідає про французьку культуру."
+    },
+    {
+      "id": "info-presse-tele-31",
+      "front": "L'écologie",
+      "back": "екологія",
+      "example": "L'écologie est un sujet important dans les médias.",
+      "exampleTranslation": "Екологія є важливою темою в медіа."
+    },
+    {
+      "id": "info-presse-tele-32",
+      "front": "L'économie",
+      "back": "економіка",
+      "example": "Il lit les nouvelles sur l'économie chaque matin.",
+      "exampleTranslation": "Він читає новини про економіку щоранку."
+    },
+    {
+      "id": "info-presse-tele-33",
+      "front": "La météo",
+      "back": "прогноз погоди, погода",
+      "example": "Je regarde la météo avant de partir en voyage.",
+      "exampleTranslation": "Я дивлюся прогноз погоди перед подорожжю."
+    },
+    {
+      "id": "info-presse-tele-34",
+      "front": "La politique",
+      "back": "політика",
+      "example": "Elle s'intéresse beaucoup à la politique.",
+      "exampleTranslation": "Вона дуже цікавиться політикою."
+    },
+    {
+      "id": "info-presse-tele-35",
+      "front": "La société",
+      "back": "суспільство",
+      "example": "Cet article parle des problèmes de la société moderne.",
+      "exampleTranslation": "Ця стаття розповідає про проблеми сучасного суспільства."
+    },
+    {
+      "id": "info-presse-tele-36",
+      "front": "Le sport",
+      "back": "спорт",
+      "example": "Mon père regarde les émissions sur le sport.",
+      "exampleTranslation": "Мій батько дивиться передачі про спорт."
+    }
+  ]
+}
