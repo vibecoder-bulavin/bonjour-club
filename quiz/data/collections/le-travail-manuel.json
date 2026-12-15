@@ -1,0 +1,240 @@
+{
+  "id": "le-travail-manuel",
+  "title": "Le travail manuel",
+  "level": "A2",
+  "description": "Les activités manuelles, les matériaux, les réparations et les outils",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "travail-manuel-01",
+      "front": "L'atelier (m.)",
+      "back": "майстерня",
+      "example": "Mon père travaille dans un atelier de menuiserie.",
+      "exampleTranslation": "Мій батько працює в столярній майстерні."
+    },
+    {
+      "id": "travail-manuel-02",
+      "front": "La couture",
+      "back": "шиття",
+      "example": "Ma grand-mère adore la couture et crée ses propres vêtements.",
+      "exampleTranslation": "Моя бабуся обожнює шиття та створює власний одяг."
+    },
+    {
+      "id": "travail-manuel-03",
+      "front": "Créer",
+      "back": "створювати",
+      "example": "Elle aime créer des objets de décoration pour sa maison.",
+      "exampleTranslation": "Вона любить створювати предмети декору для свого будинку."
+    },
+    {
+      "id": "travail-manuel-04",
+      "front": "La cuisine",
+      "back": "кулінарія, приготування їжі",
+      "example": "La cuisine est une activité créative que je pratique tous les jours.",
+      "exampleTranslation": "Кулінарія — це творче заняття, яким я займаюся щодня."
+    },
+    {
+      "id": "travail-manuel-05",
+      "front": "La décoration",
+      "back": "декорування, оформлення інтер'єру",
+      "example": "La décoration de cet appartement est très moderne.",
+      "exampleTranslation": "Декорування цієї квартири виконане в дуже сучасному стилі."
+    },
+    {
+      "id": "travail-manuel-06",
+      "front": "La mécanique",
+      "back": "механіка, ремонт автомобілів",
+      "example": "Mon frère s'intéresse à la mécanique et répare des voitures.",
+      "exampleTranslation": "Мій брат цікавиться механікою та ремонтує автомобілі."
+    },
+    {
+      "id": "travail-manuel-07",
+      "front": "Monter un meuble",
+      "back": "збирати меблі",
+      "example": "Nous allons monter un nouveau meuble pour le salon.",
+      "exampleTranslation": "Ми збираємося зібрати нові меблі для вітальні."
+    },
+    {
+      "id": "travail-manuel-08",
+      "front": "Le tricot",
+      "back": "в'язання спицями",
+      "example": "Ma mère fait du tricot pendant son temps libre.",
+      "exampleTranslation": "Моя мама займається в'язанням у вільний час."
+    },
+    {
+      "id": "travail-manuel-09",
+      "front": "Le tutoriel",
+      "back": "інструкція, навчальний відеоурок",
+      "example": "J'ai regardé un tutoriel pour apprendre à fabriquer une étagère.",
+      "exampleTranslation": "Я подивилася навчальне відео, щоб навчитися робити полицю."
+    },
+    {
+      "id": "travail-manuel-10",
+      "front": "En bois",
+      "back": "дерев'яний, із дерева",
+      "example": "Nous avons acheté une table en bois pour la cuisine.",
+      "exampleTranslation": "Ми купили дерев'яний стіл для кухні."
+    },
+    {
+      "id": "travail-manuel-11",
+      "front": "En carton",
+      "back": "картонний, із картону",
+      "example": "Les enfants fabriquent une maison en carton.",
+      "exampleTranslation": "Діти виготовляють будиночок із картону."
+    },
+    {
+      "id": "travail-manuel-12",
+      "front": "En coton",
+      "back": "бавовняний, із бавовни",
+      "example": "Je préfère porter des vêtements en coton.",
+      "exampleTranslation": "Я віддаю перевагу одягу з бавовни."
+    },
+    {
+      "id": "travail-manuel-13",
+      "front": "En cuir",
+      "back": "шкіряний, зі шкіри",
+      "example": "Il porte des chaussures en cuir noir.",
+      "exampleTranslation": "Він носить чорне шкіряне взуття."
+    },
+    {
+      "id": "travail-manuel-14",
+      "front": "En fer",
+      "back": "залізний, із заліза",
+      "example": "Cette vieille porte est en fer.",
+      "exampleTranslation": "Ці старі двері зроблені із заліза."
+    },
+    {
+      "id": "travail-manuel-15",
+      "front": "En jean",
+      "back": "джинсовий, із джинсової тканини",
+      "example": "Elle porte une veste en jean.",
+      "exampleTranslation": "Вона носить джинсову куртку."
+    },
+    {
+      "id": "travail-manuel-16",
+      "front": "En laine",
+      "back": "вовняний, із вовни",
+      "example": "En hiver, je porte un pull en laine.",
+      "exampleTranslation": "Взимку я ношу вовняний светр."
+    },
+    {
+      "id": "travail-manuel-17",
+      "front": "En papier",
+      "back": "паперовий, із паперу",
+      "example": "Nous avons fabriqué des fleurs en papier.",
+      "exampleTranslation": "Ми виготовили паперові квіти."
+    },
+    {
+      "id": "travail-manuel-18",
+      "front": "En plastique",
+      "back": "пластиковий, із пластику",
+      "example": "Cette boîte en plastique est très pratique.",
+      "exampleTranslation": "Ця пластикова коробка дуже зручна."
+    },
+    {
+      "id": "travail-manuel-19",
+      "front": "En tissu",
+      "back": "тканинний, із тканини",
+      "example": "Elle a fabriqué un sac en tissu.",
+      "exampleTranslation": "Вона виготовила тканинну сумку."
+    },
+    {
+      "id": "travail-manuel-20",
+      "front": "En verre",
+      "back": "скляний, зі скла",
+      "example": "Je bois de l'eau dans un verre en verre.",
+      "exampleTranslation": "Я п'ю воду зі склянки."
+    },
+    {
+      "id": "travail-manuel-21",
+      "front": "Abîmé(e)",
+      "back": "пошкоджений, зіпсований",
+      "example": "Mon téléphone est abîmé après une chute.",
+      "exampleTranslation": "Мій телефон пошкоджений після падіння."
+    },
+    {
+      "id": "travail-manuel-22",
+      "front": "Cassé(e)",
+      "back": "зламаний, розбитий",
+      "example": "La chaise est cassée, il faut la réparer.",
+      "exampleTranslation": "Стілець зламаний, його потрібно відремонтувати."
+    },
+    {
+      "id": "travail-manuel-23",
+      "front": "Changer une pièce",
+      "back": "замінити деталь",
+      "example": "Le technicien doit changer une pièce de la machine.",
+      "exampleTranslation": "Технік повинен замінити деталь у машині."
+    },
+    {
+      "id": "travail-manuel-24",
+      "front": "La panne",
+      "back": "поломка, несправність",
+      "example": "Notre voiture est tombée en panne sur l'autoroute.",
+      "exampleTranslation": "Наша машина зламалася на автомагістралі."
+    },
+    {
+      "id": "travail-manuel-25",
+      "front": "La pièce",
+      "back": "деталь, запчастина",
+      "example": "Cette pièce est nécessaire pour réparer le réfrigérateur.",
+      "exampleTranslation": "Ця деталь необхідна для ремонту холодильника."
+    },
+    {
+      "id": "travail-manuel-26",
+      "front": "Poncer",
+      "back": "шліфувати",
+      "example": "Je dois poncer la table avant de la peindre.",
+      "exampleTranslation": "Мені потрібно відшліфувати стіл перед фарбуванням."
+    },
+    {
+      "id": "travail-manuel-27",
+      "front": "Réparer",
+      "back": "ремонтувати, лагодити",
+      "example": "Mon père sait réparer presque tous les appareils électroménagers.",
+      "exampleTranslation": "Мій батько вміє ремонтувати майже всю побутову техніку."
+    },
+    {
+      "id": "travail-manuel-28",
+      "front": "Le technicien, la technicienne",
+      "back": "технік, технікиня",
+      "example": "La technicienne vient demain pour réparer notre machine à laver.",
+      "exampleTranslation": "Завтра технікиня прийде відремонтувати нашу пральну машину."
+    },
+    {
+      "id": "travail-manuel-29",
+      "front": "L'échelle (f.)",
+      "back": "драбина",
+      "example": "Il utilise une échelle pour peindre le plafond.",
+      "exampleTranslation": "Він використовує драбину, щоб пофарбувати стелю."
+    },
+    {
+      "id": "travail-manuel-30",
+      "front": "L'outil (m.)",
+      "back": "інструмент",
+      "example": "J'ai besoin d'un outil pour monter cette étagère.",
+      "exampleTranslation": "Мені потрібен інструмент, щоб зібрати цю полицю."
+    },
+    {
+      "id": "travail-manuel-31",
+      "front": "La ponceuse",
+      "back": "шліфувальна машина",
+      "example": "Il utilise une ponceuse pour travailler le bois.",
+      "exampleTranslation": "Він використовує шліфувальну машину для обробки дерева."
+    },
+    {
+      "id": "travail-manuel-32",
+      "front": "La scie",
+      "back": "пилка",
+      "example": "Pour couper cette planche, il faut utiliser une scie.",
+      "exampleTranslation": "Щоб розрізати цю дошку, потрібно використати пилку."
+    },
+    {
+      "id": "travail-manuel-33",
+      "front": "La tondeuse",
+      "back": "газонокосарка",
+      "example": "Mon père utilise la tondeuse pour couper l'herbe du jardin.",
+      "exampleTranslation": "Мій батько використовує газонокосарку, щоб косити траву в саду."
+    }
+  ]
+}
