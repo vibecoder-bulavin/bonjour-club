@@ -1,0 +1,401 @@
+{
+  "id": "la-restauration",
+  "title": "La restauration",
+  "level": "A2",
+  "description": "Les restaurants, les plats et le vocabulaire de la dégustation",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "restauration-01",
+      "front": "Le bistrot / la brasserie",
+      "back": "бістро, традиційний ресторан",
+      "example": "Nous déjeunons souvent dans un petit bistrot français.",
+      "exampleTranslation": "Ми часто обідаємо в маленькому французькому бістро."
+    },
+    {
+      "id": "restauration-02",
+      "front": "Le fast-food",
+      "back": "заклад швидкого харчування",
+      "example": "Les enfants veulent manger dans un fast-food.",
+      "exampleTranslation": "Діти хочуть поїсти в закладі швидкого харчування."
+    },
+    {
+      "id": "restauration-03",
+      "front": "Le restaurant étoilé / gastronomique",
+      "back": "ресторан із зіркою Michelin / гастрономічний ресторан",
+      "example": "Pour notre anniversaire, nous allons dans un restaurant gastronomique.",
+      "exampleTranslation": "На нашу річницю ми йдемо до гастрономічного ресторану."
+    },
+    {
+      "id": "restauration-04",
+      "front": "Le restaurant végan",
+      "back": "веганський ресторан",
+      "example": "Ce restaurant végan ne propose aucun produit d'origine animale.",
+      "exampleTranslation": "Цей веганський ресторан не пропонує жодних продуктів тваринного походження."
+    },
+    {
+      "id": "restauration-05",
+      "front": "Le restaurant végétarien",
+      "back": "вегетаріанський ресторан",
+      "example": "Ma sœur préfère manger dans un restaurant végétarien.",
+      "exampleTranslation": "Моя сестра надає перевагу їжі у вегетаріанському ресторані."
+    },
+    {
+      "id": "restauration-06",
+      "front": "Le traiteur",
+      "back": "кейтеринг, служба готових страв",
+      "example": "Nous avons commandé le repas chez un traiteur pour la fête.",
+      "exampleTranslation": "Ми замовили їжу в кейтеринговій службі для свята."
+    },
+    {
+      "id": "restauration-07",
+      "front": "À emporter",
+      "back": "із собою, на виніс",
+      "example": "Je voudrais un café et un sandwich à emporter.",
+      "exampleTranslation": "Я хотіла б каву та сендвіч із собою."
+    },
+    {
+      "id": "restauration-08",
+      "front": "Sur place",
+      "back": "на місці, у закладі",
+      "example": "Vous préférez manger sur place ou à emporter ?",
+      "exampleTranslation": "Ви віддаєте перевагу їжі в закладі чи на виніс?"
+    },
+    {
+      "id": "restauration-09",
+      "front": "L'ambiance (f.)",
+      "back": "атмосфера",
+      "example": "J'aime beaucoup l'ambiance de ce restaurant.",
+      "exampleTranslation": "Мені дуже подобається атмосфера цього ресторану."
+    },
+    {
+      "id": "restauration-10",
+      "front": "Commander des plats",
+      "back": "замовляти страви",
+      "example": "Nous allons commander deux plats et une bouteille d'eau.",
+      "exampleTranslation": "Ми замовимо дві страви та пляшку води."
+    },
+    {
+      "id": "restauration-11",
+      "front": "Fait maison",
+      "back": "домашнього приготування",
+      "example": "Dans ce restaurant, tous les desserts sont faits maison.",
+      "exampleTranslation": "У цьому ресторані всі десерти домашнього приготування."
+    },
+    {
+      "id": "restauration-12",
+      "front": "La nappe",
+      "back": "скатертина",
+      "example": "La nappe blanche est très élégante.",
+      "exampleTranslation": "Біла скатертина дуже елегантна."
+    },
+    {
+      "id": "restauration-13",
+      "front": "Le pourboire",
+      "back": "чайові",
+      "example": "Je laisse toujours un pourboire au serveur.",
+      "exampleTranslation": "Я завжди залишаю чайові офіціанту."
+    },
+    {
+      "id": "restauration-14",
+      "front": "Les produits frais / de qualité",
+      "back": "свіжі / якісні продукти",
+      "example": "Ce restaurant utilise uniquement des produits frais et de qualité.",
+      "exampleTranslation": "Цей ресторан використовує лише свіжі та якісні продукти."
+    },
+    {
+      "id": "restauration-15",
+      "front": "Le serveur, la serveuse",
+      "back": "офіціант, офіціантка",
+      "example": "La serveuse nous apporte le menu.",
+      "exampleTranslation": "Офіціантка приносить нам меню."
+    },
+    {
+      "id": "restauration-16",
+      "front": "Le service",
+      "back": "обслуговування",
+      "example": "Le service dans ce restaurant est excellent.",
+      "exampleTranslation": "Обслуговування в цьому ресторані чудове."
+    },
+    {
+      "id": "restauration-17",
+      "front": "Le tablier",
+      "back": "фартух",
+      "example": "Le cuisinier porte un tablier blanc.",
+      "exampleTranslation": "Кухар носить білий фартух."
+    },
+    {
+      "id": "restauration-18",
+      "front": "Le bœuf bourguignon",
+      "back": "бургундська яловичина",
+      "example": "Mon père prépare un délicieux bœuf bourguignon.",
+      "exampleTranslation": "Мій батько готує смачну бургундську яловичину."
+    },
+    {
+      "id": "restauration-19",
+      "front": "Le bouillon",
+      "back": "бульйон",
+      "example": "Je mange un bouillon chaud quand je suis malade.",
+      "exampleTranslation": "Я їм гарячий бульйон, коли хворію."
+    },
+    {
+      "id": "restauration-20",
+      "front": "La choucroute",
+      "back": "шукрут, тушкована квашена капуста",
+      "example": "La choucroute est une spécialité de l'Alsace.",
+      "exampleTranslation": "Шукрут є традиційною стравою Ельзасу."
+    },
+    {
+      "id": "restauration-21",
+      "front": "Le clafoutis",
+      "back": "клафуті, французький пиріг із фруктами",
+      "example": "Ma grand-mère prépare un clafoutis aux cerises.",
+      "exampleTranslation": "Моя бабуся готує клафуті з вишнями."
+    },
+    {
+      "id": "restauration-22",
+      "front": "Le confit",
+      "back": "конфі, м'ясо, повільно приготоване у власному жирі",
+      "example": "Je voudrais goûter le confit de canard.",
+      "exampleTranslation": "Я хотіла б скуштувати качине конфі."
+    },
+    {
+      "id": "restauration-23",
+      "front": "Le couscous",
+      "back": "кускус",
+      "example": "Nous mangeons du couscous avec des légumes et de la viande.",
+      "exampleTranslation": "Ми їмо кускус з овочами та м'ясом."
+    },
+    {
+      "id": "restauration-24",
+      "front": "Les crêpes (f.)",
+      "back": "млинці, крепи",
+      "example": "Les enfants adorent les crêpes au chocolat.",
+      "exampleTranslation": "Діти обожнюють млинці з шоколадом."
+    },
+    {
+      "id": "restauration-25",
+      "front": "Le flan",
+      "back": "флан, молочний десерт",
+      "example": "Je prends souvent un flan à la vanille au dessert.",
+      "exampleTranslation": "Я часто беру на десерт ванільний флан."
+    },
+    {
+      "id": "restauration-26",
+      "front": "Le fondant au chocolat",
+      "back": "шоколадний фондан",
+      "example": "Ce fondant au chocolat a un cœur liquide.",
+      "exampleTranslation": "Цей шоколадний фондан має рідку серединку."
+    },
+    {
+      "id": "restauration-27",
+      "front": "Le gratin",
+      "back": "запіканка з рум'яною скоринкою",
+      "example": "Nous préparons un gratin de pommes de terre pour le dîner.",
+      "exampleTranslation": "Ми готуємо картопляну запіканку на вечерю."
+    },
+    {
+      "id": "restauration-28",
+      "front": "Le pâté",
+      "back": "паштет",
+      "example": "Je mange du pâté avec du pain frais.",
+      "exampleTranslation": "Я їм паштет зі свіжим хлібом."
+    },
+    {
+      "id": "restauration-29",
+      "front": "Les poireaux-vinaigrette",
+      "back": "цибуля-порей із вінегретною заправкою",
+      "example": "En entrée, je commande des poireaux-vinaigrette.",
+      "exampleTranslation": "На закуску я замовляю цибулю-порей із вінегретною заправкою."
+    },
+    {
+      "id": "restauration-30",
+      "front": "Le pot-au-feu",
+      "back": "пот-о-фе, французька м'ясна страва з бульйоном та овочами",
+      "example": "En hiver, ma famille prépare souvent un pot-au-feu.",
+      "exampleTranslation": "Взимку моя родина часто готує пот-о-фе."
+    },
+    {
+      "id": "restauration-31",
+      "front": "La purée",
+      "back": "пюре",
+      "example": "Je voudrais de la purée avec mon poulet.",
+      "exampleTranslation": "Я хотіла б пюре до своєї курки."
+    },
+    {
+      "id": "restauration-32",
+      "front": "La ratatouille",
+      "back": "рататуй, овочеве рагу",
+      "example": "La ratatouille est préparée avec des légumes méditerranéens.",
+      "exampleTranslation": "Рататуй готують із середземноморських овочів."
+    },
+    {
+      "id": "restauration-33",
+      "front": "Les saucisses (f.)",
+      "back": "сосиски, ковбаски",
+      "example": "Nous faisons griller des saucisses au barbecue.",
+      "exampleTranslation": "Ми смажимо ковбаски на барбекю."
+    },
+    {
+      "id": "restauration-34",
+      "front": "Le tartare (de bœuf, d'algues, etc.)",
+      "back": "тартар (із яловичини, водоростей тощо)",
+      "example": "Mon mari commande souvent un tartare de bœuf au restaurant.",
+      "exampleTranslation": "Мій чоловік часто замовляє в ресторані тартар із яловичини."
+    },
+    {
+      "id": "restauration-35",
+      "front": "La tartiflette",
+      "back": "тартифлет, французька картопляна запіканка із сиром",
+      "example": "La tartiflette est un plat traditionnel des Alpes.",
+      "exampleTranslation": "Тартифлет — традиційна страва Альп."
+    },
+    {
+      "id": "restauration-36",
+      "front": "À point",
+      "back": "середнього ступеня просмаження",
+      "example": "Je voudrais un steak à point, s'il vous plaît.",
+      "exampleTranslation": "Я хотіла б стейк середнього ступеня просмаження, будь ласка."
+    },
+    {
+      "id": "restauration-37",
+      "front": "Bien cuit(e)",
+      "back": "добре просмажений / добре приготований",
+      "example": "Il préfère son steak bien cuit.",
+      "exampleTranslation": "Він віддає перевагу добре просмаженому стейку."
+    },
+    {
+      "id": "restauration-38",
+      "front": "Saignant(e)",
+      "back": "із кров'ю, слабкого ступеня просмаження",
+      "example": "Je voudrais un steak saignant.",
+      "exampleTranslation": "Я хотіла б стейк із кров'ю."
+    },
+    {
+      "id": "restauration-39",
+      "front": "Acide",
+      "back": "кислий",
+      "example": "Ce citron est très acide.",
+      "exampleTranslation": "Цей лимон дуже кислий."
+    },
+    {
+      "id": "restauration-40",
+      "front": "Amer / amère",
+      "back": "гіркий / гірка",
+      "example": "Le café sans sucre est parfois amer.",
+      "exampleTranslation": "Кава без цукру іноді гірка."
+    },
+    {
+      "id": "restauration-41",
+      "front": "Épicé(e) / pimenté(e)",
+      "back": "пряний / гострий",
+      "example": "J'aime les plats épicés, mais pas trop pimentés.",
+      "exampleTranslation": "Я люблю пряні страви, але не надто гострі."
+    },
+    {
+      "id": "restauration-42",
+      "front": "Fade",
+      "back": "прісний, позбавлений смаку",
+      "example": "Cette soupe est trop fade, il faut ajouter du sel.",
+      "exampleTranslation": "Цей суп надто прісний, потрібно додати солі."
+    },
+    {
+      "id": "restauration-43",
+      "front": "Goûteux / goûteuse",
+      "back": "смачний, насичений на смак",
+      "example": "Ce plat est très goûteux grâce aux épices.",
+      "exampleTranslation": "Ця страва дуже смачна завдяки спеціям."
+    },
+    {
+      "id": "restauration-44",
+      "front": "Gras / grasse",
+      "back": "жирний",
+      "example": "Je n'aime pas les plats trop gras.",
+      "exampleTranslation": "Я не люблю надто жирні страви."
+    },
+    {
+      "id": "restauration-45",
+      "front": "Salé(e)",
+      "back": "солоний",
+      "example": "Cette soupe est beaucoup trop salée.",
+      "exampleTranslation": "Цей суп занадто солоний."
+    },
+    {
+      "id": "restauration-46",
+      "front": "Sucré(e)",
+      "back": "солодкий",
+      "example": "Je préfère les desserts peu sucrés.",
+      "exampleTranslation": "Я віддаю перевагу не дуже солодким десертам."
+    },
+    {
+      "id": "restauration-47",
+      "front": "Déguster",
+      "back": "куштувати, смакувати",
+      "example": "Nous allons déguster un nouveau dessert.",
+      "exampleTranslation": "Ми будемо смакувати новий десерт."
+    },
+    {
+      "id": "restauration-48",
+      "front": "Goûter",
+      "back": "куштувати, пробувати на смак",
+      "example": "Je voudrais goûter cette spécialité française.",
+      "exampleTranslation": "Я хотіла б скуштувати цю французьку страву."
+    },
+    {
+      "id": "restauration-49",
+      "front": "Grignoter",
+      "back": "перекушувати, їсти потроху",
+      "example": "J'aime grignoter des fruits entre les repas.",
+      "exampleTranslation": "Я люблю перекушувати фруктами між основними прийомами їжі."
+    },
+    {
+      "id": "restauration-50",
+      "front": "Se régaler",
+      "back": "насолоджуватися їжею, смакувати",
+      "example": "Nous nous sommes régalés dans ce restaurant.",
+      "exampleTranslation": "Ми чудово посмакували в цьому ресторані."
+    },
+    {
+      "id": "restauration-51",
+      "front": "Allergique (à...)",
+      "back": "з алергією (на...)",
+      "example": "Je suis allergique aux fruits de mer.",
+      "exampleTranslation": "У мене алергія на морепродукти."
+    },
+    {
+      "id": "restauration-52",
+      "front": "Difficile",
+      "back": "вибагливий у їжі",
+      "example": "Mon fils est difficile : il n'aime pas les légumes.",
+      "exampleTranslation": "Мій син вибагливий у їжі: він не любить овочі."
+    },
+    {
+      "id": "restauration-53",
+      "front": "Gourmand(e)",
+      "back": "ласун, ласунка; той, хто любить смачно поїсти",
+      "example": "Elle est très gourmande et adore le chocolat.",
+      "exampleTranslation": "Вона велика ласунка й обожнює шоколад."
+    },
+    {
+      "id": "restauration-54",
+      "front": "Gourmet",
+      "back": "гурман, поціновувач вишуканої їжі",
+      "example": "Mon père est gourmet et aime découvrir de nouveaux restaurants.",
+      "exampleTranslation": "Мій батько гурман і любить відкривати для себе нові ресторани."
+    },
+    {
+      "id": "restauration-55",
+      "front": "Végan(e)",
+      "back": "веган, веганка",
+      "example": "Mon amie est végane et ne mange aucun produit animal.",
+      "exampleTranslation": "Моя подруга веганка й не вживає жодних продуктів тваринного походження."
+    },
+    {
+      "id": "restauration-56",
+      "front": "Végétarien(ne)",
+      "back": "вегетаріанець, вегетаріанка",
+      "example": "Il est végétarien depuis cinq ans.",
+      "exampleTranslation": "Він вегетаріанець уже п'ять років."
+    }
+  ]
+}
