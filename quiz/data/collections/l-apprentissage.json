@@ -1,0 +1,282 @@
+{
+  "id": "l-apprentissage",
+  "title": "L’apprentissage",
+  "level": "B1",
+  "description": "Les méthodes d’apprentissage, la formation continue et le développement des compétences.",
+  "languagePair": "fr-uk",
+  "cards": [
+    {
+      "id": "word-01",
+      "front": "L’auto-formation (f.)",
+      "back": "самоосвіта, самостійне навчання",
+      "example": "L'auto-formation permet d'apprendre à son propre rythme.",
+      "exampleTranslation": "Самоосвіта дозволяє навчатися у власному темпі."
+    },
+    {
+      "id": "word-02",
+      "front": "Le coaching",
+      "back": "коучинг, індивідуальний супровід",
+      "example": "Le coaching m'aide à atteindre mes objectifs professionnels.",
+      "exampleTranslation": "Коучинг допомагає мені досягати професійних цілей."
+    },
+    {
+      "id": "word-03",
+      "front": "Le cours en groupe",
+      "back": "групове заняття",
+      "example": "Je préfère les cours en groupe parce que j'aime échanger avec les autres.",
+      "exampleTranslation": "Я віддаю перевагу груповим заняттям, тому що люблю спілкуватися з іншими."
+    },
+    {
+      "id": "word-04",
+      "front": "Le cours particulier",
+      "back": "індивідуальне заняття",
+      "example": "Elle prend des cours particuliers de français deux fois par semaine.",
+      "exampleTranslation": "Вона займається французькою індивідуально двічі на тиждень."
+    },
+    {
+      "id": "word-05",
+      "front": "Le e-learning",
+      "back": "електронне навчання, онлайн-навчання",
+      "example": "Le e-learning offre beaucoup de possibilités aux personnes qui travaillent.",
+      "exampleTranslation": "Онлайн-навчання пропонує багато можливостей людям, які працюють."
+    },
+    {
+      "id": "word-06",
+      "front": "Faire / intégrer une école",
+      "back": "вступати до навчального закладу",
+      "example": "Il souhaite intégrer une école de commerce après le lycée.",
+      "exampleTranslation": "Він хоче вступити до бізнес-школи після ліцею."
+    },
+    {
+      "id": "word-07",
+      "front": "L’hypnocoaching (m.)",
+      "back": "гіпнокоучинг",
+      "example": "L'hypnocoaching combine des techniques d'hypnose et de coaching.",
+      "exampleTranslation": "Гіпнокоучинг поєднує техніки гіпнозу та коучингу."
+    },
+    {
+      "id": "word-08",
+      "front": "La masterclass",
+      "back": "майстер-клас, інтенсивне заняття з експертом",
+      "example": "J'ai participé à une masterclass sur le marketing digital.",
+      "exampleTranslation": "Я взяла участь у майстер-класі з цифрового маркетингу."
+    },
+    {
+      "id": "word-09",
+      "front": "Le MOOC",
+      "back": "масовий відкритий онлайн-курс",
+      "example": "J'ai suivi un MOOC sur l'intelligence artificielle.",
+      "exampleTranslation": "Я пройшла відкритий онлайн-курс зі штучного інтелекту."
+    },
+    {
+      "id": "word-10",
+      "front": "Le SPOC",
+      "back": "обмежений за кількістю учасників онлайн-курс",
+      "example": "Le SPOC permet de suivre une formation en petit groupe.",
+      "exampleTranslation": "SPOC дозволяє проходити навчання в невеликій групі."
+    },
+    {
+      "id": "word-11",
+      "front": "Le SOOC",
+      "back": "спеціалізований відкритий онлайн-курс",
+      "example": "Ce SOOC propose des cours spécialisés pour les professionnels.",
+      "exampleTranslation": "Цей спеціалізований онлайн-курс пропонує заняття для професіоналів."
+    },
+    {
+      "id": "word-12",
+      "front": "Passer par une école",
+      "back": "проходити навчання через навчальний заклад",
+      "example": "Pour devenir ingénieur, il faut souvent passer par une école spécialisée.",
+      "exampleTranslation": "Щоб стати інженером, часто потрібно навчатися у спеціалізованому закладі."
+    },
+    {
+      "id": "word-13",
+      "front": "L’audio (m.)",
+      "back": "аудіо, аудіозапис",
+      "example": "Je préfère écouter des audios pour apprendre de nouvelles langues.",
+      "exampleTranslation": "Я віддаю перевагу прослуховуванню аудіозаписів для вивчення нових мов."
+    },
+    {
+      "id": "word-14",
+      "front": "Le dispositif (d’accompagnement)",
+      "back": "система (супроводу), програма підтримки",
+      "example": "L'université propose un dispositif d'accompagnement pour les étudiants étrangers.",
+      "exampleTranslation": "Університет пропонує програму підтримки для іноземних студентів."
+    },
+    {
+      "id": "word-15",
+      "front": "Le format court ≠ le format long",
+      "back": "короткий формат ≠ довгий формат",
+      "example": "Je préfère les formations en format court parce qu'elles sont plus faciles à suivre.",
+      "exampleTranslation": "Я віддаю перевагу коротким навчальним програмам, тому що їх легше проходити."
+    },
+    {
+      "id": "word-16",
+      "front": "La plateforme",
+      "back": "платформа",
+      "example": "Cette plateforme propose des formations gratuites en ligne.",
+      "exampleTranslation": "Ця платформа пропонує безкоштовні онлайн-курси."
+    },
+    {
+      "id": "word-17",
+      "front": "La vidéo",
+      "back": "відео",
+      "example": "Les vidéos rendent l'apprentissage plus intéressant.",
+      "exampleTranslation": "Відео роблять навчання цікавішим."
+    },
+    {
+      "id": "word-18",
+      "front": "Apprendre un nouveau métier",
+      "back": "опановувати нову професію",
+      "example": "Elle veut apprendre un nouveau métier pour changer de carrière.",
+      "exampleTranslation": "Вона хоче опанувати нову професію, щоб змінити кар'єру."
+    },
+    {
+      "id": "word-19",
+      "front": "Changer de secteur d’activité",
+      "back": "змінювати сферу діяльності",
+      "example": "Après dix ans dans la restauration, il souhaite changer de secteur d'activité.",
+      "exampleTranslation": "Після десяти років у ресторанному бізнесі він хоче змінити сферу діяльності."
+    },
+    {
+      "id": "word-20",
+      "front": "Devenir (humoriste)",
+      "back": "стати (гумористом)",
+      "example": "Il rêve de devenir humoriste depuis son enfance.",
+      "exampleTranslation": "Він мріє стати гумористом із дитинства."
+    },
+    {
+      "id": "word-21",
+      "front": "La reconversion professionnelle",
+      "back": "професійна перекваліфікація, зміна професії",
+      "example": "La reconversion professionnelle peut être une excellente occasion de commencer une nouvelle vie.",
+      "exampleTranslation": "Професійна перекваліфікація може стати чудовою можливістю розпочати нове життя."
+    },
+    {
+      "id": "word-22",
+      "front": "Redonner du sens à son travail",
+      "back": "знову знайти сенс у своїй роботі",
+      "example": "Elle veut redonner du sens à son travail et se sentir plus utile.",
+      "exampleTranslation": "Вона хоче знову знайти сенс у своїй роботі та відчувати себе кориснішою."
+    },
+    {
+      "id": "word-23",
+      "front": "Se sentir utile",
+      "back": "відчувати себе корисним",
+      "example": "Il aime aider les autres parce qu'il se sent utile.",
+      "exampleTranslation": "Він любить допомагати іншим, тому що відчуває себе корисним."
+    },
+    {
+      "id": "word-24",
+      "front": "S'intéresser à un nouveau métier",
+      "back": "цікавитися новою професією",
+      "example": "Elle commence à s'intéresser au métier de développeuse web.",
+      "exampleTranslation": "Вона починає цікавитися професією веброзробниці."
+    },
+    {
+      "id": "word-25",
+      "front": "Tester un nouveau métier",
+      "back": "спробувати себе в новій професії",
+      "example": "Avant de changer de carrière, il veut tester un nouveau métier.",
+      "exampleTranslation": "Перш ніж змінити кар'єру, він хоче спробувати себе в новій професії."
+    },
+    {
+      "id": "word-26",
+      "front": "Avoir confiance en soi",
+      "back": "бути впевненим у собі",
+      "example": "Pour réussir un entretien, il faut avoir confiance en soi.",
+      "exampleTranslation": "Щоб успішно пройти співбесіду, потрібно бути впевненим у собі."
+    },
+    {
+      "id": "word-27",
+      "front": "La concentration",
+      "back": "концентрація, зосередженість",
+      "example": "La concentration est essentielle pour apprendre efficacement.",
+      "exampleTranslation": "Концентрація необхідна для ефективного навчання."
+    },
+    {
+      "id": "word-28",
+      "front": "Être motivé(e)",
+      "back": "бути мотивованим",
+      "example": "Je suis très motivée pour apprendre une nouvelle langue.",
+      "exampleTranslation": "Я дуже мотивована вивчати нову мову."
+    },
+    {
+      "id": "word-29",
+      "front": "La mémoire",
+      "back": "пам'ять",
+      "example": "La mémoire joue un rôle important dans l'apprentissage.",
+      "exampleTranslation": "Пам'ять відіграє важливу роль у навчанні."
+    },
+    {
+      "id": "word-30",
+      "front": "Mémoriser",
+      "back": "запам'ятовувати",
+      "example": "Il est plus facile de mémoriser les mots en les utilisant dans des phrases.",
+      "exampleTranslation": "Легше запам'ятовувати слова, використовуючи їх у реченнях."
+    },
+    {
+      "id": "word-31",
+      "front": "Ne pas avoir peur / honte de parler (en espagnol)",
+      "back": "не боятися / не соромитися говорити (іспанською)",
+      "example": "Il ne faut pas avoir honte de parler une langue étrangère avec des erreurs.",
+      "exampleTranslation": "Не потрібно соромитися говорити іноземною мовою з помилками."
+    },
+    {
+      "id": "word-32",
+      "front": "Savoir synthétiser",
+      "back": "вміти узагальнювати, стисло викладати інформацію",
+      "example": "Un bon étudiant doit savoir synthétiser les informations importantes.",
+      "exampleTranslation": "Хороший студент повинен вміти узагальнювати важливу інформацію."
+    },
+    {
+      "id": "word-33",
+      "front": "Se concentrer",
+      "back": "зосереджуватися",
+      "example": "J'ai du mal à me concentrer quand il y a du bruit.",
+      "exampleTranslation": "Мені важко зосередитися, коли навколо шумно."
+    },
+    {
+      "id": "word-34",
+      "front": "Les soft skills (f.)",
+      "back": "гнучкі навички, особистісні та соціальні навички",
+      "example": "Les soft skills sont très recherchées par les entreprises.",
+      "exampleTranslation": "Гнучкі навички дуже затребувані серед роботодавців."
+    },
+    {
+      "id": "word-35",
+      "front": "Ancrer les connaissances",
+      "back": "закріплювати знання",
+      "example": "Pour ancrer les connaissances, il faut régulièrement réviser.",
+      "exampleTranslation": "Щоб закріпити знання, потрібно регулярно повторювати матеріал."
+    },
+    {
+      "id": "word-36",
+      "front": "Booster l’apprentissage",
+      "back": "прискорювати, покращувати процес навчання",
+      "example": "Les exercices pratiques peuvent booster l'apprentissage.",
+      "exampleTranslation": "Практичні вправи можуть покращити процес навчання."
+    },
+    {
+      "id": "word-37",
+      "front": "Être expert(e)",
+      "back": "бути експертом, фахівцем",
+      "example": "Elle est experte dans le domaine de la communication digitale.",
+      "exampleTranslation": "Вона є експерткою у сфері цифрової комунікації."
+    },
+    {
+      "id": "word-38",
+      "front": "Reprendre des études",
+      "back": "відновити навчання, знову піти навчатися",
+      "example": "À 35 ans, il a décidé de reprendre ses études à l'université.",
+      "exampleTranslation": "У 35 років він вирішив знову піти навчатися до університету."
+    },
+    {
+      "id": "word-39",
+      "front": "L'université inter-âges (f.)",
+      "back": "університет третього віку, університет для людей різного віку",
+      "example": "L'université inter-âges permet aux adultes et aux retraités de continuer à apprendre.",
+      "exampleTranslation": "Університет третього віку дозволяє дорослим і пенсіонерам продовжувати навчання."
+    }
+  ]
+}
