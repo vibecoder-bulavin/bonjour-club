@@ -23,6 +23,27 @@ h1{font:900 clamp(48px,7vw,82px)/.98 Nunito,sans-serif;letter-spacing:-.04em;mar
 .learning-note{max-width:790px;margin:18px auto 0;color:#bcb3a6;font-size:10px;line-height:1.8}
 .next-step{max-width:790px;margin:38px auto 0;border:1px solid #b99a7066;padding:22px 25px;display:flex;justify-content:space-between;gap:20px;align-items:center}.next-step strong{display:block;font:800 18px Nunito,sans-serif;margin-bottom:5px}.next-step p{margin:0;color:#c5bdaf;font-size:11px;line-height:1.7}.next-step span{color:var(--gold);font-size:22px}
 @media(max-width:650px){.topbar{padding:19px 5vw}.top-note{display:none}main{padding:32px 5vw 65px}.case-head{display:block;margin:34px 0 25px}.stamp{display:inline-block;margin-top:22px}.letter{font-size:15px}.next-step{align-items:flex-start}}
+ 
+.word{font:inherit;color:inherit;background:transparent;border:0;border-radius:3px;padding:0 1px;cursor:pointer;text-decoration:underline;text-decoration-color:#b99a70;text-decoration-thickness:1px;text-underline-offset:4px}
+.word:hover,.word:focus-visible,.word.active{background:#b99a7040;outline:0}
+.letter p{white-space:normal;margin:0 0 16px}
+.saved-vocab{max-width:790px;margin:26px auto 0;border:1px solid #b99a7066;padding:18px 20px}
+.saved-head{display:flex;justify-content:space-between;gap:12px;color:var(--gold);font-size:9px;letter-spacing:.15em;font-weight:800}
+.saved-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.saved-chip{border:1px solid #b99a7066;padding:7px 10px;color:var(--paper);font-size:10px}
+.saved-chip span{color:#d6b98f;margin-left:5px}
+.saved-empty{font-size:10px;color:#bcb3a6}
+.vocab-popover{position:fixed;z-index:20;width:min(310px,calc(100vw - 28px));background:var(--paper);color:var(--ink);border:1px solid var(--gold);padding:20px;box-shadow:0 14px 45px #090c14a8}
+.vocab-popover[hidden]{display:none}
+.pop-close{position:absolute;right:9px;top:7px;border:0;background:none;color:var(--burgundy);font-size:23px;cursor:pointer;line-height:1}
+.pop-kicker{font-size:8px;letter-spacing:.16em;color:var(--burgundy);font-weight:800;padding-right:25px}
+.pop-term{font:900 22px Nunito,sans-serif;margin:12px 0 2px}
+.pop-translation{font:800 20px Nunito,sans-serif;color:var(--burgundy);line-height:1.25}
+.pop-lemma{font-size:10px;color:#66594d;margin-top:12px;line-height:1.7}
+.pop-grammar{font-size:10px;color:#66594d;line-height:1.7;margin-top:3px}
+.save-word{width:100%;margin-top:16px;background:var(--burgundy);color:#fff;border:0;padding:12px 10px;font:700 9px Montserrat;letter-spacing:.08em;cursor:pointer}
+.save-word:disabled{opacity:.55;cursor:default}
+@media(max-width:650px){.vocab-popover{width:min(310px,calc(100vw - 24px));padding:17px}.saved-vocab{padding:15px}}
 </style></head>
 <body>
 <header class="topbar"><a class="brand" href="../">LES PETITES ENQUÊTES<small>FRANÇAIS AVEC VLADA</small></a><span class="top-note">АРХІВ НАВЧАЛЬНИХ РОЗСЛІДУВАНЬ</span></header>
@@ -31,22 +52,111 @@ h1{font:900 clamp(48px,7vw,82px)/.98 Nunito,sans-serif;letter-spacing:-.04em;mar
 <section class="case-head"><div><div class="eyebrow">ГОТЕЛЬ BELLEVUE · РІВЕНЬ A1–A2</div><h1>Chambre 17</h1><p class="intro">Гість готелю зник за загадкових обставин. Його речі залишилися в номері. Директор готелю, Monsieur Laurent, просить вас допомогти з'ясувати, що сталося. Почніть із листа, який він надіслав вам.</p></div><div class="stamp">ДОСЬЄ<br><strong>№ 001</strong><br>НЕ РОЗКРИТО</div></section>
 <div class="learning-strip"><span>ЧИТАННЯ</span><span>ЛЕКСИКА A1–A2</span><span>РОЗУМІННЯ ТЕКСТУ</span><span>БЕЗКОШТОВНО</span></div>
 <article class="document"><div class="doc-meta"><span>HÔTEL BELLEVUE</span><span>COURRIER PERSONNEL</span></div><div class="doc-rule"></div><div class="doc-label">LETTRE · DOCUMENT 01</div><h2>Une demande d’aide</h2>
-<div class="letter">Madame, Monsieur,
-
-Je vous écris parce que j’ai besoin de votre aide.
-
-Un client de mon hôtel, Monsieur Moreau, a disparu. Il est arrivé il y a trois jours et il a pris la chambre 17.
-
-Pendant son séjour, il était assez discret. Il ne parlait pas beaucoup avec les autres clients. Il posait souvent des questions sur les personnes qui logeaient à l’hôtel.
-
-Un soir, il a reçu une lettre. Je ne sais pas qui l’a envoyée. Plus tard, il a demandé à Camille, notre réceptionniste, de le réveiller tôt le lendemain matin.
-
-Mais ce matin, il n’était plus dans sa chambre. Sa valise, ses vêtements et sa montre sont toujours là.
-
-Cette disparition est très étrange. Pouvez-vous venir à l’hôtel et m’aider à comprendre la situation ?
-
-Je compte sur vous.</div>
+<div class="letter" id="interactiveLetter">
+<p><button class="word" data-key="salutation">Madame, Monsieur</button>,</p>
+<p><button class="word" data-key="je-vous-ecris">Je vous écris</button> <button class="word" data-key="parce-que">parce que</button> <button class="word" data-key="besoin-aide">j’ai besoin de votre aide</button>.</p>
+<p><button class="word" data-key="un-client">Un client</button> <button class="word" data-key="hotel">de mon hôtel</button>, <button class="word" data-key="moreau">Monsieur Moreau</button>, <button class="word" data-key="disparu">a disparu</button>. <button class="word" data-key="arrive">Il est arrivé</button> <button class="word" data-key="il-y-a">il y a trois jours</button> et <button class="word" data-key="pris">il a pris</button> <button class="word" data-key="chambre">la chambre 17</button>.</p>
+<p><button class="word" data-key="pendant">Pendant son séjour</button>, <button class="word" data-key="etait">il était</button> <button class="word" data-key="discret">assez discret</button>. <button class="word" data-key="parlait">Il ne parlait pas beaucoup</button> <button class="word" data-key="autres-clients">avec les autres clients</button>. <button class="word" data-key="posait">Il posait souvent des questions</button> <button class="word" data-key="personnes">sur les personnes</button> <button class="word" data-key="logeaient">qui logeaient à l’hôtel</button>.</p>
+<p><button class="word" data-key="un-soir">Un soir</button>, <button class="word" data-key="recu">il a reçu</button> <button class="word" data-key="lettre">une lettre</button>. <button class="word" data-key="je-ne-sais">Je ne sais pas</button> <button class="word" data-key="envoyee">qui l’a envoyée</button>. <button class="word" data-key="plus-tard">Plus tard</button>, <button class="word" data-key="demande">il a demandé</button> <button class="word" data-key="camille">à Camille</button>, <button class="word" data-key="receptionniste">notre réceptionniste</button>, <button class="word" data-key="reveiller">de le réveiller</button> <button class="word" data-key="tot">tôt</button> <button class="word" data-key="lendemain">le lendemain matin</button>.</p>
+<p><button class="word" data-key="mais">Mais</button> <button class="word" data-key="ce-matin">ce matin</button>, <button class="word" data-key="netait-plus">il n’était plus</button> <button class="word" data-key="dans">dans</button> <button class="word" data-key="sa-chambre">sa chambre</button>. <button class="word" data-key="valise">Sa valise</button>, <button class="word" data-key="vetements">ses vêtements</button> et <button class="word" data-key="montre">sa montre</button> <button class="word" data-key="toujours-la">sont toujours là</button>.</p>
+<p><button class="word" data-key="disparition">Cette disparition</button> <button class="word" data-key="etrange">est très étrange</button>. <button class="word" data-key="pouvez-vous">Pouvez-vous</button> <button class="word" data-key="venir">venir</button> <button class="word" data-key="a-hotel">à l’hôtel</button> et <button class="word" data-key="maider">m’aider</button> <button class="word" data-key="comprendre">à comprendre</button> <button class="word" data-key="situation">la situation</button> ?</p>
+<p><button class="word" data-key="compte">Je compte sur vous</button>.</p>
+</div>
 <p class="signature">Cordialement,<br><strong>Monsieur Laurent</strong><br>Directeur de l’Hôtel Bellevue</p></article>
-<p class="learning-note">Ви отримали цей лист перед поїздкою до Hôtel Bellevue. Прочитайте його уважно: деталі та мовні підказки допоможуть вам рухатися далі. Інтерактивний словник і завдання будуть додані на наступному етапі.</p>
+<p class="learning-note">Натискайте на підкреслені слова та вирази, щоб побачити переклад і граматичну підказку. Словничок зберігається в цьому браузері на вашому пристрої.</p>
+<section class="saved-vocab" aria-live="polite"><div class="saved-head"><strong>МІЙ СЛОВНИЧОК</strong><span id="savedCount">0 слів</span></div><div id="savedList" class="saved-list"><span class="saved-empty">Збережені слова з’являтимуться тут.</span></div></section>
+<div class="vocab-popover" id="vocabPopover" role="dialog" aria-label="Словникова картка" hidden>
+<button class="pop-close" id="popClose" type="button" aria-label="Закрити">×</button>
+<div class="pop-kicker">FRANÇAIS → УКРАЇНСЬКА</div><div class="pop-term" id="popTerm"></div><div class="pop-translation" id="popTranslation"></div><div class="pop-lemma" id="popLemma"></div><div class="pop-grammar" id="popGrammar"></div>
+<button class="save-word" id="saveWord" type="button">＋ ЗБЕРЕГТИ У СЛОВНИЧОК</button>
+</div>
 <section class="next-step"><div><strong>Наступний етап: дослідження листа</strong><p>Надалі тут з'являться інтерактивний словник і завдання на розуміння прочитаного.</p></div><span>↗</span></section>
-</main></body></html>
+</main><script>
+(function(){
+const dictionary={
+salutation:["Madame, Monsieur","Пані, панове","Madame / Monsieur","Формальне звертання на початку листа."],
+"je-vous-ecris":["Je vous écris","Я пишу вам","écrire · présent","Présent: дія відбувається зараз. vous — ввічлива форма звертання."],
+"parce-que":["parce que","тому що","parce que","Сполучник причини."],
+"besoin-aide":["j’ai besoin de votre aide","мені потрібна ваша допомога","avoir besoin de quelque chose","Конструкція avoir besoin de + іменник."],
+"un-client":["Un client","Клієнт / постоялець","un client","Іменник чоловічого роду."],
+hotel:["de mon hôtel","мого готелю","un hôtel","Прийменник de + присвійний прикметник mon."],
+moreau:["Monsieur Moreau","пан Моро","Monsieur Moreau","Звертання та власне ім’я."],
+disparu:["a disparu","зник","disparaître · passé composé","Passé composé: завершена подія в минулому."],
+arrive:["Il est arrivé","Він прибув","arriver · passé composé","Passé composé з être; arrivé узгоджується з підметом."],
+"il-y-a":["il y a trois jours","три дні тому","il y a","Конструкція il y a + проміжок часу."],
+pris:["il a pris","він узяв / обрав","prendre · passé composé","Passé composé: avoir + participe passé pris."],
+chambre:["la chambre 17","номер 17","une chambre","Chambre — кімната; у готелі — номер."],
+pendant:["Pendant son séjour","Під час його перебування","un séjour","Pendant позначає тривалість або період."],
+etait:["il était","він був","être · imparfait","Imparfait: опис стану в минулому."],
+discret:["assez discret","досить стриманий / непомітний","discret, discrète","Прикметник; узгоджується з іменником."],
+parlait:["Il ne parlait pas beaucoup","Він мало розмовляв","parler · imparfait","Imparfait описує звичну або тривалу дію в минулому."],
+"autres-clients":["avec les autres clients","з іншими клієнтами","un client · les autres","Les autres — інші; client — клієнт."],
+posait:["Il posait souvent des questions","Він часто ставив запитання","poser · imparfait","Imparfait для повторюваної дії в минулому."],
+personnes:["sur les personnes","про людей","une personne","Іменник жіночого роду."],
+logeaient:["qui logeaient à l’hôtel","які проживали в готелі","loger · imparfait","Imparfait: тривала ситуація в минулому."],
+"un-soir":["Un soir","Одного вечора","un soir","Обставина часу."],
+recu:["il a reçu","він отримав","recevoir · passé composé","Passé composé; reçu — participe passé."],
+lettre:["une lettre","лист","une lettre","Іменник жіночого роду."],
+"je-ne-sais":["Je ne sais pas","Я не знаю","savoir · présent","Заперечення ne ... pas."],
+envoyee:["qui l’a envoyée","хто її надіслав","envoyer · passé composé","Envoyée узгоджується з прямим додатком l’, який стоїть перед дієсловом."],
+"plus-tard":["Plus tard","Пізніше","plus tard","Прислівниковий вираз часу."],
+demande:["il a demandé","він попросив / запитав","demander · passé composé","Passé composé: завершена дія."],
+camille:["à Camille","Камілль","Camille","Ім’я; прийменник à вводить непрямий додаток."],
+receptionniste:["notre réceptionniste","наш адміністратор / наша адміністраторка","un / une réceptionniste","Іменник спільного роду."],
+reveiller:["de le réveiller","розбудити його","réveiller quelqu’un","Інфінітив після конструкції demander à quelqu’un de faire quelque chose."],
+tot:["tôt","рано","tôt","Прислівник часу."],
+lendemain:["le lendemain matin","наступного ранку","le lendemain","Вираз часу для наступного дня."],
+mais:["Mais","Але","mais","Сполучник протиставлення."],
+"ce-matin":["ce matin","сьогодні вранці","ce matin","Обставина часу."],
+netaitplus:["il n’était plus","його вже не було","être · imparfait + ne ... plus","Imparfait описує стан; ne ... plus означає «більше не»."],
+dans:["dans","у / всередині","dans","Прийменник місця."],
+"sa-chambre":["sa chambre","його кімната / його номер","une chambre","Sa узгоджується з chambre (жіночий рід), а не з власником."],
+valise:["Sa valise","Його валіза","une valise","Іменник жіночого роду; sa — присвійний прикметник."],
+vetements:["ses vêtements","його одяг","un vêtement · des vêtements","Множина; ses — його/її."],
+montre:["sa montre","його годинник","une montre","У французькій montre — жіночого роду."],
+"toujours-la":["sont toujours là","досі на місці","être · présent","Présent + toujours: досі, як і раніше."],
+disparition:["Cette disparition","Це зникнення","une disparition","Іменник жіночого роду."],
+etrange:["est très étrange","дуже дивне","étrange","Прикметник після être."],
+"pouvez-vous":["Pouvez-vous","Чи можете ви","pouvoir · présent","Інверсія дієслова та займенника у ввічливому запитанні."],
+venir:["venir","прийти / приїхати","venir · infinitif","Інфінітив після pouvoir."],
+"a-hotel":["à l’hôtel","до готелю","un hôtel","Прийменник à + le скорочується до à l’ перед голосною."],
+maider:["m’aider","допомогти мені","aider quelqu’un · infinitif","Me стає m’ перед голосною."],
+comprendre:["à comprendre","зрозуміти","comprendre · infinitif","Інфінітив після конструкції aider quelqu’un à faire quelque chose."],
+situation:["la situation","ситуацію","une situation","Іменник жіночого роду."],
+compte:["Je compte sur vous","Я на вас розраховую","compter sur quelqu’un","Стійкий вираз: розраховувати на когось."]
+};
+const pop=document.getElementById('vocabPopover'), term=document.getElementById('popTerm'), trans=document.getElementById('popTranslation'), lemma=document.getElementById('popLemma'), grammar=document.getElementById('popGrammar'), save=document.getElementById('saveWord');
+const savedList=document.getElementById('savedList'), savedCount=document.getElementById('savedCount');
+const storageKey='lpe-chambre17-vocabulary-v1';let saved={};let activeKey=null;let activeButton=null;
+try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch(e){saved={}}
+function renderSaved(){
+const entries=Object.entries(saved);savedCount.textContent=entries.length+' слів';
+savedList.innerHTML='';
+if(!entries.length){const empty=document.createElement('span');empty.className='saved-empty';empty.textContent='Збережені слова з’являтимуться тут.';savedList.append(empty);return}
+entries.forEach(([key,item])=>{const chip=document.createElement('span');chip.className='saved-chip';chip.textContent=item.term+' ';const translation=document.createElement('span');translation.textContent='· '+item.translation;chip.append(translation);savedList.append(chip)})
+}
+function positionPopover(button){
+const rect=button.getBoundingClientRect(),width=Math.min(310,window.innerWidth-28),height=pop.offsetHeight;
+let left=rect.left+rect.width/2-width/2;left=Math.max(14,Math.min(left,window.innerWidth-width-14));
+let top=rect.bottom+10;if(top+height>window.innerHeight-14)top=rect.top-height-10;
+top=Math.max(14,Math.min(top,window.innerHeight-height-14));
+pop.style.left=left+'px';pop.style.top=top+'px';
+}
+function openCard(button){
+const key=button.dataset.key,item=dictionary[key];if(!item)return;
+if(activeButton)activeButton.classList.remove('active');activeButton=button;activeButton.classList.add('active');activeKey=key;
+term.textContent=item[0];trans.textContent=item[1];lemma.textContent='Початкова форма: '+item[2];grammar.textContent=item[3];
+save.disabled=Boolean(saved[key]);save.textContent=saved[key]?'✓ УЖЕ ЗБЕРЕЖЕНО':'＋ ЗБЕРЕГТИ У СЛОВНИЧОК';
+pop.hidden=false;positionPopover(button);
+}
+function closeCard(){pop.hidden=true;if(activeButton)activeButton.classList.remove('active');activeButton=null;activeKey=null}
+document.querySelectorAll('.word').forEach(button=>button.addEventListener('click',()=>{if(activeButton===button&&!pop.hidden){closeCard();return}openCard(button)}));
+document.getElementById('popClose').addEventListener('click',closeCard);
+document.addEventListener('click',event=>{if(pop.hidden)return;if(pop.contains(event.target)||event.target.closest('.word'))return;closeCard()});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeCard()});
+window.addEventListener('resize',()=>{if(!pop.hidden&&activeButton)positionPopover(activeButton)});
+window.addEventListener('scroll',()=>{if(!pop.hidden&&activeButton)positionPopover(activeButton)},true);
+save.addEventListener('click',()=>{if(!activeKey||saved[activeKey])return;const item=dictionary[activeKey];saved[activeKey]={term:item[0],translation:item[1]};try{localStorage.setItem(storageKey,JSON.stringify(saved))}catch(e){}renderSaved();save.disabled=true;save.textContent='✓ ЗБЕРЕЖЕНО'});
+renderSaved();
+})();
+</script></body></html>
