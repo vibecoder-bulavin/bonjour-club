@@ -55,7 +55,10 @@ button{font:inherit;cursor:pointer}.layout{min-height:100vh;display:grid;grid-te
 </div>
 <script>
 const A='./assets/';
-const STORAGE_KEY='lpe-chambre19-progress-v1';\nconst state={visited:new Set(),evidence:new Set(),notes:[],portraitUnlocked:false};\ntry{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');state.visited=new Set(saved.visited||[]);state.evidence=new Set(saved.evidence||[]);}catch(e){}\nfunction saveProgress(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({visited:[...state.visited],evidence:[...state.evidence]}));}catch(e){}}
+const STORAGE_KEY='lpe-chambre19-progress-v1';
+const state={visited:new Set(),evidence:new Set(),notes:[],portraitUnlocked:false};
+try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');state.visited=new Set(saved.visited||[]);state.evidence=new Set(saved.evidence||[]);}catch(e){}
+function saveProgress(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({visited:[...state.visited],evidence:[...state.evidence]}));}catch(e){}}
 const modal=document.getElementById('modal'),img=document.getElementById('detailImage'),title=document.getElementById('modalTitle'),fr=document.getElementById('modalFrench'),uk=document.getElementById('modalUkr'),kicker=document.getElementById('modalKicker'),extra=document.getElementById('extra'),actions=document.getElementById('modalActions');
 const evidenceData={
  photo:{name:'La vieille photographie',uk:'Стара фотографія готелю',desc:'На звороті фотографії є напис: «La vérité se trouve dans la chambre 19».',image:'08-old-photograph.webp'},
