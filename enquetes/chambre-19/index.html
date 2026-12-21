@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202637">
+<title>Chambre 19 · Les Petites Enquêtes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#202637;--burgundy:#651f35;--paper:#e9dfc9;--gold:#b99a70;--ink:#252a32}
+*{box-sizing:border-box}body{margin:0;background:#171d2b;color:var(--paper);font-family:Montserrat,Arial,sans-serif}
+button{font:inherit;cursor:pointer}.layout{min-height:100vh;display:grid;grid-template-columns:290px minmax(0,1fr);background:var(--navy)}
+.sidebar{padding:26px 22px;display:flex;flex-direction:column;gap:20px;border-right:1px solid #ffffff20;background:linear-gradient(180deg,#252d40,#1c2333)}
+.brand{font-size:12px;font-weight:800;letter-spacing:.16em}.brand small{display:block;color:var(--gold);font-size:8px;letter-spacing:.18em;margin-top:6px}
+.eyebrow{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.18em}.sidebar h1{font:600 42px/.95 "Cormorant Garamond",serif;margin:8px 0}.intro{font-size:10px;line-height:1.8;color:#d4cbbd}
+.mission,.dossier{border:1px solid #b99a7066;background:#ffffff08;padding:15px}.mission h2{font:600 23px "Cormorant Garamond",serif;margin:9px 0}.mission p{font-size:10px;line-height:1.7;color:#d4ccbe;margin:0}
+.progress{height:3px;background:#ffffff20;margin-top:13px}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+.status{font-size:9px;letter-spacing:.12em;color:var(--gold);font-weight:800}.sidebar-actions{display:grid;gap:8px}.ui-btn{border:1px solid #b99a7080;background:transparent;color:var(--paper);padding:11px 12px;text-align:left;font-size:9px;font-weight:800;letter-spacing:.1em}.ui-btn:hover{background:#ffffff12}.ui-btn.primary{background:var(--burgundy);border-color:var(--burgundy);text-align:center}
+.hint{margin-top:auto;color:#aaa69e;font-size:9px;line-height:1.7}
+.stage{position:relative;min-height:100vh;overflow:hidden;background:#111827}.room{position:absolute;inset:0}.room>img{width:100%;height:100%;object-fit:cover;display:block}.room:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#10152255,transparent 28%)}
+.room-title{position:absolute;z-index:2;right:24px;top:20px;font-size:9px;letter-spacing:.2em;text-shadow:0 2px 6px #000}
+.hotspot{position:absolute;z-index:4;border:1px solid transparent;background:transparent;border-radius:12px;transition:.18s}.hotspot:hover,.hotspot:focus-visible{border-color:#e9dfc9cc;background:#e9dfc922;box-shadow:0 0 0 999px #10152210;outline:none}.hotspot span{position:absolute;left:50%;top:-34px;transform:translateX(-50%);white-space:nowrap;padding:8px 10px;background:#202637ee;border:1px solid var(--gold);color:var(--paper);font-size:8px;letter-spacing:.1em;opacity:0;pointer-events:none}.hotspot:hover span,.hotspot:focus-visible span{opacity:1}
+#suitcase{left:76%;top:47%;width:22%;height:43%}#desk{left:35%;top:36%;width:35%;height:38%}#clock{left:65%;top:8%;width:9%;height:18%}#portrait{left:2%;top:0;width:16%;height:34%}#window{left:28%;top:0;width:33%;height:43%}#bedside{left:20%;top:36%;width:13%;height:27%}
+.modal{position:absolute;z-index:10;inset:0;background:#101522d9;display:none;align-items:center;justify-content:center;padding:22px}.modal.open{display:flex}.panel{width:min(980px,100%);max-height:92vh;overflow:auto;background:var(--paper);color:var(--ink);border:1px solid var(--gold);box-shadow:0 24px 70px #000b;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.8fr)}
+.panel-image{position:relative;min-height:320px;background:#171d2b}.panel-image img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block}.panel-copy{padding:28px 25px;display:flex;flex-direction:column;gap:12px}.panel-kicker{color:var(--burgundy);font-size:9px;font-weight:800;letter-spacing:.16em}.panel h2{font:600 34px/.95 "Cormorant Garamond",serif;margin:0}.panel p{font-size:11px;line-height:1.8;margin:0}.panel .uk{color:#62594e}.panel-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.panel-actions button{border:1px solid #8d7559;background:transparent;padding:10px 12px;color:var(--ink);font-size:9px;font-weight:800;letter-spacing:.08em}.panel-actions button.primary{background:var(--burgundy);color:white;border-color:var(--burgundy)}.close{position:absolute;right:12px;top:12px;z-index:2;border:0;background:#202637;color:white;width:36px;height:36px;font-size:22px}
+.evidence{display:grid;gap:8px}.evidence-item{border-top:1px solid #b99a7066;padding:10px 0}.evidence-item b{display:block;color:var(--burgundy);font:700 19px "Cormorant Garamond",serif}.evidence-item small{font-size:9px;line-height:1.6;color:#62594e}
+.toast{position:absolute;z-index:15;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:var(--paper);border:1px solid var(--gold);padding:12px 18px;font-size:10px;display:none;max-width:90%;text-align:center}.toast.show{display:block}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{padding:15px 17px;gap:10px;border-right:0;border-bottom:1px solid #ffffff20}.sidebar h1{font-size:32px}.intro{display:none}.mission{padding:10px}.mission h2{font-size:20px}.hint{display:none}.stage{min-height:76vh}.modal{padding:8px}.panel{grid-template-columns:1fr;max-height:96vh}.panel-image,.panel-image img{min-height:220px;max-height:38vh}.panel-copy{padding:18px}.panel h2{font-size:29px}#suitcase{left:74%;top:47%;width:24%;height:43%}#desk{left:34%;top:37%;width:37%;height:38%}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand">LES PETITES ENQUÊTES<small>FRANÇAIS AVEC VLADA</small></div>
+ <div><div class="eyebrow">DOSSIER · CHAMBRE 19</div><h1>La chambre mystérieuse</h1><p class="intro">Огляньте кімнату, дослідіть речі Monsieur Moreau та зберіть докази. Не поспішайте: деякі деталі легко пропустити.</p></div>
+ <section class="mission"><div class="eyebrow">ВАШЕ ЗАВДАННЯ</div><h2 id="missionTitle">Оглянути кімнату</h2><p id="missionText">Натискайте на предмети, щоб роздивитися їх зблизька.</p><div class="progress"><span id="progressBar"></span></div></section>
+ <div class="status" id="status">ЗНАЙДЕНО ДОКАЗІВ: 0 / 3</div>
+ <div class="sidebar-actions"><button class="ui-btn" id="openDossier">↗ ВІДКРИТИ ДОСЬЄ</button><button class="ui-btn" id="showKey">♢ КЛЮЧ ВІД КІМНАТИ 19</button></div>
+ <p class="hint">ПІДКАЗКА · Наведіть курсор на предмет, щоб побачити його назву. Натисніть, щоб дослідити.</p>
+</aside>
+<main class="stage">
+ <section class="room">
+  <img src="./assets/01-room-overview.webp" alt="Загальний вигляд кімнати 19">
+  <div class="room-title">HÔTEL BELLEVUE · CHAMBRE 19</div>
+  <button class="hotspot" id="suitcase" aria-label="Чемодан"><span>LA VALISE</span></button>
+  <button class="hotspot" id="desk" aria-label="Письмовий стіл"><span>LE BUREAU</span></button>
+  <button class="hotspot" id="clock" aria-label="Годинник"><span>L'HORLOGE</span></button>
+  <button class="hotspot" id="portrait" aria-label="Портрет Елеонор"><span>LE PORTRAIT</span></button>
+  <button class="hotspot" id="window" aria-label="Вікно"><span>LA FENÊTRE</span></button>
+  <button class="hotspot" id="bedside" aria-label="Тумбочка"><span>LA TABLE DE NUIT</span></button>
+ </section>
+ <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="panel"><div class="panel-image"><img id="detailImage" src="./assets/02-suitcase.webp" alt=""><button class="close" id="closeModal" aria-label="Закрити">×</button></div><div class="panel-copy"><div class="panel-kicker" id="modalKicker">OBJET</div><h2 id="modalTitle">La valise</h2><p id="modalFrench"></p><p class="uk" id="modalUkr"></p><div id="extra"></div><div class="panel-actions" id="modalActions"><button id="backRoom" class="primary">ПОВЕРНУТИСЯ ДО КІМНАТИ</button></div></div></div></div>
+ <div class="toast" id="toast" role="status"></div>
+</main>
+</div>
+<script>
+const A='./assets/';
+const state={visited:new Set(),evidence:new Set(),notes:[],portraitUnlocked:false};
+const modal=document.getElementById('modal'),img=document.getElementById('detailImage'),title=document.getElementById('modalTitle'),fr=document.getElementById('modalFrench'),uk=document.getElementById('modalUkr'),kicker=document.getElementById('modalKicker'),extra=document.getElementById('extra'),actions=document.getElementById('modalActions');
+const evidenceData={
+ photo:{name:'La vieille photographie',uk:'Стара фотографія готелю',desc:'На звороті фотографії є напис: «La vérité se trouve dans la chambre 19».',image:'08-old-photograph.webp'},
+ moreau:{name:'La note de Moreau',uk:'Записка Monsieur Moreau',desc:'«Ne m’attendez pas demain matin.» Moreau залишив це повідомлення перед зникненням.',image:'09-note-moreau.webp'},
+ eleonore:{name:'Le message d’Éléonore',uk:'Послання Елеонор',desc:'«Pour Éléonore. La vérité est plus proche que tu ne le penses. Regarde bien les détails.»',image:'11-message-eleonore.webp'}
+};
+function update(){document.getElementById('status').textContent='ЗНАЙДЕНО ДОКАЗІВ: '+state.evidence.size+' / 3';document.getElementById('progressBar').style.width=(state.visited.size/6*100)+'%';if(state.evidence.size===3&&state.visited.size>=6){document.getElementById('missionTitle').textContent='Огляд завершено';document.getElementById('missionText').textContent='Усі три докази зібрано. Тепер час поговорити з Camille.';toast('Ви знайшли всі три докази. Досьє оновлено.');}}
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
+function show({image,title:t,kicker:k='OBJET',french:f,ukrainian:u,buttons=[]}){img.src=A+image;img.alt=t;title.textContent=t;kicker.textContent=k;fr.textContent=f;uk.textContent=u;extra.innerHTML='';actions.innerHTML='';buttons.forEach(b=>{const el=document.createElement('button');el.textContent=b.label;if(b.primary)el.className='primary';el.onclick=b.action;actions.appendChild(el)});const back=document.createElement('button');back.textContent='ПОВЕРНУТИСЯ ДО КІМНАТИ';back.className='primary';back.onclick=close;actions.appendChild(back);modal.classList.add('open');}
+function close(){modal.classList.remove('open')}
+function visit(id){state.visited.add(id);update()}
+document.getElementById('closeModal').onclick=close;document.getElementById('backRoom').onclick=close;modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.getElementById('suitcase').onclick=()=>{visit('suitcase');show({image:'02-suitcase.webp',title:'La valise',kicker:'OBJET 01 · ЧЕМОДАН',french:'La valise est ouverte. Les vêtements de Monsieur Moreau sont toujours à l’intérieur. Il ne semble pas avoir préparé son départ.',ukrainian:'Чемодан відчинений. Одяг Monsieur Moreau досі всередині. Схоже, він не збирався їхати.',buttons:[{label:'ОГЛЯНУТИ ВНУТРІШНЮ КИШЕНЮ',action:()=>toast('Кишеня порожня.')}]})};
+document.getElementById('desk').onclick=()=>{visit('desk');show({image:'03-desk.webp',title:'Le bureau',kicker:'OBJET 02 · ПИСЬМОВИЙ СТІЛ',french:'Plusieurs documents sont éparpillés sur le bureau. Monsieur Moreau semblait chercher quelque chose.',ukrainian:'На столі розкидані документи. Здається, Monsieur Moreau щось шукав.',buttons:[{label:'РОЗГЛЯНУТИ ФОТОГРАФІЮ',primary:true,action:()=>showEvidence('photo')},{label:'ПЕРЕГЛЯНУТИ ЗАПИСИ',action:()=>toast('Деякі сторінки вирвані. Більше нічого не вдалося знайти.')},{label:'ОГЛЯНУТИ ШУХЛЯДИ',action:()=>show({image:'03-desk.webp',title:'Les tiroirs',kicker:'DÉTAIL · ШУХЛЯДИ',french:'Un tiroir semble bloqué. Vous remarquez un petit mécanisme métallique.',ukrainian:'Одна шухляда ніби застрягла. Ви помічаєте невеликий металевий механізм.',buttons:[{label:'НАТИСНУТИ НА МЕХАНІЗМ',action:()=>toast('Ледь чутно клацнуло. Але в шухляді нічого немає.')}]})}]})};
+document.getElementById('clock').onclick=()=>{visit('clock');show({image:'04-clock.webp',title:'L’horloge',kicker:'OBJET 03 · ГОДИННИК',french:'L’horloge indique presque minuit. Elle fonctionne normalement.',ukrainian:'Годинник показує майже північ. Він працює справно.'})};
+document.getElementById('window').onclick=()=>{visit('window');show({image:'06-window.webp',title:'La fenêtre',kicker:'OBJET 04 · ВІКНО',french:'La fenêtre est fermée. Pourtant, vous remarquez quelques traces sur le rebord.',ukrainian:'Вікно зачинене. Проте ви помічаєте кілька слідів на підвіконні.',buttons:[{label:'РОЗГЛЯНУТИ СЛІДИ',action:()=>toast('Деякі сліди виглядають свіжішими за інші.')}]})};
+document.getElementById('bedside').onclick=()=>{visit('bedside');show({image:'07-bedside-table.webp',title:'La table de nuit',kicker:'OBJET 05 · ПРИЛІЖКОВА ТУМБОЧКА',french:'La table de nuit est presque vide. Un morceau de papier se trouve dans le tiroir.',ukrainian:'Тумбочка майже порожня. У шухляді лежить аркуш паперу.',buttons:[{label:'ВІДКРИТИ ЗАПИСКУ',primary:true,action:()=>showEvidence('moreau')}]})};
+document.getElementById('portrait').onclick=()=>{visit('portrait');show({image:'05-portrait-eleonore.webp',title:'Le portrait d’Éléonore',kicker:'OBJET 06 · ПОРТРЕТ',french:'Un ancien portrait attire votre attention. Une signature apparaît dans le coin inférieur : É. Dumas.',ukrainian:'Старий портрет привертає вашу увагу. У нижньому кутку є підпис: É. Dumas.',buttons:[{label:'ОГЛЯНУТИ РАМУ',primary:true,action:()=>show({image:'10-secret-compartment.webp',title:'Le compartiment secret',kicker:'DÉCOUVERTE · ТАЄМНИЦЯ',french:'Un déclic se fait entendre. Derrière le portrait, vous découvrez une petite cachette.',ukrainian:'Лунає тихе клацання. За портретом ви знаходите невелику схованку.',buttons:[{label:'ВІДКРИТИ БЛОКНОТ',primary:true,action:()=>showEvidence('eleonore')}]})}]})};
+function showEvidence(id){const e=evidenceData[id];state.evidence.add(id);update();show({image:e.image,title:e.name,kicker:'NOUVEL INDICE · НОВИЙ ДОКАЗ',french:e.desc,ukrainian:e.uk,buttons:[{label:'ДОДАНО ДО ДОСЬЄ ✓',primary:true,action:()=>toast('Доказ уже збережено в досьє.')}]});}
+document.getElementById('openDossier').onclick=()=>{const items=[...state.evidence].map(id=>{const e=evidenceData[id];return '<div class="evidence-item"><b>'+e.name+'</b><small>'+e.uk+'<br>'+e.desc+'</small></div>'}).join('');show({image:'12-dossier.webp',title:'Le dossier',kicker:'DOSSIER D’ENQUÊTE · ДОСЬЄ',french:'Voici les indices que vous avez découverts jusqu’à présent.',ukrainian:'Зібрані докази: '+state.evidence.size+' із 3.',buttons:[]});extra.innerHTML='<div class="evidence">'+(items||'<p>Поки що доказів немає. Продовжуйте огляд кімнати.</p>')+'</div>'};
+document.getElementById('showKey').onclick=()=>show({image:'13-key-19.webp',title:'La clé de la chambre 19',kicker:'INVENTAIRE · ІНВЕНТАР',french:'Cette clé vous a été remise par Monsieur Laurent.',ukrainian:'Цей ключ вам передав Monsieur Laurent.'});
+</script>
+</body></html>
