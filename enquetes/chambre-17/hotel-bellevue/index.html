@@ -89,7 +89,7 @@ h1{font:900 30px/1.05 Nunito;margin:9px 0 0}.sub{color:#c9c3b9;font-size:11px;li
     </div>
   </section>
   <div class="end-card" id="end">
-    <div class="end-inner"><div class="eyebrow">CHAMBRE 17 · CLÉ OBTENUE</div><h2>Vous avez reçu la clé de la chambre 17 !</h2><p>« Voici votre clé. Vous pouvez maintenant examiner la chambre tranquillement. »</p><button class="next" onclick="continueAfterKey()">CONTINUER ↗</button></div>
+    <div class="end-inner"><div class="eyebrow">CHAMBRE 19 · CLÉ OBTENUE</div><h2>Vous avez reçu la clé de la chambre 19 !</h2><p>« Voici votre clé. Vous pouvez maintenant examiner la chambre tranquillement. »</p><button class="next" onclick="continueAfterKey()">CONTINUER ↗</button></div>
   </div>
 </main>
 </div>
@@ -115,16 +115,16 @@ document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',(
  document.getElementById('translation').textContent=r.uk;
  document.getElementById('choices').innerHTML='<button class="next" id="continue">CONTINUER ↗</button>';
  missionTitle.textContent='Poursuivre la conversation';
- missionText.textContent='Monsieur Laurent vous remercie et vous remet la clé de la chambre 17.';
+ missionText.textContent='Monsieur Laurent vous remercie et vous remet la clé de la chambre 19.';
  document.getElementById('continue').addEventListener('click',()=>{
-  document.getElementById('line').innerHTML='« Merci d’être venue. Voici la clé de la chambre 17. Vous pouvez examiner la chambre tranquillement. »';
+  document.getElementById('line').innerHTML='« Merci d’être venue. Voici la clé de la chambre 19. Vous pouvez examiner la chambre tranquillement. »';
   document.getElementById('translation').textContent='« Дякую, що приїхали. Ось ключ від кімнати 17. Ви можете спокійно оглянути номер. »';
   document.getElementById('choices').innerHTML='<button class="next" id="key">RECEVOIR LA CLÉ ↗</button>';
   document.getElementById('key').addEventListener('click',()=>{
    document.getElementById('end').classList.add('show');
    document.getElementById('missionList').innerHTML=
     '<div class="mission-done"><span class="check">✓</span><span>Parler à Monsieur Laurent</span></div>'+
-    '<div class="mission-current"><h2>Examiner la chambre 17</h2><p>Vous avez la clé. Entrez dans la chambre et observez les lieux attentivement.</p></div>';
+    '<div class="mission-current"><h2>Examiner la chambre 19</h2><p>Vous avez la clé. Entrez dans la chambre et observez les lieux attentivement.</p></div>';
    status.textContent='NOUVEL OBJECTIF';
   });
  });
@@ -137,7 +137,7 @@ document.addEventListener('click',e=>{
 });
 function openDict(w){document.getElementById('dictWord').textContent=w;document.getElementById('dictMeaning').textContent=dictionary[w]||'Переклад залежить від контексту. Додамо слово до словничка цієї сцени.';document.getElementById('dict').classList.add('show')}
 function closeDict(){document.getElementById('dict').classList.remove('show')}
-function continueAfterKey(){document.getElementById('end').classList.remove('show');status.textContent='OBJECTIF EN COURS';}
-function restart(){document.getElementById('end').classList.remove('show');meeting.classList.remove('active');arrival.classList.add('active');missionTitle.textContent='Parler à Monsieur Laurent';missionText.textContent='Trouvez le directeur de l’hôtel et cliquez sur lui pour commencer la conversation.';status.textContent='OBJECTIF EN COURS';document.getElementById('line').textContent='« Bonsoir ! Bienvenue à l’Hôtel Bellevue. Vous devez être la personne que j’attendais. Je suis Monsieur Laurent, le directeur de l’hôtel. »';document.getElementById('translation').textContent='« Добрий вечір! Ласкаво просимо до Hôtel Bellevue. Ви, мабуть, саме та людина, на яку я чекав. Я Monsieur Laurent, директор готелю. »';document.getElementById('choices').innerHTML='<button class="choice" data-choice="polite"><strong>Bonsoir, Monsieur Laurent. Enchantée.</strong><span>Добрий вечір, пане Лоран. Приємно познайомитися.</span></button><button class="choice" data-choice="direct"><strong>Bonsoir ! Oui, c’est bien moi.</strong><span>Добрий вечір! Так, це саме я.</span></button><button class="choice" data-choice="formal"><strong>Bonjour. Merci de m’accueillir.</strong><span>Добрий день. Дякую, що прийняли мене.</span></button>';document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{const r=reactions[btn.dataset.choice];document.getElementById('line').textContent=r.fr;document.getElementById('translation').textContent=r.uk;document.getElementById('choices').innerHTML='<button class="next" id="continue">CONTINUER ↗</button>';document.getElementById('continue').onclick=()=>{document.getElementById('line').textContent='« Merci d’être venue. Voici la clé de la chambre 17. Vous pouvez examiner la chambre tranquillement. »';document.getElementById('translation').textContent='« Дякую, що приїхали. Ось ключ від кімнати 17. Ви можете спокійно оглянути номер. »';document.getElementById('choices').innerHTML='<button class="next" id="key">RECEVOIR LA CLÉ ↗</button>';document.getElementById('key').onclick=()=>document.getElementById('end').classList.add('show')}}));}
+function continueAfterKey(){window.location.href='../../chambre-19/';}
+function restart(){document.getElementById('end').classList.remove('show');meeting.classList.remove('active');arrival.classList.add('active');missionTitle.textContent='Parler à Monsieur Laurent';missionText.textContent='Trouvez le directeur de l’hôtel et cliquez sur lui pour commencer la conversation.';status.textContent='OBJECTIF EN COURS';document.getElementById('line').textContent='« Bonsoir ! Bienvenue à l’Hôtel Bellevue. Vous devez être la personne que j’attendais. Je suis Monsieur Laurent, le directeur de l’hôtel. »';document.getElementById('translation').textContent='« Добрий вечір! Ласкаво просимо до Hôtel Bellevue. Ви, мабуть, саме та людина, на яку я чекав. Я Monsieur Laurent, директор готелю. »';document.getElementById('choices').innerHTML='<button class="choice" data-choice="polite"><strong>Bonsoir, Monsieur Laurent. Enchantée.</strong><span>Добрий вечір, пане Лоран. Приємно познайомитися.</span></button><button class="choice" data-choice="direct"><strong>Bonsoir ! Oui, c’est bien moi.</strong><span>Добрий вечір! Так, це саме я.</span></button><button class="choice" data-choice="formal"><strong>Bonjour. Merci de m’accueillir.</strong><span>Добрий день. Дякую, що прийняли мене.</span></button>';document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{const r=reactions[btn.dataset.choice];document.getElementById('line').textContent=r.fr;document.getElementById('translation').textContent=r.uk;document.getElementById('choices').innerHTML='<button class="next" id="continue">CONTINUER ↗</button>';document.getElementById('continue').onclick=()=>{document.getElementById('line').textContent='« Merci d’être venue. Voici la clé de la chambre 19. Vous pouvez examiner la chambre tranquillement. »';document.getElementById('translation').textContent='« Дякую, що приїхали. Ось ключ від кімнати 17. Ви можете спокійно оглянути номер. »';document.getElementById('choices').innerHTML='<button class="next" id="key">RECEVOIR LA CLÉ ↗</button>';document.getElementById('key').onclick=()=>document.getElementById('end').classList.add('show')}}));}
 </script>
 </body></html>
